@@ -1,0 +1,39 @@
+QUESTION: pyramid shape effects measurements controlled studies razor blade food preservation plants
+run 20261205-011347-pyramid-shape-effects-measurements-contr -- 17 page(s) read (budget 80 / 25.0 min), depth 3, 485.3s, stopped by budget [brain=miko logic=False]
+REWARD -4.053 (verified 0, unverified 6, rejected 0, new domains 8, primary 4, contradictions resolved 0, dead ends 15, fetch fails 3, time -4.85)
+
+No sentence I read passed the logic checks -- from the pages, NOT verified:
+- Pyramid power is the pseudoscientific belief that the pyramids of ancient Egypt and objects of similar shape can confer a variety of benefits. [https://en.wikipedia.org/wiki/Pyramid_power]
+- Among these supposed properties are the ability to preserve foods,[1] sharpen or maintain the sharpness of razor blades,[2] improve health,[3] function "as a thought-form incubator",[4] trigger sexual urges,[5] and cause other effects. [https://en.wikipedia.org/wiki/Pyramid_power]
+- Such unverified conjectures regarding pyramids are collectively known as pyramidology. [https://en.wikipedia.org/wiki/Pyramid_power]
+- A straight razor is a razor with a blade that can fold into its handle. [https://en.wikipedia.org/wiki/Straight_razor]
+- They are also called open razors and cut-throat razors. [https://en.wikipedia.org/wiki/Straight_razor]
+- The predecessors of the modern straight razors include bronze razors, with cutting edges and fixed handles, produced by craftsmen from Ancient Egypt during the New Kingdom (1569–1081 BC). [https://en.wikipedia.org/wiki/Straight_razor]
+
+-- top pages this run --
+1. Pyramid power - Wikipedia -- https://en.wikipedia.org/wiki/Pyramid_power [seed: wiki-search, depth 0, 3 claim(s), 0 verified, guard suspicious]
+2. Straight razor - Wikipedia -- https://en.wikipedia.org/wiki/Straight_razor [seed: wiki-search, depth 0, 3 claim(s), 0 verified, guard suspicious]
+3. https://www.semanticscholar.org/paper/36abf9b9c8b1a2e3c772fb613190a4592637109e -- https://www.semanticscholar.org/paper/36abf9b9c8b1a2e3c772fb613190a4592637109e [seed: semanticscholar, depth 0, 0 claim(s), 0 verified, guard suspicious]
+4. https://api.openalex.org/works?search=orgone%20accumulator&per-page=25 -- https://api.openalex.org/works?search=orgone%20accumulator&per-page=25 [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
+5. orgone accumulator - Search Results - PMC
+  
+
+        Lock -- https://pmc.ncbi.nlm.nih.gov/search/?term=orgone%20accumulator [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
+6. https://api.openalex.org/works?search=qigong%20external%20qi&per-page=25 -- https://api.openalex.org/works?search=qigong%20external%20qi&per-page=25 [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
+7. qigong external qi - Search Results - PMC
+  
+
+        Lock -- https://pmc.ncbi.nlm.nih.gov/search/?term=qigong%20external%20qi [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
+8. https://api.openalex.org/works?search=pranayama&per-page=25 -- https://api.openalex.org/works?search=pranayama&per-page=25 [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
+9. pranayama - Search Results - PMC
+  
+
+        Lock -- https://pmc.ncbi.nlm.nih.gov/search/?term=pranayama [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard clean]
+10. Ancient Egypt - Wikipedia -- https://en.wikipedia.org/wiki/Ancient_Egypt [evidence link from https://en.wikipedia.org/wiki/Pyramid_power, depth 1, 0 claim(s), 0 verified, guard suspicious]
+
+-- could not open (3) --
+- https://www.sciencedirect.com/science/article/pii/S1877042814011410/pdf -- robots: disallowed by robots.txt (seed: openalex)
+- https://www.google.com/search?tbm=bks&q=%22The+Amazing+Life+Force%22 -- robots: disallowed by robots.txt (seed: extra-seed)
+- https://openlibrary.org/search?q=%22the+amazing+life+force%22 -- robots: disallowed by robots.txt (seed: extra-seed)
+
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-011347-pyramid-shape-effects-measurements-contr/journal.jsonl
