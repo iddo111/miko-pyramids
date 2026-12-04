@@ -1,0 +1,58 @@
+{
+ "hewiki_infected": {
+  "url": "https://he.wikipedia.org/wiki/אינפקטד_מאשרום",
+  "final_url": "https://he.wikipedia.org/wiki/%D7%90%D7%99%D7%A0%D7%A4%D7%A7%D7%98%D7%93_%D7%9E%D7%90%D7%A9%D7%A8%D7%95%D7%9D",
+  "title": "אינפקטד מאשרום – ויקיפדיה",
+  "chars_saved": 9000,
+  "chars_fetched": 15658,
+  "fetched": "2026-09-25 by door_search.fetch_page (robots+pacing+honest UA)"
+ },
+ "maariv_infected": {
+  "url": "https://www.maariv.co.il/culture/music/article-1370759",
+  "final_url": "https://www.maariv.co.il/culture/music/article-1370759",
+  "title": "30 שנה של אינפקטד מאשרום בפארק הירדן | מעריב",
+  "chars_saved": 4175,
+  "chars_fetched": 4175,
+  "fetched": "2026-09-25 by door_search.fetch_page (robots+pacing+honest UA)"
+ },
+ "hewiki_diskonkey": {
+  "url": "https://he.wikipedia.org/wiki/דיסק_און_קי",
+  "final_url": "https://he.wikipedia.org/wiki/%D7%93%D7%99%D7%A1%D7%A7_%D7%90%D7%95%D7%9F_%D7%A7%D7%99",
+  "title": "דיסק און קי – ויקיפדיה",
+  "chars_saved": 6225,
+  "chars_fetched": 6225,
+  "fetched": "2026-09-25 by door_search.fetch_page (robots+pacing+honest UA)"
+ },
+ "enwiki_eniac": {
+  "url": "https://en.wikipedia.org/wiki/ENIAC",
+  "final_url": "https://en.wikipedia.org/wiki/ENIAC",
+  "title": "ENIAC - Wikipedia",
+  "chars_saved": 9000,
+  "chars_fetched": 60493,
+  "fetched": "2026-09-25 by door_search.fetch_page (robots+pacing+honest UA)"
+ },
+ "hewiki_nitzhonot": {
+  "url": "https://he.wikipedia.org/wiki/ניצחונות",
+  "final_url": "https://he.wikipedia.org/wiki/%D7%A0%D7%99%D7%A6%D7%97%D7%95%D7%A0%D7%95%D7%AA",
+  "title": "ניצחונות – ויקיפדיה",
+  "chars_saved": 3604,
+  "chars_fetched": 3604,
+  "fetched": "2026-09-25 by door_search.fetch_page (robots+pacing+honest UA)"
+ },
+ "enwiki_kraftwerk": {
+  "url": "https://en.wikipedia.org/wiki/Kraftwerk",
+  "final_url": "https://en.wikipedia.org/wiki/Kraftwerk",
+  "title": "Kraftwerk - Wikipedia",
+  "chars_saved": 9000,
+  "chars_fetched": 80965,
+  "fetched": "2026-09-25 by door_search.fetch_page (robots+pacing+honest UA)"
+ },
+ "lastfm_infected": {
+  "url": "https://www.last.fm/music/Infected+Mushroom",
+  "final_url": "https://www.last.fm/music/Infected%2BMushroom",
+  "title": "Infected Mushroom music, videos, stats, and photos | Last.fm",
+  "chars_saved": 9000,
+  "chars_fetched": 16200,
+  "fetched": "2026-09-25 by door_search.fetch_page (robots+pacing+honest UA)"
+ }
+}

@@ -1,0 +1,8 @@
+{"text": "שאלה: מי היו הישראלים מאחורי ניצחונות? תשובה: להקת ניצחונות הייתה הרכב טראנס ישראלי, ולא Astral Projection.", "reward": 0.9, "run": "nitzhonot-1", "passed_logic": true}
+{"text": "שאלה: מי היו הישראלים מאחורי ניצחונות? מקור: ידיעות 2001, ראיון ב-IsraTrance.", "reward": 0.8, "run": "nitzhonot-1", "passed_logic": true}
+{"text": "טענה: Astral Projection הם ניצחונות. נדחתה על ידי P2 - הדף קושר אותם לז'אנר רחב יותר.", "reward": -0.5, "run": "nitzhonot-1", "passed_logic": false}
+{"text": "שאלה: מהו קל וחומר? תשובה: סברא המקילה מן החמור אל הקל, והדיו חוסם את החריגה.", "reward": 0.7, "run": "logic-1", "passed_logic": true}
+{"text": "מקור ראשוני: מאמר מעריב 2001. איכות מקור גבוהה יותר מוויקי.", "reward": 0.6, "run": "nitzhonot-2", "passed_logic": true}
+{"text": "דף שמתיישב עם grokipedia בלבד - מקור שנכתב על ידי AI, נדחה.", "reward": -0.4, "run": "nitzhonot-2", "passed_logic": false}
+{"text": "שאלה: מי אמר את המאמר? שרשרת: אמר רב חסדא אמר רב יהודה.", "reward": 0.5, "run": "gemara-1", "passed_logic": true}
+{"text": "סתירה בין שני מקורות - רמי / ורמינהו - מעלה סקרנות, לא ממוצע שקט.", "reward": 0.6, "run": "gemara-1", "passed_logic": true}

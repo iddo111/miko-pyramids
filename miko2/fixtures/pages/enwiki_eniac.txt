@@ -1,0 +1,193 @@
+ENIAC - Wikipedia
+Jump to content
+Main menu
+Main menu
+move to sidebar hide
+Navigation
+Main page
+Contents
+Current events
+Random article
+About Wikipedia
+Contact us
+Contribute
+Help
+Learn to edit
+Community portal
+Recent changes
+Upload file
+Special pages
+Search
+Search
+Appearance
+Donate
+Create account
+Log in
+Personal tools
+Donate
+Create account
+Log in
+Contents
+move to sidebar hide
+(Top)
+1 Development and design
+Toggle Development and design subsection
+1.1 Components
+1.2 Operation times
+1.3 Reliability
+2 Programming
+Toggle Programming subsection
+2.1 Programmers
+2.2 Programming languages
+2.3 Role in the hydrogen bomb
+2.4 Role in development of the Monte Carlo methods
+3 Later developments
+Toggle Later developments subsection
+3.1 Role in the development of the EDVAC
+3.2 Improvements
+4 Comparison with other early computers
+Toggle Comparison with other early computers subsection
+4.1 Public knowledge
+4.2 Patent
+5 Main parts
+Toggle Main parts subsection
+5.1 Parts on display
+6 Recognition
+7 See also
+8 Notes
+9 References
+10 Further reading
+11 External links
+Toggle the table of contents
+ENIAC
+71 languages
+Afrikaans
+Alemannisch
+العربية
+Asturianu
+Azərbaycanca
+Беларуская
+Български
+বাংলা
+Bosanski
+Català
+کوردی
+Čeština
+Dansk
+Deutsch
+Ελληνικά
+Esperanto
+Español
+Eesti
+Euskara
+فارسی
+Suomi
+Français
+Gaeilge
+Galego
+עברית
+हिन्दी
+Hrvatski
+Magyar
+Bahasa Indonesia
+Italiano
+日本語
+Jawa
+ქართული
+Қазақша
+한국어
+Latina
+ລາວ
+Lietuvių
+Latviešu
+Македонски
+മലയാളം
+Монгол
+Bahasa Melayu
+Nederlands
+Norsk nynorsk
+Norsk bokmål
+Occitan
+Polski
+Piemontèis
+Português
+Română
+Русский
+Саха тыла
+Scots
+Srpskohrvatski / српскохрватски
+Simple English
+Slovenčina
+Slovenščina
+Shqip
+Српски / srpski
+Svenska
+Kiswahili
+தமிழ்
+ไทย
+Türkçe
+Українська
+Vèneto
+Tiếng Việt
+吴语
+粵語
+中文
+Edit links
+Article
+Talk
+English
+Read
+Edit
+View history
+Tools
+Tools
+move to sidebar hide
+Actions
+Read
+Edit
+View history
+General
+What links here
+Related changes
+Upload file
+Permanent link
+Page information
+Cite this page
+Get shortened URL
+Switch to legacy parser
+Print/export
+Download as PDF
+Printable version
+In other projects
+Wikimedia Commons
+Wikidata item
+Appearance
+move to sidebar hide
+Coordinates: 39°57′08″N 75°11′26″W﻿ / ﻿39.9523°N 75.1906°W﻿ / 39.9523; -75.1906
+From Wikipedia, the free encyclopedia
+First electronic general-purpose digital computer
+ENIAC
+Four ENIAC panels and one of its three function tables at the School of Engineering and Applied Science at the University of Pennsylvania
+Interactive map of ENIAC
+39°57′08″N 75°11′26″W﻿ / ﻿39.9523°N 75.1906°W﻿ / 39.9523; -75.1906
+Location
+University of Pennsylvania Department of Computer and Information Science, 3330 Walnut Street, Philadelphia, Pennsylvania, U.S.
+History
+Built
+1945
+Glenn A. Beck (background) and Betty Snyder (foreground) program ENIAC in BRL building 328. (U.S. Army photo, c. 1947–1955)
+ENIAC (/ˈɛniæk/; Electronic Numerical Integrator and Computer)[1][2] was the first programmable, electronic, general-purpose digital computer, completed in 1945.[3][4] Other computers had some of these features, but ENIAC was the first to have them all. ENIAC was Turing-complete and able to solve "a large class of numerical problems" through reprogramming.[5][6]
+ENIAC was designed by John Mauchly and J. Presper Eckert to calculate artillery firing tables for the United States Army's Ballistic Research Laboratory (which later became a part of the Army Research Laboratory).[7][8] However, its first program was a study of the feasibility of the thermonuclear weapon.[9][10]
+ENIAC was completed in 1945 and first put to work for practical purposes on December 10, 1945.[11]
+ENIAC was formally dedicated at the University of Pennsylvania on February 15, 1946, having cost $487,000 (equivalent to $7,000,000 in 2024), and called a "Giant Brain" by the press.[12] It had a speed on the order of one thousand times faster than that of electro-mechanical machines.[13]
+ENIAC was formally accepted by the U.S. Army Ordnance Corps in July 1946. It was transferred to Aberdeen Proving Ground in Aberdeen, Maryland, in 1947, where it was in continuous operation until 1955.
+Development and design
+[edit]
+ENIAC's design and construction was financed by the United States Army Ordnance Corps, Research and Development Command, led by Major General Gladeon M. Barnes. The total cost was about $487,000, equivalent to $7,000,000 in 2024.[14] The conception of ENIAC began in June 1941, when Friden calculators and differential analyzers were used by the United States Army Ordnance Department to compute firing tables for artillery, which was done by graduate students under John Mauchly's supervision. Mauchly began to wonder if electronics could be applied to mathematics for faster calculations. He partnered with research associate J. Presper Eckert, as Mauchly wasn't an electronics expert, to draft an electronic computer that could work at an excellent pace. Later, in August 1942, Mauchly proposed an all-electronic calculating machine that could help the U.S. Army calculate complex ballistics tables.[15][16][17] The U.S. Army Ordnance accepted their plan, giving the University of Pennsylvania a six-months research contract for $61,700.[18] The construction contract was signed on June 5, 1943; work on the computer began in secret at the University of Pennsylvania's Moore School of Electrical Engineering[19] the following month, under the code name "Project PX", with John Grist Brainerd as principal investigator. Herman Goldstine persuaded the Army to fund the project, which put him in charge to oversee it for them.[20] Assembly of the computer began in June 1944.[18] Later, in September of that year, Eckert and Mauchly completed their conception of the computer.[21] Construction was complete in May 1945, and testing began at the Moore School. Later, in November of that year, the duo, along with John Brainerd and Herman Goldstine, issued the first confidentially published report on the computer, which describes how it functioned and the methods by which it was programmed.[16]
+ENIAC was designed by Ursinus College physics professor John Mauchly and J. Presper Eckert of the University of Pennsylvania.[22] The team of design engineers assisting the development included Robert F. Shaw (function tables), Jeffrey Chuan Chu (divider/square-rooter), Thomas Kite Sharpless (master programmer), Frank Mural (master programmer), Arthur Burks (multiplier), Harry Huskey (reader/printer) and Jack Davis (accumulators).[23] Significant development was undertaken by the female mathematicians who handled the bulk of the ENIAC programming: Jean Jennings, Marlyn Wescoff, Ruth Lichterman, Betty Snyder, Frances Bilas, and Kay McNulty.[24] In 1946, the researchers resigned from the University of Pennsylvania and formed the Eckert–Mauchly Computer Corporation.
+ENIAC was a large, modular computer, composed of individual panels to perform different functions. Twenty of these modules were accumulators that could not only add and subtract, but hold a ten-digit decimal number in memory. Numbers were passed between these units across several general-purpose buses (or trays, as they were called). In order to achieve its high speed, the panels had to send and receive numbers, compute, save the answer and trigger the next operation, all without any moving parts. Key to its versatility was the ability to branch; it could trigger different operations, depending on the sign of a computed result.
+Components
+[edit]
+By the end of its operation in 1955, ENIAC contained 18,000 vacuum tubes, 7,200 crystal diodes, 6,000 relays, 70,000 resistors, 10,000 capacitors, and approximately 5,000,000 hand-soldered joints. It weighed more than 30 short tons (27 t), was roughly 10 ft (3 m) tall, 3 ft (1 m) deep, and 100 ft (30 m) long, occupied 300 sq ft (28 m2)[25] and consumed 150 kW of electricity.[26][27] Input was possible from an IBM card reader and an IBM card punch was used for output. These cards could be used to produce printed output offline using an IBM accounting machine, such as the IBM 405. While ENIAC had no system to store memory in its inception, these punch cards could be used for external memory storage.[28] In 1953, a 100-word magnetic-core memory built by the Burroughs Corporation was added to ENIAC.[29]
+ENIAC used ten-position ring counters to store digits; each digit required 36 vacuum tubes, 10 of which were the dual triodes making up the flip-flops of the ring counter. Arithmetic was performed by "counting" pulses with the ring counters and generating carry pulses if the counter "wrapped around", the idea being to electronically emulate the operation of the digit wheels of a mechanical adding machine.[30]
+ENIAC had 20 ten-digit signed accumulators, which used ten's complement representation and could perform 5,000 simple addition or subtraction operations between any of them and a source (e.g., another accumulator or a constant transmitter) per second. It was possible to connect several accumulators to run simultaneously, so the peak speed of operati

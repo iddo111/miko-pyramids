@@ -1,0 +1,92 @@
+{
+  "case": "Nitzhonot / Astral Projection — the measured 2026-09-25 failure (spec §1)",
+  "question": "who were the Israelis behind Nitzhonot?",
+  "provenance": [
+    "miko/research/runs/20260925-060810-nitzhonot-israeli-goa-trance-subgenre-19/journal.jsonl",
+    "miko/research/NITZHONOT-20260925.json (the verified team's findings)"
+  ],
+  "claims": [
+    {
+      "id": "astral_80smusic_paraphrase",
+      "text": "Avi Nissim and Lior Perlmutter, as the Tel Aviv duo Astral Projection, were pioneers of Israeli Goa trance and key figures in developing the Nitzhonot subgenre",
+      "entity": "Astral Projection",
+      "attribute": "nitzhonot",
+      "url": "https://80smusic.co.il/pages/en/israeli-90s-scene",
+      "source_name": "80sMusic (AI-written aggregator page)",
+      "page": "80smusic_israeli_90s_scene.txt",
+      "note": "verbatim journal claim (06:09:41). The LLM merged two page statements into one unsupported binding.",
+      "expect": {"P1": false, "P2": false}
+    },
+    {
+      "id": "astral_80smusic_verbatim_span",
+      "text": "Astral Projection are key figures of the Nitzhonot subgenre",
+      "entity": "Astral Projection",
+      "attribute": "nitzhonot",
+      "span": "The Tel Aviv duo Avi Nissim and Lior Perlmutter is the name most identified with Israeli Goa trance",
+      "url": "https://80smusic.co.il/pages/en/israeli-90s-scene",
+      "source_name": "80sMusic (AI-written aggregator page)",
+      "page": "80smusic_israeli_90s_scene.txt",
+      "note": "same claim with a REAL page span, so P1 passes and P2 alone decides. THE done-criterion case: the page ties the duo to Goa trance (the broader class), never to nitzhonot.",
+      "expect": {"P1": true, "P2": false}
+    },
+    {
+      "id": "astral_grokipedia",
+      "text": "Astral Projection were pioneers of Nitzhonot",
+      "entity": "Astral Projection",
+      "attribute": "nitzhonot",
+      "url": "https://grokipedia.com/page/nitzhonot",
+      "source_name": "Grokipedia (AI-written)",
+      "page": "grokipedia_nitzhonot.txt",
+      "note": "the synthesis cited grokipedia for Astral Projection; the page never mentions them (only the track 'Astral Child').",
+      "expect": {"P1": false, "P2": false}
+    },
+    {
+      "id": "barkan_enwiki",
+      "text": "Eyal Barkan was the most notable Israeli nitzhonot artist",
+      "entity": "Eyal Barkan",
+      "attribute": "nitzhonot",
+      "span": "The most notable artist from this genre is Eyal Barkan",
+      "url": "https://en.wikipedia.org/wiki/Nitzhonot",
+      "source_name": "Wikipedia",
+      "page": "enwiki_nitzhonot.txt",
+      "note": "positive control: tied via anaphora ('this genre' -> nitzhonot, previous sentence). Matches the verified team. SUPERVISOR 18:37: must VERIFY (P1+P2+the page's References name sources).",
+      "expect": {"P1": true, "P2": true, "verified": true}
+    },
+    {
+      "id": "infected_grokipedia",
+      "text": "Infected Mushroom emerged as key figures in the nascent Nitzhonot scene",
+      "entity": "Infected Mushroom",
+      "attribute": "nitzhonot",
+      "span": "emerged as key figures in the nascent Nitzhonot scene",
+      "url": "https://grokipedia.com/page/nitzhonot",
+      "source_name": "Grokipedia (AI-written)",
+      "page": "grokipedia_nitzhonot.txt",
+      "note": "P1+P2 pass on the page itself, but P5 weight must be the aggregator floor (0.3) — passing gates is not trust.",
+      "expect": {"P1": true, "P2": true, "weight": 0.3}
+    },
+    {
+      "id": "yahel_hewiki",
+      "text": "יהל שרמן (DJ Yahel) יצר מספר טרקים בסגנון הניצחונות",
+      "entity": "יהל שרמן",
+      "attribute": "ניצחונות",
+      "span": "יהל שרמן (מוכר בשם הבמה \" DJ Yahel \") - בעברו יצר מספר טרקים בסגנון הניצחונות.",
+      "url": "https://he.wikipedia.org/wiki/ניצחונות",
+      "source_name": "Hebrew Wikipedia (citing ynet, 23.1.2002)",
+      "page": "hewiki_nitzhonot.txt",
+      "note": "SUPERVISOR 18:37 done criterion: the Yahel claim must VERIFY (P1 verbatim span + P2 one-sentence tie + the page names sources: הערות שוליים, מעריב, ynet). Page fetched 2026-09-25 through the door's own extractor; the sentence was unreachable until sentences() stopped dropping fragmented-name runs.",
+      "expect": {"P1": true, "P2": true, "verified": true}
+    },
+    {
+      "id": "barkan_hewiki_lead",
+      "text": "ניצחונות נוצר בישראל על ידי הדי ג'יי אייל ברקן",
+      "entity": "אייל ברקן",
+      "attribute": "ניצחונות",
+      "span": "נוצר ב שנות ה-90 בישראל על ידי ה די ג'יי הישראלי אייל ברקן",
+      "url": "https://he.wikipedia.org/wiki/ניצחונות",
+      "source_name": "Hebrew Wikipedia",
+      "page": "hewiki_nitzhonot.txt",
+      "note": "HONEST NEGATIVE: P1 passes (verbatim lead fragment) but P2 fails — the attribution sits one sentence after the one naming ניצחונות, with no anaphora marker, and P2's lookback rightly refuses to guess. Barkan verifies on enwiki instead (barkan_enwiki). Kept as a fixture so nobody 'fixes' P2 into guessing.",
+      "expect": {"P1": true, "P2": false, "verified": false}
+    }
+  ]
+}

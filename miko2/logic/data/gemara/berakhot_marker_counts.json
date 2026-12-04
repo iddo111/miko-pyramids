@@ -1,0 +1,20 @@
+{
+  "tractate": "Berakhot",
+  "dapim": 125,
+  "first_daf": "Berakhot 2a",
+  "last_daf": "Berakhot 64a",
+  "segments": 2749,
+  "training_pairs": 357,
+  "marker_counts": {
+    "תא שמע": 28,
+    "קשיא": 101,
+    "<provenance_chains>": 186,
+    "לא קשיא": 55,
+    "תיקו": 3,
+    "מיתיבי": 24,
+    "תיובתא": 11,
+    "איבעיא להו": 13,
+    "איתיביה": 3,
+    "מתרץ": 4
+  }
+}
