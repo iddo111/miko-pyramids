@@ -7,5 +7,6 @@ while [ $(( $(date +%s) + ${MINUTES:-25} * 60 + 300 )) -lt $END ]; do
     [ -z "$Q" ] && continue
     [ $(( $(date +%s) + ${MINUTES:-25} * 60 + 300 )) -ge $END ] && break 2
     echo "$Q" > /tmp/one.txt; bash run.sh /tmp/one.txt
+    git add state findings && git commit -qm "miko: $Q" && { git pull -q --rebase -X theirs; git push -q; } || true
   done < topics.txt
 done

@@ -24,7 +24,9 @@ jobs:
           ollama pull qwen3:1.7b
       - name: miko crawl
         env: {MINUTES: "25", BUDGET_MIN: "320"}
-        run: bash loop.sh
+        run: |
+          git config user.name "miko-pyramids"; git config user.email "miko-pyramids@users.noreply.github.com"
+          bash loop.sh
       - name: save mind + findings
         if: always()
         run: |
