@@ -1,0 +1,29 @@
+QUESTION: pyramid energy pyramid power experiments history and criticism
+run 20261205-010409-pyramid-energy-pyramid-power-experiments -- 16 page(s) read (budget 80 / 25.0 min), depth 3, 576.0s, stopped by budget [brain=miko logic=False]
+REWARD -6.660 (verified 0, unverified 2, rejected 0, new domains 5, primary 5, contradictions resolved 0, dead ends 15, fetch fails 3, time -5.76)
+
+No sentence I read passed the logic checks -- from the pages, NOT verified:
+- Energy is a fundamental concept in physics that is often defined as the capacity to do mechanical work — a definition disputed by many physicists. [https://en.wikiquote.org/wiki/Energy]
+- It also has a specific connotation of the forms of energy used for powering technological society. [https://en.wikiquote.org/wiki/Energy]
+
+-- top pages this run --
+1. Energy - Wikiquote -- https://en.wikiquote.org/wiki/Energy [guided pick from https://en.wikiquote.org/wiki/Wilhelm_Reich, depth 2, 2 claim(s), 0 verified, guard suspicious]
+2. [2201.00525] The gravitational potential energy of the Great Pyramid -- https://arxiv.org/abs/2201.00525 [seed: arxiv, depth 0, 0 claim(s), 0 verified, guard suspicious]
+3. [0906.2770] Combinatorial pyramids and discrete geometry for energy-minimizing segmentation -- https://arxiv.org/abs/0906.2770 [seed: arxiv, depth 0, 0 claim(s), 0 verified, guard suspicious]
+4. Qi - Wikipedia -- https://en.wikipedia.org/wiki/Qi [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
+5. Prana - Wikipedia -- https://en.wikipedia.org/wiki/Prana [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
+6. Orgone - Wikipedia -- https://en.wikipedia.org/wiki/Orgone [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
+7. Wilhelm Reich - Wikipedia -- https://en.wikipedia.org/wiki/Wilhelm_Reich [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
+8. https://api.openalex.org/works?search=orgone%20accumulator&per-page=25 -- https://api.openalex.org/works?search=orgone%20accumulator&per-page=25 [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
+9. orgone accumulator - Search Results - PMC
+  
+
+        Lock -- https://pmc.ncbi.nlm.nih.gov/search/?term=orgone%20accumulator [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
+10. https://api.openalex.org/works?search=qigong%20external%20qi&per-page=25 -- https://api.openalex.org/works?search=qigong%20external%20qi&per-page=25 [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
+
+-- could not open (3) --
+- https://doi.org/10.5465/amle.2017.0351 -- HTTP 403 (seed: openalex)
+- https://www.google.com/search?tbm=bks&q=%22The+Amazing+Life+Force%22 -- robots: disallowed by robots.txt (seed: extra-seed)
+- https://openlibrary.org/search?q=%22the+amazing+life+force%22 -- robots: disallowed by robots.txt (seed: extra-seed)
+
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-010409-pyramid-energy-pyramid-power-experiments/journal.jsonl
