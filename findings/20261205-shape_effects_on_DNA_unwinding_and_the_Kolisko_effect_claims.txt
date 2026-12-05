@@ -1,25 +1,25 @@
 QUESTION: shape effects on DNA unwinding and the Kolisko effect claims
-run 20261205-084449-shape-effects-on-dna-unwinding-and-the-k -- 11 page(s) read (budget 80 / 25.0 min), depth 1, 371.4s, stopped by budget [brain=miko logic=True]
-REWARD -3.714 (verified 0, unverified 0, rejected 0, new domains 5, primary 5, contradictions resolved 0, dead ends 11, fetch fails 4, time -3.71)
+run 20261205-100814-shape-effects-on-dna-unwinding-and-the-k -- 8 page(s) read (budget 80 / 25.0 min), depth 1, 232.6s, stopped by budget [brain=miko logic=True]
+REWARD -5.326 (verified 0, unverified 0, rejected 0, new domains 4, primary 2, contradictions resolved 0, dead ends 8, fetch fails 6, time -2.33)
 
 I found no sentence in the pages I read that answers the question.
 
 -- top pages this run --
 1. Pyramid power - Wikipedia -- https://en.wikipedia.org/wiki/Pyramid_power [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
 2. Patrick Flanagan - Wikipedia -- https://en.wikipedia.org/wiki/Patrick_Flanagan [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
-3. https://api.openalex.org/works?search=pyramid%20power&per-page=25 -- https://api.openalex.org/works?search=pyramid%20power&per-page=25 [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
-4. https://api.openalex.org/works?search=great%20pyramid%20electromagnetic&per-page=25 -- https://api.openalex.org/works?search=great%20pyramid%20electromagnetic&per-page=25 [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
-5. Pyramidology - Wikipedia -- https://en.wikipedia.org/wiki/Pyramidology [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
-6. Great Pyramid of Giza - Wikipedia -- https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
-7. https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25 -- https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25 [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
-8. Great Pyramid of Giza - Wikimedia Commons -- https://commons.wikimedia.org/wiki/Great_Pyramid_of_Giza [guided pick from https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza, depth 1, 0 claim(s), 0 verified, guard suspicious]
-9. Alan Parsons Project – Six Expanded Edition CDs – Arista/Legacy - Audiophile Audition -- https://web.archive.org/web/20150923090222/http%3A//audaud.com/2009/02/alan-parsons-project-six-expanded-edition-cds-%E2%80%93-aristalegacy/ [guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan, depth 1, 0 claim(s), 0 verified, guard suspicious]
-10. The Anchorage Press -- https://web.archive.org/web/20161021062331/http%3A//www.cridder.com/morgue/press/news/neurophone.html [guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan, depth 1, 0 claim(s), 0 verified, guard suspicious]
+3. Pyramidology - Wikipedia -- https://en.wikipedia.org/wiki/Pyramidology [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
+4. Great Pyramid of Giza - Wikipedia -- https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
+5. Great Pyramid of Giza - Wikimedia Commons -- https://commons.wikimedia.org/wiki/Great_Pyramid_of_Giza [guided pick from https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza, depth 1, 0 claim(s), 0 verified, guard suspicious]
+6. Making sure you're not a bot! -- https://portal.dnb.de/opac.htm?method=simpleSearch&cqlMode=true&query=nid%3D119513080 [guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan, depth 1, 0 claim(s), 0 verified, guard suspicious]
+7. Alan Parsons Project – Six Expanded Edition CDs – Arista/Legacy - Audiophile Audition -- https://web.archive.org/web/20150923090222/http%3A//audaud.com/2009/02/alan-parsons-project-six-expanded-edition-cds-%E2%80%93-aristalegacy/ [guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan, depth 1, 0 claim(s), 0 verified, guard suspicious]
+8. The Anchorage Press -- https://web.archive.org/web/20161021062331/http%3A//www.cridder.com/morgue/press/news/neurophone.html [guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan, depth 1, 0 claim(s), 0 verified, guard suspicious]
 
--- could not open (4) --
+-- could not open (6) --
+- https://api.openalex.org/works?search=pyramid%20power&per-page=25 -- HTTP 429 (seed: extra-seed)
+- https://api.openalex.org/works?search=great%20pyramid%20electromagnetic&per-page=25 -- HTTP 429 (seed: extra-seed)
 - https://arxiv.org/search/?query=great+pyramid+electromagnetic&searchtype=all -- robots: disallowed by robots.txt (seed: extra-seed)
 - https://isni.org/isni/0000000063838522 -- HTTP 403 (guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan)
 - https://www.jstor.org/action/doBasicSearch?Query=%22Patrick+Flanagan%22&acc=on&wc=on -- robots: disallowed by robots.txt (guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan)
 - https://lux.collections.yale.edu/view/person/bad0ea99-7cb0-4a31-ad87-7dfe6c7c5a49 -- robots: robots.txt unreachable -- skipped (fail closed) (guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan)
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-084449-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-100814-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
