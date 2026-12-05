@@ -1,48 +1,54 @@
 QUESTION: shape effects on DNA unwinding and the Kolisko effect claims
-run 20261205-231530-shape-effects-on-dna-unwinding-and-the-k -- 80 page(s) read (budget 80 / 25.0 min), depth 0, 1179.2s, stopped by budget [brain=miko logic=True]
-REWARD 210.108 (verified 72, unverified 191, rejected 36, new domains 3, primary 75, contradictions resolved 0, dead ends 11, fetch fails 0, time -11.79, evidence value 32.4)
-SMART: 76 paper(s) read as their own source (69 more judged off the question, 210 recalled from memory), 4 paper page(s) opened at their own address; 0 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 42 evidence sentence(s) verified of which 24 measured; 0 number check(s) recomputed (0 did not fit); 20 ask(s) to the paper indexes (+9 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 505 fact(s) from 291 source(s), 45 new this run; asked the libraries with names learned from the papers: dna polymerase, dna unwinding; asked the title lists with a name from one measured paper: proflavine-supercoiled dna, dna complexes; 2 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
-OPENALEX: 16 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:controlled 57 / 19.0 / 0.17; openalex:cites 89 / 11.4 / 0.29; openalex:plain 3 / 2.0 / 0.12; the lesson moved an ask ahead of the plan's order 12 time(s)
-DAVID: Daat (the JEPA) has lived 5096 moment(s), 3110 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.89 over 4, papers 0.62 over 145; Hod turned back from 1 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 153 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.64, the vanilla twin 0.52, over 400 paper(s))
+run 20261205-233658-shape-effects-on-dna-unwinding-and-the-k -- 80 page(s) read (budget 80 / 25.0 min), depth 0, 1150.6s, stopped by budget [brain=miko logic=True]
+REWARD 225.594 (verified 62, unverified 239, rejected 37, new domains 1, primary 79, contradictions resolved 0, dead ends 3, fetch fails 2, time -11.51, evidence value 37.5)
+SMART: 80 paper(s) read as their own source (47 more judged off the question, 250 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 41 evidence sentence(s) verified of which 26 measured; 0 number check(s) recomputed (0 did not fit); 17 ask(s) to the paper indexes (+17 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 552 fact(s) from 325 source(s), 47 new this run; asked the libraries with names learned from the papers: dna polymerase, dna unwinding; asked the title lists with a name from one measured paper: proflavine-supercoiled dna, dna complexes; 2 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
+OPENALEX: 17 ask(s) this run, limit 20, own key yes
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:cites 86 / 23.9 / 0.28; openalex:no effect 40 / 13.6 / 0.11; openalex:experiment 1 / 0.0 / 0.02; the lesson moved an ask ahead of the plan's order 14 time(s)
+DAVID: Daat (the JEPA) has lived 5226 moment(s), 3237 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): papers 0.64 over 127; Hod turned back from 1 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 144 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.62, the vanilla twin 0.56, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
-- measured: 152 sentence(s) from 109 source(s), 41 independent group(s): 47 for, 12 against, 93 with no direction; strongest grade: replicated
-- said, not measured: 85 sentence(s)
-- BELIEF that the claimed effect is real: 0.97 (start 0.50; 10 independent group(s) for, 5 against; hand-set weights, a rule of thumb, not a meta-analysis)
-- BELIEF that the claimed effect on physics is real: 0.57 (start 0.50; 4 independent group(s) for, 3 against; hand-set weights, a rule of thumb, not a meta-analysis)
-- BELIEF that the claimed effect on health is real: 0.95 (start 0.50; 3 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
+- measured: 178 sentence(s) from 132 source(s), 47 independent group(s): 56 for, 19 against, 103 with no direction; strongest grade: replicated
+- said, not measured: 100 sentence(s)
+- BELIEF that the claimed effect is real: 0.80 (start 0.50; 11 independent group(s) for, 9 against; hand-set weights, a rule of thumb, not a meta-analysis)
+- BELIEF that the claimed effect on physics is real: 0.84 (start 0.50; 5 independent group(s) for, 3 against; hand-set weights, a rule of thumb, not a meta-analysis)
+- BELIEF that the claimed effect on health is real: 0.99 (start 0.50; 4 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
+- BELIEF that the claimed effect on preservation is real: 0.50 (start 0.50; 1 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on enzyme is real: 0.60 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
-- BELIEF that the claimed effect on preservation is real: 0.60 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
-- replication (for): 14 independent groups measured it: McNellis CT; Fikri Emrah Alemdaroglu; Lance D. Langston; Courtney NA
-- replication (for, on physics): 6 independent groups measured it: Nilimesh Das; Isabelle M.T. Richard; Signe Danielsen; Veena Vijayanathan
-- replication (for, on health): 5 independent groups measured it: Hazal B Kose; Sean P. Carney; Janid A. Ali; Jaya G. Yodh
+- replication (for): 16 independent groups measured it: McNellis CT; Fikri Emrah Alemdaroglu; Lance D. Langston; Courtney NA
+- replication (for, on physics): 8 independent groups measured it: David Löf; Heiko Ihmels; Nilimesh Das; Isabelle M.T. Richard
+- replication (for, on health): 5 independent groups measured it: Ye Eun Rebecca Jeong; Hazal B Kose; Janid A. Ali; Jaya G. Yodh
 - replication (for, on enzyme): 2 independent groups measured it: Jia Zhou; Mark Simon Dillingham
 - replication (for, on preservation): 2 independent groups measured it: Cui Feng; Zhu Q
+- replication (for, on sharpness): one source only (Aodong Zou): not replicated
 - replication (for, on water): one source only (Qingxiang Wang): not replicated
-- replication (against): 6 independent groups measured it: Klaus Weißhart; Gábor M. Harami; Pauline Lascaux; Aaron M. Fleming
-- replication (against, on physics): 3 independent groups measured it: Sabina P. Strand; Nandanuri M. S. Reddy; Peggy L. Olive
+- replication (against): 10 independent groups measured it: Klaus Weißhart; Anna Margareta Carnerup; Gábor M. Harami; Melissa E. Hays
+- replication (against, on physics): 4 independent groups measured it: Claire L. Pizzey; Sabina P. Strand; Nandanuri M. S. Reddy; Peggy L. Olive
 - replication (against, on enzyme): one source only (Emmanuelle Le Chatelier): not replicated
+- replication (against, on preservation): one source only (Jaime Andrés Garcia-Diosa): not replicated
+- contradiction: Ye Eun Rebecca Jeong (2023) [replicated, for] against Klaus Weißhart (1998) [replicated, against]
 - contradiction: Julia M. Sidorova (2008) [replicated, for] against Klaus Weißhart (1998) [replicated, against]
 - contradiction: Hazal B Kose (2020) [replicated, for] against Klaus Weißhart (1998) [replicated, against]
-- contradiction: McNellis CT (2026) [replicated, for] against Klaus Weißhart (1998) [replicated, against]
 
 SUGYA (every claim, who says it, what is asked against it, what stands)
-S1 מימרא: Julia M. Sidorova et al. 1990-2024 (18 sources) [replicated | says there is an effect | on physics]
+S1 מימרא: Julia M. Sidorova et al. 1990-2024 (21 sources) [replicated | says there is an effect | on physics]
    - Moreover, replication track analysis of individual, stretched DNA fibers showed that WRN depletion significantly reduced the speed at which replication forks elongated in vivo after MMS or HU treatment. [replicated | significant | supports the claim | Julia M. Sidorova et al. 2008, University of Washington, funder: U.S. Public Health Service] [https://doi.org/10.4161/cc.7.6.5566]
-   - Detailed mechanistic studies indicate that the difference in DNA affinity to the AuNP plays a major role in the different morphology control processes. [controlled | supports the claim | Zidong Wang et al. 2010, University of Illinois Urbana-Champaign, funder: Division of Civil, Mechanical and Manufacturing Innovation] [https://doi.org/10.1021/nl100675p] (new this run)
+   - Detailed mechanistic studies indicate that the difference in DNA affinity to the AuNP plays a major role in the different morphology control processes. [controlled | supports the claim | Zidong Wang et al. 2010, University of Illinois Urbana-Champaign, funder: Division of Civil, Mechanical and Manufacturing Innovation] [https://doi.org/10.1021/nl100675p]
    - The major trans (+)-BPDE-N2-guanosine covalent adduct is situated at external binding sites and the mechanisms of unwinding are therefore different from those relevant to noncovalent intercalative BPDE-DNA complexes or to classical interca… [uncontrolled | supports the claim | hedged | Rong Xu et al. 1992, New York University, funder: U.S. Department of Energy] [https://doi.org/10.1093/nar/20.23.6167]
-     (+21 more sentence(s) of this side in the knowledge base)
+     (+24 more sentence(s) of this side in the knowledge base)
    קושיא: no blank run without the object: the instrument alone may show it
    קושיא: S4 Klaus Weißhart et al. 1998 measured the opposite [replicated]: “Two monoclonal antibodies whose epitopes map within this region specifically interfered with RPA binding to T antigen but did not affect T-antigen binding to o…”
-   קושיא: S7 Gábor M. Harami et al. 2015 measured the opposite [controlled]: “The HRDC domain does not affect either the processivity of ssDNA translocation or the tight coupling between the ATPase, translocation and unwinding activities.”
-   קושיא: S14 Cyril M. Sanders 2010 measured the opposite [uncontrolled]: “G4 DNA unwinding, but not binding, required an extended (&gt;10 nucleotide) 5′ ssDNA tail, and in competition assays, G4 DNA was an ineffective suppressor of h…”
-   קושיא: S20 Nandanuri M. S. Reddy et al. 1992 measured the opposite [uncontrolled]: “Their data indicate that: (a) trypsin did not influence cell killing by ionizing radiation (i.e., the radiation sensitivity of round cells in spheroids with an…”
-   קושיא: S21 Pauline Lascaux et al. 2024 measured the opposite [uncontrolled]: “Although autophagy helps maintain genome stability, there is no evidence of its direct role in the repair of DNA lesions.”
-   קושיא: S22 Peggy L. Olive et al. 1992 measured the opposite [uncontrolled]: “However, trypsin did not influence cell killing by ionizing radiation.”
-   קושיא: S25 Sabina P. Strand et al. 2005 measured the opposite [uncontrolled]: “In contrast, further increase in the number of charges above 9 did not increase the apparent binding affinity as judged from the EtBr displacement assay.”
-   קושיות קלות: not named: electromagnetic interference / shielding, blinding (expectation), random assignment, natural course / regression to the mean, objective outcome measure, temperature
-   תניא נמי הכי: S10 Isabelle M.T. Richard et al. 2013 [uncontrolled]; S11 Nilimesh Das et al. 2020 [uncontrolled]; S12 Signe Danielsen et al. 2004 (2 sources) [uncontrolled]
+   קושיא: S7 Anna Margareta Carnerup et al. 2011 measured the opposite [controlled]: “For the higher generation 6 dendrimers, the size of the condensed DNA aggregates does not change, however, an alteration in morphology is seen at high salt con…”
+   קושיא: S10 Gábor M. Harami et al. 2015 measured the opposite [controlled]: “The HRDC domain does not affect either the processivity of ssDNA translocation or the tight coupling between the ATPase, translocation and unwinding activities.”
+   קושיא: S14 Melissa E. Hays et al. 2007-2008 (2 sources) measured the opposite [uncontrolled]: “In contrast, oxidized FTMA had no measurable effect on the conformation of DNA, allowing DNA to maintain an extended coil state up to a concentration of 75 mic…”
+   קושיא: S17 Cristina Galiana‐Roselló et al. 2026 measured the opposite [uncontrolled]: “The largest binding is observed for the cyanines containing five carbon connectors, while the change of the electronic nature of the substituents has no signif…”
+   קושיא: S19 Cyril M. Sanders 2010 measured the opposite [uncontrolled]: “G4 DNA unwinding, but not binding, required an extended (&gt;10 nucleotide) 5′ ssDNA tail, and in competition assays, G4 DNA was an ineffective suppressor of h…”
+   קושיא: S20 Dmytro Gryn et al. 2021 measured the opposite [uncontrolled]: “Three important features fixed: the shape of fluorescence and phosphorescence spectra of the DNA do not change in presence of Ni, but their intensity depends o…”
+   קושיא: S28 Nandanuri M. S. Reddy et al. 1992 measured the opposite [uncontrolled]: “Their data indicate that: (a) trypsin did not influence cell killing by ionizing radiation (i.e., the radiation sensitivity of round cells in spheroids with an…”
+   קושיא: S29 Pauline Lascaux et al. 2024 measured the opposite [uncontrolled]: “Although autophagy helps maintain genome stability, there is no evidence of its direct role in the repair of DNA lesions.”
+   קושיא: S30 Peggy L. Olive et al. 1992 measured the opposite [uncontrolled]: “However, trypsin did not influence cell killing by ionizing radiation.”
+   קושיא: S33 Sabina P. Strand et al. 2005 measured the opposite [uncontrolled]: “In contrast, further increase in the number of charges above 9 did not increase the apparent binding affinity as judged from the EtBr displacement assay.”
+   קושיות קלות: not named: blinding (expectation), random assignment, natural course / regression to the mean, electromagnetic interference / shielding, temperature, container material / contamination
+   תניא נמי הכי: S6 David Löf et al. 2007-2020 (4 sources) [controlled]; S13 Isabelle M.T. Richard et al. 2013 [uncontrolled]; S15 Signe Danielsen et al. 2004 (2 sources) [uncontrolled]
    כלל ופרט: the claim is general; what was measured is enzyme, physics only
    => תיקו (open: no blank / empty control run; S4 measured the opposite)
 S2 מימרא: McNellis CT et al. 2026 (3 sources) [replicated | says there is an effect | on preservation]
@@ -51,120 +57,149 @@ S2 מימרא: McNellis CT et al. 2026 (3 sources) [replicated | says there is a
    - We found that overexpression of PolH increases the level of mutant p53 protein. [uncontrolled | supports the claim | Zhang J et al. 2026, Comparative Oncology Laboratory, funder: NCI NIH HHS] [https://doi.org/10.3390/cells15201881]
    קושיא: no control of another shape with the same volume: the result may belong to any enclosure, not to this shape
    קושיא: S4 Klaus Weißhart et al. 1998 measured the opposite [replicated]: “Two monoclonal antibodies whose epitopes map within this region specifically interfered with RPA binding to T antigen but did not affect T-antigen binding to o…”
-   קושיא: S7 Gábor M. Harami et al. 2015 measured the opposite [controlled]: “The HRDC domain does not affect either the processivity of ssDNA translocation or the tight coupling between the ATPase, translocation and unwinding activities.”
-   קושיא: S9 Emmanuelle Le Chatelier et al. 2004-2013 (3 sources) measured the opposite [uncontrolled]: “Interestingly, we found that (i) DnaE is SOS-inducible; (ii) variation in DnaE or pol C concentration has no effect on spontaneous mutagenesis; (iii) depletion…”
-   קושיא: S14 Cyril M. Sanders 2010 measured the opposite [uncontrolled]: “G4 DNA unwinding, but not binding, required an extended (&gt;10 nucleotide) 5′ ssDNA tail, and in competition assays, G4 DNA was an ineffective suppressor of h…”
-   קושיא: S21 Pauline Lascaux et al. 2024 measured the opposite [uncontrolled]: “Although autophagy helps maintain genome stability, there is no evidence of its direct role in the repair of DNA lesions.”
+   קושיא: S7 Anna Margareta Carnerup et al. 2011 measured the opposite [controlled]: “For the higher generation 6 dendrimers, the size of the condensed DNA aggregates does not change, however, an alteration in morphology is seen at high salt con…”
+   קושיא: S10 Gábor M. Harami et al. 2015 measured the opposite [controlled]: “The HRDC domain does not affect either the processivity of ssDNA translocation or the tight coupling between the ATPase, translocation and unwinding activities.”
+   קושיא: S12 Emmanuelle Le Chatelier et al. 2004-2013 (3 sources) measured the opposite [uncontrolled]: “Interestingly, we found that (i) DnaE is SOS-inducible; (ii) variation in DnaE or pol C concentration has no effect on spontaneous mutagenesis; (iii) depletion…”
+   קושיא: S17 Cristina Galiana‐Roselló et al. 2026 measured the opposite [uncontrolled]: “The largest binding is observed for the cyanines containing five carbon connectors, while the change of the electronic nature of the substituents has no signif…”
+   קושיא: S19 Cyril M. Sanders 2010 measured the opposite [uncontrolled]: “G4 DNA unwinding, but not binding, required an extended (&gt;10 nucleotide) 5′ ssDNA tail, and in competition assays, G4 DNA was an ineffective suppressor of h…”
+   קושיא: S20 Dmytro Gryn et al. 2021 measured the opposite [uncontrolled]: “Three important features fixed: the shape of fluorescence and phosphorescence spectra of the DNA do not change in presence of Ni, but their intensity depends o…”
+   קושיא: S22 Jaime Andrés Garcia-Diosa et al. 2024 measured the opposite [uncontrolled]: “However, no effect on E. coli population growth is observed for the 6HBs.”
+   קושיא: S29 Pauline Lascaux et al. 2024 measured the opposite [uncontrolled]: “Although autophagy helps maintain genome stability, there is no evidence of its direct role in the repair of DNA lesions.”
    קושיות קלות: not named: blinding (expectation), random assignment, objective outcome measure, control group, temperature, humidity; the number of samples is not given in what was read; not peer reviewed
-   תניא נמי הכי: S13 Cui Feng et al. 2011 [uncontrolled]
+   תניא נמי הכי: S18 Cui Feng et al. 2011 [uncontrolled]
    כלל ופרט: the claim is general; what was measured is health, preservation only
    => תיקו (open: no same-volume control of another shape; S4 measured the opposite)
 S3 מימרא: Hazal B Kose et al. 2020 [replicated | says there is an effect]
    - The observation that unwinding rates are reduced when CMG uncouples from the leading-strand synthesis26,27 indicates that pol ε increases replication fork rates. [replicated | supports the claim | Hazal B Kose et al. 2020, Single Molecule Imaging of Genome Duplication and Maintenance Laboratory, funder: Wellcome Trust] [https://doi.org/10.1038/s41467-020-17443-7]
    קושיא: S4 Klaus Weißhart et al. 1998 measured the opposite [replicated]: “Two monoclonal antibodies whose epitopes map within this region specifically interfered with RPA binding to T antigen but did not affect T-antigen binding to o…”
-   קושיא: S7 Gábor M. Harami et al. 2015 measured the opposite [controlled]: “The HRDC domain does not affect either the processivity of ssDNA translocation or the tight coupling between the ATPase, translocation and unwinding activities.”
-   קושיא: S9 Emmanuelle Le Chatelier et al. 2004-2013 (3 sources) measured the opposite [uncontrolled]: “Interestingly, we found that (i) DnaE is SOS-inducible; (ii) variation in DnaE or pol C concentration has no effect on spontaneous mutagenesis; (iii) depletion…”
-   קושיא: S14 Cyril M. Sanders 2010 measured the opposite [uncontrolled]: “G4 DNA unwinding, but not binding, required an extended (&gt;10 nucleotide) 5′ ssDNA tail, and in competition assays, G4 DNA was an ineffective suppressor of h…”
-   קושיא: S20 Nandanuri M. S. Reddy et al. 1992 measured the opposite [uncontrolled]: “Their data indicate that: (a) trypsin did not influence cell killing by ionizing radiation (i.e., the radiation sensitivity of round cells in spheroids with an…”
-   קושיא: S21 Pauline Lascaux et al. 2024 measured the opposite [uncontrolled]: “Although autophagy helps maintain genome stability, there is no evidence of its direct role in the repair of DNA lesions.”
-   קושיא: S22 Peggy L. Olive et al. 1992 measured the opposite [uncontrolled]: “However, trypsin did not influence cell killing by ionizing radiation.”
-   קושיא: S25 Sabina P. Strand et al. 2005 measured the opposite [uncontrolled]: “In contrast, further increase in the number of charges above 9 did not increase the apparent binding affinity as judged from the EtBr displacement assay.”
+   קושיא: S7 Anna Margareta Carnerup et al. 2011 measured the opposite [controlled]: “For the higher generation 6 dendrimers, the size of the condensed DNA aggregates does not change, however, an alteration in morphology is seen at high salt con…”
+   קושיא: S10 Gábor M. Harami et al. 2015 measured the opposite [controlled]: “The HRDC domain does not affect either the processivity of ssDNA translocation or the tight coupling between the ATPase, translocation and unwinding activities.”
+   קושיא: S12 Emmanuelle Le Chatelier et al. 2004-2013 (3 sources) measured the opposite [uncontrolled]: “Interestingly, we found that (i) DnaE is SOS-inducible; (ii) variation in DnaE or pol C concentration has no effect on spontaneous mutagenesis; (iii) depletion…”
+   קושיא: S14 Melissa E. Hays et al. 2007-2008 (2 sources) measured the opposite [uncontrolled]: “In contrast, oxidized FTMA had no measurable effect on the conformation of DNA, allowing DNA to maintain an extended coil state up to a concentration of 75 mic…”
+   קושיא: S17 Cristina Galiana‐Roselló et al. 2026 measured the opposite [uncontrolled]: “The largest binding is observed for the cyanines containing five carbon connectors, while the change of the electronic nature of the substituents has no signif…”
+   קושיא: S19 Cyril M. Sanders 2010 measured the opposite [uncontrolled]: “G4 DNA unwinding, but not binding, required an extended (&gt;10 nucleotide) 5′ ssDNA tail, and in competition assays, G4 DNA was an ineffective suppressor of h…”
+   קושיא: S20 Dmytro Gryn et al. 2021 measured the opposite [uncontrolled]: “Three important features fixed: the shape of fluorescence and phosphorescence spectra of the DNA do not change in presence of Ni, but their intensity depends o…”
+   קושיא: S22 Jaime Andrés Garcia-Diosa et al. 2024 measured the opposite [uncontrolled]: “However, no effect on E. coli population growth is observed for the 6HBs.”
+   קושיא: S28 Nandanuri M. S. Reddy et al. 1992 measured the opposite [uncontrolled]: “Their data indicate that: (a) trypsin did not influence cell killing by ionizing radiation (i.e., the radiation sensitivity of round cells in spheroids with an…”
+   קושיא: S29 Pauline Lascaux et al. 2024 measured the opposite [uncontrolled]: “Although autophagy helps maintain genome stability, there is no evidence of its direct role in the repair of DNA lesions.”
+   קושיא: S30 Peggy L. Olive et al. 1992 measured the opposite [uncontrolled]: “However, trypsin did not influence cell killing by ionizing radiation.”
+   קושיא: S33 Sabina P. Strand et al. 2005 measured the opposite [uncontrolled]: “In contrast, further increase in the number of charges above 9 did not increase the apparent binding affinity as judged from the EtBr displacement assay.”
    קושיות קלות: not named: control group, blinding (expectation), random assignment; the number of samples is not given in what was read
-   תניא נמי הכי: S5 Courtney NA et al. 2026 [controlled]; S6 Fikri Emrah Alemdaroglu et al. 2008 [controlled]; S8 Lance D. Langston et al. 2019 [controlled]
+   תניא נמי הכי: S8 Courtney NA et al. 2026 [controlled]; S9 Fikri Emrah Alemdaroglu et al. 2008 [controlled]; S11 Lance D. Langston et al. 2019 [controlled]
    => תיקו (open: S4 measured the opposite)
 S4 מימרא: Klaus Weißhart et al. 1998 [replicated | says there is none]
    - Two monoclonal antibodies whose epitopes map within this region specifically interfered with RPA binding to T antigen but did not affect T-antigen binding to origin DNA or Pol/Prim, ATPase, or DNA helicase activity and had only a modest effect on origin DNA unwinding, suggesting that they could be used to test the functional importance of this RPA binding site in the initiation of viral DNA replication. [replicated | against the claim | hedged | Klaus Weißhart et al. 1998, Vanderbilt University, funder: National Institute of General Medical Sciences] [https://doi.org/10.1128/jvi.72.12.9771-9781.1998]
-   קושיא: S1 Julia M. Sidorova et al. 1990-2024 (18 sources) measured the opposite [replicated]: “Moreover, replication track analysis of individual, stretched DNA fibers showed that WRN depletion significantly reduced the speed at which replication forks e…”
+   קושיא: S1 Julia M. Sidorova et al. 1990-2024 (21 sources) measured the opposite [replicated]: “Moreover, replication track analysis of individual, stretched DNA fibers showed that WRN depletion significantly reduced the speed at which replication forks e…”
    קושיא: S2 McNellis CT et al. 2026 (3 sources) measured the opposite [replicated]: “We found that overproduction of pol ζ₅, but not four-subunit pol ζ₄ lacking Rev1 or Rev1 alone, increases spontaneous mutation rates by up to 20-fold, indicati…”
    קושיא: S3 Hazal B Kose et al. 2020 measured the opposite [replicated]: “The observation that unwinding rates are reduced when CMG uncouples from the leading-strand synthesis26,27 indicates that pol ε increases replication fork rate…”
-   קושיא: S5 Courtney NA et al. 2026 measured the opposite [controlled]: “Characterization across mono-, di-, tri-, tetra-, and pentanucleotide repeat structures revealed that back stutter reduction was most pronounced for tri- and t…”
-   קושיא: S6 Fikri Emrah Alemdaroglu et al. 2008 measured the opposite [controlled]: “Furthermore, it was observed that internalization of all the micelle systems was more efficient than the pristine DNA controls.”
-   קושיא: S8 Lance D. Langston et al. 2019 measured the opposite [controlled]: “This significantly enhances support that CMG tracks on duplex DNA by binding only one strand.”
-   קושיא: S10 Isabelle M.T. Richard et al. 2013 measured the opposite [uncontrolled]: “We found that chitosan has a higher buffering capacity than PEI in the endolysosomal pH range, while the formation of chitosan-DNA complexes reduces chitosan b…”
-   קושיא: S11 Nilimesh Das et al. 2020 measured the opposite [uncontrolled]: “A complete thermodynamic analysis suggests that the stabilization by dextran-40 and ficoll-70 occurs mainly through stabilizing entropic effect, which is somew…”
-   קושיא: S12 Signe Danielsen et al. 2004 (2 sources) measured the opposite [uncontrolled]: “The ratios between the fractions of toroids and rods were observed to decrease with increasing F(A) of the chitosan, indicating that the charge density of chit…”
-   קושיא: S13 Cui Feng et al. 2011 measured the opposite [uncontrolled]: “This finding is significant because N. gonorrhoeae PriB's single-stranded DNA binding activity is weak relative to that of E. coli PriB, and in E. coli , PriB'…”
-   קושיא: S15 Janid A. Ali et al. 1997 measured the opposite [uncontrolled]: “Single-turnover unwinding experiments showed distinct lag phases that increased with duplex length because partially unwound DNA intermediate states are highly…”
-   קושיא: S16 Jaya G. Yodh et al. 2006 measured the opposite [uncontrolled]: “Above this nucleosome loading level, unwinding was significantly reduced, indicating a threshold level for nucleosome‐imposed steric inhibition of helicase‐pro…”
-   קושיא: S17 John Anthony Capra et al. 2010 measured the opposite [uncontrolled]: “We found that G4 DNA motifs were significantly more conserved than expected by chance, and the nucleotide-level conservation patterns suggested that the motif…”
-   קושיא: S18 Kevin D. Raney et al. 1996 measured the opposite [uncontrolled]: “59 was found to increase the steady-state unwinding rate of the substrate by 200-fold over the rate of 41 alone.”
-   קושיא: S19 Mark Simon Dillingham et al. 2005 measured the opposite [uncontrolled]: “More significantly, the processivity of translocation is substantially reduced by approximately 25- and 6-fold for each mutant enzyme, respectively.”
-   קושיא: S23 Rani Zananiri et al. 2019 measured the opposite [uncontrolled]: “We show that RecBCD and its subunits are able to generate forces up to 25–40 pN without a significant effect on their velocity.”
-   קושיא: S24 S.F. Bellon et al. 2004 measured the opposite [uncontrolled]: “These data offer an explanation for the observation that novobiocin is significantly less potent against topoisomerase IV than against DNA gyrase.”
-   קושיא: S26 Soledad Bollo et al. 2007 measured the opposite [uncontrolled]: “The treatment with sodium hydroxide demonstrated to be not effective since the resulting films were less stable and the guanine oxidation signal was ten times…”
-   קושיא: S27 Veena Vijayanathan et al. 2001 measured the opposite [uncontrolled]: “Determination of the relative binding affinity of polyamines to DNA using an ethidium bromide displacement assay showed that homologues with n = 2 and 3 as wel…”
-   תניא נמי הכי: S7 Gábor M. Harami et al. 2015 [controlled]; S9 Emmanuelle Le Chatelier et al. 2004-2013 (3 sources) [uncontrolled]; S14 Cyril M. Sanders 2010 [uncontrolled]
-   => תיקו (open: S1 measured the opposite; S2 measured the opposite; S3 measured the opposite)
-S5 מימרא: Courtney NA et al. 2026 [controlled | says there is an effect]
-   - Characterization across mono-, di-, tri-, tetra-, and pentanucleotide repeat structures revealed that back stutter reduction was most pronounced for tri- and tetranucleotide repeats (5- to 8-fold reduction), with dinucleotide repeats showing ~4-fold reduction, pentanucleotide repeats 3- to 4-fold reduction, and more modest improvements for mononucleotide repeats (1.4-fold). [controlled | n=56 | effect: 8-fold | supports the claim | Courtney NA et al. 2026, Promega Corporation | company-linked (Promega Corporation)] [https://doi.org/10.1016/j.fsigen.2026.103606]
+   קושיא: S5 Ye Eun Rebecca Jeong et al. 2023 measured the opposite [replicated]: “Overall, this work uncovers the significant effect of bulky moiety size and linker type, as well as the lesser impact of aryl group shape, on adducted DNA stru…”
+   קושיא: S6 David Löf et al. 2007-2020 (4 sources) measured the opposite [controlled]: “With help of these two methods we present a model explaining the reason for the observed decrease in the scattering intensity accompanying DNA ejection from ph…”
+   קושיא: S8 Courtney NA et al. 2026 measured the opposite [controlled]: “Characterization across mono-, di-, tri-, tetra-, and pentanucleotide repeat structures revealed that back stutter reduction was most pronounced for tri- and t…”
+   קושיא: S9 Fikri Emrah Alemdaroglu et al. 2008 measured the opposite [controlled]: “Furthermore, it was observed that internalization of all the micelle systems was more efficient than the pristine DNA controls.”
+   קושיא: S11 Lance D. Langston et al. 2019 measured the opposite [controlled]: “This significantly enhances support that CMG tracks on duplex DNA by binding only one strand.”
+   קושיא: S13 Isabelle M.T. Richard et al. 2013 measured the opposite [uncontrolled]: “We found that chitosan has a higher buffering capacity than PEI in the endolysosomal pH range, while the formation of chitosan-DNA complexes reduces chitosan b…”
+   קושיא: S15 Signe Danielsen et al. 2004 (2 sources) measured the opposite [uncontrolled]: “The ratios between the fractions of toroids and rods were observed to decrease with increasing F(A) of the chitosan, indicating that the charge density of chit…”
+   קושיא: S16 Christopher M. Jewell et al. 2008 measured the opposite [uncontrolled]: “We demonstrate further that the chemical reduction of oxidized BFDMA leads to changes in the zeta potentials of these lipoplexes (e.g., from negative to positi…”
+   קושיא: S18 Cui Feng et al. 2011 measured the opposite [uncontrolled]: “This finding is significant because N. gonorrhoeae PriB's single-stranded DNA binding activity is weak relative to that of E. coli PriB, and in E. coli , PriB'…”
+   קושיא: S21 Heiko Ihmels et al. 2018 measured the opposite [uncontrolled]: “The significant increase of the fluorescence emission intensity of the cyanine light-up probe observed exclusively for surface immobilized G4-DNA affords evide…”
+   קושיא: S23 Janid A. Ali et al. 1997 measured the opposite [uncontrolled]: “Single-turnover unwinding experiments showed distinct lag phases that increased with duplex length because partially unwound DNA intermediate states are highly…”
+   קושיא: S24 Jaya G. Yodh et al. 2006 measured the opposite [uncontrolled]: “Above this nucleosome loading level, unwinding was significantly reduced, indicating a threshold level for nucleosome‐imposed steric inhibition of helicase‐pro…”
+   קושיא: S25 John Anthony Capra et al. 2010 measured the opposite [uncontrolled]: “We found that G4 DNA motifs were significantly more conserved than expected by chance, and the nucleotide-level conservation patterns suggested that the motif…”
+   קושיא: S26 Kevin D. Raney et al. 1996 measured the opposite [uncontrolled]: “59 was found to increase the steady-state unwinding rate of the substrate by 200-fold over the rate of 41 alone.”
+   קושיא: S27 Mark Simon Dillingham et al. 2005 measured the opposite [uncontrolled]: “More significantly, the processivity of translocation is substantially reduced by approximately 25- and 6-fold for each mutant enzyme, respectively.”
+   קושיא: S31 Rani Zananiri et al. 2019 measured the opposite [uncontrolled]: “We show that RecBCD and its subunits are able to generate forces up to 25–40 pN without a significant effect on their velocity.”
+   קושיא: S32 S.F. Bellon et al. 2004 measured the opposite [uncontrolled]: “These data offer an explanation for the observation that novobiocin is significantly less potent against topoisomerase IV than against DNA gyrase.”
+   קושיא: S34 Soledad Bollo et al. 2007 measured the opposite [uncontrolled]: “The treatment with sodium hydroxide demonstrated to be not effective since the resulting films were less stable and the guanine oxidation signal was ten times…”
+   קושיא: S35 Veena Vijayanathan et al. 2001 measured the opposite [uncontrolled]: “Determination of the relative binding affinity of polyamines to DNA using an ethidium bromide displacement assay showed that homologues with n = 2 and 3 as wel…”
+   תניא נמי הכי: S7 Anna Margareta Carnerup et al. 2011 [controlled]; S10 Gábor M. Harami et al. 2015 [controlled]; S12 Emmanuelle Le Chatelier et al. 2004-2013 (3 sources) [uncontrolled]
+   => תיקו (open: S1 measured the opposite; S2 measured the opposite; S3 measured the opposite; S5 measured the opposite)
+S5 מימרא: Ye Eun Rebecca Jeong et al. 2023 [replicated | says there is an effect | on health]
+   - Overall, this work uncovers the significant effect of bulky moiety size and linker type, as well as the lesser impact of aryl group shape, on adducted DNA structure, which suggests differential replication and repair outcomes, and thereby represents an important step toward rationalizing connections between the structure and biological consequences of diverse DNA adducts. [replicated | significant | supports the claim | hedged | Ye Eun Rebecca Jeong et al. 2023, University of Lethbridge, funder: University of Lethbridge] [https://doi.org/10.1021/acs.jpcb.3c04864] (new this run)
+   קושיא: no placebo or sham: expectation alone may give this result
+   קושיא: S4 Klaus Weißhart et al. 1998 measured the opposite [replicated]: “Two monoclonal antibodies whose epitopes map within this region specifically interfered with RPA binding to T antigen but did not affect T-antigen binding to o…”
+   קושיא: S7 Anna Margareta Carnerup et al. 2011 measured the opposite [controlled]: “For the higher generation 6 dendrimers, the size of the condensed DNA aggregates does not change, however, an alteration in morphology is seen at high salt con…”
+   קושיא: S10 Gábor M. Harami et al. 2015 measured the opposite [controlled]: “The HRDC domain does not affect either the processivity of ssDNA translocation or the tight coupling between the ATPase, translocation and unwinding activities.”
+   קושיא: S12 Emmanuelle Le Chatelier et al. 2004-2013 (3 sources) measured the opposite [uncontrolled]: “Interestingly, we found that (i) DnaE is SOS-inducible; (ii) variation in DnaE or pol C concentration has no effect on spontaneous mutagenesis; (iii) depletion…”
+   קושיא: S17 Cristina Galiana‐Roselló et al. 2026 measured the opposite [uncontrolled]: “The largest binding is observed for the cyanines containing five carbon connectors, while the change of the electronic nature of the substituents has no signif…”
+   קושיא: S19 Cyril M. Sanders 2010 measured the opposite [uncontrolled]: “G4 DNA unwinding, but not binding, required an extended (&gt;10 nucleotide) 5′ ssDNA tail, and in competition assays, G4 DNA was an ineffective suppressor of h…”
+   קושיא: S20 Dmytro Gryn et al. 2021 measured the opposite [uncontrolled]: “Three important features fixed: the shape of fluorescence and phosphorescence spectra of the DNA do not change in presence of Ni, but their intensity depends o…”
+   קושיא: S29 Pauline Lascaux et al. 2024 measured the opposite [uncontrolled]: “Although autophagy helps maintain genome stability, there is no evidence of its direct role in the repair of DNA lesions.”
+   קושיות קלות: not named: blinding (expectation), random assignment, natural course / regression to the mean, objective outcome measure, control group; the number of samples is not given in what was read
+   תניא נמי הכי: S23 Janid A. Ali et al. 1997 [uncontrolled]
+   כלל ופרט: the claim is general; what was measured is health only
+   => תיקו (open: no placebo / sham control; S4 measured the opposite)
+S6 מימרא: David Löf et al. 2007-2020 (4 sources) [controlled | says there is an effect | on physics]
+   - With help of these two methods we present a model explaining the reason for the observed decrease in the scattering intensity accompanying DNA ejection from phage. [controlled | supports the claim | David Löf et al. 2007, Lund University, funder: Vetenskapsrådet] [https://doi.org/10.1103/physreve.76.011914] (new this run)
+   - Furthermore, our study shows that these effects are reversible and DNA can be released from the complexes. [uncontrolled | supports the claim | Marie-Louise Ainalem et al. 2014, Lund University, funder: Fundação para a Ciência e a Tecnologia] [https://doi.org/10.1371/journal.pone.0092692] (new this run)
+   - A complete thermodynamic analysis suggests that the stabilization by dextran-40 and ficoll-70 occurs mainly through stabilizing entropic effect, which is somewhat counteracted by the destabilizing enthalpic effect, in line with what is exp… [uncontrolled | supports the claim | hedged | Nilimesh Das et al. 2020, Indian Institute of Technology Kanpur, funder: Indian Institute of Technology Kanpur] [https://doi.org/10.1021/acs.jpcb.0c03897]
+     (+2 more sentence(s) of this side in the knowledge base)
+   קושיא: no blank run without the object: the instrument alone may show it
    קושיא (קל וחומר): S4 Klaus Weißhart et al. 1998 measured the opposite [replicated]: “Two monoclonal antibodies whose epitopes map within this region specifically interfered with RPA binding to T antigen but did not affect T-antigen binding to o…”
-   קושיא: S7 Gábor M. Harami et al. 2015 measured the opposite [controlled]: “The HRDC domain does not affect either the processivity of ssDNA translocation or the tight coupling between the ATPase, translocation and unwinding activities.”
-   קושיא: S9 Emmanuelle Le Chatelier et al. 2004-2013 (3 sources) measured the opposite [uncontrolled]: “Interestingly, we found that (i) DnaE is SOS-inducible; (ii) variation in DnaE or pol C concentration has no effect on spontaneous mutagenesis; (iii) depletion…”
-   קושיא: S14 Cyril M. Sanders 2010 measured the opposite [uncontrolled]: “G4 DNA unwinding, but not binding, required an extended (&gt;10 nucleotide) 5′ ssDNA tail, and in competition assays, G4 DNA was an ineffective suppressor of h…”
-   קושיא: S20 Nandanuri M. S. Reddy et al. 1992 measured the opposite [uncontrolled]: “Their data indicate that: (a) trypsin did not influence cell killing by ionizing radiation (i.e., the radiation sensitivity of round cells in spheroids with an…”
-   קושיא: S21 Pauline Lascaux et al. 2024 measured the opposite [uncontrolled]: “Although autophagy helps maintain genome stability, there is no evidence of its direct role in the repair of DNA lesions.”
-   קושיא: S22 Peggy L. Olive et al. 1992 measured the opposite [uncontrolled]: “However, trypsin did not influence cell killing by ionizing radiation.”
-   קושיא: S25 Sabina P. Strand et al. 2005 measured the opposite [uncontrolled]: “In contrast, further increase in the number of charges above 9 did not increase the apparent binding affinity as judged from the EtBr displacement assay.”
-   קושיות קלות: נוגע בדבר: company-linked (Promega Corporation); not named: blinding (expectation), random assignment
-   תניא נמי הכי: S3 Hazal B Kose et al. 2020 [replicated]; S6 Fikri Emrah Alemdaroglu et al. 2008 [controlled]; S8 Lance D. Langston et al. 2019 [controlled]
-   => תיקו (open: S4 measured the opposite; S7 measured the opposite)
-S6 מימרא: Fikri Emrah Alemdaroglu et al. 2008 [controlled | says there is an effect]
-   - Furthermore, it was observed that internalization of all the micelle systems was more efficient than the pristine DNA controls. [controlled | supports the claim | Fikri Emrah Alemdaroglu et al. 2008, Max Planck Institute for Polymer Research] [https://doi.org/10.1002/marc.200700779] (new this run)
-   קושיא (קל וחומר): S4 Klaus Weißhart et al. 1998 measured the opposite [replicated]: “Two monoclonal antibodies whose epitopes map within this region specifically interfered with RPA binding to T antigen but did not affect T-antigen binding to o…”
-   קושיא: S7 Gábor M. Harami et al. 2015 measured the opposite [controlled]: “The HRDC domain does not affect either the processivity of ssDNA translocation or the tight coupling between the ATPase, translocation and unwinding activities.”
-   קושיא: S9 Emmanuelle Le Chatelier et al. 2004-2013 (3 sources) measured the opposite [uncontrolled]: “Interestingly, we found that (i) DnaE is SOS-inducible; (ii) variation in DnaE or pol C concentration has no effect on spontaneous mutagenesis; (iii) depletion…”
-   קושיא: S14 Cyril M. Sanders 2010 measured the opposite [uncontrolled]: “G4 DNA unwinding, but not binding, required an extended (&gt;10 nucleotide) 5′ ssDNA tail, and in competition assays, G4 DNA was an ineffective suppressor of h…”
-   קושיא: S20 Nandanuri M. S. Reddy et al. 1992 measured the opposite [uncontrolled]: “Their data indicate that: (a) trypsin did not influence cell killing by ionizing radiation (i.e., the radiation sensitivity of round cells in spheroids with an…”
-   קושיא: S21 Pauline Lascaux et al. 2024 measured the opposite [uncontrolled]: “Although autophagy helps maintain genome stability, there is no evidence of its direct role in the repair of DNA lesions.”
-   קושיא: S22 Peggy L. Olive et al. 1992 measured the opposite [uncontrolled]: “However, trypsin did not influence cell killing by ionizing radiation.”
-   קושיא: S25 Sabina P. Strand et al. 2005 measured the opposite [uncontrolled]: “In contrast, further increase in the number of charges above 9 did not increase the apparent binding affinity as judged from the EtBr displacement assay.”
-   קושיות קלות: not named: blinding (expectation), random assignment; the number of samples is not given in what was read
-   תניא נמי הכי: S3 Hazal B Kose et al. 2020 [replicated]; S5 Courtney NA et al. 2026 [controlled]; S8 Lance D. Langston et al. 2019 [controlled]
-   => תיקו (open: S4 measured the opposite; S7 measured the opposite)
-S7 מימרא: Gábor M. Harami et al. 2015 [controlled | says there is none]
-   - The HRDC domain does not affect either the processivity of ssDNA translocation or the tight coupling between the ATPase, translocation and unwinding activities. [controlled | against the claim | Gábor M. Harami et al. 2015] [https://doi.org/10.1038/srep11091]
-   קושיא (קל וחומר): S1 Julia M. Sidorova et al. 1990-2024 (18 sources) measured the opposite [replicated]: “Moreover, replication track analysis of individual, stretched DNA fibers showed that WRN depletion significantly reduced the speed at which replication forks e…”
+   קושיא: S10 Gábor M. Harami et al. 2015 measured the opposite [controlled]: “The HRDC domain does not affect either the processivity of ssDNA translocation or the tight coupling between the ATPase, translocation and unwinding activities.”
+   קושיא: S12 Emmanuelle Le Chatelier et al. 2004-2013 (3 sources) measured the opposite [uncontrolled]: “Interestingly, we found that (i) DnaE is SOS-inducible; (ii) variation in DnaE or pol C concentration has no effect on spontaneous mutagenesis; (iii) depletion…”
+   קושיא: S14 Melissa E. Hays et al. 2007-2008 (2 sources) measured the opposite [uncontrolled]: “In contrast, oxidized FTMA had no measurable effect on the conformation of DNA, allowing DNA to maintain an extended coil state up to a concentration of 75 mic…”
+   קושיא: S17 Cristina Galiana‐Roselló et al. 2026 measured the opposite [uncontrolled]: “The largest binding is observed for the cyanines containing five carbon connectors, while the change of the electronic nature of the substituents has no signif…”
+   קושיא: S19 Cyril M. Sanders 2010 measured the opposite [uncontrolled]: “G4 DNA unwinding, but not binding, required an extended (&gt;10 nucleotide) 5′ ssDNA tail, and in competition assays, G4 DNA was an ineffective suppressor of h…”
+   קושיא: S20 Dmytro Gryn et al. 2021 measured the opposite [uncontrolled]: “Three important features fixed: the shape of fluorescence and phosphorescence spectra of the DNA do not change in presence of Ni, but their intensity depends o…”
+   קושיא: S28 Nandanuri M. S. Reddy et al. 1992 measured the opposite [uncontrolled]: “Their data indicate that: (a) trypsin did not influence cell killing by ionizing radiation (i.e., the radiation sensitivity of round cells in spheroids with an…”
+   קושיא: S29 Pauline Lascaux et al. 2024 measured the opposite [uncontrolled]: “Although autophagy helps maintain genome stability, there is no evidence of its direct role in the repair of DNA lesions.”
+   קושיא: S30 Peggy L. Olive et al. 1992 measured the opposite [uncontrolled]: “However, trypsin did not influence cell killing by ionizing radiation.”
+   קושיא: S33 Sabina P. Strand et al. 2005 measured the opposite [uncontrolled]: “In contrast, further increase in the number of charges above 9 did not increase the apparent binding affinity as judged from the EtBr displacement assay.”
+   קושיות קלות: not named: instrument calibration / noise, independent instrument or lab, blinding (expectation), random assignment; the number of samples is not given in what was read
+   תניא נמי הכי: S1 Julia M. Sidorova et al. 1990-2024 (21 sources) [replicated]; S13 Isabelle M.T. Richard et al. 2013 [uncontrolled]; S15 Signe Danielsen et al. 2004 (2 sources) [uncontrolled]
+   כלל ופרט: the claim is general; what was measured is physics only
+   => תיקו (open: no blank / empty control run; S4 measured the opposite; S10 measured the opposite)
+S7 מימרא: Anna Margareta Carnerup et al. 2011 [controlled | says there is none]
+   - For the higher generation 6 dendrimers, the size of the condensed DNA aggregates does not change, however, an alteration in morphology is seen at high salt concentration, as more rod-like aggregates are observed. [controlled | against the claim | Anna Margareta Carnerup et al. 2011, Lund University, funder: Vetenskapsrådet] [https://doi.org/10.1039/c0sm00644k] (new this run)
+   קושיא (קל וחומר): S1 Julia M. Sidorova et al. 1990-2024 (21 sources) measured the opposite [replicated]: “Moreover, replication track analysis of individual, stretched DNA fibers showed that WRN depletion significantly reduced the speed at which replication forks e…”
    קושיא (קל וחומר): S2 McNellis CT et al. 2026 (3 sources) measured the opposite [replicated]: “We found that overproduction of pol ζ₅, but not four-subunit pol ζ₄ lacking Rev1 or Rev1 alone, increases spontaneous mutation rates by up to 20-fold, indicati…”
    קושיא (קל וחומר): S3 Hazal B Kose et al. 2020 measured the opposite [replicated]: “The observation that unwinding rates are reduced when CMG uncouples from the leading-strand synthesis26,27 indicates that pol ε increases replication fork rate…”
-   קושיא: S5 Courtney NA et al. 2026 measured the opposite [controlled]: “Characterization across mono-, di-, tri-, tetra-, and pentanucleotide repeat structures revealed that back stutter reduction was most pronounced for tri- and t…”
-   קושיא: S6 Fikri Emrah Alemdaroglu et al. 2008 measured the opposite [controlled]: “Furthermore, it was observed that internalization of all the micelle systems was more efficient than the pristine DNA controls.”
-   קושיא: S8 Lance D. Langston et al. 2019 measured the opposite [controlled]: “This significantly enhances support that CMG tracks on duplex DNA by binding only one strand.”
-   קושיא: S10 Isabelle M.T. Richard et al. 2013 measured the opposite [uncontrolled]: “We found that chitosan has a higher buffering capacity than PEI in the endolysosomal pH range, while the formation of chitosan-DNA complexes reduces chitosan b…”
-   קושיא: S11 Nilimesh Das et al. 2020 measured the opposite [uncontrolled]: “A complete thermodynamic analysis suggests that the stabilization by dextran-40 and ficoll-70 occurs mainly through stabilizing entropic effect, which is somew…”
-   קושיא: S12 Signe Danielsen et al. 2004 (2 sources) measured the opposite [uncontrolled]: “The ratios between the fractions of toroids and rods were observed to decrease with increasing F(A) of the chitosan, indicating that the charge density of chit…”
-   קושיא: S13 Cui Feng et al. 2011 measured the opposite [uncontrolled]: “This finding is significant because N. gonorrhoeae PriB's single-stranded DNA binding activity is weak relative to that of E. coli PriB, and in E. coli , PriB'…”
-   קושיא: S15 Janid A. Ali et al. 1997 measured the opposite [uncontrolled]: “Single-turnover unwinding experiments showed distinct lag phases that increased with duplex length because partially unwound DNA intermediate states are highly…”
-   קושיא: S16 Jaya G. Yodh et al. 2006 measured the opposite [uncontrolled]: “Above this nucleosome loading level, unwinding was significantly reduced, indicating a threshold level for nucleosome‐imposed steric inhibition of helicase‐pro…”
-   קושיא: S17 John Anthony Capra et al. 2010 measured the opposite [uncontrolled]: “We found that G4 DNA motifs were significantly more conserved than expected by chance, and the nucleotide-level conservation patterns suggested that the motif…”
-   קושיא: S18 Kevin D. Raney et al. 1996 measured the opposite [uncontrolled]: “59 was found to increase the steady-state unwinding rate of the substrate by 200-fold over the rate of 41 alone.”
-   קושיא: S19 Mark Simon Dillingham et al. 2005 measured the opposite [uncontrolled]: “More significantly, the processivity of translocation is substantially reduced by approximately 25- and 6-fold for each mutant enzyme, respectively.”
-   קושיא: S23 Rani Zananiri et al. 2019 measured the opposite [uncontrolled]: “We show that RecBCD and its subunits are able to generate forces up to 25–40 pN without a significant effect on their velocity.”
-   קושיא: S24 S.F. Bellon et al. 2004 measured the opposite [uncontrolled]: “These data offer an explanation for the observation that novobiocin is significantly less potent against topoisomerase IV than against DNA gyrase.”
-   קושיא: S26 Soledad Bollo et al. 2007 measured the opposite [uncontrolled]: “The treatment with sodium hydroxide demonstrated to be not effective since the resulting films were less stable and the guanine oxidation signal was ten times…”
-   קושיא: S27 Veena Vijayanathan et al. 2001 measured the opposite [uncontrolled]: “Determination of the relative binding affinity of polyamines to DNA using an ethidium bromide displacement assay showed that homologues with n = 2 and 3 as wel…”
-   תניא נמי הכי: S4 Klaus Weißhart et al. 1998 [replicated]; S9 Emmanuelle Le Chatelier et al. 2004-2013 (3 sources) [uncontrolled]; S14 Cyril M. Sanders 2010 [uncontrolled]
-   => תיקו (open: S1 measured the opposite; S2 measured the opposite; S3 measured the opposite; S5 measured the opposite; S6 measured the opposite)
-S8 מימרא: Lance D. Langston et al. 2019 [controlled | says there is an effect]
-   - This significantly enhances support that CMG tracks on duplex DNA by binding only one strand. [controlled | supports the claim | not peer reviewed | Lance D. Langston et al. 2019] [https://doi.org/10.1101/739557]
+   קושיא (קל וחומר): S5 Ye Eun Rebecca Jeong et al. 2023 measured the opposite [replicated]: “Overall, this work uncovers the significant effect of bulky moiety size and linker type, as well as the lesser impact of aryl group shape, on adducted DNA stru…”
+   קושיא: S8 Courtney NA et al. 2026 measured the opposite [controlled]: “Characterization across mono-, di-, tri-, tetra-, and pentanucleotide repeat structures revealed that back stutter reduction was most pronounced for tri- and t…”
+   קושיא: S9 Fikri Emrah Alemdaroglu et al. 2008 measured the opposite [controlled]: “Furthermore, it was observed that internalization of all the micelle systems was more efficient than the pristine DNA controls.”
+   קושיא: S11 Lance D. Langston et al. 2019 measured the opposite [controlled]: “This significantly enhances support that CMG tracks on duplex DNA by binding only one strand.”
+   קושיא: S13 Isabelle M.T. Richard et al. 2013 measured the opposite [uncontrolled]: “We found that chitosan has a higher buffering capacity than PEI in the endolysosomal pH range, while the formation of chitosan-DNA complexes reduces chitosan b…”
+   קושיא: S15 Signe Danielsen et al. 2004 (2 sources) measured the opposite [uncontrolled]: “The ratios between the fractions of toroids and rods were observed to decrease with increasing F(A) of the chitosan, indicating that the charge density of chit…”
+   קושיא: S16 Christopher M. Jewell et al. 2008 measured the opposite [uncontrolled]: “We demonstrate further that the chemical reduction of oxidized BFDMA leads to changes in the zeta potentials of these lipoplexes (e.g., from negative to positi…”
+   קושיא: S18 Cui Feng et al. 2011 measured the opposite [uncontrolled]: “This finding is significant because N. gonorrhoeae PriB's single-stranded DNA binding activity is weak relative to that of E. coli PriB, and in E. coli , PriB'…”
+   קושיא: S21 Heiko Ihmels et al. 2018 measured the opposite [uncontrolled]: “The significant increase of the fluorescence emission intensity of the cyanine light-up probe observed exclusively for surface immobilized G4-DNA affords evide…”
+   קושיא: S23 Janid A. Ali et al. 1997 measured the opposite [uncontrolled]: “Single-turnover unwinding experiments showed distinct lag phases that increased with duplex length because partially unwound DNA intermediate states are highly…”
+   קושיא: S24 Jaya G. Yodh et al. 2006 measured the opposite [uncontrolled]: “Above this nucleosome loading level, unwinding was significantly reduced, indicating a threshold level for nucleosome‐imposed steric inhibition of helicase‐pro…”
+   קושיא: S25 John Anthony Capra et al. 2010 measured the opposite [uncontrolled]: “We found that G4 DNA motifs were significantly more conserved than expected by chance, and the nucleotide-level conservation patterns suggested that the motif…”
+   קושיא: S26 Kevin D. Raney et al. 1996 measured the opposite [uncontrolled]: “59 was found to increase the steady-state unwinding rate of the substrate by 200-fold over the rate of 41 alone.”
+   קושיא: S27 Mark Simon Dillingham et al. 2005 measured the opposite [uncontrolled]: “More significantly, the processivity of translocation is substantially reduced by approximately 25- and 6-fold for each mutant enzyme, respectively.”
+   קושיא: S31 Rani Zananiri et al. 2019 measured the opposite [uncontrolled]: “We show that RecBCD and its subunits are able to generate forces up to 25–40 pN without a significant effect on their velocity.”
+   קושיא: S32 S.F. Bellon et al. 2004 measured the opposite [uncontrolled]: “These data offer an explanation for the observation that novobiocin is significantly less potent against topoisomerase IV than against DNA gyrase.”
+   קושיא: S34 Soledad Bollo et al. 2007 measured the opposite [uncontrolled]: “The treatment with sodium hydroxide demonstrated to be not effective since the resulting films were less stable and the guanine oxidation signal was ten times…”
+   קושיא: S35 Veena Vijayanathan et al. 2001 measured the opposite [uncontrolled]: “Determination of the relative binding affinity of polyamines to DNA using an ethidium bromide displacement assay showed that homologues with n = 2 and 3 as wel…”
+   תניא נמי הכי: S4 Klaus Weißhart et al. 1998 [replicated]; S10 Gábor M. Harami et al. 2015 [controlled]; S12 Emmanuelle Le Chatelier et al. 2004-2013 (3 sources) [uncontrolled]
+   => תיקו (open: S1 measured the opposite; S2 measured the opposite; S3 measured the opposite; S5 measured the opposite; S8 measured the opposite)
+S8 מימרא: Courtney NA et al. 2026 [controlled | says there is an effect]
+   - Characterization across mono-, di-, tri-, tetra-, and pentanucleotide repeat structures revealed that back stutter reduction was most pronounced for tri- and tetranucleotide repeats (5- to 8-fold reduction), with dinucleotide repeats showing ~4-fold reduction, pentanucleotide repeats 3- to 4-fold reduction, and more modest improvements for mononucleotide repeats (1.4-fold). [controlled | n=56 | effect: 8-fold | supports the claim | Courtney NA et al. 2026, Promega Corporation | company-linked (Promega Corporation)] [https://doi.org/10.1016/j.fsigen.2026.103606]
    קושיא (קל וחומר): S4 Klaus Weißhart et al. 1998 measured the opposite [replicated]: “Two monoclonal antibodies whose epitopes map within this region specifically interfered with RPA binding to T antigen but did not affect T-antigen binding to o…”
-   קושיא: S7 Gábor M. Harami et al. 2015 measured the opposite [controlled]: “The HRDC domain does not affect either the processivity of ssDNA translocation or the tight coupling between the ATPase, translocation and unwinding activities.”
-   קושיא: S9 Emmanuelle Le Chatelier et al. 2004-2013 (3 sources) measured the opposite [uncontrolled]: “Interestingly, we found that (i) DnaE is SOS-inducible; (ii) variation in DnaE or pol C concentration has no effect on spontaneous mutagenesis; (iii) depletion…”
-   קושיא: S14 Cyril M. Sanders 2010 measured the opposite [uncontrolled]: “G4 DNA unwinding, but not binding, required an extended (&gt;10 nucleotide) 5′ ssDNA tail, and in competition assays, G4 DNA was an ineffective suppressor of h…”
-   קושיא: S20 Nandanuri M. S. Reddy et al. 1992 measured the opposite [uncontrolled]: “Their data indicate that: (a) trypsin did not influence cell killing by ionizing radiation (i.e., the radiation sensitivity of round cells in spheroids with an…”
-   קושיא: S21 Pauline Lascaux et al. 2024 measured the opposite [uncontrolled]: “Although autophagy helps maintain genome stability, there is no evidence of its direct role in the repair of DNA lesions.”
-   קושיא: S22 Peggy L. Olive et al. 1992 measured the opposite [uncontrolled]: “However, trypsin did not influence cell killing by ionizing radiation.”
-   קושיא: S25 Sabina P. Strand et al. 2005 measured the opposite [uncontrolled]: “In contrast, further increase in the number of charges above 9 did not increase the apparent binding affinity as judged from the EtBr displacement assay.”
-   קושיות קלות: not named: blinding (expectation), random assignment; the number of samples is not given in what was read; not peer reviewed
-   תניא נמי הכי: S3 Hazal B Kose et al. 2020 [replicated]; S5 Courtney NA et al. 2026 [controlled]; S6 Fikri Emrah Alemdaroglu et al. 2008 [controlled]
-   => תיקו (open: S4 measured the opposite; S7 measured the opposite)
-מחלוקת: S1 Julia M. Sidorova et al. 1990-2024 (18 sources) [replicated] says there is an effect; S4 Klaus Weißhart et al. 1998 [replicated] says there is none. Not settled.
-מחלוקת: S1 Julia M. Sidorova et al. 1990-2024 (18 sources) [replicated] says there is an effect; S7 Gábor M. Harami et al. 2015 [controlled] says there is none. Not settled.
-מחלוקת: S2 McNellis CT et al. 2026 (3 sources) [replicated] says there is an effect; S4 Klaus Weißhart et al. 1998 [replicated] says there is none. Not settled.
-לא קשיא: S2 measured preservation, S20 measured physics: they do not meet
-לא קשיא: S2 measured preservation, S22 measured physics: they do not meet
-לא קשיא: S2 measured preservation, S25 measured physics: they do not meet
-(+21 more claim(s) in the knowledge base)
-המוציא מחברו עליו הראיה: no claim of an effect stands here yet; what is missing: a blank / empty control run; a same-volume control of another shape; a control measured beside it; a placebo / sham control; the same result from an independent group
+   קושיא: S7 Anna Margareta Carnerup et al. 2011 measured the opposite [controlled]: “For the higher generation 6 dendrimers, the size of the condensed DNA aggregates does not change, however, an alteration in morphology is seen at high salt con…”
+   קושיא: S10 Gábor M. Harami et al. 2015 measured the opposite [controlled]: “The HRDC domain does not affect either the processivity of ssDNA translocation or the tight coupling between the ATPase, translocation and unwinding activities.”
+   קושיא: S12 Emmanuelle Le Chatelier et al. 2004-2013 (3 sources) measured the opposite [uncontrolled]: “Interestingly, we found that (i) DnaE is SOS-inducible; (ii) variation in DnaE or pol C concentration has no effect on spontaneous mutagenesis; (iii) depletion…”
+   קושיא: S14 Melissa E. Hays et al. 2007-2008 (2 sources) measured the opposite [uncontrolled]: “In contrast, oxidized FTMA had no measurable effect on the conformation of DNA, allowing DNA to maintain an extended coil state up to a concentration of 75 mic…”
+   קושיא: S17 Cristina Galiana‐Roselló et al. 2026 measured the opposite [uncontrolled]: “The largest binding is observed for the cyanines containing five carbon connectors, while the change of the electronic nature of the substituents has no signif…”
+   קושיא: S19 Cyril M. Sanders 2010 measured the opposite [uncontrolled]: “G4 DNA unwinding, but not binding, required an extended (&gt;10 nucleotide) 5′ ssDNA tail, and in competition assays, G4 DNA was an ineffective suppressor of h…”
+   קושיא: S20 Dmytro Gryn et al. 2021 measured the opposite [uncontrolled]: “Three important features fixed: the shape of fluorescence and phosphorescence spectra of the DNA do not change in presence of Ni, but their intensity depends o…”
+   קושיא: S22 Jaime Andrés Garcia-Diosa et al. 2024 measured the opposite [uncontrolled]: “However, no effect on E. coli population growth is observed for the 6HBs.”
+   קושיא: S28 Nandanuri M. S. Reddy et al. 1992 measured the opposite [uncontrolled]: “Their data indicate that: (a) trypsin did not influence cell killing by ionizing radiation (i.e., the radiation sensitivity of round cells in spheroids with an…”
+   קושיא: S29 Pauline Lascaux et al. 2024 measured the opposite [uncontrolled]: “Although autophagy helps maintain genome stability, there is no evidence of its direct role in the repair of DNA lesions.”
+   קושיא: S30 Peggy L. Olive et al. 1992 measured the opposite [uncontrolled]: “However, trypsin did not influence cell killing by ionizing radiation.”
+   קושיא: S33 Sabina P. Strand et al. 2005 measured the opposite [uncontrolled]: “In contrast, further increase in the number of charges above 9 did not increase the apparent binding affinity as judged from the EtBr displacement assay.”
+   קושיות קלות: נוגע בדבר: company-linked (Promega Corporation); not named: blinding (expectation), random assignment
+   תניא נמי הכי: S3 Hazal B Kose et al. 2020 [replicated]; S9 Fikri Emrah Alemdaroglu et al. 2008 [controlled]; S11 Lance D. Langston et al. 2019 [controlled]
+   => תיקו (open: S4 measured the opposite; S7 measured the opposite; S10 measured the opposite)
+מחלוקת: S1 Julia M. Sidorova et al. 1990-2024 (21 sources) [replicated] says there is an effect; S4 Klaus Weißhart et al. 1998 [replicated] says there is none. Not settled.
+מחלוקת: S1 Julia M. Sidorova et al. 1990-2024 (21 sources) [replicated] says there is an effect; S7 Anna Margareta Carnerup et al. 2011 [controlled] says there is none. Not settled.
+מחלוקת: S1 Julia M. Sidorova et al. 1990-2024 (21 sources) [replicated] says there is an effect; S10 Gábor M. Harami et al. 2015 [controlled] says there is none. Not settled.
+לא קשיא: S1 measured physics, S22 measured preservation: they do not meet
+לא קשיא: S2 measured preservation, S14 measured physics: they do not meet
+לא קשיא: S2 measured preservation, S28 measured physics: they do not meet
+(+30 more claim(s) in the knowledge base)
+המוציא מחברו עליו הראיה: no claim of an effect stands here yet; what is missing: a blank / empty control run; a same-volume control of another shape; a placebo / sham control; a control measured beside it; the same result from an independent group
 
 MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against):
 - The unwinding rate increased approximately 10-fold (approaching the ssDNA translocation rate) when a destabilizing force on the DNA fork junction was increased from 5 to 11 pN. [uncontrolled | effect: 10-fold | Daniel S Johnson et al. 2007, Laboratory of Atomic and Solid State Physics, funder: NIGMS NIH HHS] [https://doi.org/10.1016/j.cell.2007.04.038]
@@ -173,7 +208,7 @@ MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against)
 - We further show that while CMG is capable of limited duplex unwinding on its own, the extent of unwinding is greatly and rapidly stimulated by addition of the multifunctional CMG-binding protein Mcm10 that is critical for productive initiation of DNA replication in vivo. [replicated | Lance D Langston et al. 2023, The Rockefeller University, funder: NIGMS NIH HHS] [https://doi.org/10.1073/pnas.2316466120]
 - Replicative helicases generally unwind duplex DNA an order of magnitude slower compared to their in vivo replication fork rates. [replicated | Hazal B Kose et al. 2020, Single Molecule Imaging of Genome Duplication and Maintenance Laboratory, funder: Wellcome Trust] [https://doi.org/10.1038/s41467-020-17443-7]
 - Our results reveal that replication origins can be grouped into three main classes with distinct organization, chromatin environment, and sequence motifs. [replicated | Christelle Cayrou et al. 2015, Centre National de la Recherche Scientifique, funder: European Commission] [https://doi.org/10.1101/gr.192799.115]
-  (+87 more in the knowledge base)
+  (+97 more in the knowledge base)
 
 COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - The ring-shaped helicase of bacteriophage T7 (gp4), the product of gene 4, has basic beta-hairpin loops lining its central core where they are postulated to be the major sites of DNA interaction. [theory | Ajit K. Satapathy et al. 2010, Harvard University, funder: National Institutes of Health] [https://doi.org/10.1073/pnas.1002734107]
@@ -181,33 +216,37 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - We propose a mechanism in which CMG couples ATP hydrolysis to unwinding by acting as a lazy Brownian ratchet, thus providing quantitative understanding of the central process in eukaryotic DNA replication. [theory | Daniel R. Burnham et al. 2019, The Francis Crick Institute, funder: Wellcome Trust] [https://doi.org/10.1038/s41467-019-09896-2]
 - Our simulations identify a large energetic barrier that decouples the outer and the inner DNA unwinding into two separate processes, occurring on different time scales. [theory | Thomas Parsons et al. 2019, Massachusetts Institute of Technology, funder: Massachusetts Institute of Technology] [https://doi.org/10.1063/1.5085663]
 - The simulations allow us to characterize the structural changes and the propagation of the elastic energy but also to calculate the associated free energy change upon DNA unwinding up to DNA melting. [theory | Korbinian Liebl et al. 2020, Technical University of Munich, funder: Deutsche Forschungsgemeinschaft] [https://doi.org/10.1371/journal.pone.0232976]
-  (+17 more in the knowledge base)
+  (+23 more in the knowledge base)
 
 BACKGROUND (true to the page; no experiment in the sentence):
 Verified (passed the logic checks):
-- The RecQ family helicases catalyze the DNA unwinding reaction in an ATP hydrolysis-dependent manner. [https://doi.org/10.1074/jbc.m109.069286]
-- We investigated the mechanism of DNA unwinding by the Escherichia coli RecQ helicase using a new sensitive helicase assay based on fluorescence cross-correlation spectroscopy (FCCS) with two-photon excitation. [https://doi.org/10.1074/jbc.m109.069286]
+- Evidently, the condensation of the nucleohistone is constrained by the rigidity of duplex DNA and, under this constraint, surface contact with water is minimized by adopting a doughnut shape. [https://doi.org/10.1073/pnas.74.11.4852]
+- We particularly quantify the effects of ethidium bromide (EtBr) intercalation on the geometry and mechanical properties of DNA base-pairs through molecular dynamics simulations and integrated them into finite-element-based structural analysis to predict the shape and properties of DNA objects. [https://doi.org/10.1038/s41467-024-50871-3]
+- Recently we have demonstrated successfully that DNA can be used as a ligand for shape control of gold and silver nanoparticles.2We have also expanded the scope of DNA mediated shape control into bimetallic nanoparticle systems. [https://doi.org/10.1149/ma2015-01/15/1182]
 
 From the pages, not yet verified:
-- In this study, we systematically characterized the roles of the HRDC domain in E. coli RecQ in various DNA transactions by single-molecule FRET. [https://doi.org/10.1074/jbc.ra120.015492]
-- Here, the helicase activity of RecQ was visualized on single molecules of DNA using a fluorescent sensor that directly detects ssDNA. [https://doi.org/10.1073/pnas.1518028112]
-- By monitoring the formation and progression of individual unwinding forks, we observed that both the frequency of initiation and the rate of unwinding are highly dependent on RecQ concentration. [https://doi.org/10.1073/pnas.1518028112]
-- The allosteric communication between the ATP- and DNA-binding sites of RecQ helicases enables efficient coupling of ATP hydrolysis to translocation along single-stranded DNA (ssDNA) and, in turn, the restructuring of multistranded DNA substrates during genome maintenance processes. [https://doi.org/10.1074/jbc.m113.530741]
-- Rapid kinetic experiments revealed that ssDNA binding occurs in a two-step mechanism in which the initial binding step is followed by a structural transition of the DNA-bound helicase. [https://doi.org/10.1074/jbc.m113.530741]
-- These studies indicate the role of the helicase motifs in unwinding nucleic acids. [https://doi.org/10.3390/ijms22031018]
+- The DNA content of individual sperm from populations of acriflavine-stained cells was investigated by analysis of fluorescence frequency distributions obtained with high-resolution flow-systems instruments. [https://doi.org/10.1002/jcp.1040870312]
+- The appropriate translocation speed of a single-stranded DNA (ssDNA) through a solid-state nanopore is crucial for DNA sequencing technologies. [https://doi.org/10.1021/acs.jpcb.0c06934]
+- Chemo-mechanical deformation of structured DNA assemblies driven by DNA-binding ligands has offered promising avenues for biological and therapeutic applications. [https://doi.org/10.1038/s41467-024-50871-3]
+- Controlling the shape and size of noble metal nanoparticles such as Ag, Au, Pt, and Pd enables the fine tuning of their inherent physical and chemical properties. [https://doi.org/10.1149/ma2015-01/15/1182]
+- The relationship between DNA size and trapping pattern was examined using five different sizes of DNA samples. [https://doi.org/10.1143/jjap.46.5358]
 
-KNOWLEDGE BASE: 505 fact(s) from 291 source(s) kept between runs (45 new this run, 45 written to the file); 210 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 552 fact(s) from 325 source(s) kept between runs (47 new this run, 47 written to the file); 250 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Mutations Altering the Interplay between GkDnaC Helicase and DNA Reveal an Insight into Helicase Unwinding | PLOS One -- https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0029016 [paper page (the full text of a paper judged on the question), depth 0, 7 claim(s), 6 verified, guard suspicious]
-2. RecQ helicase translocates along single-stranded DNA with a moderate processivity and tight mechanochemical coupling -- https://doi.org/10.1073/pnas.1114468109 [paper (openalex: who cites Na Li), depth 0, 6 claim(s), 0 verified, guard suspicious]
-3. Multiple Escherichia coli RecQ Helicase Monomers Cooperate to Unwind Long DNA Substrates: A fluorescence cross-correlation spectroscopy study -- https://doi.org/10.1074/jbc.m109.069286 [paper (openalex: shape dna unwinding), depth 0, 5 claim(s), 4 verified, guard suspicious]
-4. The HRDC domain oppositely modulates the unwinding activity of E. coli RecQ helicase on duplex DNA and G-quadruplex -- https://doi.org/10.1074/jbc.ra120.015492 [paper (openalex: who cites Na Li), depth 0, 5 claim(s), 0 verified, guard suspicious]
-5. Single-molecule visualization of RecQ helicase reveals DNA melting, nucleation, and assembly are required for processive DNA unwinding -- https://doi.org/10.1073/pnas.1518028112 [paper (openalex: who cites Na Li), depth 0, 5 claim(s), 0 verified, guard suspicious]
-6. A Nucleotide-dependent and HRDC Domain-dependent Structural Transition in DNA-bound RecQ Helicase -- https://doi.org/10.1074/jbc.m113.530741 [paper (openalex: who cites Na Li), depth 0, 5 claim(s), 2 verified, guard suspicious]
-7. Roles of the C-Terminal Amino Acids of Non-Hexameric Helicases: Insights from Escherichia coli UvrD -- https://doi.org/10.3390/ijms22031018 [paper (openalex: who cites Na Li), depth 0, 5 claim(s), 1 verified, guard suspicious]
-8. Single molecule kinetics uncover roles for E. coli RecQ DNA helicase domains and interaction with SSB -- https://doi.org/10.1093/nar/gky647 [paper (openalex: who cites Zsuzsa S. Kocsis), depth 0, 5 claim(s), 1 verified, guard suspicious]
-9. RecQ helicase triggers a binding mode change in the SSB–DNA complex to efficiently initiate DNA unwinding -- https://doi.org/10.1093/nar/gkx939 [paper (openalex: who cites Zsuzsa S. Kocsis), depth 0, 5 claim(s), 2 verified, guard suspicious]
-10. Mechanism of RecQ helicase mechanoenzymatic coupling reveals that the DNA interactions of the ADP-bound enzyme control translocation run terminations -- https://doi.org/10.1093/nar/gku1333 [paper (openalex: who cites Zsuzsa S. Kocsis), depth 0, 5 claim(s), 0 verified, guard suspicious]
+1. DNA Origami Nanoparticles for Cell Delivery: The Effect of Shape and Surface Functionalization on Cell Internalization -- http://dissertations.umi.com/gsas.harvard:10259 [paper (openalex: shape dna no effect), depth 0, 6 claim(s), 2 verified, guard suspicious]
+2. Effect of Guanine Adduct Size, Shape, and Linker Type on the Conformation of Adducted DNA: A DFT and Molecular Dynamics Study -- https://doi.org/10.1021/acs.jpcb.3c04864 [paper (openalex: shape dna no effect), depth 0, 6 claim(s), 3 verified, guard suspicious]
+3. Photoreversible DNA Condensation Using Light-Responsive Surfactants -- https://doi.org/10.1021/ja0576738 [paper (openalex: who cites Marité Cárdenas), depth 0, 6 claim(s), 1 verified, guard suspicious]
+4. Dynamic Light Scattering and Fluorescence Study of the Interaction between Double-Stranded DNA and Poly(amido amine) Dendrimers -- https://doi.org/10.1021/bm061194z [paper (openalex: who cites Marité Cárdenas), depth 0, 6 claim(s), 2 verified, guard suspicious]
+5. Characterization of the Nanostructure of Complexes Formed by a Redox-Active Cationic Lipid and DNA -- https://doi.org/10.1021/jp7103903 [paper (openalex: who cites Melissa E. Hays), depth 0, 6 claim(s), 2 verified, guard suspicious]
+6. Reversible DNA Compaction -- https://doi.org/10.2174/1568026614666140118221948 [paper (openalex: who cites Melissa E. Hays), depth 0, 6 claim(s), 0 verified, guard suspicious]
+7. Influence of Biological Media on the Structure and Behavior of Ferrocene-Containing Cationic Lipid/DNA Complexes Used for DNA Delivery -- https://doi.org/10.1021/la200450x [paper (openalex: who cites Claire L. Pizzey), depth 0, 6 claim(s), 1 verified, guard suspicious]
+8. Flow microfluorometric analysis of sperm DNA content: Effect of cell shape on the fluorescence distribution -- https://doi.org/10.1002/jcp.1040870312 [paper (openalex: shape dna no effect), depth 0, 5 claim(s), 0 verified, guard suspicious]
+9. Spontaneous Translocation of Single-Stranded DNA in Graphene–MoS2 Heterostructure Nanopores: Shape Effect -- https://doi.org/10.1021/acs.jpcb.0c06934 [paper (openalex: shape dna no effect), depth 0, 5 claim(s), 1 verified, guard suspicious]
+10. Mechanistic Investigation into the Effect of Different DNA Sequences on the Shape and Morphology of Nanoparticles -- https://doi.org/10.1149/ma2015-01/15/1182 [paper (openalex: shape dna no effect), depth 0, 5 claim(s), 3 verified, guard suspicious]
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-231530-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
+-- could not open (2) --
+- https://doi.org/10.1002/cbic.202400091 -- HTTP 403 (paper page (the full text of a paper judged on the question))
+- https://doi.org/10.1021/acsomega.5c11600 -- HTTP 403 (paper page (the full text of a paper judged on the question))
+
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-233658-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
