@@ -1,33 +1,34 @@
 QUESTION: Russian pyramids Golod experiments claims and evidence
-run 20261205-063724-russian-pyramids-golod-experiments-claim -- 12 page(s) read (budget 80 / 25.0 min), depth 1, 387.1s, stopped by budget [brain=miko logic=True]
-REWARD -0.071 (verified 3, unverified 1, rejected 0, new domains 7, primary 5, contradictions resolved 0, dead ends 10, fetch fails 6, time -3.87)
+run 20261205-080334-russian-pyramids-golod-experiments-claim -- 11 page(s) read (budget 80 / 25.0 min), depth 1, 379.4s, stopped by budget [brain=miko logic=True]
+REWARD -1.194 (verified 2, unverified 2, rejected 0, new domains 6, primary 5, contradictions resolved 0, dead ends 9, fetch fails 7, time -3.79)
 
 Verified (passed the logic checks):
 - Alexander Golod is a Ukrainian former defense contractor and current scientist and alternative healer, focusing on pyramid research. [https://en.wikipedia.org/wiki/Alexander_Golod]
 - He has constructed seventeen fiberglass pyramids throughout Russia, the tallest at a height of 132 feet. [https://en.wikipedia.org/wiki/Alexander_Golod]
-- The neurologist and skeptic Terence Hines has written that pyramid power is a pseudoscience and tests have failed to provide any evidence for its claims: Influenced by Erich von Däniken’s claims that Egyptian mummies had been preserved by some process unknown to science, pyramid power became quite a craze in the world of pseudoscience for a brief time in the mid-1970s. [https://en.wikipedia.org/wiki/Pyramid_power]
 
 From the pages, not yet verified:
+- The neurologist and skeptic Terence Hines has written that pyramid power is a pseudoscience and tests have failed to provide any evidence for its claims: Influenced by Erich von Däniken’s claims that Egyptian mummies had been preserved by some process unknown to science, pyramid power became quite a craze in the world of pseudoscience for a brief time in the mid-1970s. [https://en.wikipedia.org/wiki/Pyramid_power]
 - He has theorized that pyramid structures have energy forces that bring several benefits, for both man and the environment. [https://en.wikipedia.org/wiki/Alexander_Golod]
 
 -- top pages this run --
 1. Alexander Golod - Wikipedia -- https://en.wikipedia.org/wiki/Alexander_Golod [seed: wiki-search, depth 0, 3 claim(s), 2 verified, guard suspicious]
-2. Pyramid power - Wikipedia -- https://en.wikipedia.org/wiki/Pyramid_power [seed: extra-seed, depth 0, 1 claim(s), 1 verified, guard suspicious]
+2. Pyramid power - Wikipedia -- https://en.wikipedia.org/wiki/Pyramid_power [seed: extra-seed, depth 0, 1 claim(s), 0 verified, guard suspicious]
 3. Patrick Flanagan - Wikipedia -- https://en.wikipedia.org/wiki/Patrick_Flanagan [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
 4. https://api.openalex.org/works?search=pyramid%20power&per-page=25 -- https://api.openalex.org/works?search=pyramid%20power&per-page=25 [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
 5. https://api.openalex.org/works?search=great%20pyramid%20electromagnetic&per-page=25 -- https://api.openalex.org/works?search=great%20pyramid%20electromagnetic&per-page=25 [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
 6. Pyramidology - Wikipedia -- https://en.wikipedia.org/wiki/Pyramidology [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
 7. https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25 -- https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25 [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
-8. Alan Parsons Project – Six Expanded Edition CDs – Arista/Legacy - Audiophile Audition -- https://web.archive.org/web/20150923090222/http%3A//audaud.com/2009/02/alan-parsons-project-six-expanded-edition-cds-%E2%80%93-aristalegacy/ [guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan, depth 1, 0 claim(s), 0 verified, guard suspicious]
-9. https://dbn.bn.org.pl/descriptor-details/9810547085005606 -- https://dbn.bn.org.pl/descriptor-details/9810547085005606 [guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan, depth 1, 0 claim(s), 0 verified, guard suspicious]
-10. Making sure you're not a bot! -- https://portal.dnb.de/opac.htm?method=simpleSearch&cqlMode=true&query=nid%3D119513080 [guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan, depth 1, 0 claim(s), 0 verified, guard suspicious]
+8. Making sure you're not a bot! -- https://portal.dnb.de/opac.htm?method=simpleSearch&cqlMode=true&query=nid%3D119513080 [guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan, depth 1, 0 claim(s), 0 verified, guard suspicious]
+9. Alan Parsons Project – Six Expanded Edition CDs – Arista/Legacy - Audiophile Audition -- https://web.archive.org/web/20150923090222/http%3A//audaud.com/2009/02/alan-parsons-project-six-expanded-edition-cds-%E2%80%93-aristalegacy/ [guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan, depth 1, 0 claim(s), 0 verified, guard suspicious]
+10. Russians Seek Healing in Pyramids - ABC News -- https://abcnews.com/International/story?id=82097 [guided pick from https://en.wikipedia.org/wiki/Alexander_Golod, depth 1, 0 claim(s), 0 verified, guard suspicious]
 
--- could not open (6) --
+-- could not open (7) --
 - https://arxiv.org/search/?query=great+pyramid+electromagnetic&searchtype=all -- robots: disallowed by robots.txt (seed: extra-seed)
 - https://web.archive.org/web/20161021062331/http://www.cridder.com/morgue/press/news/neurophone.html -- <urlopen error timed out> (guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan)
+- http://www.cridder.com/morgue/press/news/neurophone.html -- HTTP 404 (guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan)
 - http://audaud.com/2009/02/alan-parsons-project-six-expanded-edition-cds-%E2%80%93-aristalegacy/ -- robots: robots.txt unreachable -- skipped (fail closed) (guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan)
-- http://archive.boston.com/news/world/europe/articles/2008/08/10/russians_seek_wisdom_powers_peace_of_the_mysterious_pyramid/ -- robots: disallowed by robots.txt (guided pick from https://en.wikipedia.org/wiki/Alexander_Golod)
-- http://www.pyramids.ru/english.html -- robots: robots.txt unreachable -- skipped (fail closed) (guided pick from https://en.wikipedia.org/wiki/Alexander_Golod)
+- https://isni.org/isni/0000000063838522 -- HTTP 403 (guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan)
 - http://www.abo.ru/english.html -- robots: robots.txt unreachable -- skipped (fail closed) (guided pick from https://en.wikipedia.org/wiki/Alexander_Golod)
+- http://archive.boston.com/news/world/europe/articles/2008/08/10/russians_seek_wisdom_powers_peace_of_the_mysterious_pyramid/ -- robots: disallowed by robots.txt (guided pick from https://en.wikipedia.org/wiki/Alexander_Golod)
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-063724-russian-pyramids-golod-experiments-claim/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-080334-russian-pyramids-golod-experiments-claim/journal.jsonl
