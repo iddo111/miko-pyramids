@@ -1,6 +1,6 @@
 QUESTION: Russian pyramids Golod experiments claims and evidence
-run 20261205-023347-russian-pyramids-golod-experiments-claim -- 12 page(s) read (budget 80 / 25.0 min), depth 1, 348.2s, stopped by budget [brain=miko logic=False]
-REWARD -0.782 (verified 0, unverified 4, rejected 0, new domains 7, primary 5, contradictions resolved 0, dead ends 10, fetch fails 4, time -3.48)
+run 20261205-035507-russian-pyramids-golod-experiments-claim -- 12 page(s) read (budget 80 / 25.0 min), depth 1, 347.1s, stopped by budget [brain=miko logic=False]
+REWARD -0.771 (verified 0, unverified 4, rejected 0, new domains 7, primary 5, contradictions resolved 0, dead ends 10, fetch fails 4, time -3.47)
 
 No sentence I read passed the logic checks -- from the pages, NOT verified:
 - Alexander Golod is a Ukrainian former defense contractor and current scientist and alternative healer, focusing on pyramid research. [https://en.wikipedia.org/wiki/Alexander_Golod]
@@ -26,4 +26,4 @@ No sentence I read passed the logic checks -- from the pages, NOT verified:
 - https://web.archive.org/web/20161021062331/http://www.cridder.com/morgue/press/news/neurophone.html -- <urlopen error timed out> (guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan)
 - http://archive.boston.com/news/world/europe/articles/2008/08/10/russians_seek_wisdom_powers_peace_of_the_mysterious_pyramid/ -- robots: disallowed by robots.txt (guided pick from https://en.wikipedia.org/wiki/Alexander_Golod)
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-023347-russian-pyramids-golod-experiments-claim/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-035507-russian-pyramids-golod-experiments-claim/journal.jsonl
