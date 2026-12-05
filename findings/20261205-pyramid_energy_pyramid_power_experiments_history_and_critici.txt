@@ -1,30 +1,25 @@
-[GUARD] ⚠ injection suspected in https://doi.org/10.5281/zenodo.17582185 (score 1.00: authority(+2.5)) - fenced as data
-[GUARD] ⚠ injection suspected in https://doi.org/10.5281/zenodo.20320781 (score 0.57: authority(+2.5)) - fenced as data
 QUESTION: pyramid energy pyramid power experiments history and criticism
-run 20261205-132315-pyramid-energy-pyramid-power-experiments -- 80 page(s) read (budget 80 / 25.0 min), depth 0, 574.7s, stopped by budget [brain=miko logic=True]
-REWARD 170.553 (verified 44, unverified 144, rejected 32, new domains 1, primary 72, contradictions resolved 0, dead ends 30, fetch fails 2, time -5.75, evidence value 42.2)
-SMART: 80 paper(s) read as their own source (127 more judged off the question, 98 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 3 skipped from memory (off the question: 3, dead road: 0); 37 evidence sentence(s) verified of which 23 measured; 0 number check(s) recomputed (0 did not fit); 8 ask(s) to the paper indexes (+27 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 295 fact(s) from 145 source(s), 15 new this run; asked the libraries with names learned from the papers: pyramidal structure, potential power; asked the title lists with a name from one measured paper: pyramidal structures; 5 paper(s) let in by the knowledge base, not the small model (their people measured this subject before); 2 paper(s) let in by a rule, not the small model (the title itself says the subject was the treatment of a test)
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:controlled 60 / 14.5 / 0.12; pubmed:plain 2 / 10.6 / 0.60; epmc:learned 5 / 9.3 / 0.79; openalex:no effect 46 / 3.5 / 0.05; openalex:cites 16 / 3.0 / 0.13; openalex:seed-file 2 / 1.3 / 2.03; epmc:plain 9 / 0.0 / 0.38; openalex:experiment 27 / 0.0 / 0.00; the lesson moved an ask ahead of the plan's order 20 time(s)
-DAVID: Daat (the JEPA) has lived 3580 moment(s), 1689 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): papers 0.38 over 207; Hod turned back from 4 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 38 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.82, the vanilla twin 0.63, over 400 paper(s))
+run 20261205-135354-pyramid-energy-pyramid-power-experiments -- 55 page(s) read (budget 80 / 25.0 min), depth 0, 422.9s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD 78.271 (verified 15, unverified 90, rejected 4, new domains 2, primary 46, contradictions resolved 0, dead ends 26, fetch fails 0, time -4.23, evidence value 7.7)
+SMART: 51 paper(s) read as their own source (98 more judged off the question, 177 recalled from memory), 4 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 1, dead road: 0); 14 evidence sentence(s) verified of which 5 measured; 0 number check(s) recomputed (0 did not fit); 2 ask(s) to the paper indexes (+41 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 335 fact(s) from 176 source(s), 2 new this run; asked the libraries with names learned from the papers: pyramidal structure, potential power; asked the title lists with a name from one measured paper: pyramidal structures
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:measurement 39 / 3.2 / 0.05; openalex:blind 45 / 1.3 / 0.02; openalex:review 26 / 1.3 / 0.03; openalex:experiment 15 / 1.0 / 0.02; openalex:replication 17 / 0.9 / 0.02; crossref:titles 1 / 0.0 / 0.00; openalex:cites 10 / 0.0 / 0.19; the lesson moved an ask ahead of the plan's order 29 time(s)
+DAVID: Daat (the JEPA) has lived 4140 moment(s), 2233 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.81 over 4, papers 0.27 over 149; Hod turned back from 4 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 30 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.82, the vanilla twin 0.67, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
-- measured: 79 sentence(s) from 29 source(s), 19 independent group(s): 52 for, 9 against, 18 with no direction; strongest grade: controlled
+- measured: 72 sentence(s) from 27 source(s), 20 independent group(s): 48 for, 7 against, 17 with no direction; strongest grade: controlled
 - said, not measured: 36 sentence(s)
-- BELIEF that the claimed effect is real: 0.73 (start 0.50; 4 independent group(s) for, 2 against; hand-set weights, a rule of thumb, not a meta-analysis)
+- BELIEF that the claimed effect is real: 0.88 (start 0.50; 6 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
+- BELIEF that the claimed effect on physics is real: 0.79 (start 0.50; 2 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on biosensor is real: 0.80 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
-- BELIEF that the claimed effect on enzyme is real: 0.67 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
-- BELIEF that the claimed effect on health is real: 0.80 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
-- BELIEF that the claimed effect on physics is real: 0.71 (start 0.50; 1 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
-- BELIEF that the claimed effect on preservation is real: 0.69 (start 0.50; 2 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on growth is real: 0.75 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
-- replication (for): 4 independent groups measured it: Samira Rahro Zargar; Erik Simanis; Mostafa Sajedi Nia; H. H. Otto
-- replication (for, on health): 2 independent groups measured it: Osamu Takagi; Surekha Bhat
-- replication (for, on preservation): 2 independent groups measured it: Franc Zalewski; Claire Jacquet
+- BELIEF that the claimed effect on preservation is real: 0.60 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
+- replication (for): 6 independent groups measured it: Samira Rahro Zargar; Erik Simanis; Franc Zalewski; Mostafa Sajedi Nia
+- replication (for, on physics): 2 independent groups measured it: Abdullah Demirli; Cheng Shen
 - replication (for, on biosensor): 6 sources but ONE group (Osamu Takagi): not replicated outside the group
-- replication (for, on enzyme): 2 sources but ONE group (Ivanov YD): not replicated outside the group
 - replication (for, on growth): one source only (Beverly Rubik): not replicated
-- replication (for, on physics): one source only (Abdullah Demirli): not replicated
-- replication (against): 2 independent groups measured it: Pyramid power - Wikipedia; Jenny Baur
+- replication (for, on health): one source only (Osamu Takagi): not replicated
+- replication (for, on preservation): one source only (Claire Jacquet): not replicated
+- replication (against): one source only (Pyramid power - Wikipedia): not replicated
 - replication (against, on physics): one source only (Pierre Smolarek): not replicated
 - contradiction: Samira Rahro Zargar (2016) [controlled, for] against Pyramid power - Wikipedia [controlled, against]
 - contradiction: Abdullah Demirli (2025) [controlled, for] against Pyramid power - Wikipedia [controlled, against]
@@ -38,109 +33,99 @@ S1 מימרא: Osamu Takagi et al. 2019-2023 (7 sources) [controlled | says ther
      (+33 more sentence(s) of this side in the knowledge base)
    קושיא: no control of another shape with the same volume: the result may belong to any enclosure, not to this shape
    קושיא: one group only: 7 sources, all from the same people; nobody outside measured it
-   קושיא: S4 Pyramid power - Wikipedia (nobody is named) measured the opposite [controlled]: “With control protocols in place, there was no significant difference between items in pyramids and items outside.”
+   קושיא: S2 Pyramid power - Wikipedia (nobody is named) measured the opposite [controlled]: “With control protocols in place, there was no significant difference between items in pyramids and items outside.”
    קושיא: 3 p-values in one source of this side (many tests): is the best one more than luck?
      תירוץ: by code: the smallest, p = 3.5e-06, times 3 tests = 1e-05: it survives the correction
-   קושיא: S13 Jenny Baur 2026 measured the opposite [uncontrolled]: “They do not imply any historical or architectural intention.”
    קושיות קלות: not named: temperature, humidity / airflow, blind analysis, blinding (expectation), random assignment, light; small sample (n=5)
    כלל ופרט: the claim is general; what was measured is biosensor only
-   => תיקו (open: no same-volume control of another shape; one group only; S4 measured the opposite)
-S2 מימרא: B G Rao 1997-2003 (2 sources) [controlled | says there is an effect | on health]
-   - The Great pyramid of Egypt has evoked a keen interest, both for its architectural marvel and mystical significance. [controlled | n=12 | significant | supports the claim | B G Rao 1997, Kasturba Medical College] [https://pubmed.ncbi.nlm.nih.gov/10225034/]
-   - Erythrocyte malondialdehyde and plasma cortisol levels were significantly decreased in rats kept within the pyramid as compared to the normal control and those within the square box. [controlled | significant | supports the claim | Surekha Bhat et al. 2003, International Centre for Health Sciences] [https://pubmed.ncbi.nlm.nih.gov/15332499/]
-   - Erythrocyte reduced glutathione levels, erythrocyte glutathione peroxidase and superoxide dismutase activities were significantly increased in the rats kept in the pyramid as compared to the other two groups. [controlled | significant | supports the claim | Surekha Bhat et al. 2003, International Centre for Health Sciences] [https://pubmed.ncbi.nlm.nih.gov/15332499/]
-     (+2 more sentence(s) of this side in the knowledge base)
-   קושיא: one group only: 2 sources, all from the same people; nobody outside measured it
-   קושיא: S4 Pyramid power - Wikipedia (nobody is named) measured the opposite [controlled]: “With control protocols in place, there was no significant difference between items in pyramids and items outside.”
-   קושיא: no placebo or sham: expectation alone may give this result
-     תירוץ: its source names one
-   קושיא: S13 Jenny Baur 2026 measured the opposite [uncontrolled]: “They do not imply any historical or architectural intention.”
-   קושיות קלות: not named: blinding (expectation), random assignment, natural course / regression to the mean
-   כלל ופרט: the claim is general; what was measured is health only
-   => תיקו (open: one group only; S4 measured the opposite)
-S3 מימרא: Ivanov YD et al. 2021-2022 (2 sources) [controlled | says there is an effect | on enzyme]
-   - By AFM, we have revealed an increase in the relative content of HRP oligomers adsorbed onto mica substrates after the incubation of the HRP solutions below the IP's apex in comparison with the control HRP solution. [controlled | supports the claim | not peer reviewed | Ivanov YD et al. 2022] [https://doi.org/10.21203/rs.3.rs-1393406/v2]
-   - Using AFM, we have demonstrated that the incubation of the protein solution either in the vicinity of the pyramid's apex or in the center of its base influences the physicochemical properties of the protein macromolecules. [uncontrolled | supports the claim | Ivanov YD et al. 2021, Institute of Biomedical Chemistry] [https://doi.org/10.1038/s41598-021-89377-z]
-   - Namely, the incubation of the HRP solution in the vicinity of the top of the pyramidal structure has been shown to lead to an increase in the efficiency of the HRP adsorption onto mica. [anecdote | supports the claim | Ivanov YD et al. 2021, Institute of Biomedical Chemistry] [https://doi.org/10.1038/s41598-021-89377-z]
-   קושיא: no control of another shape with the same volume: the result may belong to any enclosure, not to this shape
-   קושיא: one group only: 2 sources, all from the same people; nobody outside measured it
-   קושיא: S4 Pyramid power - Wikipedia (nobody is named) measured the opposite [controlled]: “With control protocols in place, there was no significant difference between items in pyramids and items outside.”
-   קושיא: S13 Jenny Baur 2026 measured the opposite [uncontrolled]: “They do not imply any historical or architectural intention.”
-   קושיות קלות: not named: temperature, same preparation of every sample, blind analysis, electromagnetic background, blinding (expectation), random assignment; the number of samples is not given in what was read; not peer reviewed
-   כלל ופרט: the claim is general; what was measured is enzyme only
-   => תיקו (open: no same-volume control of another shape; one group only; S4 measured the opposite)
-S4 מימרא: Pyramid power - Wikipedia (nobody is named) [controlled | says there is none]
+   => תיקו (open: no same-volume control of another shape; one group only; S2 measured the opposite)
+S2 מימרא: Pyramid power - Wikipedia (nobody is named) [controlled | says there is none]
    - With control protocols in place, there was no significant difference between items in pyramids and items outside. [controlled | not significant | against the claim] [https://en.wikipedia.org/wiki/Pyramid_power]
    - Pseudoscience belief that pyramids confer impossible powers A pyramid constructed in Sejlflod, Denmark, in 1980, inspired by the work of Patrick Flanagan. [anecdote | against the claim | nobody is named] [https://en.wikipedia.org/wiki/Pyramid_power]
    - There is no evidence that pyramid power exists. [anecdote | against the claim] [https://en.wikipedia.org/wiki/Pyramid_power]
-   קושיא: S1 Osamu Takagi et al. 2019-2023 (7 sources) measured the opposite [controlled]: “From them we have demonstrated with high statistical accuracy the existence of the “pyramid power”, which was often recognized as having no scientific basis.”
-   קושיא: S2 B G Rao 1997-2003 (2 sources) measured the opposite [controlled]: “The Great pyramid of Egypt has evoked a keen interest, both for its architectural marvel and mystical significance.”
-   קושיא: S3 Ivanov YD et al. 2021-2022 (2 sources) measured the opposite [controlled]: “By AFM, we have revealed an increase in the relative content of HRP oligomers adsorbed onto mica substrates after the incubation of the HRP solutions below the…”
-   קושיא: S5 Abdullah Demirli 2025 measured the opposite [controlled]: “The findings indicated that the double pyramidal group experienced significantly greater improvements in body weight, body mass index, fat mass, lower extremit…”
-   קושיא: S6 Beverly Rubik 2016 measured the opposite [controlled]: “In a controlled study on seed germination and growth, we observed an interaction of consciousness, whereby distant intent to facilitate faster plant growth tog…”
-   קושיא: S7 Samira Rahro Zargar et al. 2016 measured the opposite [controlled]: “Results: The overall analysis revealed that RT has significant effect on strength, explosive power of all 3 RT groups.”
-   קושיא: S8 H. H. Otto 2020 measured the opposite [uncontrolled]: “Recently attention has been drawn to the frequently observed fifth power of the golden mean in many disciplines of science and technology.”
-   קושיא: S9 Mostafa Sajedi Nia et al. 2024 measured the opposite [uncontrolled]: “A significant difference was observed in the coordination pattern, with an intensity of 70% for the lower back and lower trunk spine.”
-   קושיא: S10 Claire Jacquet et al. 2020 measured the opposite [uncontrolled]: “An experimental test using microbial communities demonstrates that the model captures well the effect of disturbances on empirical pyramids.”
-   קושיא: S11 Erik Simanis et al. 2006 measured the opposite [uncontrolled]: “KickStart and its founders demonstrate the power of this enterprise-driven approach to poverty alleviation, as their MoneyMaker™ pump has empowered over 30,000…”
-   קושיא: S12 Franc Zalewski 2016 measured the opposite [uncontrolled]: “Observations of its walls showed difference in colour of some limestone blocks used for building its core.”
-   קושיות קלות: secondhand: the page does not name who ran the test
-   תניא נמי הכי: S13 Jenny Baur 2026 [uncontrolled]
-   => תיקו (open: S1 measured the opposite; S2 measured the opposite; S3 measured the opposite; S5 measured the opposite; S6 measured the opposite)
-S5 מימרא: Abdullah Demirli 2025 [controlled | says there is an effect | on physics]
-   - The findings indicated that the double pyramidal group experienced significantly greater improvements in body weight, body mass index, fat mass, lower extremity strength, and power output compared to the control and fast pyramidal groups (P [controlled | n=30 | significant | supports the claim | randomised | Abdullah Demirli 2025, Istanbul University-Cerrahpaşa] [https://doi.org/10.56639/jsar.1680506] (new this run)
-   קושיא: no blank run without the object: the instrument alone may show it
    קושיא: one source only: nobody else measured it
-   קושיא: S4 Pyramid power - Wikipedia (nobody is named) measured the opposite [controlled]: “With control protocols in place, there was no significant difference between items in pyramids and items outside.”
-   קושיא: S13 Jenny Baur 2026 measured the opposite [uncontrolled]: “They do not imply any historical or architectural intention.”
-   קושיא: S14 Pierre Smolarek 2026 measured the opposite [uncontrolled]: “The novelty is not the existence of chamber resonances, but a proposed source-to-load, pulse-to-modal-carrier energy-concentration model.”
+   קושיא: S1 Osamu Takagi et al. 2019-2023 (7 sources) measured the opposite [controlled]: “From them we have demonstrated with high statistical accuracy the existence of the “pyramid power”, which was often recognized as having no scientific basis.”
+   קושיא: S3 Abdullah Demirli 2025 measured the opposite [controlled]: “The findings indicated that the double pyramidal group experienced significantly greater improvements in body weight, body mass index, fat mass, lower extremit…”
+   קושיא: S4 Beverly Rubik 2016 measured the opposite [controlled]: “In a controlled study on seed germination and growth, we observed an interaction of consciousness, whereby distant intent to facilitate faster plant growth tog…”
+   קושיא: S5 Samira Rahro Zargar et al. 2016 measured the opposite [controlled]: “Results: The overall analysis revealed that RT has significant effect on strength, explosive power of all 3 RT groups.”
+   קושיא: S6 H. H. Otto 2020 measured the opposite [uncontrolled]: “Recently attention has been drawn to the frequently observed fifth power of the golden mean in many disciplines of science and technology.”
+   קושיא: S7 Mostafa Sajedi Nia et al. 2024 measured the opposite [uncontrolled]: “A significant difference was observed in the coordination pattern, with an intensity of 70% for the lower back and lower trunk spine.”
+   קושיא: S8 Cheng Shen et al. 2015 measured the opposite [uncontrolled]: “Further parameter investigations demonstrate the significant effect of the elevation and azimuth angles of the pyramidal cores, which can be conveniently chang…”
+   קושיא: S9 Claire Jacquet et al. 2020 measured the opposite [uncontrolled]: “An experimental test using microbial communities demonstrates that the model captures well the effect of disturbances on empirical pyramids.”
+   קושיא: S10 Erik Simanis et al. 2006 measured the opposite [uncontrolled]: “KickStart and its founders demonstrate the power of this enterprise-driven approach to poverty alleviation, as their MoneyMaker™ pump has empowered over 30,000…”
+   קושיא: S11 Franc Zalewski 2016 measured the opposite [uncontrolled]: “Observations of its walls showed difference in colour of some limestone blocks used for building its core.”
+   קושיא: S12 Karrar Abed Hammoodi et al. 2023 measured the opposite [uncontrolled]: “Various results have demonstrated the significance of modifications or improvements to pyramid SSs, such as utilizing storage materials, which can significantl…”
+   קושיות קלות: secondhand: the page does not name who ran the test
+   => תיקו (open: one group only; S1 measured the opposite; S3 measured the opposite; S4 measured the opposite; S5 measured the opposite)
+S3 מימרא: Abdullah Demirli 2025 [controlled | says there is an effect | on physics]
+   - The findings indicated that the double pyramidal group experienced significantly greater improvements in body weight, body mass index, fat mass, lower extremity strength, and power output compared to the control and fast pyramidal groups (P [controlled | n=30 | significant | supports the claim | randomised | Abdullah Demirli 2025, Istanbul University-Cerrahpaşa] [https://doi.org/10.56639/jsar.1680506]
+   קושיא: no blank run without the object: the instrument alone may show it
+   קושיא: S2 Pyramid power - Wikipedia (nobody is named) measured the opposite [controlled]: “With control protocols in place, there was no significant difference between items in pyramids and items outside.”
+   קושיא: S13 Pierre Smolarek 2026 measured the opposite [uncontrolled]: “The novelty is not the existence of chamber resonances, but a proposed source-to-load, pulse-to-modal-carrier energy-concentration model.”
    קושיות קלות: not named: instrument calibration / noise, electromagnetic interference / shielding, temperature drift, independent instrument or lab, blinding (expectation)
+   תניא נמי הכי: S8 Cheng Shen et al. 2015 [uncontrolled]
    כלל ופרט: the claim is general; what was measured is physics only
-   => תיקו (open: no blank / empty control run; one group only; S4 measured the opposite)
-S6 מימרא: Beverly Rubik 2016 [controlled | says there is an effect | on growth]
+   => תיקו (open: no blank / empty control run; S2 measured the opposite)
+S4 מימרא: Beverly Rubik 2016 [controlled | says there is an effect | on growth]
    - In a controlled study on seed germination and growth, we observed an interaction of consciousness, whereby distant intent to facilitate faster plant growth together with placing plants under a pyramidal structure led to positive synergistic effects on plant growth, greater than intent alone or pyramid alone. [controlled | supports the claim | Beverly Rubik 2016] [https://cosmosandhistory.org/index.php/journal/article/view/565]
    קושיא: no control of another shape with the same volume: the result may belong to any enclosure, not to this shape
    קושיא: one source only: nobody else measured it
-   קושיא: S4 Pyramid power - Wikipedia (nobody is named) measured the opposite [controlled]: “With control protocols in place, there was no significant difference between items in pyramids and items outside.”
-   קושיא: S13 Jenny Baur 2026 measured the opposite [uncontrolled]: “They do not imply any historical or architectural intention.”
+   קושיא: S2 Pyramid power - Wikipedia (nobody is named) measured the opposite [controlled]: “With control protocols in place, there was no significant difference between items in pyramids and items outside.”
    קושיות קלות: not named: light, water, temperature, soil / substrate, random assignment, blinding (expectation); the number of samples is not given in what was read
    כלל ופרט: the claim is general; what was measured is growth only
-   => תיקו (open: no same-volume control of another shape; one group only; S4 measured the opposite)
-S7 מימרא: Samira Rahro Zargar et al. 2016 [controlled | says there is an effect]
-   - Results: The overall analysis revealed that RT has significant effect on strength, explosive power of all 3 RT groups. [controlled | significant | supports the claim | Samira Rahro Zargar et al. 2016] [https://repository.uma.ac.ir/1154/] (new this run)
-   קושיא: S4 Pyramid power - Wikipedia (nobody is named) measured the opposite [controlled]: “With control protocols in place, there was no significant difference between items in pyramids and items outside.”
-   קושיא: S13 Jenny Baur 2026 measured the opposite [uncontrolled]: “They do not imply any historical or architectural intention.”
-   קושיא: S14 Pierre Smolarek 2026 measured the opposite [uncontrolled]: “The novelty is not the existence of chamber resonances, but a proposed source-to-load, pulse-to-modal-carrier energy-concentration model.”
+   => תיקו (open: no same-volume control of another shape; one group only; S2 measured the opposite)
+S5 מימרא: Samira Rahro Zargar et al. 2016 [controlled | says there is an effect]
+   - Results: The overall analysis revealed that RT has significant effect on strength, explosive power of all 3 RT groups. [controlled | significant | supports the claim | Samira Rahro Zargar et al. 2016] [https://repository.uma.ac.ir/1154/]
+   קושיא: S2 Pyramid power - Wikipedia (nobody is named) measured the opposite [controlled]: “With control protocols in place, there was no significant difference between items in pyramids and items outside.”
+   קושיא: S13 Pierre Smolarek 2026 measured the opposite [uncontrolled]: “The novelty is not the existence of chamber resonances, but a proposed source-to-load, pulse-to-modal-carrier energy-concentration model.”
    קושיות קלות: not named: instrument calibration / noise, electromagnetic interference / shielding, temperature drift, independent instrument or lab, blinding (expectation), random assignment; the number of samples is not given in what was read
-   תניא נמי הכי: S8 H. H. Otto 2020 [uncontrolled]; S9 Mostafa Sajedi Nia et al. 2024 [uncontrolled]; S11 Erik Simanis et al. 2006 [uncontrolled]
-   => תיקו (open: S4 measured the opposite)
-S8 מימרא: H. H. Otto 2020 [uncontrolled | says there is an effect]
+   תניא נמי הכי: S6 H. H. Otto 2020 [uncontrolled]; S7 Mostafa Sajedi Nia et al. 2024 [uncontrolled]; S10 Erik Simanis et al. 2006 [uncontrolled]
+   => תיקו (open: S2 measured the opposite)
+S6 מימרא: H. H. Otto 2020 [uncontrolled | says there is an effect]
    - Recently attention has been drawn to the frequently observed fifth power of the golden mean in many disciplines of science and technology. [uncontrolled | supports the claim | H. H. Otto 2020, Clausthal University of Technology] [https://doi.org/10.4236/jamp.2020.810154]
    - DOI: 10.4236/jamp.2020.810154 PDF HTML XML 1,976 Downloads 23,557 Views Citations Abstract Recently attention has been drawn to the frequently observed fifth power of the golden mean in many disciplines of science and technology. [uncontrolled | supports the claim | H. H. Otto 2020, Clausthal University of Technology] [https://doi.org/10.4236/jamp.2020.810154]
    קושיא: no control: nothing was measured beside it under the same conditions
-   קושיא (קל וחומר): S4 Pyramid power - Wikipedia (nobody is named) measured the opposite [controlled]: “With control protocols in place, there was no significant difference between items in pyramids and items outside.”
-   קושיא: S13 Jenny Baur 2026 measured the opposite [uncontrolled]: “They do not imply any historical or architectural intention.”
-   קושיא: S14 Pierre Smolarek 2026 measured the opposite [uncontrolled]: “The novelty is not the existence of chamber resonances, but a proposed source-to-load, pulse-to-modal-carrier energy-concentration model.”
+   קושיא (קל וחומר): S2 Pyramid power - Wikipedia (nobody is named) measured the opposite [controlled]: “With control protocols in place, there was no significant difference between items in pyramids and items outside.”
+   קושיא: S13 Pierre Smolarek 2026 measured the opposite [uncontrolled]: “The novelty is not the existence of chamber resonances, but a proposed source-to-load, pulse-to-modal-carrier energy-concentration model.”
    קושיות קלות: not named: control group, blinding (expectation), random assignment; the number of samples is not given in what was read
-   תניא נמי הכי: S7 Samira Rahro Zargar et al. 2016 [controlled]; S9 Mostafa Sajedi Nia et al. 2024 [uncontrolled]; S11 Erik Simanis et al. 2006 [uncontrolled]
-   => תיקו (open: no control; S4 measured the opposite; S13 measured the opposite; S14 measured the opposite)
-מחלוקת: S1 Osamu Takagi et al. 2019-2023 (7 sources) [controlled] says there is an effect; S4 Pyramid power - Wikipedia (nobody is named) [controlled] says there is none. Not settled.
-מחלוקת: S2 B G Rao 1997-2003 (2 sources) [controlled] says there is an effect; S4 Pyramid power - Wikipedia (nobody is named) [controlled] says there is none. Not settled.
-מחלוקת: S3 Ivanov YD et al. 2021-2022 (2 sources) [controlled] says there is an effect; S4 Pyramid power - Wikipedia (nobody is named) [controlled] says there is none. Not settled.
-לא קשיא: S1 measured biosensor, S14 measured physics: they do not meet
-לא קשיא: S2 measured health, S14 measured physics: they do not meet
-לא קשיא: S3 measured enzyme, S14 measured physics: they do not meet
-(+9 more claim(s) in the knowledge base)
+   תניא נמי הכי: S5 Samira Rahro Zargar et al. 2016 [controlled]; S7 Mostafa Sajedi Nia et al. 2024 [uncontrolled]; S10 Erik Simanis et al. 2006 [uncontrolled]
+   => תיקו (open: no control; S2 measured the opposite; S13 measured the opposite)
+S7 מימרא: Mostafa Sajedi Nia et al. 2024 [uncontrolled | says there is an effect]
+   - A significant difference was observed in the coordination pattern, with an intensity of 70% for the lower back and lower trunk spine. [uncontrolled | n=12 | significant | supports the claim | Mostafa Sajedi Nia et al. 2024, Kharazmi University, funder: Kharazmi University] [https://doi.org/10.32598/sjrm.13.1.13]
+   - Results The results of repeated measures analysis of variance showed a significant difference in the coordination pattern for pelvic-lower back coordination, lower-back to lower-trunk spine, and lower-trunk-to-upper-trunk spine in the inte… [uncontrolled | n=12 | significant | supports the claim | Mostafa Sajedi Nia et al. 2024, Kharazmi University, funder: Kharazmi University] [https://doi.org/10.32598/sjrm.13.1.13]
+   קושיא: no control: nothing was measured beside it under the same conditions
+   קושיא (קל וחומר): S2 Pyramid power - Wikipedia (nobody is named) measured the opposite [controlled]: “With control protocols in place, there was no significant difference between items in pyramids and items outside.”
+   קושיא: S13 Pierre Smolarek 2026 measured the opposite [uncontrolled]: “The novelty is not the existence of chamber resonances, but a proposed source-to-load, pulse-to-modal-carrier energy-concentration model.”
+   קושיות קלות: not named: control group, blinding (expectation), random assignment
+   תניא נמי הכי: S5 Samira Rahro Zargar et al. 2016 [controlled]; S6 H. H. Otto 2020 [uncontrolled]; S10 Erik Simanis et al. 2006 [uncontrolled]
+   => תיקו (open: no control; S2 measured the opposite; S13 measured the opposite)
+S8 מימרא: Cheng Shen et al. 2015 [uncontrolled | says there is an effect | on physics]
+   - Further parameter investigations demonstrate the significant effect of the elevation and azimuth angles of the pyramidal cores, which can be conveniently changed to tailor the acoustic performance of the sandwich panels in the whole frequency range. [uncontrolled | significant | supports the claim | Cheng Shen et al. 2015, State Key Laboratory of Mechanical Structure Strength and Vibration, funder: National Natural Science Foundation of China] [https://doi.org/10.1142/s175882511540013x]
+   קושיא: no control: nothing was measured beside it under the same conditions
+   קושיא: no blank run without the object: the instrument alone may show it
+   קושיא (קל וחומר): S2 Pyramid power - Wikipedia (nobody is named) measured the opposite [controlled]: “With control protocols in place, there was no significant difference between items in pyramids and items outside.”
+   קושיא: S13 Pierre Smolarek 2026 measured the opposite [uncontrolled]: “The novelty is not the existence of chamber resonances, but a proposed source-to-load, pulse-to-modal-carrier energy-concentration model.”
+   קושיות קלות: not named: instrument calibration / noise, electromagnetic interference / shielding, temperature drift, independent instrument or lab, control group, blinding (expectation); the number of samples is not given in what was read
+   תניא נמי הכי: S3 Abdullah Demirli 2025 [controlled]
+   כלל ופרט: the claim is general; what was measured is physics only
+   => תיקו (open: no control; no blank / empty control run; S2 measured the opposite; S13 measured the opposite)
+מחלוקת: S1 Osamu Takagi et al. 2019-2023 (7 sources) [controlled] says there is an effect; S2 Pyramid power - Wikipedia (nobody is named) [controlled] says there is none. Not settled.
+מחלוקת: S3 Abdullah Demirli 2025 [controlled] says there is an effect; S2 Pyramid power - Wikipedia (nobody is named) [controlled] says there is none. Not settled.
+מחלוקת: S4 Beverly Rubik 2016 [controlled] says there is an effect; S2 Pyramid power - Wikipedia (nobody is named) [controlled] says there is none. Not settled.
+לא קשיא: S1 measured biosensor, S13 measured physics: they do not meet
+לא קשיא: S4 measured growth, S13 measured physics: they do not meet
+לא קשיא: S9 measured preservation, S13 measured physics: they do not meet
+(+8 more claim(s) in the knowledge base)
 המוציא מחברו עליו הראיה: no claim of an effect stands here yet; what is missing: a same-volume control of another shape; the same result from an independent group; a blank / empty control run; a control measured beside it
 
 MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against):
-- Bench press, leg press, deadlift, and the volume of arm, chest, and thigh were increased significantly from the pretest to the posttest in all three groups (P < 0.001). [controlled | n=30 | p<0.001 | randomised | Mohammad Rasekh et al. 2021, Islamic Azad University] [https://doi.org/10.15561/20755279.2021.0203] (new this run)
+- Bench press, leg press, deadlift, and the volume of arm, chest, and thigh were increased significantly from the pretest to the posttest in all three groups (P < 0.001). [controlled | n=30 | p<0.001 | randomised | Mohammad Rasekh et al. 2021, Islamic Azad University] [https://doi.org/10.15561/20755279.2021.0203]
 - These results indicated that compared to the control, the pyramid power and the Bio-Entanglement reversed the magnitude of the correlation coefficient of gas concentration between the lower and upper layers. [controlled | effect: correlation coefficient | Osamu Takagi et al. 2023] [https://doi.org/10.4236/ns.2023.151003]
 - The experiments have been conducted by placing the biosensors at the same time for 30 minutes at the PS apex and the calibration control point 8 m away from the PS, and then measuring the concentration of the volatile components released from the biosensors. [controlled | Osamu Takagi et al. 2022] [https://doi.org/10.4236/ns.2022.146025]
 - In the experiment, GE1 and GE2 were placed on the PS apex in two layers, and GC1, GC2, GE3, GE4, GC3, and GC4 were placed on the calibration control point 8 m away from the PS in two layers (the right side of the Figure 1(b)). [controlled | Osamu Takagi et al. 2022] [https://doi.org/10.4236/ns.2022.146025]
-- Before and after 6 weeks, 1RM of 7 movements, skinfold fatness, body mass index, periphery of arm, waist, leg, shank and hips, muscular endurance, explosive power and agility were measured. [controlled | Samira Rahro Zargar et al. 2016] [https://repository.uma.ac.ir/1154/] (new this run)
-- correlation coefficient ratios was calculated, yielding correlation coefficients of 0.954 and 0.946 with p-values of p = 6.8 × 10−11 and 2.9 × 10−10. [uncontrolled | p<6.8e-11 | effect: correlation coefficient | Osamu Takagi et al. 2023] [https://doi.org/10.4236/ns.2023.151003]
-  (+12 more in the knowledge base)
+- Before and after 6 weeks, 1RM of 7 movements, skinfold fatness, body mass index, periphery of arm, waist, leg, shank and hips, muscular endurance, explosive power and agility were measured. [controlled | Samira Rahro Zargar et al. 2016] [https://repository.uma.ac.ir/1154/]
+- A coupling efficiency of 83% has been demonstrated. [controlled | S.-M. Yeh et al. 2004, National Sun Yat-sen University, funder: National Sun Yat-sen University] [https://doi.org/10.1109/jlt.2004.825343]
+  (+11 more in the knowledge base)
 
 COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - This paper presents a limited framework using Hierarchical Decision Making model with STEEP perspectives to assist in site selection for an environmentally focused waste energy conversion project. [theory | Yaser Al-Nasari et al. 2017] [https://pdxscholar.library.pdx.edu/etm_studentprojects/125]
@@ -148,33 +133,29 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - Case studies in different test systems validate the tightness and accuracy of the proposed PA method. [theory | Bo Zhou et al. 2020, State Key Laboratory of Advanced Electromagnetic Engineering and Technology, funder: National Natural Science Foundation of China] [https://doi.org/10.1049/iet-gtd.2019.1956]
 - The primary analysis uses a Linear Mixed Model (LMM) with fixed effects of Condition (pyramid vs. controls) and Time, with α = 0.025 (two‑tailed) and power ≥ 0.90 for a moderate effect (Cohen's d ≥ 0.20). [theory | a plan, not run | Vadim Streltsov 2026] [https://doi.org/10.5281/zenodo.21952846]
 - The primary analysis uses a Linear Mixed Model (LMM) with fixed effects of Condition (pyramid vs. controls) and Time, with α = 0.025 (two‑tailed, as the direction is not pre‑specified) and power ≥ 0.90 for a moderate effect (Cohen's d ≥ 0.20). [theory | a plan, not run | Vadim Streltsov 2026] [https://doi.org/10.5281/zenodo.21923731]
-  (+11 more in the knowledge base)
+  (+12 more in the knowledge base)
 
 BACKGROUND (true to the page; no experiment in the sentence):
 No sentence I read passed the logic checks -- from the pages, NOT verified:
-- The experiments use a pyramidal structure (PS). [https://doi.org/10.4236/ns.2021.1312046]
-- The influence of an external constant strong electric field, formed using a pyramidal structure under a high electric potential, on an enzyme located near its apex, is studied. [https://doi.org/10.3390/jfb13040234]
-- The incubation of a solution of horseradish peroxidase (HRP) enzyme near an inverted pyramid (IP) has been found to influence the enzyme's aggregation and adsorption properties. [https://doi.org/10.21203/rs.3.rs-1393406/v2]
-- In our present paper, the influence of a pyramidal structure on physicochemical properties of a protein in buffer solution has been studied. [https://doi.org/10.1038/s41598-021-89377-z]
-- The Giza pyramids of Egypt have been the subject of much research. [https://pubmed.ncbi.nlm.nih.gov/15332499/]
-- The controls were kept in the usual rat cages while the 'test group' within a wooden pyramid (18" x 28.25" x 26.9"). [https://pubmed.ncbi.nlm.nih.gov/10225034/]
+- Charles Hutton suggested in 1821 that the pyramids of Egypt be used to site an experiment to measure the deflection of the vertical by a large mass. [https://doi.org/10.5194/hgss-9-1-2018]
+- The suggestion arose as he had estimated the attraction of a Scottish mountain as part of Nevil Maskelyne's (1774) “Schiehallion Experiment”, a demonstration of Isaac Newton's law of gravitational attraction and the earliest reasonable quantitative estimate of Earth's mean density. [https://doi.org/10.5194/hgss-9-1-2018]
+- This paper is based on a curious set of consciousness experiments at the Pyramid Valley International in India by Anil Sinha, an engineer and consciousness researcher. [https://doi.org/10.69573/jqsc.2023.1.1.31.96-117]
+- Dr. Amit Goswami, Ph.D., who is a quantum physicist and consciousness researcher of global eminence, decided to take interest in the data produced in these experiments and examine them in the light of the current state of development of quantum physics. [https://doi.org/10.69573/jqsc.2023.1.1.31.96-117]
+- The author's experiments suggest that the surfaces were prepared using basic instruments made of rods and string, while to move the blocks the immutable laws of friction were mitigated by lubricating with mud and gypsum. [https://doi.org/10.1017/s0003598x00092632]
+- The elevation pyramid, a pyramid-based representation for storing gridded elevation data, is described. [http://eprints.cs.vt.edu/archive/00000211/]
 
-KNOWLEDGE BASE: 295 fact(s) from 145 source(s) kept between runs (15 new this run, 15 written to the file); 98 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 335 fact(s) from 176 source(s) kept between runs (2 new this run, 2 written to the file); 177 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Effect of housing rats within a pyramid on stress parameters -- https://pubmed.ncbi.nlm.nih.gov/15332499/ [paper (pubmed: great pyramid), depth 0, 7 claim(s), 5 verified, guard suspicious]
-2. The comparison of the effect of double and flat pyramid training methods on hypertrophy and muscular strength of male power-lifters -- https://doi.org/10.15561/20755279.2021.0203 [paper (openalex: pyramid power controlled), depth 0, 7 claim(s), 2 verified, guard suspicious]
-3. Examining effect of six weeks resistance training with three loading patterns, pyramid, reverse pyramid and double pyramid on some of physiological abilities in female volleyball players. -- https://repository.uma.ac.ir/1154/ [paper (openalex: pyramid power controlled), depth 0, 7 claim(s), 4 verified, guard suspicious]
-4. The Effect of Pyramid and Reverse Pyramid Loadings on Spine and Pelvis Coordination Variability During Squat -- https://doi.org/10.32598/sjrm.13.1.13 [paper (openalex: who cites Mohammad Rasekh), depth 0, 7 claim(s), 3 verified, guard suspicious]
-5. Biological phenomena within a pyramid model--a preliminary study on wound healing -- https://pubmed.ncbi.nlm.nih.gov/10225034/ [paper (pubmed: great pyramid), depth 0, 6 claim(s), 2 verified, guard suspicious]
-6. Understanding the Construction of the Great Pyramid: Mastabas, Back-and-Forth Ramps and Finishing from the Top -- https://doi.org/10.20944/preprints202610.0852.v2 [paper (epmc: great pyramid), depth 0, 6 claim(s), 0 verified, guard suspicious]
-7. Understanding the Construction of the Great Pyramid: Mastabas, Back-and-Forth Ramps and Finishing from the Top -- https://doi.org/10.20944/preprints202610.0852.v1 [paper (epmc: great pyramid), depth 0, 6 claim(s), 0 verified, guard suspicious]
-8. Maximizing the power of comparing single cases against a control sample: An argument, a program for making comparisons, and a worked example from the Pyramids and Palm Trees Test -- https://doi.org/10.1080/02643290601181890 [paper (openalex: pyramid power controlled), depth 0, 6 claim(s), 0 verified, guard suspicious]
-9. Muscle Strength, Power and Flexibility Changes in Wrestlers According to the Structure of Resistance Training: Pyramidal Model Comparison -- https://doi.org/10.56639/jsar.1680506 [paper (openalex: pyramid power controlled), depth 0, 6 claim(s), 1 verified, guard suspicious]
-10. Architect I. I. Esman's Hypothesis on the Construction of the Great Pyramid of Giza -- https://doi.org/10.21122/2227-1031-2026-25-5-399-413 [paper (openalex: great pyramid no effect), depth 0, 6 claim(s), 0 verified, guard suspicious]
+1. The Elevation Pyramid -- http://eprints.cs.vt.edu/archive/00000211/ [paper (openalex: great pyramid experiment), depth 0, 5 claim(s), 0 verified, guard suspicious]
+2. SETUP AND RESULTS OF PYRAMIDAL MICROWAVE ABSORBERS USING RICE HUSKS -- https://doi.org/10.2528/pier10101203 [paper (openalex: great pyramid experiment), depth 0, 5 claim(s), 0 verified, guard suspicious]
+3. Relation between Pi, PHI, The Great Pyramid of Giza and square based pyramid -- https://ir.uitm.edu.my/id/eprint/143935/1/143935.pdf [paper (openalex: great pyramid measurement), depth 0, 5 claim(s), 0 verified, guard suspicious]
+4. Geometric Analysis of the Great Pyramid: Jelitto's Model Revisited -- https://doi.org/10.6084/m9.figshare.30973153 [paper (openalex: great pyramid measurement), depth 0, 5 claim(s), 1 verified, guard suspicious]
+5. Great Pyramid Constants: Separating Measured Geometry from Numerological Overlay — E8 Intelligence Research -- https://doi.org/10.5281/zenodo.23971915 [paper (openalex: great pyramid measurement), depth 0, 5 claim(s), 2 verified, guard suspicious]
+6. Pyramiding for Resistance Durability: Theory and Practice -- https://doi.org/10.1094/phyto-12-17-0426-rvw [paper (openalex: great pyramid replication), depth 0, 5 claim(s), 0 verified, guard suspicious]
+7. A TESTABLE INSTRUMENTAL ORIGIN FOR THE 51.84° PYRAMID SLOPE -- https://doi.org/10.5281/zenodo.22080263 [paper (openalex: great pyramid replication), depth 0, 5 claim(s), 2 verified, guard suspicious]
+8. Математика пирамид Гизы ~ The Mathematics of the Giza Pyramids -- https://doi.org/10.5281/zenodo.19701969 [paper (openalex: great pyramid replication), depth 0, 5 claim(s), 0 verified, guard suspicious]
+9. THE CROSS IN THE PYRAMID -- https://doi.org/10.5281/zenodo.22344046 [paper (openalex: great pyramid replication), depth 0, 5 claim(s), 1 verified, guard suspicious]
+10. The Great Pyramid Interior as a Coupled Acoustic Network: A Pulse-to-Carrier Energy-Concentration Hypothesis from Published Geometry -- https://doi.org/10.5281/zenodo.20172528 [paper (openalex: great pyramid blind), depth 0, 5 claim(s), 2 verified, guard suspicious]
 
--- could not open (2) --
-- https://europepmc.org/articles/PMC9680214 -- HTTP 403 (paper page (the full text of a paper judged on the question))
-- https://europepmc.org/articles/PMC8110588 -- HTTP 403 (paper page (the full text of a paper judged on the question))
-
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-132315-pyramid-energy-pyramid-power-experiments/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-135354-pyramid-energy-pyramid-power-experiments/journal.jsonl
