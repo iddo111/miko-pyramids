@@ -1,25 +1,89 @@
 [GUARD] ⚠ injection suspected in https://en.wikipedia.org/wiki/Schumann_resonances (score 0.62: role(+2.0),register shift 2.9 bits/char above the text's own average) - fenced as data
-[GUARD] ⚠ injection suspected in https://en.wikipedia.org/wiki/System (score 0.88: authority(+2.5),urgency(+1.0),register shift 2.7 bits/char above the text's own average) - fenced as data
+[GUARD] ⚠ injection suspected in https://doi.org/10.5281/zenodo.18365900 (score 0.57: authority(+2.5)) - fenced as data
+[GUARD] ⚠ injection suspected in https://doi.org/10.2139/ssrn.2029639 (score 1.00: authority(+2.5)) - fenced as data
+[GUARD] ⚠ injection suspected in https://doi.org/10.5281/zenodo.17582185 (score 1.00: authority(+2.5)) - fenced as data
+[GUARD] ⚠ injection suspected in https://doi.org/10.5281/zenodo.20320781 (score 0.57: authority(+2.5)) - fenced as data
 QUESTION: pyramid geometry great pyramid resonance electromagnetic studies Balezin 2018 Physical Review
-run 20261205-103518-pyramid-geometry-great-pyramid-resonance -- 7 page(s) read (budget 80 / 25.0 min), depth 3, 297.6s, stopped by budget [brain=miko logic=True]
-REWARD -3.576 (verified 0, unverified 3, rejected 0, new domains 4, primary 1, contradictions resolved 0, dead ends 6, fetch fails 3, time -2.98)
+run 20261205-112521-pyramid-geometry-great-pyramid-resonance -- 52 page(s) read (budget 80 / 25.0 min), depth 1, 981.3s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD 120.387 (verified 80, unverified 62, rejected 8, new domains 6, primary 38, contradictions resolved 0, dead ends 14, fetch fails 0, time -9.81)
+SMART: 40 paper(s) read as their own source (420 more judged off the question, 0 recalled from memory), 4 paper page(s) opened at their own address; 6 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 47 evidence sentence(s) verified of which 32 measured; 0 number check(s) recomputed (0 did not fit); 19 ask(s) to the paper indexes (+15 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 110 fact(s) from 40 source(s), 15 new this run; asked the libraries with names learned from the papers: pyramidal structure; asked the title lists with a name from one measured paper: pyramidal structures
 
-No sentence I read passed the logic checks -- from the pages, NOT verified:
-- Resonance is a phenomenon that occurs when an object or system is subjected to an external force or vibration whose frequency matches a resonant frequency (or resonance frequency) of the system, defined as a frequency that generates a maximum amplitude response in the system. [https://en.wikipedia.org/wiki/Resonance]
-- Resonance can occur in various systems, such as mechanical, electrical, or acoustic systems, and it is often desirable in certain applications, such as musical instruments or radio receivers. [https://en.wikipedia.org/wiki/Resonance]
+EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
+- measured: 9 sentence(s) from 6 source(s), 6 independent group(s): 4 for, 3 against, 2 with no direction; strongest grade: controlled
+- said, not measured: 9 sentence(s)
+- BELIEF that the claimed effect on growth is real: 0.84 (start 0.50; 2 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
+- BELIEF that the claimed effect on biosensor is real: 0.60 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
+- BELIEF that the claimed effect on physics is real: 0.45 (start 0.50; 0 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
+- replication (for, on growth): 2 independent groups measured it: Joonas Saarinen; Beverly Rubik
+- replication (for, on biosensor): one source only (Osamu Takagi): not replicated
+- replication (against, on physics): one source only (Joerg Seidl): not replicated
+
+SUGYA (every claim, who says it, what is asked against it, what stands)
+S1 מימרא: Beverly Rubik 2016 [controlled | says there is an effect | on growth]
+   - In a controlled study on seed germination and growth, we observed an interaction of consciousness, whereby distant intent to facilitate faster plant growth together with placing plants under a pyramidal structure led to positive synergistic effects on plant growth, greater than intent alone or pyramid alone. [controlled | supports the claim | Beverly Rubik 2016] [https://cosmosandhistory.org/index.php/journal/article/view/565]
+   קושיא: no control of another shape with the same volume: the result may belong to any enclosure, not to this shape
+   קושיות קלות: not named: light, water, temperature, soil / substrate, random assignment, blinding (expectation); the number of samples is not given in what was read
+   תניא נמי הכי: S2 Joonas Saarinen 2025 [controlled]
+   כלל ופרט: measured on growth only; the question asks about physics: nothing here measures that
+   => תיקו (open: no same-volume control of another shape)
+S2 מימרא: Joonas Saarinen 2025 [controlled | says there is an effect | on growth]
+   - Statistical tests (Rayleigh, binomial, FDR-corrected) show clustering near 14-cubits (p < 0.05), while mechanical analysis supports the granite superstructure (Modules 6–8) as “strong-ground” working platforms. [controlled | p<0.05 | supports the claim | not peer reviewed | Joonas Saarinen 2025] [https://doi.org/10.5281/zenodo.17582185] (new this run)
+   קושיא: no control of another shape with the same volume: the result may belong to any enclosure, not to this shape
+   קושיות קלות: not named: light, water, temperature, soil / substrate, position / orientation, random assignment; the number of samples is not given in what was read; not peer reviewed
+   תניא נמי הכי: S1 Beverly Rubik 2016 [controlled]
+   כלל ופרט: measured on growth only; the question asks about physics: nothing here measures that
+   => תיקו (open: no same-volume control of another shape)
+S3 מימרא: Joerg Seidl 2026 [uncontrolled | says there is none | on physics]
+   - 🇬🇧 English:Scientific greatness does not reveal itself in accusation or in silence toward inconvenient findings and truths, but in open examination, confirmation, expansion, or clear refutation of new epistemologies. [uncontrolled | against the claim | not peer reviewed | Joerg Seidl 2026] [https://doi.org/10.5281/zenodo.22040624]
+   - Solum experimentum independens atque propria probatio empirica tempore confirmationis pro veritate data habenda sunt – donec novae cognitiones scientificae ex experimento et eventu (per biologiam, chemiam, mathematicam, physicam necnon sci… [uncontrolled | against the claim | not peer reviewed | Joerg Seidl 2026] [https://doi.org/10.5281/zenodo.22040624]
+   - 🏛 Latein:Magnitudo scientifica non in accusatione aut in silentio erga inventa et veritates incommodas cernitur, sed in libero examine, confirmatione, ampliatione aut clara refutatione novarum theoriarum cognitionis. [uncontrolled | against the claim | not peer reviewed | Joerg Seidl 2026] [https://doi.org/10.5281/zenodo.22040624]
+   קושיא: no control: nothing was measured beside it under the same conditions
+   קושיא: one source only: nobody else measured it
+   קושיות קלות: not peer reviewed
+   => תיקו (open: no control; one group only)
+S4 מימרא: Osamu Takagi et al. 2023 [uncontrolled | says there is an effect | on biosensor]
+   - In Table 3, the areas ①through ⑩, represented in yellow, are those where the correlation coefficient was greater than 0.959 and the correlation coefficient met the 1% significance level. [uncontrolled | p<0.01 | effect: correlation coefficient | supports the claim | Osamu Takagi et al. 2023] [https://doi.org/10.4236/ns.2023.151003]
+   - We chose the yellow part because, when the number of data was n = 5, the significance of the correlation coefficient was calculated and found to be 1% significant if the correlation coefficient was greater than 0.959. [uncontrolled | n=5 | significant | effect: correlation coefficient | supports the claim | small sample | Osamu Takagi et al. 2023] [https://doi.org/10.4236/ns.2023.151003]
+   קושיא: no control: nothing was measured beside it under the same conditions
+   קושיא: no control of another shape with the same volume: the result may belong to any enclosure, not to this shape
+   קושיא: one source only: nobody else measured it
+   קושיות קלות: not named: temperature, humidity / airflow, same preparation of every sample, a control point away from the object, blind analysis, control group; small sample (n=5)
+   כלל ופרט: measured on biosensor only; the question asks about physics: nothing here measures that
+   => תיקו (open: no control; no same-volume control of another shape; one group only)
+לא קשיא: S1 measured growth, S3 measured physics: they do not meet
+לא קשיא: S2 measured growth, S3 measured physics: they do not meet
+לא קשיא: S4 measured biosensor, S3 measured physics: they do not meet
+המוציא מחברו עליו הראיה: no claim of an effect stands here yet; what is missing: a same-volume control of another shape; a control measured beside it; the same result from an independent group
+
+BACKGROUND (true to the page; no experiment in the sentence):
+Verified (passed the logic checks):
+- By synthesizing acoustic resonance, quartz piezoelectricity, chemical hydrogen generation, and dielectric insulation parameters, this study models the Great Pyramid of Giza not as a sepulcher, but as an advanced geodetic energy transducer. [https://doi.org/10.5281/zenodo.23559841]
+- We have demonstrated the existence of a pyramid power and have revealed its characteristics by strictly scientific experiments using biosensors. [https://doi.org/10.4236/ns.2023.151003]
+- The pyramid power and Bio-Entanglement did not change the number of cycles in the periodic approximation curve representing circadian rhythm. [https://doi.org/10.4236/ns.2023.151003]
+- correlation coefficient ratios was calculated, yielding correlation coefficients of 0.954 and 0.946 with p-values of p = 6.8 × 10−11 and 2.9 × 10−10. [https://www.scirp.org/journal/paperinformation?paperid=122792]
+- In this paper, we analyzed the circadian rhythm of the gas concentration of each of the eight biosensors, always recognizing the differences between how the pyramid power affected biosensors GE1 and GE2, the Bio-Entanglement affected biosensors GC1 and GC2, and the control biosensors GE3, GE4, GC3, and GC4, as well as between the two stacked lower and upper layers of biosensors in the experiment. [https://www.scirp.org/journal/paperinformation?paperid=122792]
+- To date, numerous books have been published on so-called “pyramid power” but there have been few academic papers on this subject other than our own. [https://doi.org/10.4236/ns.2023.154013]
+- With control protocols in place, there was no significant difference between items in pyramids and items outside. [https://en.wikipedia.org/wiki/Pyramid_power]
+- The Great Pyramid of Giza[a] is the largest of the Egyptian pyramids and the most famous landmark of the Giza pyramid complex in Giza, Egypt. [https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza]
+- The Great Pyramid served as the tomb of Egyptian Pharaoh Khufu ("Cheops"), who ruled during the Fourth Dynasty of the Old Kingdom. [https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza]
+- Research on the so-called “pyramid power” began in the late 1930s. [https://doi.org/10.4236/ns.2022.146025]
+
+From the pages, not yet verified:
+- This paper formally investigates and mathematically formalizes the ancient "Pyramid Power Plant" hypothesis through the lens of Resilient Thermodynamic Elastic Boundary Theory (RTEBT). [https://doi.org/10.5281/zenodo.23559841]
+- Since 2007, to demonstrate the pyramid power, we have undertaken strictly scientific experiments using a pyramidal structure (PS) that we have carefully constructed. [https://doi.org/10.4236/ns.2023.154013]
+
+KNOWLEDGE BASE: 110 fact(s) from 40 source(s) kept between runs (15 new this run, 15 written to the file); 0 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Resonance - Wikipedia -- https://en.wikipedia.org/wiki/Resonance [guided pick from https://en.wikipedia.org/wiki/Schumann_resonances, depth 1, 3 claim(s), 0 verified, guard suspicious]
-2. Schumann resonances - Wikipedia -- https://en.wikipedia.org/wiki/Schumann_resonances [seed: wiki-search, depth 0, 0 claim(s), 0 verified, guard injection]
-3. [2511.06112] A computational framework for evaluating an edge-integrated, multi-ramp construction model of the Great Pyramid of Giza -- https://arxiv.org/abs/2511.06112 [seed: arxiv, depth 0, 0 claim(s), 0 verified, guard suspicious]
-4. System - Wikipedia -- https://en.wikipedia.org/wiki/System [guided pick from https://en.wikipedia.org/wiki/Resonance, depth 2, 0 claim(s), 0 verified, guard injection]
-5. System - Wikiquote -- https://en.wikiquote.org/wiki/System [guided pick from https://en.wikipedia.org/wiki/System, depth 3, 0 claim(s), 0 verified, guard suspicious]
-6. Latin - Wikipedia -- https://en.wikipedia.org/wiki/Latin [guided pick from https://en.wikipedia.org/wiki/System, depth 3, 0 claim(s), 0 verified, guard suspicious]
-7. TSARE-TSARE DA AIKACE-AIKACEN GABAN GOSHI - Meta-Wiki -- https://meta.wikimedia.org/wiki/Programs_%26_Events_Dashboard/ha [guided pick from https://en.wikipedia.org/wiki/System, depth 3, 0 claim(s), 0 verified, guard suspicious]
+1. Potential Power of the Pyramidal Structure VII: Effects of Pyramid Power and Bio-Entanglement on the Circadian Rhythm of Biosensors -- https://www.scirp.org/journal/paperinformation?paperid=122792 [paper page (the full text of a paper judged on the question), depth 0, 7 claim(s), 7 verified, guard suspicious]
+2. Discovery of an Unexplained Long-distance Effect Caused by the Association between a Pyramidal Structure and Human Unconsciousness -- https://doi.org/10.18936/islis.37.1_4 [paper (openalex: who cites Beverly Rubik), depth 0, 7 claim(s), 4 verified, guard suspicious]
+3. Potential Power of the Pyramidal Structure VI: Pyramid Effects due to Potential Power and Pyramid Effects due to Bio-Entanglement -- https://www.scirp.org/journal/paperinformation?paperid=118145 [paper page (the full text of a paper judged on the question), depth 0, 6 claim(s), 6 verified, guard suspicious]
+4. Potential Power of the Pyramidal Structure III: Discovery of Pyramid Effects with and without Seasonal Variation -- https://www.scirp.org/journal/paperinformation?paperid=106330 [paper page (the full text of a paper judged on the question), depth 0, 6 claim(s), 5 verified, guard suspicious]
+5. Interactions of Pyramidal Structures with Energy and Consciousness -- https://cosmosandhistory.org/index.php/journal/article/view/565 [paper (openalex: pyramidal structure), depth 0, 6 claim(s), 2 verified, guard suspicious]
+6. Potential Power of the Pyramidal Structure VII: Effects of Pyramid Power and Bio-Entanglement on the Circadian Rhythm of Biosensors -- https://doi.org/10.4236/ns.2023.151003 [paper (openalex: seed list), depth 0, 5 claim(s), 4 verified, guard suspicious]
+7. Potential Power of the Pyramidal Structure VIII: Exploration of Periodic Diurnal Oscillation of Pyramid Power and Bio-Entanglement -- https://doi.org/10.4236/ns.2023.154013 [paper (openalex: seed list), depth 0, 5 claim(s), 2 verified, guard suspicious]
+8. Potential Power of the Pyramidal Structure VI: Pyramid Effects due to Potential Power and Pyramid Effects due to Bio-Entanglement -- https://doi.org/10.4236/ns.2022.146025 [paper (openalex: seed list), depth 0, 5 claim(s), 3 verified, guard suspicious]
+9. Potential Power of the Pyramidal Structure III: Discovery of Pyramid Effects with and without Seasonal Variation -- https://doi.org/10.4236/ns.2020.1212066 [paper (openalex: seed list), depth 0, 5 claim(s), 1 verified, guard suspicious]
+10. The Influence of Pyramid Structure on Cells -- https://doi.org/10.26717/bjstr.2022.41.006537 [paper (openalex: pyramidal structure), depth 0, 5 claim(s), 2 verified, guard suspicious]
 
--- could not open (3) --
-- https://api.openalex.org/works?search=pyramid%20power&per-page=25 -- HTTP 429 (seed: extra-seed)
-- https://api.openalex.org/works?search=great%20pyramid%20electromagnetic&per-page=25 -- HTTP 429 (seed: extra-seed)
-- https://arxiv.org/search/?query=great+pyramid+electromagnetic&searchtype=all -- robots: disallowed by robots.txt (seed: extra-seed)
-
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-103518-pyramid-geometry-great-pyramid-resonance/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-112521-pyramid-geometry-great-pyramid-resonance/journal.jsonl
