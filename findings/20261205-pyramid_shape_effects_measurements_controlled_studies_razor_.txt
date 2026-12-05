@@ -1,19 +1,17 @@
 QUESTION: pyramid shape effects measurements controlled studies razor blade food preservation plants
-run 20261205-143745-pyramid-shape-effects-measurements-contr -- 21 page(s) read (budget 80 / 25.0 min), depth 0, 162.7s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 41.073 (verified 9, unverified 45, rejected 6, new domains 2, primary 19, contradictions resolved 0, dead ends 5, fetch fails 0, time -1.63, evidence value 4.5)
-SMART: 19 paper(s) read as their own source (29 more judged off the question, 113 recalled from memory), 2 paper page(s) opened at their own address; 0 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 8 evidence sentence(s) verified of which 3 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+36 answered from today's cache, 1 skipped: the index was out of budget); knowledge base: 372 fact(s) from 206 source(s), 1 new this run; asked the libraries with names learned from the papers: pyramidal structure; asked the title lists with a name from one measured paper: pyramidal structures, pyramid exposure
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:measurement 10 / 2.3 / 0.06; openalex:blind 17 / 1.3 / 0.02; openalex:replication 17 / 0.6 / 0.02; openalex:review 6 / 0.3 / 0.03; the lesson moved an ask ahead of the plan's order 25 time(s)
-DAVID: Daat (the JEPA) has lived 4494 moment(s), 2563 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.66 over 2, papers 0.22 over 48; Hod turned back from 2 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 11 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.87, the vanilla twin 0.70, over 400 paper(s))
+run 20261205-144155-pyramid-shape-effects-measurements-contr -- 0 page(s) read (budget 80 / 25.0 min), depth 0, 10.5s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD -0.105 (verified 0, unverified 0, rejected 0, new domains 0, primary 0, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.10)
+SMART: 0 paper(s) read as their own source (0 more judged off the question, 39 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 1, dead road: 0); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+33 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 372 fact(s) from 206 source(s), 0 new this run; asked the libraries with names learned from the papers: pyramidal structure; asked the title lists with a name from one measured paper: pyramidal structures, pyramid exposure
+DAVID: Daat (the JEPA) has lived 4495 moment(s), 2563 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): none sensed; Hod turned back from 2 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 4 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.87, the vanilla twin 0.70, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
-- measured: 39 sentence(s) from 19 source(s), 16 independent group(s): 21 for, 4 against, 14 with no direction; strongest grade: controlled
-- said, not measured: 23 sentence(s)
+- measured: 37 sentence(s) from 17 source(s), 14 independent group(s): 21 for, 3 against, 13 with no direction; strongest grade: controlled
+- said, not measured: 18 sentence(s)
 - BELIEF that the claimed effect is real: 0.50 (start 0.50; 1 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on biosensor is real: 0.80 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on growth is real: 0.90 (start 0.50; 2 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on health is real: 0.72 (start 0.50; 2 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on enzyme is real: 0.63 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
-- BELIEF that the claimed effect on physics is real: 0.45 (start 0.50; 0 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on preservation is real: 0.60 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - replication (for, on growth): 2 independent groups measured it: Beverly Rubik; Itagi Ravi Kumar
 - replication (for, on health): 2 independent groups measured it: Bhat S; Xuemei Bai
@@ -22,7 +20,6 @@ EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote
 - replication (for, on enzyme): one source only (Ivanov YD): not replicated
 - replication (for, on preservation): one source only (Claire Jacquet): not replicated
 - replication (against): one source only (Godfrey Stuart Pawley): not replicated
-- replication (against, on physics): one source only (Pierre Smolarek): not replicated
 - contradiction: Bhat S (2009) [controlled, for] against Godfrey Stuart Pawley (1973) [uncontrolled, against]
 - contradiction: Ivanov YD (2022) [controlled, for] against Godfrey Stuart Pawley (1973) [uncontrolled, against]
 - contradiction: Osamu Takagi (2019) [controlled, for] against Godfrey Stuart Pawley (1973) [uncontrolled, against]
@@ -48,7 +45,7 @@ S2 מימרא: Bhat S et al. 2009 [controlled | says there is an effect | on hea
      תירוץ: its source names one: “Rats were divided into three groups, normal controls (NC, n=6) that were maintained under standard laboratory conditions in their home cages, pyramid exposed g…”
    קושיא: S7 Godfrey Stuart Pawley et al. 1973 measured the opposite [uncontrolled]: “Thus, continental drift is the most likely explanation, although somewhat implausible, especially as relevant measurements have been made over a 50-year period…”
    קושיות קלות: not named: blinding (expectation), random assignment, natural course / regression to the mean; small sample (n=6)
-   תניא נמי הכי: S10 Xuemei Bai 2022 [uncontrolled]
+   תניא נמי הכי: S9 Xuemei Bai 2022 [uncontrolled]
    כלל ופרט: measured on health only; the question asks about sharpness, preservation, growth: nothing here measures that
    => מסקנא (an effect on health stands)
 S3 מימרא: Beverly Rubik 2016 [controlled | says there is an effect | on growth]
@@ -85,7 +82,7 @@ S6 מימרא: Claire Jacquet et al. 2020 [uncontrolled | says there is an effec
    כלל ופרט: measured on preservation; not on sharpness, growth
    => תיקו (open: no control; no same-volume control of another shape; one group only; S7 measured the opposite)
 S7 מימרא: Godfrey Stuart Pawley et al. 1973 [uncontrolled | says there is none]
-   - Thus, continental drift is the most likely explanation, although somewhat implausible, especially as relevant measurements have been made over a 50-year period, whereas geophysical measurements of sea-floor spreading relate to million-year time scales. [uncontrolled | against the claim | Godfrey Stuart Pawley et al. 1973, University of Edinburgh] [https://doi.org/10.1126/science.179.4076.892] (new this run)
+   - Thus, continental drift is the most likely explanation, although somewhat implausible, especially as relevant measurements have been made over a 50-year period, whereas geophysical measurements of sea-floor spreading relate to million-year time scales. [uncontrolled | against the claim | Godfrey Stuart Pawley et al. 1973, University of Edinburgh] [https://doi.org/10.1126/science.179.4076.892]
    קושיא: no control: nothing was measured beside it under the same conditions
    קושיא: one source only: nobody else measured it
    קושיא (קל וחומר): S1 Osamu Takagi et al. 2019-2021 (3 sources) measured the opposite [controlled]: “As a result of comparing winter and summer with respect to the pyramid effects that changed with the seasons, p = 1.8 × 10−3 was obtained, which was a statisti…”
@@ -94,21 +91,17 @@ S7 מימרא: Godfrey Stuart Pawley et al. 1973 [uncontrolled | says there is n
    קושיא (קל וחומר): S4 Itagi Ravi Kumar 2011 measured the opposite [controlled]: “Results indicated that there is a positive influence of pyramid on the emergence, radical emergence in terms of length and seedling vigor in terms of length an…”
    קושיא (קל וחומר): S5 Ivanov YD et al. 2022 measured the opposite [controlled]: “By AFM, we have revealed an increase in the relative content of HRP oligomers adsorbed onto mica substrates after the incubation of the HRP solutions below the…”
    קושיא: S6 Claire Jacquet et al. 2020 measured the opposite [uncontrolled]: “An experimental test using microbial communities demonstrates that the model captures well the effect of disturbances on empirical pyramids.”
-   קושיא: S9 Shen Zhuang 1999 measured the opposite [uncontrolled]: “The results show that the effect of the quadrangular frustum of a pyramid is optimum, its yield about four as much as that of the universal quadrangular frustu…”
-   קושיא: S10 Xuemei Bai 2022 measured the opposite [uncontrolled]: “We found that PS have specific effects on mitochondria.”
+   קושיא: S8 Shen Zhuang 1999 measured the opposite [uncontrolled]: “The results show that the effect of the quadrangular frustum of a pyramid is optimum, its yield about four as much as that of the universal quadrangular frustu…”
+   קושיא: S9 Xuemei Bai 2022 measured the opposite [uncontrolled]: “We found that PS have specific effects on mitochondria.”
    => תיובתא (a named party measured the opposite with a control (S1))
-S8 מימרא: Pierre Smolarek 2026 [uncontrolled | says there is none | on physics]
-   - The novelty is not the existence of chamber resonances, but a proposed source-to-load, pulse-to-modal-carrier energy-concentration model. [uncontrolled | against the claim | not peer reviewed | Pierre Smolarek 2026] [https://doi.org/10.5281/zenodo.20172528]
+S8 מימרא: Shen Zhuang 1999 [uncontrolled | says there is an effect]
+   - The results show that the effect of the quadrangular frustum of a pyramid is optimum, its yield about four as much as that of the universal quadrangular frustum of a pyramid (like funnel shape vessel). [uncontrolled | supports the claim | Shen Zhuang 1999] [https://oversea.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=SXSZ199904008]
    קושיא: no control: nothing was measured beside it under the same conditions
    קושיא: one source only: nobody else measured it
-   קושיא: S9 Shen Zhuang 1999 measured the opposite [uncontrolled]: “The results show that the effect of the quadrangular frustum of a pyramid is optimum, its yield about four as much as that of the universal quadrangular frustu…”
-   קושיות קלות: not peer reviewed
-   => תיקו (open: no control; one group only; S9 measured the opposite)
-מחלוקת: S9 Shen Zhuang 1999 [uncontrolled] says there is an effect; S8 Pierre Smolarek 2026 [uncontrolled] says there is none. Not settled.
-לא קשיא: S1 measured biosensor, S8 measured physics: they do not meet
-לא קשיא: S2 measured health, S8 measured physics: they do not meet
-לא קשיא: S3 measured growth, S8 measured physics: they do not meet
-(+4 more claim(s) in the knowledge base)
+   קושיא: S7 Godfrey Stuart Pawley et al. 1973 measured the opposite [uncontrolled]: “Thus, continental drift is the most likely explanation, although somewhat implausible, especially as relevant measurements have been made over a 50-year period…”
+   קושיות קלות: not named: water, temperature, soil / substrate, position / orientation, random assignment, control group; the number of samples is not given in what was read
+   => תיקו (open: no control; one group only; S7 measured the opposite)
+(+2 more claim(s) in the knowledge base)
 
 MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against):
 - A coupling efficiency of 83% has been demonstrated. [controlled | S.-M. Yeh et al. 2004, National Sun Yat-sen University, funder: National Sun Yat-sen University] [https://doi.org/10.1109/jlt.2004.825343]
@@ -117,7 +110,7 @@ MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against)
 - Rats were divided into three groups, normal controls (NC, n=6) that were maintained under standard laboratory conditions in their home cages, pyramid exposed group-2 (PE-2, n=6) & pyramid exposed group-4 (PE-4, n=6) where the rats were housed under the pyramid for 6 hours/day for 2 weeks and 4 weeks respectively. [controlled | n=6 | small sample | Bhat S et al. 2009, Melaka Manipal Medical College] [https://doi.org/10.1007/s12291-009-0077-z]
 - There was no significant difference in the results for these parameters between the PE-2 and PE-4 rats except for erythrocyte GSH-Px activity which was significantly more in the PE-2 rats than in the PE-4 rats. [controlled | n=6 | not significant | small sample | Bhat S et al. 2009, Melaka Manipal Medical College] [https://doi.org/10.1007/s12291-009-0077-z]
 - It is demonstrated that after the 40 min exposure to the electric field, the enzyme forms extended structures on mica, while in control experiments compact HRP particles are observed. [controlled | Ivanov YD et al. 2022, Institute of Biomedical Chemistry, funder: Ministry of Science and Higher Education of the Russian Federation] [https://doi.org/10.3390/jfb13040234]
-  (+8 more in the knowledge base)
+  (+7 more in the knowledge base)
 
 COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - The primary analysis uses a Linear Mixed Model (LMM) with fixed effects of Condition (pyramid vs. controls) and Time, with α = 0.025 (two‑tailed) and power ≥ 0.90 for a moderate effect (Cohen's d ≥ 0.20). [theory | a plan, not run | Vadim Streltsov 2026] [https://doi.org/10.5281/zenodo.21952846]
@@ -127,27 +120,9 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - This paper proposes a new scheme for the lensed fiber employing a quadrangular-pyramid-shaped fiber endface (QPSFE) for coupling between the high-power 980-nm laser diodes and the single-mode fibers (SMFs). [theory | S.-M. Yeh et al. 2004, National Sun Yat-sen University, funder: National Sun Yat-sen University] [https://doi.org/10.1109/jlt.2004.825343]
   (+8 more in the knowledge base)
 
-BACKGROUND (true to the page; no experiment in the sentence):
-No sentence I read passed the logic checks -- from the pages, NOT verified:
-- Through integrated analysis of architectural geometry, stellar alignments, and metrological systems, the research proposes a coherent origin for the Great Pyramid’s Descending Passage rooted in pre‑dynastic observational practices. [https://doi.org/10.5281/zenodo.22009808]
-- Measurements in meters taken from known and prominent features of the Great Pyramid of Giza, when placed in a rational order based on the orientation and common understanding of its existing passage systems, yield the numbers in the speed of light given in meters per second in a vacuum: 299,792,458. [https://doi.org/10.4236/ad.2024.122008]
-- Within the proposed interpretation, three architectural measurements are treated as primary geometric inputs from which an eighteen-point equatorial coordinate system is reconstructed through the relationships among Local Hour Angle, Local Sidereal Time, and Right Ascension. [https://doi.org/10.5281/zenodo.21322082]
-- | CONNECTION: φ (1.618) and its inverse 0.618 appear in pyramid slope ratios; 2π links circle to square (squaring the circle); fine-structure constant α is dimensionless (≈1/137.036) — if genuinely encoded, it ties ancient geometry to quantum electrodynamics; orientation studies Author: Andrew Stewart Caldin, Independent Researcher, UK. [https://doi.org/10.5281/zenodo.22122083]
-- This paper confirms that the Great Pyramids of Giza are aligned using Thuban as the pole star and oriented at 51.5 degrees to produce a tri ray geometric convergence at 310 kilometers altitude. [https://doi.org/10.5281/zenodo.18065082]
-- Results establish the pyramids as a harmonic resonance node within Earth’s layered frequency grid and support a mathematically verifiable model of architectural convergence in ancient engineering. [https://doi.org/10.5281/zenodo.18065082]
-
-KNOWLEDGE BASE: 372 fact(s) from 206 source(s) kept between runs (1 new this run, 1 written to the file); 113 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 372 fact(s) from 206 source(s) kept between runs (0 new this run, 0 written to the file); 39 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. PRODUCTION OF ORNAMENTAL PYRAMID PEPPER WITH REFLECTIVE MATERIAL ON BENCHES IN DIFFERENT ENVIRONMENTS -- https://doi.org/10.32404/rean.v8i1.5698 [paper (openalex: great pyramid replication), depth 0, 6 claim(s), 0 verified, guard suspicious]
-2. Do the Pyramids Show Continental Drift? -- https://doi.org/10.1126/science.179.4076.892 [paper (openalex: great pyramid measurement), depth 0, 5 claim(s), 2 verified, guard suspicious]
-3. Pyramiding for Resistance Durability: Theory and Practice -- https://doi.org/10.1094/phyto-12-17-0426-rvw [paper (openalex: great pyramid replication), depth 0, 5 claim(s), 1 verified, guard suspicious]
-4. A TESTABLE INSTRUMENTAL ORIGIN FOR THE 51.84° PYRAMID SLOPE -- https://doi.org/10.5281/zenodo.22080263 [paper (openalex: great pyramid replication), depth 0, 5 claim(s), 2 verified, guard suspicious]
-5. Математика пирамид Гизы ~ The Mathematics of the Giza Pyramids -- https://doi.org/10.5281/zenodo.19701969 [paper (openalex: great pyramid replication), depth 0, 5 claim(s), 0 verified, guard suspicious]
-6. Pyramidical Model of Schizophrenia -- https://doi.org/10.1093/schbul/16.3.537 [paper (openalex: great pyramid blind), depth 0, 5 claim(s), 0 verified, guard suspicious]
-7. The Great Pyramid Interior as a Coupled Acoustic Network: A Pulse-to-Carrier Energy-Concentration Hypothesis from Published Geometry -- https://doi.org/10.5281/zenodo.20172528 [paper (openalex: great pyramid blind), depth 0, 5 claim(s), 1 verified, guard suspicious]
-8. The ancient Egyptian dwarfs of the pyramids: The high official and the female worker -- https://doi.org/10.1002/ajmg.a.34038 [paper (openalex: great pyramid blind), depth 0, 5 claim(s), 0 verified, guard suspicious]
-9. A NEOLITHIC ASTRONOMICAL INSTRUMENT AND THE ORIGINS OF THE GREAT PYRAMID'S DESCENDING PASSAGE -- https://doi.org/10.5281/zenodo.22009808 [paper (openalex: great pyramid measurement), depth 0, 4 claim(s), 1 verified, guard suspicious]
-10. The Speed of Light Numbers Revealed by the Length in Meters of the Great Pyramid Chambers and Passage Systems -- https://doi.org/10.4236/ad.2024.122008 [paper (openalex: great pyramid measurement), depth 0, 3 claim(s), 0 verified, guard suspicious]
+(no page was successfully read)
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-143745-pyramid-shape-effects-measurements-contr/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-144155-pyramid-shape-effects-measurements-contr/journal.jsonl
