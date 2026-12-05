@@ -1,42 +1,25 @@
 [GUARD] ⚠ injection suspected in https://en.wikipedia.org/wiki/Schumann_resonances (score 0.62: role(+2.0),register shift 2.9 bits/char above the text's own average) - fenced as data
 [GUARD] ⚠ injection suspected in https://en.wikipedia.org/wiki/System (score 0.88: authority(+2.5),urgency(+1.0),register shift 2.7 bits/char above the text's own average) - fenced as data
 QUESTION: pyramid geometry great pyramid resonance electromagnetic studies Balezin 2018 Physical Review
-run 20261205-093135-pyramid-geometry-great-pyramid-resonance -- 22 page(s) read (budget 80 / 25.0 min), depth 3, 525.3s, stopped by budget [brain=miko logic=True]
-REWARD 0.047 (verified 2, unverified 11, rejected 0, new domains 14, primary 6, contradictions resolved 0, dead ends 17, fetch fails 9, time -5.25)
+run 20261205-103518-pyramid-geometry-great-pyramid-resonance -- 7 page(s) read (budget 80 / 25.0 min), depth 3, 297.6s, stopped by budget [brain=miko logic=True]
+REWARD -3.576 (verified 0, unverified 3, rejected 0, new domains 4, primary 1, contradictions resolved 0, dead ends 6, fetch fails 3, time -2.98)
 
-Verified (passed the logic checks):
-- The Great Pyramid may exhibit mechanical or acoustic coupling that is unusually strong or specific relative to structurally and constructionally constrained counterfactual architectures. [https://zenodo.org/records/23008005]
-- The great pyramid in Giza, Egypt, known also as "Khufu's pyramid" is the largest pyramid in the world. [https://api.openalex.org/works?search=great%20pyramid%20electromagnetic&per-page=25]
-
-From the pages, not yet verified:
+No sentence I read passed the logic checks -- from the pages, NOT verified:
 - Resonance is a phenomenon that occurs when an object or system is subjected to an external force or vibration whose frequency matches a resonant frequency (or resonance frequency) of the system, defined as a frequency that generates a maximum amplitude response in the system. [https://en.wikipedia.org/wiki/Resonance]
 - Resonance can occur in various systems, such as mechanical, electrical, or acoustic systems, and it is often desirable in certain applications, such as musical instruments or radio receivers. [https://en.wikipedia.org/wiki/Resonance]
-- Pyramid Power: A Reply to Commentaries (2010). [https://api.openalex.org/works?search=pyramid%20power&per-page=25]
-- Four thoughtful commentaries identify important issues and insights pertaining to the pyramid of needs presented by Kenrick, Griskevicius, Neuberg, and Schaller (2010, this issue). [https://api.openalex.org/works?search=pyramid%20power&per-page=25]
-- The pyramid is made of limestone rock blocks, typically 1.5m x 1.5m x 1.5 cube. [https://api.openalex.org/works?search=great%20pyramid%20electromagnetic&per-page=25]
-- However, the surface of each rock is quite rough and electromagnetic wave, typically ground penetrating radar (GPR) is strongly scattered at the gap and investigation inside structure is not easy. [https://api.openalex.org/works?search=great%20pyramid%20electromagnetic&per-page=25]
 
 -- top pages this run --
-1. A Falsifiable Framework for Testing Functional Integration in the Great Pyramid | Zenodo -- https://zenodo.org/records/23008005 [seed: openalex, depth 0, 3 claim(s), 1 verified, guard suspicious]
-2. https://api.openalex.org/works?search=pyramid%20power&per-page=25 -- https://api.openalex.org/works?search=pyramid%20power&per-page=25 [seed: extra-seed, depth 0, 3 claim(s), 0 verified, guard suspicious]
-3. https://api.openalex.org/works?search=great%20pyramid%20electromagnetic&per-page=25 -- https://api.openalex.org/works?search=great%20pyramid%20electromagnetic&per-page=25 [seed: extra-seed, depth 0, 3 claim(s), 1 verified, guard suspicious]
-4. Resonance - Wikipedia -- https://en.wikipedia.org/wiki/Resonance [guided pick from https://en.wikipedia.org/wiki/Schumann_resonances, depth 1, 3 claim(s), 0 verified, guard suspicious]
-5. https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25 -- https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25 [seed: extra-seed, depth 0, 1 claim(s), 0 verified, guard suspicious]
-6. Schumann resonances - Wikipedia -- https://en.wikipedia.org/wiki/Schumann_resonances [seed: wiki-search, depth 0, 0 claim(s), 0 verified, guard injection]
-7. Macroscopic Geometry and Electromagnetic Waveguide Analysis: Computational Electromagnetics of the 51.51° Pyramidal Structure。 | Zenodo -- https://zenodo.org/records/23939525 [seed: openalex, depth 0, 0 claim(s), 0 verified, guard suspicious]
-8. [2511.06112] A computational framework for evaluating an edge-integrated, multi-ramp construction model of the Great Pyramid of Giza -- https://arxiv.org/abs/2511.06112 [seed: arxiv, depth 0, 0 claim(s), 0 verified, guard suspicious]
-9. Zenodo -- https://stats.uptimerobot.com/vlYOVuWgM/ [guided pick from https://zenodo.org/records/23008005, depth 1, 0 claim(s), 0 verified, guard suspicious]
-10. Turn-key research data management repository -- https://inveniordm.docs.cern.ch/ [guided pick from https://zenodo.org/records/23008005, depth 1, 0 claim(s), 0 verified, guard suspicious]
+1. Resonance - Wikipedia -- https://en.wikipedia.org/wiki/Resonance [guided pick from https://en.wikipedia.org/wiki/Schumann_resonances, depth 1, 3 claim(s), 0 verified, guard suspicious]
+2. Schumann resonances - Wikipedia -- https://en.wikipedia.org/wiki/Schumann_resonances [seed: wiki-search, depth 0, 0 claim(s), 0 verified, guard injection]
+3. [2511.06112] A computational framework for evaluating an edge-integrated, multi-ramp construction model of the Great Pyramid of Giza -- https://arxiv.org/abs/2511.06112 [seed: arxiv, depth 0, 0 claim(s), 0 verified, guard suspicious]
+4. System - Wikipedia -- https://en.wikipedia.org/wiki/System [guided pick from https://en.wikipedia.org/wiki/Resonance, depth 2, 0 claim(s), 0 verified, guard injection]
+5. System - Wikiquote -- https://en.wikiquote.org/wiki/System [guided pick from https://en.wikipedia.org/wiki/System, depth 3, 0 claim(s), 0 verified, guard suspicious]
+6. Latin - Wikipedia -- https://en.wikipedia.org/wiki/Latin [guided pick from https://en.wikipedia.org/wiki/System, depth 3, 0 claim(s), 0 verified, guard suspicious]
+7. TSARE-TSARE DA AIKACE-AIKACEN GABAN GOSHI - Meta-Wiki -- https://meta.wikimedia.org/wiki/Programs_%26_Events_Dashboard/ha [guided pick from https://en.wikipedia.org/wiki/System, depth 3, 0 claim(s), 0 verified, guard suspicious]
 
--- could not open (9) --
-- https://www.mdpi.com/2571-9408/6/8/308/pdf?version=1691983997 -- robots: robots.txt unreachable -- skipped (fail closed) (seed: openalex)
-- https://zenodo.org/search?q=metadata.subjects.subject:%22Great+pyramid%22 -- robots: disallowed by robots.txt (guided pick from https://zenodo.org/records/23008005)
-- https://www.authorea.com/doi/pdf/10.22541/au.177031408.80324694 -- HTTP 403 (seed: openalex)
+-- could not open (3) --
+- https://api.openalex.org/works?search=pyramid%20power&per-page=25 -- HTTP 429 (seed: extra-seed)
+- https://api.openalex.org/works?search=great%20pyramid%20electromagnetic&per-page=25 -- HTTP 429 (seed: extra-seed)
 - https://arxiv.org/search/?query=great+pyramid+electromagnetic&searchtype=all -- robots: disallowed by robots.txt (seed: extra-seed)
-- https://www.ieice.org/ken/paper/20181018y16e/eng/ -- HTTP 405 (guided pick from https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25)
-- https://doi.org/10.15282/jmes.7.2014.11.0109 -- The read operation timed out (guided pick from https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25)
-- https://inis.iaea.org/search/search.aspx?orig_q=RN:42057558 -- robots: robots.txt unreachable -- skipped (fail closed) (guided pick from https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25)
-- https://philpapers.org/rec/JUNTPP -- HTTP 403 (guided pick from https://api.openalex.org/works?search=pyramid%20power&per-page=25)
-- https://philpapers.org/rec/NASTPP-3 -- HTTP 403 (guided pick from https://api.openalex.org/works?search=pyramid%20power&per-page=25)
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-093135-pyramid-geometry-great-pyramid-resonance/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-103518-pyramid-geometry-great-pyramid-resonance/journal.jsonl
