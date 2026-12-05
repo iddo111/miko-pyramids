@@ -34,3 +34,13 @@
 {"arm": "epmc:plain", "n": 3, "qkey": "dna kolisko shape unwinding", "sum": 0.0, "t": "2026-12-05 13:23:04"}
 {"arm": "pubmed:cites", "n": 15, "qkey": "dna kolisko shape unwinding", "sum": 1.3, "t": "2026-12-05 13:23:04"}
 {"arm": "pubmed:plain", "n": 70, "qkey": "dna kolisko shape unwinding", "sum": 19.4, "t": "2026-12-05 13:23:04"}
+{"arm": "epmc:learned", "n": 5, "qkey": "energy power pyramid", "sum": 9.3, "t": "2026-12-05 13:32:50"}
+{"arm": "epmc:plain", "n": 9, "qkey": "energy power pyramid", "sum": 0.0, "t": "2026-12-05 13:32:50"}
+{"arm": "openalex:cites", "n": 16, "qkey": "energy power pyramid", "sum": 3.0, "t": "2026-12-05 13:32:50"}
+{"arm": "openalex:controlled", "n": 60, "qkey": "energy power pyramid", "sum": 14.5, "t": "2026-12-05 13:32:50"}
+{"arm": "openalex:experiment", "n": 27, "qkey": "energy power pyramid", "sum": 0.0, "t": "2026-12-05 13:32:50"}
+{"arm": "openalex:no effect", "n": 46, "qkey": "energy power pyramid", "sum": 3.5, "t": "2026-12-05 13:32:50"}
+{"arm": "openalex:plain", "n": 5, "qkey": "energy power pyramid", "sum": 0.0, "t": "2026-12-05 13:32:50"}
+{"arm": "openalex:replication", "n": 35, "qkey": "energy power pyramid", "sum": 0.0, "t": "2026-12-05 13:32:50"}
+{"arm": "openalex:seed-file", "n": 2, "qkey": "energy power pyramid", "sum": 1.3, "t": "2026-12-05 13:32:50"}
+{"arm": "pubmed:plain", "n": 2, "qkey": "energy power pyramid", "sum": 10.6, "t": "2026-12-05 13:32:50"}
