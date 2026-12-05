@@ -1,6 +1,6 @@
 QUESTION: BioGeometry Ibrahim Karim shape energy studies
-run 20261205-025554-biogeometry-ibrahim-karim-shape-energy-s -- 13 page(s) read (budget 80 / 25.0 min), depth 1, 333.2s, stopped by budget [brain=miko logic=False]
-REWARD -3.332 (verified 0, unverified 0, rejected 0, new domains 7, primary 5, contradictions resolved 0, dead ends 13, fetch fails 4, time -3.33)
+run 20261205-041719-biogeometry-ibrahim-karim-shape-energy-s -- 13 page(s) read (budget 80 / 25.0 min), depth 1, 338.7s, stopped by budget [brain=miko logic=False]
+REWARD -3.387 (verified 0, unverified 0, rejected 0, new domains 7, primary 5, contradictions resolved 0, dead ends 13, fetch fails 4, time -3.39)
 
 I found no sentence in the pages I read that answers the question.
 
@@ -22,4 +22,4 @@ I found no sentence in the pages I read that answers the question.
 - https://arxiv.org/search/?query=great+pyramid+electromagnetic&searchtype=all -- robots: disallowed by robots.txt (seed: extra-seed)
 - http://www.cridder.com/morgue/press/news/neurophone.html -- HTTP 404 (guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan)
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-025554-biogeometry-ibrahim-karim-shape-energy-s/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-041719-biogeometry-ibrahim-karim-shape-energy-s/journal.jsonl
