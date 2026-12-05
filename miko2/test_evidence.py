@@ -223,3 +223,60 @@ def test_an_enzyme_under_a_microscope_is_its_own_kind_of_outcome():
     ev = EV.grade_claim(s, s, "work", {})
     assert ev["outcome"] == "enzyme" and "same-volume control of another shape" in ev["conf_missing"]
     assert "a control sample away from the object" in ev["conf_named"]
+
+
+# ---------------------------------------------------------------- what the first cloud findings taught (05.12.2026)
+MOTTO = ("Magnitudo scientifica non in accusatione aut in silentio erga inventa et veritates incommodas cernitur, sed "
+         "in libero examine, confirmatione, ampliatione aut clara refutatione novarum theoriarum cognitionis.")
+CUBITS = ("Statistical tests (Rayleigh, binomial, FDR-corrected) show clustering near 14-cubits (p < 0.05), while "
+          "mechanical analysis supports the granite superstructure (Modules 6-8) as strong-ground working platforms.")
+
+
+def test_a_sentence_in_a_language_she_cannot_grade_is_background():
+    """a Latin motto of a Zenodo page was filed 'measured, against the claim' for its word 'refutatione'."""
+    assert not EV.readable(MOTTO) and g(MOTTO)["grade"] == "background"
+    assert EV.readable("The blades kept under the pyramid were no sharper than the blades kept under the cube.")
+    assert EV.readable("Blades kept 14 days; edge radius 0.4 um vs 0.9 um; n = 12.")       # short of words, full of numbers
+    assert EV.readable("Seeds germinated.")                                             # too short to tell: read
+    hebrew = "".join(chr(c) for c in (0x5D4, 0x5E1, 0x5DB, 0x5D9, 0x5E0, 0x5D9, 0x5DD)) + " " + " ".join(["abc"] * 9)
+    assert EV.readable(hebrew)
+
+
+def test_a_noun_about_refuting_is_no_result_but_the_verb_is():
+    assert EV.polarity_of("Greatness shows in open examination or clear refutation of new epistemologies.") is None
+    assert EV.polarity_of("The claim was refuted by later tests.") == "against"
+    assert not EV.still_evidence("Scientific greatness does not reveal itself in accusation or in silence toward "
+                                 "inconvenient findings and truths.")
+
+
+def test_not_seen_at_the_control_is_the_effect_itself():
+    """Takagi: 'detected only at the apex and not detected at the calibration control point' was filed against."""
+    s = "The effect was detected only at the PS apex and was not detected at the calibration control point."
+    assert EV.polarity_of(s) == "for" and g(s)["polarity"] == "for"
+    assert EV.polarity_of("The effect was not detected at the apex.") == "against"
+    assert EV.polarity_of("The gas was not detected in the pyramid.") == "against"
+    assert EV.polarity_of("No effect was detected at the apex and it was not detected at the control point.") == "against"
+
+
+def test_a_power_plant_is_no_plant_growing_and_one_stray_word_is_no_kind():
+    assert EV.outcomes_of("The power plant near the site had a quantum yield of 0.3.") == []
+    assert EV.outcome_of("Seeds under the pyramid germinated faster than the controls.") == "growth"
+    text = "The seeds were weighed. The razor was new. Seeds were counted again."
+    assert EV.outcomes_of(text)[0] == "growth" and "sharpness" in EV.outcomes_of(text)
+    assert EV.outcomes_of(text, 2) == ["growth"]                   # named once: not the study's kind
+    assert EV.names_kind("growth", "seedling vigor") and not EV.names_kind("growth", "construction phasing")
+    abstract = CUBITS + " The yield strength of the granite and one plant fibre were tested."
+    ev = EV.grade_claim(CUBITS, abstract, "work", {})
+    assert "outcome" not in ev
+
+
+def test_a_direction_read_from_a_p_value_alone_needs_a_kind_of_thing():
+    """the statistics of a paper on the building phases of the Great Pyramid were filed 'supports the claim'."""
+    ev = EV.grade_claim(CUBITS, CUBITS, "work", {})
+    assert ev["grade"] == "uncontrolled" and ev["p"] == 0.05 and "polarity" not in ev and "outcome" not in ev
+    gas = "The gas concentration at the apex differed from the calibration control point (p = 0.006)."
+    ev = EV.grade_claim(gas, gas, "work", {})
+    assert ev["polarity"] == "for" and ev["outcome"] == "biosensor"          # its kind is named: the number may speak
+    words = "With control protocols in place, there was no significant difference between items in pyramids and items outside."
+    assert g(words)["polarity"] == "against" and "outcome" not in g(words)   # its own words give the direction
+    assert EV.number_alone_has_a_side(CUBITS, "growth") and not EV.number_alone_has_a_side(CUBITS, None)

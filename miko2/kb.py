@@ -17,7 +17,15 @@ plus its evidence grade, n, p, the source and who ran / paid for it.
 Files (text, so git merges them line by line):  <state>/kb/facts.jsonl   <state>/kb/visits.jsonl
 Rules: contradiction, independent replication, conflict of interest, retraction, known dead road.
 Honest limits: "same group" is decided by shared author names or institutions as the index spells them.
-stdlib only. Rollback: delete this file and the state/kb folder.
+
+The file is never rewritten, but every kept sentence is READ AGAIN with today's rules when the base is opened
+(_insert_fact, _settle_kinds): a sentence in a language she cannot grade or one that no longer carries anything
+of a finding is left out, the direction is today's reading of the sentence's own words, and a paper's kind of
+thing measured must be named by the paper's own kept words (or by another paper of the same people).
+05.12.2026, from the first real findings: a Latin motto filed 'measured, against'; 'detected at the apex, not
+detected at the control point' filed 'against'; a paper on building phases counted as a second group for
+'plant growth'.
+stdlib only (+ evidence.py for those readings). Rollback: delete this file and the state/kb folder.
 """
 import hashlib
 import json
@@ -25,6 +33,11 @@ import os
 import re
 import sqlite3
 import time
+
+try:
+    import evidence as EV
+except ImportError:                                     # the base still opens without the grader beside it
+    EV = None
 
 GRADES = ("background", "theory", "anecdote", "uncontrolled", "controlled", "blinded", "replicated")
 RANK = {g: i for i, g in enumerate(GRADES)}
@@ -83,9 +96,13 @@ class KB:
         self.db.execute("CREATE INDEX v_url ON visits (url)")
         self.db.execute("CREATE INDEX f_url ON facts (url)")
         self._new_facts, self._new_visits = [], []
-        self.loaded = {"facts": 0, "visits": 0, "bad_lines": 0}
-        self._load("facts.jsonl", self._insert_fact, "facts")
+        self.loaded = {"facts": 0, "visits": 0, "bad_lines": 0, "left_out": 0, "turned": 0, "kinds_dropped": 0,
+                       "undirected": 0}
+        self._load("facts.jsonl", lambda rec: self._insert_fact(rec, reread=True), "facts")
         self._load("visits.jsonl", self._insert_visit, "visits")
+        self._settle_judged()
+        self._settle_kinds()
+        self._settle_directions()
 
     # ------------------------------------------------------------------ files
     def _load(self, name, insert, counter):
@@ -107,16 +124,73 @@ class KB:
                 if insert(rec):
                     self.loaded[counter] += 1
 
-    def _insert_fact(self, f):
+    def _insert_fact(self, f, reread=False):
         if not f.get("id"):
             f["id"] = fact_id(f.get("url"), f.get("claim"))
         f.setdefault("rank", RANK.get(f.get("grade"), 0))
+        if reread and EV is not None and (f.get("rank") or 0) >= RANK["anecdote"]:
+            claim = f.get("claim") or ""                # read again with today's rules (see the module's header)
+            if not EV.readable(claim) or not EV.still_evidence(claim):
+                self.loaded["left_out"] += 1
+                return False
+            now = EV.polarity_of(claim)
+            if f.get("polarity") in ("for", "against") and now in ("for", "against") and now != f["polarity"]:
+                f["polarity"] = now
+                self.loaded["turned"] += 1
         row = [json.dumps(f.get(c) or [], ensure_ascii=False) if c in _JSON_COLS else f.get(c) for c in _FACT_COLS]
         try:
             self.db.execute("INSERT INTO facts VALUES (%s)" % ",".join("?" * len(_FACT_COLS)), row)
             return True
         except sqlite3.IntegrityError:
             return False                                # known already
+
+    def _settle_judged(self):
+        """the judge's LATEST word on a paper for a question wins: a paper once let in and later judged off that
+        same question gives the question no facts (05.12.2026: a book on public bureaucracies, let in by the
+        first judge, stood 'against, on preservation')."""
+        off = self.db.execute(
+            "SELECT url, qkey, MAX(t) AS t FROM visits WHERE kind = 'work' AND relevant = 0 GROUP BY url, qkey").fetchall()
+        for r in off:
+            later = self.db.execute("SELECT COUNT(*) FROM visits WHERE url = ? AND qkey = ? AND kind = 'work' "
+                                    "AND ok = 1 AND relevant != 0 AND t > ?", (r["url"], r["qkey"], r["t"])).fetchone()[0]
+            if not later:
+                self.loaded["left_out"] += self.retract(r["url"], r["qkey"])
+
+    def retract(self, url, key):
+        """the judge now says this paper is off this question: its facts under the question are no longer used.
+        (The visit line he writes is what makes it last: the facts file is never rewritten.) -> facts dropped."""
+        return self.db.execute("DELETE FROM facts WHERE url = ? AND qkey = ? AND kind = 'paper'", (url, key or "")).rowcount
+
+    def _settle_kinds(self):
+        """a PAPER's kind of thing measured must be named by the paper's own kept words (its sentences, its
+        title) or by another paper of the same people that names it. A kind taken from one stray word of an
+        abstract is dropped: the paper then stands under no kind and is no second group for anybody's claim."""
+        if EV is None:
+            return
+        src = {}
+        for r in self.db.execute("SELECT * FROM facts WHERE kind = 'paper' AND outcome IS NOT NULL AND outcome != ''"):
+            f = self._fact(r)
+            src.setdefault((f["url"], f["outcome"]), []).append(f)
+        named = {k: EV.names_kind(k[1], " ".join("%s %s" % (f.get("claim") or "", f.get("title") or "") for f in fs))
+                 for k, fs in src.items()}
+        for (url, kind), fs in src.items():
+            if named[(url, kind)] or any(named[k2] and k2[1] == kind and k2[0] != url and same_group(fs[0], fs2[0])
+                                         for k2, fs2 in src.items()):
+                continue
+            self.db.execute("UPDATE facts SET outcome = NULL WHERE url = ? AND outcome = ?", (url, kind))
+            self.loaded["kinds_dropped"] += len(fs)
+
+    def _settle_directions(self):
+        """a measured sentence that stands under no kind keeps its direction only when its own words give one
+        (the grader's rule EV.number_alone_has_a_side, applied to what was kept before the rule)."""
+        if EV is None:
+            return
+        rows = self.db.execute("SELECT id, claim FROM facts WHERE rank >= ? AND polarity IN ('for', 'against') "
+                               "AND (outcome IS NULL OR outcome = '')", (RANK["uncontrolled"],)).fetchall()
+        for r in rows:
+            if not EV.number_alone_has_a_side(r["claim"], EV.outcome_of(r["claim"])):
+                self.db.execute("UPDATE facts SET polarity = NULL WHERE id = ?", (r["id"],))
+                self.loaded["undirected"] += 1
 
     def _insert_visit(self, v):
         self.db.execute("INSERT INTO visits VALUES (%s)" % ",".join("?" * len(_VISIT_COLS)),

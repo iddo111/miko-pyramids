@@ -137,6 +137,26 @@ def test_different_kinds_of_outcome_do_not_meet():
     assert any(line.startswith("לא קשיא") for line in SG.render(s))
 
 
+def test_a_result_that_names_no_kind_is_no_second_voice_for_a_claim_on_growth():
+    """05.12.2026: the statistics of a paper on the building of the Great Pyramid 'supported' a seed experiment."""
+    rubik = F("Seeds under the pyramid germinated faster than the controls.", "doi:r1", "controlled", "for",
+              outcome="growth", authors=["Beverly Rubik"], year=2016, named=["control group", SHAPE])
+    other = F("The measured values showed a clear difference between the two groups.", "doi:s1", "controlled", "for",
+              authors=["Joonas Saarinen"], year=2025, named=["control group"])
+    s = by_id(SG.build([rubik, other], ("pyramid",), term_in, "pyramid plants"))
+    for side in s.values():
+        assert "one group" in kinds(side) and side["verdict"] == "תיקו"
+        assert not any(n.startswith("תניא נמי הכי") for n in side["notes"])
+    # two groups on the same kind are still two voices
+    kumar = F("Seedlings in the pyramid emerged earlier than the control seedlings.", "doi:k1", "controlled", "for",
+              outcome="growth", authors=["Itagi Ravi Kumar"], year=2011, named=["control group", SHAPE])
+    s = by_id(SG.build([rubik, kumar], ("pyramid",), term_in, "pyramid plants"))
+    assert all(side["verdict"] == "מסקנא" for side in s.values())
+    # an objection may still come from a side that names no kind
+    s = by_id(SG.build([rubik, wiki_against()], ("pyramid",), term_in, "pyramid plants"))
+    assert any("counter-source" in kinds(side) for side in s.values() if side["pol"] == "for")
+
+
 def test_numbers_that_flip_the_conclusion_overturn_the_claim():
     f = F("The pyramid group was better, t(18) = 1.2, p < 0.05.", "doi:f", "controlled", "for", outcome="growth",
           authors=["F. Gray"], p=0.05,

@@ -120,7 +120,8 @@ _STAT_RE = re.compile(r"\bANOVA\b|\bt-?tests?\b|\bchi-?squared?\b|\bregression\b
 _EMPIRICAL_RE = re.compile(
     r"\bexperiment(?:s|al|ally)?\b|\btrials?\b|\btested\b|\bwe tested\b|\bmeasur(?:ed|ements?|ing)\b|\bassay(?:s|ed)?\b|"
     r"\bexposed\b|\bexposure\b|\btreated\b|\bobserv(?:ed|ations?)\b|"
-    r"\bresults? (?:show|indicate|suggest|reveal|demonstrate)|\bwe found\b|\b(?:was|were) found\b|\bfindings?\b|"
+    r"\bresults? (?:show|indicate|suggest|reveal|demonstrate)|\bwe found\b|\b(?:was|were) found\b|"
+    r"\bfindings? (?:show|indicate|suggest|reveal|demonstrate|confirm|support|were|was|are|is)\b|"
     r"\bdata (?:show|indicate|suggest|were|was)|\bgroups?\b|\bcompared\b|\binvestigat(?:ed|ion)\b|\bexamined\b|"
     r"\bevaluated\b|\banaly[sz]ed\b|\brecorded\b|\bmonitored\b|\bsamples? (?:were|was)\b|\bin vitro\b|\bin vivo\b|"
     r"\bcase series\b|\bcohort\b|\bsurvey(?:ed)?\b|\bpilot study\b|\bdetected\b|\bdemonstrated\b|"
@@ -179,7 +180,7 @@ _AGAINST_RE = re.compile(
     r"\b(?:did|does|do|was|were|is|are) not (?:\w+ ){0,3}?" + _COMPARATIVE + r"\b|\bno " + _COMPARATIVE + r"\b|"
     r"\bfail(?:ed|s|ure)? to\b|\bnot (?:statistically )?significan|\binsignifican|\bnon-?significan|"
     r"\bsignifican(?:t|ce) (?:\w+ ){0,3}?(?:could not|was not|were not|did not|has not|have not|cannot|would)\b|"
-    r"\bdebunk|\brefut|\bdisprov|\bpseudo-?scien|\bno better than\b|\bineffective\b|\bunfounded\b|\bunsupported\b|"
+    r"\bdebunk|\brefut(?:e[sd]?|ing)\b|\bdisprov|\bpseudo-?scien|\bno better than\b|\bineffective\b|\bunfounded\b|\bunsupported\b|"
     r"\bdiscredit|\bfraud|\bhoax\b|\bquack|\bcould not be (?:replicated|reproduced|confirmed|verified)|"
     r"\bnot (?:been )?(?:replicated|reproduced|confirmed|supported|verified|substantiated|demonstrated|proven|validated)|"
     r"\black(?:s|ed|ing)? (?:of )?(?:any )?(?:scientific |empirical |credible )?(?:evidence|support|basis|validity|plausib)|"
@@ -236,8 +237,11 @@ OUTCOMES = (
     ("sharpness", r"razor|blade|sharp|dull|cutting edge|shav"),
     ("preservation", r"preserv|spoil|decay|decompos|mummif|dehydrat|rot\b|rotting|putref|shelf[- ]life|microbial|"
                      r"bacteri|milk|meat|fruit|food|ferment|freshness"),
-    ("growth", r"germinat|seedling|plant growth|growth of plants|crop|yield|sprout|root length|shoot|biomass|"
-               r"\bseeds?\b|\bplants?\b|cucumber"),
+    # 'yield strength', 'a power plant', 'the quantum yield' are no plants growing (05.12.2026: a paper on the
+    # building phases of the Great Pyramid was filed under growth for one such word of its abstract)
+    ("growth", r"germinat|seedling|plant growth|growth of plants|\bcrops?\b|(?:crop|grain|seed|fruit|plant) yield|"
+               r"sprout|root length|\bshoots?\b|biomass|\bseeds?\b|"
+               r"(?<!power )(?<!nuclear )(?<!treatment )(?<!processing )\bplants?\b|cucumber"),
     ("health", r"patient|therap|pain|stress|cortisol|oxidative|wound|heal|blood|sleep|anxiety|depress|clinical|"
                r"symptom|disease|immun|rats?\b|mice\b|neuroendocrine|well-?being|fatigue|EEG|heart rate|meditat"),
     ("physics", r"electromagnet|magnetic|resonan|radio|frequency|field strength|ionization|ionisation|radiation|"
@@ -461,6 +465,15 @@ _REPORTED_VIEW_RE = re.compile(r"(?:recogni[sz]ed as|regarded as|considered|dism
                                r"said to|so-called|previously|formerly|often|generally|widely)\W+(?:\w+\W+){0,4}$", re.I)
 
 
+# "the effect was detected only at the apex and was not detected at the calibration control point": the null
+# belongs to the CONTROL, so the sentence reports the effect (05.12.2026: such a line was filed 'against').
+_NOT_SEEN_RE = re.compile(r"\bnot (?:\w+ ){0,2}?(?:detect|observ|found|seen|present|measur)", re.I)
+_AT_CONTROL_RE = re.compile(r"^\w*\W+(?:in|at|for|on|under|among|from|with)\b(?:\W+\w+){0,8}?\W+"
+                            r"(?:controls?|calibration|placebo|sham|reference (?:point|group|sample)s?)\b", re.I)
+_SEEN_RE = re.compile(r"\b(?:was|were|is|are) (?:\w+ )?(?:detected|found|observed|seen|measured|present)\b|"
+                      r"\bonly (?:in|at|for|on|under|inside|within)\b", re.I)
+
+
 def polarity_of(text):
     """'for' / 'against' / None. None also when the sentence pulls both ways ("affected A and did not affect B"):
     a direction is only given when the words are one-sided."""
@@ -470,11 +483,23 @@ def polarity_of(text):
         return "for" if _FOR_RE.search(t) else None
     rest = _AGAINST_RE.sub(" ", t)                     # is there a positive finding besides the negative words?
     pre = t[:m.start()]
+    if _NOT_SEEN_RE.search(m.group(0)) and _AT_CONTROL_RE.search(t[m.end():]) and _SEEN_RE.search(pre) \
+            and not _AGAINST_RE.search(pre):
+        return "for"                                   # seen at the object, not seen at the control
     if _FOR_RE.search(rest):
         return "for" if _REPORTED_VIEW_RE.search(pre) else None      # "we showed X, often regarded as having no basis"
     if _RESULT_VERB_RE.search(pre) and re.search(r"\b(?:and|but|while|whereas)\s*$", pre):
         return None
     return "against"
+
+
+def number_alone_has_a_side(sentence, outcome):
+    """May a measured sentence keep its direction? Yes when its WORDS give one ("no sharper than", "grew
+    faster than"). A direction read from a p-value alone ("p < 0.05": for) is kept only when the sentence or its
+    study names a kind of thing the claim is about: a significant result on another matter says nothing on the
+    claim (05.12.2026: the statistics of a paper on the building phases of the Great Pyramid were filed
+    'supports the claim')."""
+    return bool(outcome) or polarity_of(sentence) is not None
 
 
 def _measured(f):
@@ -508,10 +533,47 @@ def evidence_score(sentence):
     return s
 
 
-def outcomes_of(text):
-    """Every kind of thing the text talks about measuring (keys of OUTCOMES), the most-named kind first."""
+def outcomes_of(text, min_count=1):
+    """Every kind of thing the text talks about measuring (keys of OUTCOMES), the most-named kind first.
+    min_count: a kind named fewer times than this is not counted."""
     hits = [(-len(rx.findall(text or "")), i, k) for i, (k, rx) in enumerate(_OUTCOME_RES)]
-    return [k for n, _, k in sorted(hits) if n < 0]
+    return [k for n, _, k in sorted(hits) if n <= -min_count]
+
+
+def names_kind(kind, text):
+    """do these words name this kind of thing measured?"""
+    rx = dict(_OUTCOME_RES).get(kind)
+    return bool(rx and rx.search(text or ""))
+
+
+_EN_WORDS = frozenset("the of and in to a was were is are that with for on by as at from this these we it be not no "
+                      "than between after there which had has have an or did does but their its our".split())
+
+
+_HEBREW_RE = re.compile("[%s-%s]" % (chr(0x590), chr(0x5FF)))      # any Hebrew letter or point
+
+
+def readable(text):
+    """Is the sentence in a language she can grade (English, or Hebrew)? Eight words or more with hardly one
+    English function word, no Hebrew letter and no number is another language: its words cannot be graded
+    (05.12.2026: a Latin motto was filed 'measured, against the claim' for its word 'refutatione')."""
+    t = text or ""
+    if _HEBREW_RE.search(t) or _P_RE.search(t) or _N_EQ_RE.search(t) or _UNIT_NUM_RE.search(t):
+        return True
+    words = re.findall(r"[A-Za-z']+", t.lower())
+    if len(words) < 8:
+        return True
+    return len(set(words) & _EN_WORDS) >= (3 if len(words) >= 16 else 2)
+
+
+def still_evidence(sentence):
+    """Read alone with today's rules, does the sentence still carry anything of a finding or a say-so (a
+    direction, a number, a statistic, a result, an empirical word, somebody's claim)? A fact kept from an
+    older reading of the rules is dropped when it does not."""
+    f = features(sentence)
+    return bool(f.get("polarity") or f.get("p") is not None or f.get("sig") is not None or f.get("numbers")
+                or f.get("n") or f.get("stats") or f.get("effect") or f.get("result") or f.get("empirical")
+                or f.get("anecdote") or f.get("theory") or f.get("replication") or f.get("pooled"))
 
 
 def outcome_of(text):
@@ -617,6 +679,8 @@ def grade_claim(sentence, context="", scope="page", meta=None):
         tags.append("RETRACTED")
     elif question_form:
         grade = "background"                            # a question is not a finding
+    elif not readable(sentence):
+        grade = "background"                            # another language: its words cannot be graded
     elif _DEFINITION_RE.search(sentence) and not measured and fs.get("p") is None and not own:
         grade = "background"                            # the page says what the thing IS: it names the claim
     elif said_by_others and not (fs.get("p") is not None or fs.get("n") or fs.get("stats")) and not (
@@ -675,7 +739,9 @@ def grade_claim(sentence, context="", scope="page", meta=None):
         if fs.get("ci"):
             tags.append("CI given")
     if RANK[grade] >= EVIDENCE_FROM:
-        ocs = outcomes_of(sentence) or (outcomes_of(ctx)[:1] if scope == "work" else [])
+        # the sentence's own kind; else the study's, when its abstract names that kind at least twice (one
+        # stray word of an abstract is no kind)
+        ocs = outcomes_of(sentence) or (outcomes_of(ctx, 2)[:1] if scope == "work" else [])
         top = dominant_outcome(ctx) if scope == "work" else None
         if top:                                         # one study measures one kind of thing
             ocs = [top] + [k for k in ocs if k != top]
@@ -683,6 +749,8 @@ def grade_claim(sentence, context="", scope="page", meta=None):
             out["outcome"] = ocs[0]
             if len(ocs) > 1:
                 out["outcomes"] = ocs
+    if out.get("polarity") and RANK[grade] >= EMPIRICAL_FROM and not number_alone_has_a_side(sentence, out.get("outcome")):
+        del out["polarity"]                             # "p < 0.05" on another matter says nothing on the claim
     if RANK[grade] >= EMPIRICAL_FROM:
         named, missing = confounders(ctx, out.get("outcome"))
         out["conf_named"], out["conf_missing"] = named, missing

@@ -202,6 +202,13 @@ def _meet(a, b):
     return not (a["outcome"] and b["outcome"] and a["outcome"] != b["outcome"])
 
 
+def _agree(a, b):
+    """one side may SUPPORT the other only when both speak of the same kind of thing (or both of none): a
+    result that names no kind is no second voice for a claim on growth. An objection may still come from a
+    side that names none (_meet): the burden is on the claim."""
+    return (a["outcome"] or None) == (b["outcome"] or None)
+
+
 # ------------------------------------------------------------------ objections and answers
 def _quote_naming(side, name):
     """a sentence of this side's own sources that names the control `name` (the answer the sources give)."""
@@ -297,7 +304,7 @@ def _objections(side, every_side, causes, q_terms, term_in):
     # the knowledge base: who else measured it, and who measured the opposite
     if measured:
         same = [t for t in every_side if t is not side and t["pol"] == side["pol"] and t["party"] != side["party"]
-                and t["rank"] >= R["uncontrolled"] and _meet(side, t)]
+                and t["rank"] >= R["uncontrolled"] and _agree(side, t)]
         if same:
             notes.append("תניא נמי הכי: " + "; ".join("%s %s [%s]" % (t["id"], t["who"], t["grade"]) for t in same[:3]))
         else:

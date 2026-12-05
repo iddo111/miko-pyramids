@@ -20,6 +20,9 @@ T0 = calendar.timegm((2026, 7, 15, 12, 0, 0))     # "now" in every test; mid-Jul
 DAY, HOUR = 86400.0, 3600.0
 U = "https://x.org/page"
 Q = "pyramid razor"
+FIRST = "The first blade stayed sharp."            # a sentence that still says something when it is read again
+LOADED0 = {"facts": 0, "visits": 0, "bad_lines": 0, "left_out": 0, "turned": 0, "kinds_dropped": 0,
+           "undirected": 0}
 
 
 def _kb(folder=None):
@@ -105,14 +108,14 @@ def test_save_then_reload_gives_the_same_facts(tmp_path):
     kb.add_fact(_fact("https://a.org/1", "Razors stayed sharp.", title="Pyramid razor study", qkey=Q,
                       authors=["Ann Hartmann", "Bo Lee"], insts=["Uni A"], funders=["Fund X"], year=2019, n=40, p=0.03,
                       polarity="for", outcome="sharpness", owner="Ann Hartmann", verified=True, preprint=False))
-    kb.add_fact(_fact("https://a.org/2", "אינפקטד מאשרום היא להקה", grade="anecdote", authors=["עידו פרץ"]))
+    kb.add_fact(_fact("https://a.org/2", "אינפקטד מאשרום היא להקה", grade="background", authors=["עידו פרץ"]))
     before = kb.facts_of("https://a.org/1") + kb.facts_of("https://a.org/2")
     assert before[0]["authors"] == ["Ann Hartmann", "Bo Lee"] and before[0]["insts"] == ["Uni A"]
     assert before[1]["insts"] == [] and before[1]["authors"] == ["עידו פרץ"]     # list fields are lists, empty when absent
     assert kb.save() == 2
     assert "אינפקטד מאשרום" in (tmp_path / "facts.jsonl").read_text(encoding="utf-8")   # readable text, not \u escapes
     again, _ = _kb(str(tmp_path))                                     # a later run on the same folder
-    assert again.loaded == {"facts": 2, "visits": 0, "bad_lines": 0}
+    assert again.loaded == dict(LOADED0, facts=2)
     assert again.facts_of("https://a.org/1") + again.facts_of("https://a.org/2") == before
     assert again.count() == (2, 2)
 
@@ -121,15 +124,15 @@ def test_save_only_appends_and_known_facts_stay_known(tmp_path):
     folder = tmp_path / "state" / "kb"                                # created by the first save
     path = folder / "facts.jsonl"
     kb, _ = _kb(str(folder))
-    kb.add_fact(_fact("u1", "first"))
+    kb.add_fact(_fact("u1", FIRST))
     assert kb.save() == 1
     first = path.read_text(encoding="utf-8")
     line = json.loads(first)
     assert list(line) == sorted(line)                                 # sorted keys: one fact always writes one line
     assert kb.save() == 0 and path.read_text(encoding="utf-8") == first         # nothing new, nothing written
     again, _ = _kb(str(folder))
-    assert again.add_fact(_fact("u1", "first")) is False              # known from the last run
-    assert again.add_fact(_fact("u2", "second")) is True
+    assert again.add_fact(_fact("u1", FIRST)) is False                # known from the last run
+    assert again.add_fact(_fact("u2", "The second blade stayed sharp.")) is True
     assert again.save() == 1
     second = path.read_text(encoding="utf-8")
     assert second.startswith(first) and second.count("\n") == 2       # one line appended, nothing rewritten
@@ -148,16 +151,113 @@ def test_memory_only_never_touches_the_disk(tmp_path):
 
 
 def test_load_skips_merge_markers_bad_lines_and_duplicates(tmp_path):
-    one = {"url": "https://a/1", "claim": "c1", "grade": "controlled", "t": "2026-07-15 12:00:00"}
-    two = {"url": "https://a/2", "claim": "c2", "grade": "anecdote", "t": "2026-07-15 12:00:00"}
+    one = {"url": "https://a/1", "claim": FIRST, "grade": "controlled", "t": "2026-07-15 12:00:00"}
+    two = {"url": "https://a/2", "claim": "He claims the blade stayed sharp.", "grade": "anecdote",
+           "t": "2026-07-15 12:00:00"}
     lines = [json.dumps(one), "<<<<<<< HEAD", "this is not json", "", "=======", json.dumps(one), json.dumps(two),
              ">>>>>>> branch", "{broken"]
     (tmp_path / "facts.jsonl").write_text("\n".join(lines) + "\n", encoding="utf-8")
     kb, _ = _kb(str(tmp_path))
-    assert kb.loaded == {"facts": 2, "visits": 0, "bad_lines": 2}     # markers and blanks are not 'bad'; a repeat is not new
+    assert kb.loaded == dict(LOADED0, facts=2, bad_lines=2)           # markers and blanks are not 'bad'; a repeat is not new
     assert kb.count() == (2, 2)
     f = kb.facts_of("https://a/2")[0]
-    assert f["id"] == K.fact_id("https://a/2", "c2") and f["rank"] == K.RANK["anecdote"]   # a bare line gets both
+    assert f["id"] == K.fact_id("https://a/2", two["claim"]) and f["rank"] == K.RANK["anecdote"]   # a bare line gets both
+
+
+# ---------------------------------------------------------------- every kept sentence is read again when the base opens
+MOTTO = ("Magnitudo scientifica non in accusatione aut in silentio erga inventa et veritates incommodas cernitur, "
+         "sed in libero examine, confirmatione, ampliatione aut clara refutatione novarum theoriarum cognitionis.")
+GREATNESS = ("Scientific greatness does not reveal itself in accusation or in silence toward inconvenient findings "
+             "and truths, but in open examination, confirmation, expansion, or clear refutation of new epistemologies.")
+APEX = ("The unexplained long-distance effect was detected only in the biosensors placed at the PS apex and was not "
+        "detected in the biosensors placed at the calibration control point (p = 2.8×10-5).")
+
+
+def _file(tmp_path, rows):
+    (tmp_path / "facts.jsonl").write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows),
+                                          encoding="utf-8")
+    return _kb(str(tmp_path))[0]
+
+
+def test_a_sentence_she_cannot_grade_or_that_says_nothing_is_left_out_and_a_direction_is_read_again(tmp_path):
+    kb = _file(tmp_path, [
+        dict(url="https://z/1", claim=MOTTO, grade="uncontrolled", polarity="against", kind="paper"),
+        dict(url="https://z/1", claim=GREATNESS, grade="uncontrolled", polarity="against", kind="paper"),
+        dict(url="https://t/1", claim=APEX, grade="controlled", polarity="against", kind="paper", p=2.8e-05),
+        dict(url="https://t/1", claim="The gas concentration was higher at the apex (p = 0.006).", grade="controlled",
+             polarity="for", kind="paper", p=0.006),
+        dict(url="https://w/1", claim=MOTTO, grade="background")])        # no evidence grade: kept as it is
+    assert kb.loaded == dict(LOADED0, facts=3, left_out=2, turned=1)
+    assert kb.facts_of("https://z/1") == []
+    assert [f["polarity"] for f in kb.facts_of("https://t/1")] == ["for", "for"]
+    assert (tmp_path / "facts.jsonl").read_text(encoding="utf-8").count("\n") == 5   # the file is never rewritten
+    assert kb.add_fact(_fact("https://n/1", "c")) is True                 # a new fact was graded today: not re-read
+
+
+def test_a_direction_read_from_a_number_alone_needs_a_kind_of_thing(tmp_path):
+    cubits = "Statistical tests (Rayleigh, binomial) show clustering near 14 cubits (p < 0.05)."
+    kb = _file(tmp_path, [
+        dict(url="https://s/1", claim=cubits, grade="controlled", polarity="for", kind="paper", p=0.05,
+             outcome="growth", title="Evidence for construction phasing in the Great Pyramid"),
+        dict(url="https://t/1", claim="The gas concentration at the apex differed from the control point (p = 0.006).",
+             grade="controlled", polarity="for", kind="paper", p=0.006, outcome="biosensor"),
+        dict(url="https://w/1", claim="There was no significant difference between items in pyramids and items outside.",
+             grade="controlled", polarity="against", kind="web"),
+        dict(url="https://o/1", claim="Bovis claimed that the cat had been preserved by the shape.", grade="anecdote",
+             polarity="for", kind="web", owner="Bovis")])
+    assert kb.loaded == dict(LOADED0, facts=4, kinds_dropped=1, undirected=1)
+    f = kb.facts_of("https://s/1")[0]
+    assert not f.get("outcome") and not f.get("polarity")          # a kept, measured line; it takes no side
+    assert kb.facts_of("https://t/1")[0]["polarity"] == "for"      # its kind is named
+    assert kb.facts_of("https://w/1")[0]["polarity"] == "against"  # its own words give the direction
+    assert kb.facts_of("https://o/1")[0]["polarity"] == "for"      # a say-so is not read by this rule
+
+
+def test_the_judges_latest_word_on_a_paper_wins(tmp_path):
+    book = dict(url="https://b/1", claim="Management reforms failed on their own terms.", grade="controlled",
+                polarity="against", kind="paper", qkey=Q, t="2026-07-14 10:00:00")
+    kept = dict(url="https://k/1", claim=FIRST, grade="controlled", polarity="for", kind="paper", qkey=Q,
+                t="2026-07-14 10:00:00")
+    back = dict(url="https://r/1", claim="The second blade stayed sharp.", grade="controlled", polarity="for",
+                kind="paper", qkey=Q, t="2026-07-14 10:00:00")
+    (tmp_path / "visits.jsonl").write_text("".join(json.dumps(v) + chr(10) for v in [
+        dict(url="https://b/1", qkey=Q, kind="work", ok=1, relevant=1, t="2026-07-14 10:00:00"),   # let in ...
+        dict(url="https://b/1", qkey=Q, kind="work", ok=1, relevant=0, t="2026-07-15 09:00:00"),   # ... then judged off
+        dict(url="https://b/1", qkey="another question", kind="work", ok=1, relevant=0, t="2026-07-15 09:00:00"),
+        dict(url="https://k/1", qkey="another question", kind="work", ok=1, relevant=0, t="2026-07-15 09:00:00"),
+        dict(url="https://r/1", qkey=Q, kind="work", ok=1, relevant=0, t="2026-07-13 09:00:00"),   # judged off ...
+        dict(url="https://r/1", qkey=Q, kind="work", ok=1, relevant=1, t="2026-07-14 10:00:00"),   # ... then let in
+    ]), encoding="utf-8")
+    kb = _file(tmp_path, [book, kept, back])
+    assert kb.loaded["left_out"] == 1 and kb.facts_of("https://b/1") == []
+    assert len(kb.facts_of("https://k/1")) == 1          # off ANOTHER question takes nothing from this one
+    assert len(kb.facts_of("https://r/1")) == 1          # the later word let it in
+    assert kb.retract("https://k/1", Q) == 1 and kb.facts_of("https://k/1") == []     # the judge speaks during a run
+    assert kb.retract("https://k/1", Q) == 0
+
+
+def test_a_papers_kind_must_be_named_by_its_own_words_or_by_a_paper_of_the_same_people(tmp_path):
+    phases = "Statistical tests show clustering near 14 cubits (p < 0.05)."
+    kb = _file(tmp_path, [
+        dict(url="https://s/1", claim=phases, title="Evidence for construction phasing in the Great Pyramid",
+             grade="controlled", polarity="for", kind="paper", outcome="growth", authors=["Joonas Saarinen"]),
+        dict(url="https://r/1", claim="Seeds under the pyramid germinated faster than the controls (p = 0.01).",
+             grade="controlled", polarity="for", kind="paper", outcome="growth", authors=["Beverly Rubik"]),
+        dict(url="https://t/1", claim="The gas concentration of the biosensors was higher at the apex (p = 0.006).",
+             grade="controlled", polarity="for", kind="paper", outcome="biosensor", authors=["Osamu Takagi"]),
+        dict(url="https://t/2", claim="A significant difference was obtained between the two layers (p = 0.0004).",
+             title="Potential Power of the Pyramidal Structure III", grade="controlled", polarity="for", kind="paper",
+             outcome="biosensor", authors=["Osamu Takagi", "M. Sakamoto"]),
+        dict(url="https://w/1", claim="The plants were said to grow faster.", grade="anecdote", kind="page",
+             outcome="health")])                                           # a web page: its sentence's kind stays
+    assert kb.loaded["kinds_dropped"] == 1
+    facts = [K.KB._fact(r) for r in kb.db.execute("SELECT * FROM facts")]
+    assert {f["url"]: f["outcome"] for f in facts} == {
+        "https://s/1": None, "https://r/1": "growth", "https://t/1": "biosensor", "https://t/2": "biosensor",
+        "https://w/1": "health"}
+    rep = K.rule_replication(facts, "for", by_outcome=True)
+    assert rep["growth"]["groups"] == 1 and rep["growth"]["who"] == ["Beverly Rubik"]   # no second group for growth
+    assert rep["biosensor"]["groups"] == 1 and rep["biosensor"]["sources"] == 2
 
 
 # ---------------------------------------------------------------- visits and the three memory questions

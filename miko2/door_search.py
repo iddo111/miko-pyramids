@@ -3654,6 +3654,9 @@ def door_crawl(D, page_cap=None, stop_fn=None):
                 sn["works_off_topic"] = sn.get("works_off_topic", 0) + 1
                 if kb is not None:
                     kb.add_visit(url=res["url"], qkey=qk, kind="work", ok=1, relevant=0, error=_why_rel[:80])
+                    _gone = kb.retract(res["url"], qk)     # let in by an earlier judge: its facts leave the question
+                    if _gone:
+                        log_event(run_dir, "kb_retract", url=res["url"], facts=_gone)
                 log_event(run_dir, "work_off_topic", url=res["url"], title=res["title"][:120], why=_why_rel,
                           ask=cand.get("arm"))
                 _arm_reward(state, cand, 0.0)
