@@ -1,31 +1,77 @@
+[GUARD] ⚠ injection suspected in https://doi.org/10.5281/zenodo.18365900 (score 0.57: authority(+2.5)) - fenced as data
+[GUARD] ⚠ injection suspected in https://doi.org/10.2139/ssrn.2029639 (score 1.00: authority(+2.5)) - fenced as data
 QUESTION: pyramid shape effects measurements controlled studies razor blade food preservation plants
-run 20261205-102404-pyramid-shape-effects-measurements-contr -- 8 page(s) read (budget 80 / 25.0 min), depth 1, 230.8s, stopped by budget [brain=miko logic=True]
-REWARD -0.408 (verified 3, unverified 3, rejected 0, new domains 4, primary 1, contradictions resolved 0, dead ends 6, fetch fails 4, time -2.31)
+run 20261205-111120-pyramid-shape-effects-measurements-contr -- 40 page(s) read (budget 80 / 25.0 min), depth 3, 644.5s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD 128.655 (verified 120, unverified 0, rejected 8, new domains 5, primary 22, contradictions resolved 0, dead ends 14, fetch fails 0, time -6.45)
+SMART: 25 paper(s) read as their own source (197 more judged off the question, 0 recalled from memory), 4 paper page(s) opened at their own address; 5 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 55 evidence sentence(s) verified of which 43 measured; 0 number check(s) recomputed (0 did not fit); 10 ask(s) to the paper indexes (+9 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 95 fact(s) from 28 source(s), 39 new this run
 
+EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
+- measured: 21 sentence(s) from 7 source(s), 5 independent group(s): 15 for, 6 against, 0 with no direction; strongest grade: controlled
+- said, not measured: 7 sentence(s)
+- BELIEF that the claimed effect on biosensor is real: 0.80 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
+- BELIEF that the claimed effect on growth is real: 0.90 (start 0.50; 2 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
+- BELIEF that the claimed effect on health is real: 0.60 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
+- BELIEF that the claimed effect on physics is real: 0.45 (start 0.50; 0 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
+- replication (for): 4 independent groups measured it: Beverly Rubik; Itagi Ravi Kumar; Xuemei Bai; Osamu Takagi
+- replication (against): one source only (Joerg Seidl): not replicated
+
+MEASURED (strongest source first; up to 3 sentences of each source):
+- As a result, p = 6.0 × 10−3, was obtained, which was a statistically significant difference (Welch’s t-test, two-tails; the same test was used to obtain the p-values given hereafter) [7]. [controlled | p<0.006 | supports the claim | Osamu Takagi et al. 2021] [https://doi.org/10.4236/ns.2021.137022] (new this run)
+    confounders named: a control point away from the object, season / time of day, control group; not named: temperature, humidity / airflow, same preparation of every sample, same-volume control of another shape, blind analysis, blinding (expectation), random assignment
+- As a result of comparing winter and summer with respect to the pyramid effects that changed with the seasons, p = 1.8 × 10−3 was obtained, which was a statistically significant difference [9]. [controlled | p<0.0018 | supports the claim | Osamu Takagi et al. 2021] [https://doi.org/10.4236/ns.2021.137022] (new this run)
+- Among E1-C4, statistically significant differences were detected in the following three cases: 1) WTR and SMR in C1, p = 3.3 × 10−3; 2) WTR and SMR in C2, p = 6.0 × 10−4; and 3) WTR and SPR in C2, p = 3.8 × 10−3. [controlled | p<0.0006 | supports the claim | Osamu Takagi et al. 2021] [https://doi.org/10.4236/ns.2021.137022] (new this run)
+- (2) The unexplained long-distance effect was detected only in the biosensors placed at the PS apex and was not detected in the biosensors placed at the calibration control point (p = 2.8×10-5). [controlled | p<2.8e-05 | against the claim | Osamu Takagi et al. 2019] [https://doi.org/10.18936/islis.37.1_4] (new this run)
+    confounders named: a control point away from the object, control group; not named: temperature, humidity / airflow, same preparation of every sample, same-volume control of another shape, blind analysis, season / time of day, blinding (expectation), random assignment
+- (1) The non-contact effect on the biosensors was detected with high statistical accuracy (p = 3.1×10-10; Welch's t-test, two-tails, the following p values are also the Welch's ttest values.). [controlled | p<3.1e-10 | supports the claim | Osamu Takagi et al. 2019] [https://doi.org/10.18936/islis.37.1_4] (new this run)
+- (2) The delayed anomalous non-contact effect associated with the PS was discovered (p = 3.5×10-6). [controlled | p<3.5e-06 | supports the claim | Osamu Takagi et al. 2019] [https://doi.org/10.18936/islis.37.1_4] (new this run)
+- Results indicated that there is a positive influence of pyramid on the emergence, radical emergence in terms of length and seedling vigor in terms of length and square pyramid structure is more effective than octagonal pyramid structure. [controlled | supports the claim | Itagi Ravi Kumar 2011] [http://www.researchersworld.com/vol2/issue2/Paper_18.pdf] (new this run)
+    confounders named: control group; not named: light, water, temperature, soil / substrate, position / orientation, same-volume control of another shape, random assignment, blinding (expectation)
+- In a controlled study on seed germination and growth, we observed an interaction of consciousness, whereby distant intent to facilitate faster plant growth together with placing plants under a pyramidal structure led to positive synergistic effects on plant growth, greater than intent alone or pyramid alone. [controlled | supports the claim | Beverly Rubik 2016] [https://cosmosandhistory.org/index.php/journal/article/view/565] (new this run)
+    confounders named: position / orientation, control group; not named: light, water, temperature, soil / substrate, same-volume control of another shape, random assignment, blinding (expectation)
+- When the year was divided into two periods, the spring equinox and the autumn equinox, a significant difference was obtained as a result of comparing the pyramid effects of each period, p = 6.0 × 10−3, Welch’s t-test, two-tails [27] (the following p values are also the Welch’s t-test values). [uncontrolled | p<0.006 | supports the claim | Osamu Takagi et al. 2020] [https://doi.org/10.4236/ns.2020.1212066] (new this run)
+    confounders named: season / time of day; not named: temperature, humidity / airflow, same preparation of every sample, a control point away from the object, same-volume control of another shape, blind analysis, control group, blinding (expectation), random assignment
+- There was a significant difference between the lower and upper pyramid effects, p = 4.0 × 10−7 [28]. [uncontrolled | p<4e-07 | supports the claim | Osamu Takagi et al. 2020] [https://doi.org/10.4236/ns.2020.1212066] (new this run)
+- The p-value between Ψ1(E-CAL)Layer1 and Ψ2(E-CAL)Layer2 was p = 4.0 × 10−7. [uncontrolled | p<4e-07 | supports the claim | Osamu Takagi et al. 2020] [https://doi.org/10.4236/ns.2020.1212066] (new this run)
+- 🏛 Latein:Magnitudo scientifica non in accusatione aut in silentio erga inventa et veritates incommodas cernitur, sed in libero examine, confirmatione, ampliatione aut clara refutatione novarum theoriarum cognitionis. [uncontrolled | against the claim | not peer reviewed | Joerg Seidl 2026] [https://doi.org/10.5281/zenodo.22040624] (new this run)
+    confounders named: independent instrument or lab; not named: instrument calibration / noise, electromagnetic interference / shielding, temperature drift, blank / empty control run, control group, blinding (expectation), random assignment
+- 🇬🇧 English:Scientific greatness does not reveal itself in accusation or in silence toward inconvenient findings and truths, but in open examination, confirmation, expansion, or clear refutation of new epistemologies. [uncontrolled | against the claim | not peer reviewed | Joerg Seidl 2026] [https://doi.org/10.5281/zenodo.22040624] (new this run)
+- Solum experimentum independens atque propria probatio empirica tempore confirmationis pro veritate data habenda sunt – donec novae cognitiones scientificae ex experimento et eventu (per biologiam, chemiam, mathematicam, physicam necnon scientias naturales) hanc veritatem hucusque valentem substituant atque ipsae denuo examini se subiciant, donec iterum aliquis veniat, qui hanc veritatem vigentem confirmet, scientia sua amplificet vel refutet, atque ludus novarum cognitionum scientificarum quaerendarum ab initio rursus incipiat. [uncontrolled | against the claim | not peer reviewed | Joerg Seidl 2026] [https://doi.org/10.5281/zenodo.22040624] (new this run)
+  (+7 more measured sentence(s) in the knowledge base)
+
+SAID, NOT MEASURED:
+- Golod believes that the pyramid shape channels Earth's magnetic fields and creates positive energy fields that can be harnessed and controlled for man's use. [anecdote | nobody is named] [https://en.wikipedia.org/wiki/Alexander_Golod]
+- In 1949, inspired by Bovis,[15] a Czechoslovak named Karel Drbal applied for a patent on a "Pharaoh's shaving device", a model pyramid alleged to maintain the sharpness of razor blades. [anecdote | nobody is named] [https://en.wikipedia.org/wiki/Pyramid_power] (new this run)
+- Protocol BOT-73 implements the unified metrological framework of Protocol 9.0 to test the claimed phenomenon of pyramid effects on food preservation – the alleged ability of a pyramidal structure (with proportions resembling the Great Pyramid) to slow down the spoilage (decay, mould growth, oxidation) of organic food samples (e.g., bread, fruit, meat, cheese) over time, compared to identical samples not exposed to such a structure. [anecdote | not peer reviewed | Vadim Streltsov 2026 | nobody is named] [https://doi.org/10.5281/zenodo.21952846] (new this run)
+- Several initially attractive explanations are rejected, including a numerical correspondence between the reported ~648 m structures and Khufu’s measured ~2.3 Hz response, a low-frequency resonant role for the King’s Chamber coffer, and a simple harmonic relationship among proposed frequencies. [anecdote | not peer reviewed | Graham Roger 2026] [https://doi.org/10.5281/zenodo.21965055] (new this run)
+- Two independent, falsifiable predictions survive without depending on the disputed subsurface claims: the Grand Gallery’s measured ~1.72 m periodic slot spacing fixes a Bragg-scale acoustic interaction near 99–100 Hz if substantial periodic elements originally occupied the slots; and geometric similarity predicts a ~4.6–5.2 Hz fundamental for Menkaure, with a measured response near Khufu’s ~2.3 Hz instead rejecting that null and requiring further explanation. [anecdote | not peer reviewed | Graham Roger 2026] [https://doi.org/10.5281/zenodo.21965055] (new this run)
+- Protocol CLS-57 implements the unified metrological framework of Protocol 9.0 to test the claimed phenomenon of the "pyramid effect" on blade sharpness retention – the alleged ability of a pyramidal structure (with proportions resembling the Great Pyramid) to slow down the dulling process of a sharp edge (e.g., a razor blade) over time, compared to identical blades not exposed to such a structure. [anecdote | not peer reviewed | Vadim Streltsov 2026 | nobody is named] [https://doi.org/10.5281/zenodo.21923731] (new this run)
+  (+1 more in the knowledge base)
+
+BACKGROUND (true to the page; no experiment in the sentence):
 Verified (passed the logic checks):
 - Pyramid power is the pseudoscientific belief that the pyramids of ancient Egypt and objects of similar shape can confer a variety of benefits. [https://en.wikipedia.org/wiki/Pyramid_power]
 - Among these supposed properties are the ability to preserve foods,[1] sharpen or maintain the sharpness of razor blades,[2] improve health,[3] function "as a thought-form incubator",[4] trigger sexual urges,[5] and cause other effects. [https://en.wikipedia.org/wiki/Pyramid_power]
-- A straight razor is a razor with a blade that can fold into its handle. [https://en.wikipedia.org/wiki/Straight_razor]
+- To date, numerous books have been published on so-called “pyramid power” but there have been few academic papers on this subject other than our own. [https://doi.org/10.4236/ns.2023.154013]
+- Since 2007, to demonstrate the pyramid power, we have undertaken strictly scientific experiments using a pyramidal structure (PS) that we have carefully constructed. [https://doi.org/10.4236/ns.2023.154013]
+- In this paper we examine the data generated by this item by almost 830,000 examinees and discover that detailed statistical analysis with even this enormous sample size would not have yielded clues to the blunder. [https://doi.org/10.1002/j.2333-8504.1981.tb01262.x]
+- 1) The presence of the potential power of the PS was demonstrated with 1% significance. [https://doi.org/10.4236/ns.2019.118026]
+- 1) The PS converted the unconsciousness of a human (the test subject) more than 6 km away to energy detectable by the biosensors (1% significance). [https://doi.org/10.4236/ns.2019.118026]
+- Research on the so-called “pyramid power” began in the late 1930s. [https://doi.org/10.4236/ns.2022.146025]
+- However, in general, pyramid power has been regarded as having no scientific basis, so there are very few systematic papers on pyramid power other than our academic research papers. [https://doi.org/10.4236/ns.2022.146025]
+- Scientifically rigorous experiments to date have detected Ψ(E-CAL) with statistical significance and have demonstrated potential power of the PS (p = 6.0 × 10-3; Welch’s t-test, two-tails, the following p values are also the Welch’s t-test values). [https://doi.org/10.4236/ns.2020.125022]
 
-From the pages, not yet verified:
-- Such unverified conjectures regarding pyramids are collectively known as pyramidology. [https://en.wikipedia.org/wiki/Pyramid_power]
-- They are also called open razors and cut-throat razors. [https://en.wikipedia.org/wiki/Straight_razor]
-- The predecessors of the modern straight razors include bronze razors, with cutting edges and fixed handles, produced by craftsmen from Ancient Egypt during the New Kingdom (1569–1081 BC). [https://en.wikipedia.org/wiki/Straight_razor]
+KNOWLEDGE BASE: 95 fact(s) from 28 source(s) kept between runs (39 new this run, 39 written to the file); 0 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Pyramid power - Wikipedia -- https://en.wikipedia.org/wiki/Pyramid_power [seed: wiki-search, depth 0, 3 claim(s), 2 verified, guard suspicious]
-2. Straight razor - Wikipedia -- https://en.wikipedia.org/wiki/Straight_razor [seed: wiki-search, depth 0, 3 claim(s), 1 verified, guard suspicious]
-3. Patrick Flanagan - Wikipedia -- https://en.wikipedia.org/wiki/Patrick_Flanagan [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
-4. Pyramidology - Wikipedia -- https://en.wikipedia.org/wiki/Pyramidology [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
-5. Pyramid power : Flanagan, G. Pat : Free Download, Borrow, and Streaming : Internet ArchiveHamburger iconInternet Archive logoWeb iconTexts iconVideo iconAudio iconSoftware iconImages iconDonate iconEllipses iconDonate iconUser iconUpload iconSearch iconSearch iconDonate icon -- https://archive.org/details/pyramidpower00flan [guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan, depth 1, 0 claim(s), 0 verified, guard clean]
-6. Alan Parsons Project – Six Expanded Edition CDs – Arista/Legacy - Audiophile Audition -- https://web.archive.org/web/20150923090222/http%3A//audaud.com/2009/02/alan-parsons-project-six-expanded-edition-cds-%E2%80%93-aristalegacy/ [guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan, depth 1, 0 claim(s), 0 verified, guard suspicious]
-7. Home – Wikimedia Foundation -- https://wikimediafoundation.org/ [guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan, depth 1, 0 claim(s), 0 verified, guard suspicious]
-8. Patrick Flanagan - Deutsche Digitale Bibliothek -- https://www.deutsche-digitale-bibliothek.de/person/gnd/119513080 [guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan, depth 1, 0 claim(s), 0 verified, guard suspicious]
+1. Potential Power of the Pyramidal Structure -- https://doi.org/10.4236/ns.2019.118026 [paper (openalex: seed list), depth 0, 7 claim(s), 7 verified, guard suspicious]
+2. Potential Power of the Pyramidal Structure II -- https://doi.org/10.4236/ns.2020.125022 [paper (openalex: seed list), depth 0, 7 claim(s), 7 verified, guard suspicious]
+3. Potential Power of the Pyramidal Structure IV: Discovery of Entanglement Due to Pyramid Effects -- https://doi.org/10.4236/ns.2021.137022 [paper (openalex: seed list), depth 0, 7 claim(s), 5 verified, guard suspicious]
+4. Discovery of an Unexplained Long-distance Effect Caused by the Association between a Pyramidal Structure and Human Unconsciousness -- https://doi.org/10.18936/islis.37.1_4 [paper (openalex: who cites Beverly Rubik), depth 0, 7 claim(s), 7 verified, guard suspicious]
+5. Potential Power of the Pyramidal Structure -- https://www.scirp.org/journal/paperinformation?paperid=94719 [paper page (the full text of a paper judged on the question), depth 0, 6 claim(s), 6 verified, guard suspicious]
+6. Potential Power of the Pyramidal Structure II -- https://www.scirp.org/journal/paperinformation?paperid=100146 [paper page (the full text of a paper judged on the question), depth 0, 6 claim(s), 6 verified, guard suspicious]
+7. Potential Power of the Pyramidal Structure IV: Discovery of Entanglement Due to Pyramid Effects -- https://www.scirp.org/journal/paperinformation?paperid=110843 [paper page (the full text of a paper judged on the question), depth 0, 6 claim(s), 6 verified, guard suspicious]
+8. Potential Power of the Pyramidal Structure III: Discovery of Pyramid Effects with and without Seasonal Variation -- https://www.scirp.org/journal/paperinformation?paperid=106330 [paper page (the full text of a paper judged on the question), depth 0, 6 claim(s), 6 verified, guard suspicious]
+9. Interactions of Pyramidal Structures with Energy and Consciousness -- https://cosmosandhistory.org/index.php/journal/article/view/565 [paper (openalex: pyramid shape razor), depth 0, 6 claim(s), 6 verified, guard suspicious]
+10. Potential Power of the Pyramidal Structure VIII: Exploration of Periodic Diurnal Oscillation of Pyramid Power and Bio-Entanglement -- https://doi.org/10.4236/ns.2023.154013 [paper (openalex: seed list), depth 0, 5 claim(s), 5 verified, guard suspicious]
 
--- could not open (4) --
-- https://api.openalex.org/works?search=pyramid%20power&per-page=25 -- HTTP 429 (seed: extra-seed)
-- https://api.openalex.org/works?search=great%20pyramid%20electromagnetic&per-page=25 -- HTTP 429 (seed: extra-seed)
-- https://arxiv.org/search/?query=great+pyramid+electromagnetic&searchtype=all -- robots: disallowed by robots.txt (seed: extra-seed)
-- https://d-nb.info/gnd/119513080 -- HTTP 500 (guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan)
-
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-102404-pyramid-shape-effects-measurements-contr/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-111120-pyramid-shape-effects-measurements-contr/journal.jsonl
