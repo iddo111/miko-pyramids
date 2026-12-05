@@ -1,7 +1,7 @@
 [GUARD] ⚠ injection suspected in https://en.wikipedia.org/wiki/Schumann_resonances (score 0.62: role(+2.0),register shift 2.9 bits/char above the text's own average) - fenced as data
 QUESTION: pyramid geometry great pyramid resonance electromagnetic studies Balezin 2018 Physical Review
-run 20261205-022537-pyramid-geometry-great-pyramid-resonance -- 22 page(s) read (budget 80 / 25.0 min), depth 3, 487.6s, stopped by budget [brain=miko logic=False]
-REWARD -1.276 (verified 0, unverified 12, rejected 0, new domains 12, primary 6, contradictions resolved 0, dead ends 17, fetch fails 7, time -4.88)
+run 20261205-034651-pyramid-geometry-great-pyramid-resonance -- 22 page(s) read (budget 80 / 25.0 min), depth 3, 493.5s, stopped by budget [brain=miko logic=False]
+REWARD -1.335 (verified 0, unverified 12, rejected 0, new domains 12, primary 6, contradictions resolved 0, dead ends 17, fetch fails 7, time -4.93)
 
 No sentence I read passed the logic checks -- from the pages, NOT verified:
 - The great pyramid in Giza, Egypt, known also as "Khufu's pyramid" is the largest pyramid in the world. [https://api.openalex.org/works?search=great%20pyramid%20electromagnetic&per-page=25]
@@ -32,4 +32,4 @@ No sentence I read passed the logic checks -- from the pages, NOT verified:
 - https://www.ieice.org/ken/paper/20181018y16e/eng/ -- HTTP 405 (guided pick from https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25)
 - https://inis.iaea.org/search/search.aspx?orig_q=RN:42057558 -- HTTP 403 (guided pick from https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25)
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-022537-pyramid-geometry-great-pyramid-resonance/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-034651-pyramid-geometry-great-pyramid-resonance/journal.jsonl
