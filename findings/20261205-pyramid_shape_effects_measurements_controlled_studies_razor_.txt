@@ -1,6 +1,6 @@
 QUESTION: pyramid shape effects measurements controlled studies razor blade food preservation plants
-run 20261205-020700-pyramid-shape-effects-measurements-contr -- 19 page(s) read (budget 80 / 25.0 min), depth 3, 510.9s, stopped by budget [brain=miko logic=False]
-REWARD -3.609 (verified 0, unverified 10, rejected 0, new domains 9, primary 5, contradictions resolved 0, dead ends 15, fetch fails 7, time -5.11)
+run 20261205-032817-pyramid-shape-effects-measurements-contr -- 19 page(s) read (budget 80 / 25.0 min), depth 3, 502.4s, stopped by budget [brain=miko logic=False]
+REWARD -3.524 (verified 0, unverified 10, rejected 0, new domains 9, primary 5, contradictions resolved 0, dead ends 15, fetch fails 7, time -5.02)
 
 No sentence I read passed the logic checks -- from the pages, NOT verified:
 - Pyramid power is the pseudoscientific belief that the pyramids of ancient Egypt and objects of similar shape can confer a variety of benefits. [https://en.wikipedia.org/wiki/Pyramid_power]
@@ -18,7 +18,7 @@ No sentence I read passed the logic checks -- from the pages, NOT verified:
 5. https://api.openalex.org/works?search=great%20pyramid%20electromagnetic&per-page=25 -- https://api.openalex.org/works?search=great%20pyramid%20electromagnetic&per-page=25 [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
 6. Ancient Egypt - Wikipedia -- https://en.wikipedia.org/wiki/Ancient_Egypt [evidence link from https://en.wikipedia.org/wiki/Pyramid_power, depth 1, 0 claim(s), 0 verified, guard suspicious]
 7. 北見工業大学学術機関リポジトリ（KIT-R） -- https://kitami-it.repo.nii.ac.jp/records/8407 [guided pick from https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25, depth 1, 0 claim(s), 0 verified, guard suspicious]
-8. Enhancement of nonlinear optic effect of the second harmonic generation in plasmonic waveguide using graphene and pyramid-shape gold nanoparticles | Journal of Optics | Springer Nature Link -- https://link.springer.com/article/10.1007/s12596-024-02073-9?error=cookies_not_supported&code=006ccb39-7c4b-4607-ba18-25635a7d296b [guided pick from https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25, depth 1, 0 claim(s), 0 verified, guard suspicious]
+8. Enhancement of nonlinear optic effect of the second harmonic generation in plasmonic waveguide using graphene and pyramid-shape gold nanoparticles | Journal of Optics | Springer Nature Link -- https://link.springer.com/article/10.1007/s12596-024-02073-9?error=cookies_not_supported&code=0a078e6a-7397-432d-968c-fe3eddee81f8 [guided pick from https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25, depth 1, 0 claim(s), 0 verified, guard suspicious]
 9. 岩手医科大学リポジトリ -- https://iwatemed.repo.nii.ac.jp/records/5666 [guided pick from https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25, depth 1, 0 claim(s), 0 verified, guard suspicious]
 10. Checking your browser... -- https://pubmed.ncbi.nlm.nih.gov/1379269/ [guided pick from https://api.openalex.org/works?search=pyramid%20power&per-page=25, depth 1, 0 claim(s), 0 verified, guard suspicious]
 
@@ -31,4 +31,4 @@ No sentence I read passed the logic checks -- from the pages, NOT verified:
 - https://doi.org/10.1177/1745691610369474 -- HTTP 403 (guided pick from https://api.openalex.org/works?search=pyramid%20power&per-page=25)
 - https://eric.ed.gov/?id=EJ392469 -- robots: robots.txt unreachable -- skipped (fail closed) (guided pick from https://api.openalex.org/works?search=pyramid%20power&per-page=25)
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-020700-pyramid-shape-effects-measurements-contr/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-032817-pyramid-shape-effects-measurements-contr/journal.jsonl
