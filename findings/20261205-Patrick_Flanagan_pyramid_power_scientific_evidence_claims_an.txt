@@ -1,6 +1,6 @@
 QUESTION: Patrick Flanagan pyramid power scientific evidence claims and replications
-run 20261205-061648-patrick-flanagan-pyramid-power-scientifi -- 31 page(s) read (budget 80 / 25.0 min), depth 3, 637.1s, stopped by budget [brain=miko logic=True]
-REWARD 7.929 (verified 14, unverified 6, rejected 0, new domains 17, primary 6, contradictions resolved 0, dead ends 20, fetch fails 12, time -6.37)
+run 20261205-074337-patrick-flanagan-pyramid-power-scientifi -- 28 page(s) read (budget 80 / 25.0 min), depth 3, 631.4s, stopped by budget [brain=miko logic=True]
+REWARD 6.486 (verified 14, unverified 6, rejected 0, new domains 14, primary 6, contradictions resolved 0, dead ends 17, fetch fails 15, time -6.31)
 
 Verified (passed the logic checks):
 - Patrick Flanagan (October 11, 1944 – December 19, 2019) was an American New Age author and inventor. [https://en.wikipedia.org/wiki/Patrick_Flanagan]
@@ -35,18 +35,21 @@ From the pages, not yet verified:
 9. Alan Parsons Project – Six Expanded Edition CDs – Arista/Legacy - Audiophile Audition -- https://web.archive.org/web/20150923090222/http%3A//audaud.com/2009/02/alan-parsons-project-six-expanded-edition-cds-%E2%80%93-aristalegacy/ [guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan, depth 1, 1 claim(s), 1 verified, guard suspicious]
 10. The Pyramid - Wikiversity -- https://en.wikiversity.org/wiki/The_Pyramid [guided pick from https://commons.wikimedia.org/wiki/Pyramid, depth 3, 1 claim(s), 1 verified, guard suspicious]
 
--- could not open (12) --
+-- could not open (15) --
 - https://arxiv.org/search/?query=great+pyramid+electromagnetic&searchtype=all -- robots: disallowed by robots.txt (seed: extra-seed)
-- https://inis.iaea.org/search/search.aspx?orig_q=RN:42057558 -- HTTP 403 (guided pick from https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25)
-- https://www.ieice.org/ken/paper/20181018y16e/eng/ -- HTTP 405 (guided pick from https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25)
-- https://thes.bncf.firenze.sbn.it/termine.php?id=30338 -- HTTP 403 (guided pick from https://commons.wikimedia.org/wiki/Pyramid)
-- https://geohack.toolforge.org/geohack.php?pagename=Giza_pyramid_complex&params=29.976111_N_31.132778_E_globe:Earth_&language=en -- robots: disallowed by robots.txt (guided pick from https://commons.wikimedia.org/wiki/Giza_pyramid_complex)
+- https://doi.org/10.1002/sia.2110 -- HTTP 403 (guided pick from https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25)
+- https://inis.iaea.org/search/search.aspx?orig_q=RN:42057558 -- robots: robots.txt unreachable -- skipped (fail closed) (guided pick from https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25)
+- https://datos.bne.es/resource/XX526329 -- HTTP 403 (guided pick from https://commons.wikimedia.org/wiki/Pyramid)
+- https://reasonator.toolforge.org/?q=Q12516 -- robots: disallowed by robots.txt (guided pick from https://commons.wikimedia.org/wiki/Pyramid)
+- https://wikidocumentaries-demo.wmcloud.org/Q12508 -- robots: robots.txt unreachable -- skipped (fail closed) (guided pick from https://commons.wikimedia.org/wiki/Giza_pyramid_complex)
+- https://www.openstreetmap.org/way/73227488 -- robots: disallowed by robots.txt (guided pick from https://commons.wikimedia.org/wiki/Giza_pyramid_complex)
 - https://www.idref.fr/027334724 -- robots: robots.txt unreachable -- skipped (fail closed) (guided pick from https://commons.wikimedia.org/wiki/Giza_pyramid_complex)
-- https://iw.toolforge.org/scholia/Q12508 -- robots: robots.txt unreachable -- skipped (fail closed) (guided pick from https://commons.wikimedia.org/wiki/Giza_pyramid_complex)
+- https://reasonator.toolforge.org/?q=Q37200 -- robots: disallowed by robots.txt (guided pick from https://commons.wikimedia.org/wiki/Great_Pyramid_of_Giza)
 - https://structurae.net/structures/20000997 -- HTTP 403 (guided pick from https://commons.wikimedia.org/wiki/Great_Pyramid_of_Giza)
-- https://doi.org/10.1177/1745691610369474 -- HTTP 403 (guided pick from https://api.openalex.org/works?search=pyramid%20power&per-page=25)
+- https://www.nli.org.il/en/authorities/987007540906805171 -- robots: robots.txt unreachable -- skipped (fail closed) (guided pick from https://commons.wikimedia.org/wiki/Great_Pyramid_of_Giza)
+- https://eric.ed.gov/?id=EJ392469 -- robots: robots.txt unreachable -- skipped (fail closed) (guided pick from https://api.openalex.org/works?search=pyramid%20power&per-page=25)
+- https://philpapers.org/rec/JUNTPP -- HTTP 403 (guided pick from https://api.openalex.org/works?search=pyramid%20power&per-page=25)
 - https://www.google.com/search?as_eq=wikipedia&q=%22Patrick+Flanagan%22 -- robots: disallowed by robots.txt (guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan)
-- https://web.archive.org/web/20150923090222/http://web.archive.org/screenshot/http://audaud.com/2009/02/alan-parsons-project-six-expanded-edition-cds-%E2%80%93-aristalegacy/ -- <urlopen error timed out> (guided pick from https://web.archive.org/web/20150923090222/http%3A//audaud.com/2009/02/alan-parsons-project-six-expanded-edition-cds-%E2%80%93-aristalegacy/)
-- https://www.google.com/search?tbm=nws&q=%22Patrick+Flanagan%22+-wikipedia&tbs=ar:1 -- robots: disallowed by robots.txt (guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan)
+- https://web.archive.org/web/20150923090222*/http://audaud.com/2009/02/alan-parsons-project-six-expanded-edition-cds-%E2%80%93-aristalegacy/ -- <urlopen error timed out> (guided pick from https://web.archive.org/web/20150923090222/http%3A//audaud.com/2009/02/alan-parsons-project-six-expanded-edition-cds-%E2%80%93-aristalegacy/)
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-061648-patrick-flanagan-pyramid-power-scientifi/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-074337-patrick-flanagan-pyramid-power-scientifi/journal.jsonl
