@@ -1,13 +1,12 @@
 QUESTION: pyramid shape effects measurements controlled studies razor blade food preservation plants
-run 20261205-133252-pyramid-shape-effects-measurements-contr -- 3 page(s) read (budget 80 / 25.0 min), depth 0, 50.4s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 26.596 (verified 12, unverified 4, rejected 0, new domains 2, primary 2, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.50, evidence value 10.9)
-SMART: 2 paper(s) read as their own source (7 more judged off the question, 37 recalled from memory), 1 paper page(s) opened at their own address; 0 web page(s) judged off the question, 2 skipped from memory (off the question: 2, dead road: 0); 12 evidence sentence(s) verified of which 9 measured; 0 number check(s) recomputed (0 did not fit); 3 ask(s) to the paper indexes (+32 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 295 fact(s) from 145 source(s), 0 new this run; asked the libraries with names learned from the papers: pyramidal structure; asked the title lists with a name from one measured paper: pyramidal structures, pyramid exposure; 2 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:seed-file 3 / 10.9 / 2.57; openalex:experiment 1 / 0.0 / 0.00; openalex:replication 6 / 0.0 / 0.01; the lesson moved an ask ahead of the plan's order 28 time(s)
-DAVID: Daat (the JEPA) has lived 3590 moment(s), 1698 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.28 over 1, papers 0.59 over 9; Hod turned back from 2 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 10 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.83, the vanilla twin 0.63, over 400 paper(s))
+run 20261205-140100-pyramid-shape-effects-measurements-contr -- 0 page(s) read (budget 80 / 25.0 min), depth 0, 4.6s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD -0.046 (verified 0, unverified 0, rejected 0, new domains 0, primary 0, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.05)
+SMART: 0 paper(s) read as their own source (0 more judged off the question, 39 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 1, dead road: 0); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+33 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 335 fact(s) from 176 source(s), 0 new this run; asked the libraries with names learned from the papers: pyramidal structure; asked the title lists with a name from one measured paper: pyramidal structures, pyramid exposure
+DAVID: Daat (the JEPA) has lived 4140 moment(s), 2233 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): none sensed; Hod turned back from 2 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 18 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.82, the vanilla twin 0.67, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
-- measured: 38 sentence(s) from 14 source(s), 9 independent group(s): 25 for, 3 against, 10 with no direction; strongest grade: controlled
-- said, not measured: 18 sentence(s)
+- measured: 30 sentence(s) from 13 source(s), 10 independent group(s): 21 for, 2 against, 7 with no direction; strongest grade: controlled
+- said, not measured: 16 sentence(s)
 - BELIEF that the claimed effect is real: 0.60 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on biosensor is real: 0.80 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on growth is real: 0.90 (start 0.50; 2 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
@@ -16,22 +15,22 @@ EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote
 - BELIEF that the claimed effect on preservation is real: 0.60 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - replication (for, on growth): 2 independent groups measured it: Beverly Rubik; Itagi Ravi Kumar
 - replication (for, on health): 2 independent groups measured it: Bhat S; Xuemei Bai
-- replication (for, on biosensor): 4 sources but ONE group (Osamu Takagi): not replicated outside the group
+- replication (for, on biosensor): 3 sources but ONE group (Osamu Takagi): not replicated outside the group
 - replication (for): one source only (Shen Zhuang): not replicated
 - replication (for, on enzyme): one source only (Ivanov YD): not replicated
 - replication (for, on preservation): one source only (Claire Jacquet): not replicated
 
 SUGYA (every claim, who says it, what is asked against it, what stands)
-S1 מימרא: Osamu Takagi et al. 2019-2023 (4 sources) [controlled | says there is an effect | on biosensor]
+S1 מימרא: Osamu Takagi et al. 2019-2021 (3 sources) [controlled | says there is an effect | on biosensor]
    - As a result of comparing winter and summer with respect to the pyramid effects that changed with the seasons, p = 1.8 × 10−3 was obtained, which was a statistically significant difference [9]. [controlled | p<0.0018 | supports the claim | Osamu Takagi et al. 2021] [https://doi.org/10.4236/ns.2021.137022]
    - There was a significant difference between the lower and upper pyramid effects, p = 4.0 × 10−7 [8]. [controlled | p<4e-07 | supports the claim | Osamu Takagi et al. 2021] [https://doi.org/10.4236/ns.2021.137022]
    - Among E1-C4, statistically significant differences were detected in the following three cases: 1) WTR and SMR in C1, p = 3.3 × 10−3; 2) WTR and SMR in C2, p = 6.0 × 10−4; and 3) WTR and SPR in C2, p = 3.8 × 10−3. [controlled | p<0.0006 | supports the claim | Osamu Takagi et al. 2021] [https://doi.org/10.4236/ns.2021.137022]
-     (+14 more sentence(s) of this side in the knowledge base)
+     (+10 more sentence(s) of this side in the knowledge base)
    קושיא: no control of another shape with the same volume: the result may belong to any enclosure, not to this shape
-   קושיא: one group only: 4 sources, all from the same people; nobody outside measured it
+   קושיא: one group only: 3 sources, all from the same people; nobody outside measured it
    קושיא: 7 p-values in one source of this side (many tests): is the best one more than luck?
      תירוץ: by code: the smallest, p = 4e-07, times 7 tests = 2.8e-06: it survives the correction
-   קושיות קלות: not named: temperature, humidity / airflow, same preparation of every sample, blind analysis, blinding (expectation), random assignment; small sample (n=5)
+   קושיות קלות: not named: temperature, humidity / airflow, same preparation of every sample, blind analysis, blinding (expectation), random assignment; the number of samples is not given in what was read
    כלל ופרט: measured on biosensor only; the question asks about sharpness, preservation, growth: nothing here measures that
    => תיקו (open: no same-volume control of another shape; one group only)
 S2 מימרא: Bhat S et al. 2009 [controlled | says there is an effect | on health]
@@ -89,33 +88,25 @@ S8 מימרא: Xuemei Bai 2022 [uncontrolled | says there is an effect | on heal
 (+1 more claim(s) in the knowledge base)
 
 MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against):
+- A coupling efficiency of 83% has been demonstrated. [controlled | S.-M. Yeh et al. 2004, National Sun Yat-sen University, funder: National Sun Yat-sen University] [https://doi.org/10.1109/jlt.2004.825343]
 - Results show that Layout C, with five layers and a three step inversed concentration distribution, can realize a much more uniform white emission with an angular color variation of 55 K and an angular color uniformity of 99.17%. [uncontrolled | Zong-Yuan Liu et al. 2012, Shenzhen University] [https://doi.org/10.1109/lpt.2012.2209200]
 - Rats were divided into three groups, normal controls (NC, n=6) that were maintained under standard laboratory conditions in their home cages, pyramid exposed group-2 (PE-2, n=6) & pyramid exposed group-4 (PE-4, n=6) where the rats were housed under the pyramid for 6 hours/day for 2 weeks and 4 weeks respectively. [controlled | n=6 | small sample | Bhat S et al. 2009, Melaka Manipal Medical College] [https://doi.org/10.1007/s12291-009-0077-z]
 - There was no significant difference in the results for these parameters between the PE-2 and PE-4 rats except for erythrocyte GSH-Px activity which was significantly more in the PE-2 rats than in the PE-4 rats. [controlled | n=6 | not significant | small sample | Bhat S et al. 2009, Melaka Manipal Medical College] [https://doi.org/10.1007/s12291-009-0077-z]
-- These results indicated that compared to the control, the pyramid power and the Bio-Entanglement reversed the magnitude of the correlation coefficient of gas concentration between the lower and upper layers. [controlled | effect: correlation coefficient | Osamu Takagi et al. 2023] [https://doi.org/10.4236/ns.2023.151003]
 - It is demonstrated that after the 40 min exposure to the electric field, the enzyme forms extended structures on mica, while in control experiments compact HRP particles are observed. [controlled | Ivanov YD et al. 2022, Institute of Biomedical Chemistry, funder: Ministry of Science and Higher Education of the Russian Federation] [https://doi.org/10.3390/jfb13040234]
 - After the exposure to the electric field, the majority of mica-adsorbed HRP particles had a height of 1.2 nm (as opposed to 1.0 nm in the case of control experiments), and the contribution of higher (>2.0 nm) particles was also considerable. [controlled | Ivanov YD et al. 2022, Institute of Biomedical Chemistry, funder: Ministry of Science and Higher Education of the Russian Federation] [https://doi.org/10.3390/jfb13040234]
-  (+4 more in the knowledge base)
+  (+1 more in the knowledge base)
 
 COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - The primary analysis uses a Linear Mixed Model (LMM) with fixed effects of Condition (pyramid vs. controls) and Time, with α = 0.025 (two‑tailed) and power ≥ 0.90 for a moderate effect (Cohen's d ≥ 0.20). [theory | a plan, not run | Vadim Streltsov 2026] [https://doi.org/10.5281/zenodo.21952846]
 - The primary analysis uses a Linear Mixed Model (LMM) with fixed effects of Condition (pyramid vs. controls) and Time, with α = 0.025 (two‑tailed, as the direction is not pre‑specified) and power ≥ 0.90 for a moderate effect (Cohen's d ≥ 0.20). [theory | a plan, not run | Vadim Streltsov 2026] [https://doi.org/10.5281/zenodo.21923731]
 - The protocol mandates a pilot phase to calibrate the sharpness test, establish baseline variability, and validate the blinding and environmental controls. [theory | Vadim Streltsov 2026] [https://doi.org/10.5281/zenodo.21923731]
 - To address this issue, this paper presents mathematical equations for predicting the insertion of pyramid shape dissolvable microneedles into skin by comparing the failure (buckling) force, which causes microneedle deformation, with the insertion force required for penetration. [theory | Amirhossein Abbasi et al. 2025, Laboratory of Microfluidics and Medical Microsystems] [https://doi.org/10.1016/j.ijpharm.2025.125699]
-- A mathematical reconstruction of the Great Pyramid of Giza as an acoustic-electromagnetic frequency converter is presented. [theory | Anton L. 2026] [https://doi.org/10.5281/zenodo.21005554]
-  (+7 more in the knowledge base)
+- This paper proposes a new scheme for the lensed fiber employing a quadrangular-pyramid-shaped fiber endface (QPSFE) for coupling between the high-power 980-nm laser diodes and the single-mode fibers (SMFs). [theory | S.-M. Yeh et al. 2004, National Sun Yat-sen University, funder: National Sun Yat-sen University] [https://doi.org/10.1109/jlt.2004.825343]
+  (+8 more in the knowledge base)
 
-BACKGROUND (true to the page; no experiment in the sentence):
-No sentence I read passed the logic checks -- from the pages, NOT verified:
-- 1) The pyramid power shifted the phase of the periodic approximation curve representing the circadian rhythm by 43 minutes. [https://doi.org/10.4236/ns.2023.151003]
-- The experiments use a pyramidal structure (PS). [https://doi.org/10.4236/ns.2021.1312046]
-- In order to detect the PS effects, a biosensor is made from cucumber fruit sections and the released volatile components are analyzed as gas concentration. [https://doi.org/10.4236/ns.2021.1312046]
-
-KNOWLEDGE BASE: 295 fact(s) from 145 source(s) kept between runs (0 new this run, 0 written to the file); 37 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 335 fact(s) from 176 source(s) kept between runs (0 new this run, 0 written to the file); 39 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Potential Power of the Pyramidal Structure VII: Effects of Pyramid Power and Bio-Entanglement on the Circadian Rhythm of Biosensors -- https://www.scirp.org/journal/paperinformation?paperid=122792 [paper page (the full text of a paper judged on the question), depth 0, 6 claim(s), 6 verified, guard suspicious]
-2. Potential Power of the Pyramidal Structure VII: Effects of Pyramid Power and Bio-Entanglement on the Circadian Rhythm of Biosensors -- https://doi.org/10.4236/ns.2023.151003 [paper (openalex: seed list), depth 0, 5 claim(s), 4 verified, guard suspicious]
-3. Potential Power of the Pyramidal Structure V: Seasonal Changes in the Periodicity of Diurnal Variation of Biosensors Caused by Entanglement Due to Pyramid Effects -- https://doi.org/10.4236/ns.2021.1312046 [paper (openalex: seed list), depth 0, 5 claim(s), 2 verified, guard suspicious]
+(no page was successfully read)
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-133252-pyramid-shape-effects-measurements-contr/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-140100-pyramid-shape-effects-measurements-contr/journal.jsonl
