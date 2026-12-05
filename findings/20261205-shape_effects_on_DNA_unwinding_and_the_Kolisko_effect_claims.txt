@@ -1,6 +1,6 @@
 QUESTION: shape effects on DNA unwinding and the Kolisko effect claims
-run 20261205-031148-shape-effects-on-dna-unwinding-and-the-k -- 13 page(s) read (budget 80 / 25.0 min), depth 1, 357.0s, stopped by budget [brain=miko logic=False]
-REWARD -2.570 (verified 0, unverified 0, rejected 0, new domains 7, primary 5, contradictions resolved 0, dead ends 13, fetch fails 2, time -3.57)
+run 20261205-043256-shape-effects-on-dna-unwinding-and-the-k -- 13 page(s) read (budget 80 / 25.0 min), depth 1, 354.2s, stopped by budget [brain=miko logic=False]
+REWARD -2.542 (verified 0, unverified 0, rejected 0, new domains 7, primary 5, contradictions resolved 0, dead ends 13, fetch fails 2, time -3.54)
 
 I found no sentence in the pages I read that answers the question.
 
@@ -20,4 +20,4 @@ I found no sentence in the pages I read that answers the question.
 - https://arxiv.org/search/?query=great+pyramid+electromagnetic&searchtype=all -- robots: disallowed by robots.txt (seed: extra-seed)
 - http://www.cridder.com/morgue/press/news/neurophone.html -- HTTP 404 (guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan)
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-031148-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-043256-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
