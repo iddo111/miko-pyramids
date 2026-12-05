@@ -75,12 +75,33 @@ def relation_of(grade, pooled=False):
     return "states"
 
 
+KNOWN_MIN = 3      # measured sentences on the subject that make their authors known experimenters on it
+
+
 def _surnames(names):
     out = set()
     for nm in names or []:
         parts = [p for p in re.split(r"[\s,]+", (nm or "").strip()) if p]
         if parts:
-            out.add(parts[-1].lower().strip("."))
+            last = parts[-1].strip(".")
+            if len(parts) > 1 and last.isupper() and len(last) <= 3:      # 'Takagi O' (Europe PMC): initials last
+                last = parts[-2].strip(".")
+            out.add(last.lower())
+    return out
+
+
+def _name_keys(names):
+    """(surname, first initial) of each name, in any of the indexes' spellings: 'Osamu Takagi', 'O. Takagi',
+    'Takagi O'. A surname alone is not a person (Bai, Wang, Li)."""
+    out = set()
+    for nm in names or []:
+        parts = [x.strip(".") for x in re.split(r"[\s,]+", (nm or "").strip()) if x.strip(".")]
+        if len(parts) < 2:
+            continue
+        if parts[-1].isupper() and len(parts[-1]) <= 3:
+            out.add((parts[-2].lower(), parts[-1][0].lower()))
+        else:
+            out.add((parts[-1].lower(), parts[0][0].lower()))
     return out
 
 
@@ -97,7 +118,7 @@ class KB:
         self.db.execute("CREATE INDEX f_url ON facts (url)")
         self._new_facts, self._new_visits = [], []
         self.loaded = {"facts": 0, "visits": 0, "bad_lines": 0, "left_out": 0, "turned": 0, "kinds_dropped": 0,
-                       "undirected": 0}
+                       "undirected": 0, "regraded": 0}
         self._load("facts.jsonl", lambda rec: self._insert_fact(rec, reread=True), "facts")
         self._load("visits.jsonl", self._insert_visit, "visits")
         self._settle_judged()
@@ -137,6 +158,16 @@ class KB:
             if f.get("polarity") in ("for", "against") and now in ("for", "against") and now != f["polarity"]:
                 f["polarity"] = now
                 self.loaded["turned"] += 1
+            why = EV.not_a_measurement(claim)
+            if why and why != EV.OUTLINE_TAG and f["rank"] < RANK["uncontrolled"]:
+                why = None                              # a say-so about a model or a plan stays a say-so
+            if why == EV.OUTLINE_TAG and not EV.features(claim).get("theory"):
+                self.loaded["left_out"] += 1            # "this book examines ...": nothing is found, nothing proposed
+                return False
+            if why:                                     # an outline, a model's numbers or a plan, kept as evidence
+                f.update(grade="theory", rank=RANK["theory"], rel=relation_of("theory"), polarity=None,
+                         tags=[x for x in (f.get("tags") or []) if x != why] + [why])
+                self.loaded["regraded"] += 1
         row = [json.dumps(f.get(c) or [], ensure_ascii=False) if c in _JSON_COLS else f.get(c) for c in _FACT_COLS]
         try:
             self.db.execute("INSERT INTO facts VALUES (%s)" % ",".join("?" * len(_FACT_COLS)), row)
@@ -254,6 +285,15 @@ class KB:
     def facts_of(self, url):
         return [self._fact(r) for r in self.db.execute("SELECT * FROM facts WHERE url = ? ORDER BY rank DESC", (url,))]
 
+    def facts_by_id(self, ids):
+        """facts by their ids: a sentence first kept under ANOTHER question is still what this run read."""
+        ids, out = list(dict.fromkeys(ids or ())), []
+        for i in range(0, len(ids), 400):
+            part = ids[i:i + 400]
+            out += [self._fact(r) for r in self.db.execute(
+                "SELECT * FROM facts WHERE id IN (%s) ORDER BY rank DESC, t DESC" % ",".join("?" * len(part)), part)]
+        return out
+
     def facts_of_question(self, key):
         """every fact kept under this same question (this run's and earlier runs')."""
         if not key:
@@ -276,6 +316,28 @@ class KB:
         return out
 
     # ------------------------------------------------------------------ rules that change what she does
+    def known_experimenter(self, work, head_terms, term_in, need=KNOWN_MIN):
+        """RULE (חזקה): this paper, or papers that share an author with it (surname and first initial), already
+        gave her `need` verified MEASURED sentences under a named kind of outcome, each one (or its title) naming
+        the head of the question. Then the paper is on the question without asking the small model (05.12.2026:
+        it said NO to four of five papers of one series of experiments and YES to the fifth). One or two such
+        sentences are not enough: a stray sentence of a book on bureaucracies was once kept as a measurement.
+        -> the strongest of those facts, or None."""
+        mine, url = _name_keys(work.get("authors")), work.get("url")
+        held = []
+        for r in self.db.execute("SELECT * FROM facts WHERE kind = 'paper' AND verified = 1 AND rank >= ? AND "
+                                 "outcome IS NOT NULL AND outcome != '' ORDER BY rank DESC, t DESC",
+                                 (RANK["uncontrolled"],)):
+            f = self._fact(r)
+            if f["url"] != url and not (mine & _name_keys(f.get("authors"))):
+                continue
+            blob = "%s %s" % (f.get("claim") or "", f.get("title") or "")
+            if any(term_in(t, blob) for t in head_terms or ()):
+                held.append(f)
+                if len(held) >= need:
+                    return held[0]
+        return None
+
     def known_dead(self, url, days=7.0, need=2):
         """RULE dead road: the fetch failed `need` times in the last `days` days and never worked -> do not try."""
         rows = self.db.execute("SELECT ok, error FROM visits WHERE url = ? AND t >= ? AND kind != 'work'",

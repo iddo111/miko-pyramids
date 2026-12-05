@@ -162,11 +162,29 @@ _THEORY_RE = re.compile(
     r"\bspeculat|\bconjectur|\bpostulat|\bprotocol\b|\bwe suggest\b|\bmay explain\b|\bcould explain\b|"
     r"\bmultipole analysis\b|\bcalculat(?:ed|ions?)\b|\bmodel(?:ed|led|ing|ling)\b|\bconceptual\b|"
     r"\bis assumed\b|\bit is assumed\b|\bmay act as\b", re.I)
+# the sentence says in its own words that the work is a calculation: its numbers were computed, not measured
+# (05.12.2026: "the resonant response of the Great Pyramid (wavelength 200-600 m) is theoretically investigated"
+# was filed 'measured')
+_COMPUTED_RE = re.compile(r"\btheoretical(?:ly)?\b|\bnumerical(?:ly)?\b|\bsimulat(?:ed?|ions?|ing)\b|"
+                          r"\bmultipole (?:analysis|decomposition)\b|\bfinite[- ]element\b|\bfirst[- ]principles\b", re.I)
+_LAB_WORD_RE = re.compile(r"\bexperiment|\bmeasur(?:ed|ements?)\b", re.I)
+# the sentence says what a text is ABOUT, not what was found (05.12.2026: "this book examines the existence of
+# conflicting forms of knowledge within public bureaucracies ..." stood as 'controlled, against the claim')
+_OUTLINE_RE = re.compile(
+    r"\b(?:this|the present|our) (?:book|chapter|paper|article|essay|review|presentation|volume|thesis|study|work|"
+    r"report|research|project) (?:\w+ly )?(?:examines?|explores?|discuss(?:es)?|presents?|describes?|reviews?|"
+    r"offers?|argues?|considers?|address(?:es)?|outlines?|investigates?|aims?|seeks?|proposes?|introduces?|"
+    r"provides?|focus(?:es)?|deals?|surveys?|analy[sz]es?|concerns?)\b|"
+    r"\b(?:we|I) (?:review|discuss|outline|survey|describe)\b", re.I)
 # a plan is not a result: a protocol / pre-registration / "will be measured"
 _PLANNED_RE = re.compile(
     r"\bprotocol\b|\bpre-?regist|\bwill be (?:measured|tested|assessed|randomi[sz]ed|conducted|performed|compared|"
     r"recruited|evaluated|analy[sz]ed)|\bwe propose to\b|\bproposed (?:study|experiment|trial)\b|"
-    r"\bthat will be assessed\b|\baims? to (?:detect|test|measure|investigate|evaluate)\b|\bmandates\b", re.I)
+    r"\bthat will be assessed\b|\baims? to (?:detect|test|measure|investigate|evaluate)\b|\bmandates\b|"
+    # "this is my proposal for an experiment", a title "Experimental Proposal Testing the ..." (05.12.2026: kept
+    # as a measurement on physics)
+    r"\b(?:my|our|a|this|the) proposal (?:for|of) an? (?:experiment|study|trial|test)\b|\bexperimental proposal\b|"
+    r"\bproposal (?:testing|to test)\b", re.I)
 
 _AGAINST_RE = re.compile(
     r"\bno (?:statistically |scientific |credible |convincing |reliable |empirical |clear |real |such |measurable |"
@@ -493,6 +511,39 @@ def polarity_of(text):
     return "against"
 
 
+def computed_not_measured(sentence, fs=None):
+    """the sentence says in its own words that the work is a calculation (a model, a simulation) and carries
+    nothing of an experiment's statistics: its numbers were computed, not measured."""
+    fs = features(sentence) if fs is None else fs
+    return bool(_COMPUTED_RE.search(sentence or "")) and not _LAB_WORD_RE.search(sentence or "") \
+        and fs.get("p") is None and fs.get("sig") is None and not fs.get("n") and not fs.get("stats") \
+        and fs.get("control") is not True and fs.get("blinded") is not True and not fs.get("randomized")
+
+
+def outline_only(sentence, fs=None):
+    """the sentence says what a paper or a book is ABOUT ('this book examines ...') and carries no number of a
+    result: what a text is about is not what it found."""
+    fs = features(sentence) if fs is None else fs
+    return bool(_OUTLINE_RE.search(sentence or "")) and fs.get("p") is None and fs.get("sig") is None \
+        and not fs.get("n") and not fs.get("numbers")
+
+
+OUTLINE_TAG = "an outline, not a result"
+
+
+def not_a_measurement(sentence):
+    """a sentence kept as evidence that today's rules read as an outline, a model's result or a plan -> its tag,
+    else None (the knowledge base asks this of what it kept before the rule)."""
+    fs = features(sentence)
+    if outline_only(sentence, fs):
+        return OUTLINE_TAG
+    if computed_not_measured(sentence, fs):
+        return "computed, not measured"
+    if fs.get("planned") and fs.get("p") is None:
+        return "a plan, not run"
+    return None
+
+
 def number_alone_has_a_side(sentence, outcome):
     """May a measured sentence keep its direction? Yes when its WORDS give one ("no sharper than", "grew
     faster than"). A direction read from a p-value alone ("p < 0.05": for) is kept only when the sentence or its
@@ -674,6 +725,7 @@ def grade_claim(sentence, context="", scope="page", meta=None):
     said_by_others = sayso and not ours
     # "participants reported less stress than controls (not significant)" is a study's result, not hearsay
     weak_sayso = said_by_others and not strong
+    computed = computed_not_measured(sentence, fs)
     if meta.get("retracted"):
         grade = "background"
         tags.append("RETRACTED")
@@ -692,7 +744,7 @@ def grade_claim(sentence, context="", scope="page", meta=None):
         tags.append("pooled review")
     elif fs.get("replication") == "yes" and (measured or fs.get("polarity") or fs.get("empirical")):
         grade = "replicated"
-    elif measured:
+    elif measured and not computed:
         if design.get("blinded") is True and design.get("control") is not False:
             grade = "blinded"
         elif design.get("control") is True or design.get("randomized"):
@@ -707,12 +759,18 @@ def grade_claim(sentence, context="", scope="page", meta=None):
         grade = "theory"
     else:
         grade = "background"
+    if RANK[grade] >= EVIDENCE_FROM and outline_only(sentence, fs):
+        grade = "theory" if fs.get("theory") else "background"      # what a text is about is not what it found
+        if grade == "theory":
+            tags.append(OUTLINE_TAG)
     planned = bool(fs.get("planned") or (scope == "work" and (
         fc.get("planned") or _PLANNED_RE.search(meta.get("title") or ""))))
     if planned and fs.get("p") is None and (RANK[grade] >= EMPIRICAL_FROM
                                             or (grade == "anecdote" and not said_by_others)):
         grade = "theory"                                # a plan is not a result
         tags.append("a plan, not run")
+    if computed and grade == "theory":
+        tags.append("computed, not measured")
     polarity = None if question_form else fs.get("polarity")
     if polarity is None and grade == "anecdote" and own and not question_form \
             and _CLAIMS_RE.search(sentence) and not _DENIES_RE.search(sentence):

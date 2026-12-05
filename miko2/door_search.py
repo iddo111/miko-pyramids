@@ -155,6 +155,7 @@ W_UNVERIFIED_CLAIM = 0.3
 W_NEW_DOMAIN = 0.5
 W_PRIMARY_PAGE = 1.0
 W_CONTRADICTION_RESOLVED = 1.5
+W_EVIDENCE = 1.0          # times the evidence value of a page's verified sentences (EVIDENCE_VALUE by grade)
 C_DEAD_END = -0.5
 C_FETCH_FAIL = -0.5
 C_REJECTED_CLAIM = -0.3
@@ -2682,8 +2683,9 @@ def gather_seeds(question, run_dir, ddg_n=8, entities=None, sources=None):
 
 # SMART: what a resumed run needs back (the paper asks already made, the subject's one-line description ...)
 _SMART_KEYS = ("qkey", "subjects", "api_seeds", "refill_plan", "refills", "works_queued", "gloss",
-               "web_since_refill", "smart_n", "new_fact_ids", "arms_run", "cited_asked", "works_pool",
-               "oa_asks", "asks_resting", "asks_cached", "paper_pages_queued", "bare_pool", "bare_queued",
+               "web_since_refill", "smart_n", "new_fact_ids", "run_fact_ids", "arms_run", "asks_planned",
+               "cited_asked", "works_pool", "oa_asks", "asks_resting", "asks_cached", "paper_pages_queued",
+               "bare_pool", "bare_queued",
                "phrases", "phrases_asked", "phrases_titled")
 
 
@@ -3080,6 +3082,7 @@ def _queue_works(state, run_dir, limit=WORKS_PER_REFILL):
         item = _seed_item(w["url"], it.get("reason") or "paper", q, w.get("title") or "", True)
         item["work"] = w
         item["arm"] = it.get("arm")
+        item["ask"] = it.get("ask")
         if _dv is not None:
             item["dv"] = _dv.paper_note(q, w.get("title") or "", w.get("src") or "")
         state["seed_queue"].insert(at, item)
@@ -3231,7 +3234,7 @@ def _queue_bare(state, run_dir, limit=2):
             continue
         item = _seed_item(url, "paper page (an index knows it by title only)", q, title, True)
         item.update({"paper_page": True, "bare": True, "paper_meta": _work_meta(w), "paper_abstract": "",
-                     "paper_url": url, "arm": it.get("arm")})
+                     "paper_url": url, "arm": it.get("arm"), "ask": it.get("ask")})
         state["seed_queue"].insert(0, item)
         state["bare_queued"] = state.get("bare_queued", 0) + 1
         n += 1
@@ -3258,7 +3261,7 @@ def _refill(state, run_dir):
     oa_max = int(os.environ.get("MIKO_OA_ASKS", 20 if os.environ.get("OPENALEX_API_KEY") else OA_ASKS))
     queued = _queue_works(state, run_dir) or _queue_bare(state, run_dir)
     while not queued and plan and state.get("refills", 0) < max_asks:
-        ask = _arm_pick(state, plan)
+        ask = _arm_pick(state, plan, run_dir)
         src = ask.get("src", "openalex")
         if ask["kind"] == "api":
             kw = {"api_url": ask["url"]}
@@ -3266,6 +3269,8 @@ def _refill(state, run_dir):
             kw = {"cites": ask["id"], "n": 25}
         elif ask["kind"] == "bare":
             kw = {"query": ask["q"], "n": 20, "bare": True}
+            if ask.get("page", 1) > 1:
+                kw["page"] = ask["page"]
         else:
             kw = {"query": ask["q"], "n": _E.PAPER_BATCH.get(src, 20), "page": ask.get("page", 1)}
         if _E.cached(src, **kw) is None:                   # a new ask: it costs the index's budget
@@ -3292,7 +3297,7 @@ def _refill(state, run_dir):
                 continue
             known.append(nu)
             (state.setdefault("bare_pool", []) if w.get("bare") else pool).append(
-                {"w": w, "reason": reason, "arm": ask.get("arm")})
+                {"w": w, "reason": reason, "arm": ask.get("arm"), "ask": ask})
             fresh += 1
         log_event(run_dir, "paper_ask", ask={k: v for k, v in ask.items() if k != "url"}, found=len(works),
                   new=fresh, error=err, cached=from_cache)
@@ -3300,7 +3305,7 @@ def _refill(state, run_dir):
             plan.append(dict(ask, again=1))        # a free index that hiccuped (a timeout, HTTP 503): once more, later
         if ask["kind"] == "search" and src != "openalex" and ask.get("page", 1) < 2 \
                 and len(works) >= _E.PAPER_BATCH.get(src, 20):
-            plan.append(dict(ask, page=ask.get("page", 1) + 1))      # a rich free ask: its next page, later
+            _next_page(state, ask, False)                  # a rich free ask: its next page, later
         queued = _queue_works(state, run_dir) or _queue_bare(state, run_dir)
     state["web_since_refill"] = 0
     return queued
@@ -3309,19 +3314,125 @@ def _refill(state, run_dir):
 WEB_PAGES_PER_REFILL = 3     # after this many web pages the paper index is asked again (papers get their turn)
 
 
-def _arm_pick(state, plan):
-    """which ask next: the plan's own order (the reinforcement piece replaces this with the learned arms)."""
-    return plan.pop(0)
+# REINFORCEMENT over the kinds of ask (a bandit, UCB1 form; classic, no model). An 'arm' is an index with a way
+# of asking it ('crossref:titles', 'epmc:learned', 'pubmed:plain'). Its reward is the evidence value of each
+# paper it brought (0 for a paper judged off the question). The lesson is kept between runs in
+# state/kb/arms.jsonl (append-only text). Off: MIKO_ARMS=0 (the plan's own order).
+ARMS_FILE = "arms.jsonl"
+ARM_WINDOW = 4                            # the next ask is the best of this many at the head of the plan
+ARM_PRIOR_N, ARM_PRIOR_MEAN = 2.0, 1.0    # a kind never tried counts as two papers worth 1.0 each (optimism)
+ARM_BONUS = 0.5                           # how much a kind tried little is preferred
+ARM_MAX_PAGE = 4                          # an ask whose papers carried evidence gets its next page, up to this
+
+
+def _arms_prior(state):
+    """what each kind of ask brought in earlier runs, all questions together: {arm: [papers, value]}."""
+    if "arms_prior" not in state:
+        prior = {}
+        folder = getattr(_SM.get("kb"), "folder", None)
+        if folder:
+            try:
+                with open(os.path.join(folder, ARMS_FILE), encoding="utf-8") as fh:
+                    for line in fh:
+                        try:
+                            r = json.loads(line)
+                            a = prior.setdefault(str(r["arm"]), [0, 0.0])
+                            a[0] += int(r.get("n", 0))
+                            a[1] += float(r.get("sum", 0.0))
+                        except (ValueError, KeyError, TypeError):
+                            continue
+            except OSError:
+                pass
+        state["arms_prior"] = prior
+    return state["arms_prior"]
+
+
+def _arm_score(state, arm):
+    """the mean value of one paper this kind of ask brought (earlier runs + this run, with the optimistic
+    prior) plus the bonus for a kind tried little."""
+    prior = _arms_prior(state)
+    run_all = state.get("arms_run") or {}
+    pn, ps = prior.get(arm, (0, 0.0))
+    run = run_all.get(arm) or {"n": 0, "sum": 0.0}
+    n, v = pn + run["n"], ps + run["sum"]
+    total = sum(x[0] for x in prior.values()) + sum(x["n"] for x in run_all.values())
+    return (v + ARM_PRIOR_N * ARM_PRIOR_MEAN) / (n + ARM_PRIOR_N) + ARM_BONUS * math.sqrt(math.log(total + 2.0) / (n + 1.0))
+
+
+def _arm_pick(state, plan, run_dir=None):
+    """which ask next: among the first few of the plan, the kind of ask that has paid best so far."""
+    if not _smart("ARMS") or len(plan) < 2:
+        return plan.pop(0)
+    win = plan[:ARM_WINDOW]
+    best = max(range(len(win)), key=lambda i: (_arm_score(state, win[i].get("arm") or "?"), -i))
+    if best and run_dir:
+        state["arm_jumps"] = state.get("arm_jumps", 0) + 1
+        log_event(run_dir, "arm_pick", arm=win[best].get("arm"), score=round(_arm_score(state, win[best].get("arm") or "?"), 3),
+                  over=win[0].get("arm"), over_score=round(_arm_score(state, win[0].get("arm") or "?"), 3))
+    return plan.pop(best)
+
+
+def _ask_key(ask):
+    return "%s|%s|%s|%d" % (ask.get("kind"), ask.get("src", "openalex"), ask.get("q") or "", ask.get("page", 1))
+
+
+def _next_page(state, ask, at_head):
+    """plan the next page of this ask, once per run. Planned already and still waiting: at_head moves it to the
+    head of the plan. -> True when it was planned now."""
+    plan = state.get("refill_plan")
+    if plan is None:
+        return False
+    nxt = {k: v for k, v in dict(ask, page=ask.get("page", 1) + 1).items() if k not in ("next_asked", "again")}
+    key = _ask_key(nxt)
+    planned = state.setdefault("asks_planned", [])
+    if key in planned:
+        for i, a in enumerate(plan):
+            if at_head and i and _ask_key(a) == key:
+                plan.insert(0, plan.pop(i))
+                break
+        return False
+    planned.append(key)
+    plan.insert(0 if at_head else len(plan), nxt)
+    return True
 
 
 def _arm_reward(state, cand, reward):
-    """what the paper this ask brought was worth (the reinforcement piece keeps it between runs)."""
+    """what the paper this ask brought was worth. An ask whose paper carried evidence gets its next page at
+    the head of the plan (once): the reward decides where the rest of the budget goes."""
     arm = cand.get("arm") if isinstance(cand, dict) else None
     if not arm:
         return
     a = state.setdefault("arms_run", {}).setdefault(arm, {"n": 0, "sum": 0.0})
     a["n"] += 1
     a["sum"] = round(a["sum"] + float(reward), 4)
+    ask = cand.get("ask")
+    if reward > 0 and _smart("ARMS") and isinstance(ask, dict) and ask.get("kind") in ("search", "bare") \
+            and ask.get("src") in ("crossref", "pubmed") and ask.get("page", 1) < ARM_MAX_PAGE:
+        _next_page(state, ask, True)
+
+
+def _arms_save(state, run_dir):
+    """this run's lesson per kind of ask, appended to the file the next run reads. -> the table as it now stands."""
+    run_all = state.get("arms_run") or {}
+    folder = getattr(_SM.get("kb"), "folder", None)
+    prior = _arms_prior(state)                 # read BEFORE this run is appended (else it counts twice)
+    if run_all and folder and _smart("ARMS"):
+        try:
+            os.makedirs(folder, exist_ok=True)
+            with open(os.path.join(folder, ARMS_FILE), "a", encoding="utf-8") as fh:
+                for arm in sorted(run_all):
+                    fh.write(json.dumps({"t": time.strftime("%Y-%m-%d %H:%M:%S"), "qkey": state.get("qkey", ""),
+                                         "arm": arm, "n": run_all[arm]["n"], "sum": run_all[arm]["sum"]},
+                                        ensure_ascii=False, sort_keys=True) + "\n")
+        except OSError as e:
+            log_event(run_dir, "smart_error", where="arms_save", error=str(e)[:160])
+    table = {}
+    for arm in sorted(set(run_all) | set(prior)):
+        pn, ps = prior.get(arm, (0, 0.0))
+        r = run_all.get(arm) or {"n": 0, "sum": 0.0}
+        table[arm] = {"papers": pn + r["n"], "value": round(ps + r["sum"], 2),
+                      "this_run": [r["n"], r["sum"]], "score": round(_arm_score(state, arm), 3)}
+    return table
 
 
 def _verbatim_in(claim, text):
@@ -3360,7 +3471,7 @@ def _queue_paper_page(state, work, cand, run_dir):
     item = _seed_item(url, "paper page (the full text of a paper judged on the question)", state["question"],
                       work.get("title") or "", True)
     item.update({"paper_page": True, "paper_meta": _work_meta(work), "paper_abstract": work.get("abstract") or "",
-                 "paper_url": work.get("url") or url, "arm": cand.get("arm")})
+                 "paper_url": work.get("url") or url, "arm": cand.get("arm"), "ask": cand.get("ask")})
     state["seed_queue"].insert(0, item)
     state["paper_pages_queued"] = state.get("paper_pages_queued", 0) + 1
     log_event(run_dir, "paper_page_queued", url=url, title=(work.get("title") or "")[:120])
@@ -3437,6 +3548,7 @@ def _grade_page(state, res, verdicts, work, kb, run_dir, logic_on=True, meta=Non
             "effect": ev.get("effect"), "hearsay": 1 if ev.get("hearsay") else None, "tags": ev.get("tags") or [],
             "checks": ev.get("checks") or [], "conf_named": ev.get("conf_named") or [],
             "conf_missing": ev.get("conf_missing") or []})
+        state.setdefault("run_fact_ids", []).append(KBM.fact_id(src_url, v["claim"]))   # new or known
         if new:
             state.setdefault("new_fact_ids", []).append(KBM.fact_id(src_url, v["claim"]))
     sn["evidence"] = sn.get("evidence", 0) + n_ev
@@ -3463,7 +3575,10 @@ def _smart_finish(state, run_dir, stopped_by=""):
     n_f = n_s = saved = 0
     if kb is not None:
         pool = {}
-        for f in kb.facts_of_question(state.get("qkey", "")) + kb.facts_about(terms, _term_in_text):
+        # ... and what THIS run read, also when the sentence was first kept under another question (05.12.2026:
+        # a controlled result read again under a new question was printed as background)
+        for f in (kb.facts_of_question(state.get("qkey", "")) + kb.facts_by_id(state.get("run_fact_ids"))
+                  + kb.facts_about(terms, _term_in_text)):
             pool.setdefault(f["id"], f)
         facts = list(pool.values())
         n_f, n_s = kb.count()
@@ -3492,11 +3607,13 @@ def _smart_finish(state, run_dir, stopped_by=""):
            "learned_phrases": list(state.get("phrases_asked") or []),
            "titled_phrases": [x for x in (state.get("phrases_titled") or [])
                               if x not in (state.get("phrases_asked") or [])],
-           "recalled": sn.get("recalled", 0), "evidence_sentences": sn.get("evidence", 0),
+           "recalled": sn.get("recalled", 0), "known_people": sn.get("known_people", 0),
+           "evidence_sentences": sn.get("evidence", 0),
            "measured_sentences": sn.get("measured", 0), "number_checks": sn.get("number_checks", 0),
            "number_fails": sn.get("number_fails", 0), "kb_dead_skips": sn.get("kb_dead_skips", 0),
            "asks": state.get("refills", 0), "kb_facts": n_f, "kb_sources": n_s, "kb_new": len(new_ids),
-           "facts_on_question": len(facts), "beliefs": beliefs, "arms": state.get("arms_run") or {},
+           "facts_on_question": len(facts), "beliefs": beliefs, "arms": _arms_save(state, run_dir),
+           "arm_jumps": state.get("arm_jumps", 0),
            "subjects": state.get("subjects"), "gloss": state.get("gloss")}
     log_event(run_dir, "smart_finish", stopped_by=stopped_by, **{k: v for k, v in rep.items() if k != "gloss"})
     return text, rep
@@ -3648,8 +3765,17 @@ def door_crawl(D, page_cap=None, stop_fn=None):
                           n_evidence=_seen.get("n_evidence"))
                 continue
             res = _work_page(work)
-            _rel, _why_rel = _work_relevant(state["question"], res["model_title"], res["model_text"],
-                                            state.get("gloss", ""))
+            # RULE known experimenter: what she already holds from these people decides before the small model
+            _held = (kb.known_experimenter(work, _specific_terms(state["question"])[:2], _term_in_text)
+                     if kb is not None and _smart("KNOWN") else None)
+            if _held:
+                _rel, _why_rel = True, "kb: its people measured this subject before"
+                sn["known_people"] = sn.get("known_people", 0) + 1
+                log_event(run_dir, "kb_known_experimenter", url=res["url"], title=res["title"][:120],
+                          held=_held.get("url"), held_grade=_held.get("grade"))
+            else:
+                _rel, _why_rel = _work_relevant(state["question"], res["model_title"], res["model_text"],
+                                                state.get("gloss", ""))
             if not _rel:
                 sn["works_off_topic"] = sn.get("works_off_topic", 0) + 1
                 if kb is not None:
@@ -3813,6 +3939,11 @@ def door_crawl(D, page_cap=None, stop_fn=None):
         rp = state["reward_parts"]
         if smart:
             rp["evidence_claims"] = rp.get("evidence_claims", 0) + n_evidence
+            # REINFORCEMENT: the reward every learner of the road gets (the link brain, the live rank, the
+            # domain prior, trust) now weighs a sentence by its evidence grade -- a controlled result is worth
+            # more than a true trivia line (05.12.2026: 'verified 4' was four lines of an encyclopedia lead)
+            rp["evidence_value"] = round(rp.get("evidence_value", 0.0) + ev_value, 3)
+            page_reward += W_EVIDENCE * ev_value
         rp["verified_claims"] += n_verified
         rp["unverified_claims"] += n_unverified
         rp["rejected_claims"] += n_rejected
@@ -3905,6 +4036,7 @@ def door_crawl(D, page_cap=None, stop_fn=None):
                         + W_UNVERIFIED_CLAIM * n_unverified
                         + C_REJECTED_CLAIM * n_rejected
                         + W_CONTRADICTION_RESOLVED * resolved
+                        + (W_EVIDENCE * ev_value if smart else 0.0)
                         + (C_DEAD_END if not claims else 0.0))
         _live_observe(cand, page_reward)
         brain.learn(page_reward)
@@ -4162,6 +4294,7 @@ def door_finish(D, bonus=0.0, synthesis=None, extra=None):
               + C_REJECTED_CLAIM * rp["rejected_claims"]
               + C_DEAD_END * rp["dead_ends"]
               + C_FETCH_FAIL * rp["fetch_fails"]
+              + W_EVIDENCE * rp.get("evidence_value", 0.0)
               + C_SECOND * elapsed
               + bonus)
     log_event(run_dir, "reward", total=round(reward, 3), bonus=bonus,
@@ -4281,11 +4414,12 @@ def render_report_text(report):
     r = report["reward"]
     out.append("REWARD %.3f (verified %d, unverified %d, rejected %d, "
                "new domains %d, primary %d, contradictions resolved %d, "
-               "dead ends %d, fetch fails %d, time %.2f)"
+               "dead ends %d, fetch fails %d, time %.2f%s)"
                % (r["total"], r["verified_claims"], r["unverified_claims"],
                   r["rejected_claims"], r["new_domains"], r["primary_pages"],
                   r["contradictions_resolved"], r["dead_ends"],
-                  r["fetch_fails"], r["time_cost"]))
+                  r["fetch_fails"], r["time_cost"],
+                  (", evidence value %.1f" % r["evidence_value"]) if r.get("evidence_value") else ""))
     sm = report.get("smart")
     if sm:
         out.append("SMART: %d paper(s) read as their own source (%d more judged off the question, %d recalled from "
@@ -4305,7 +4439,18 @@ def render_report_text(report):
                       (("; asked the libraries with names learned from the papers: %s"
                         % ", ".join(sm["learned_phrases"])) if sm.get("learned_phrases") else "")
                       + (("; asked the title lists with a name from one measured paper: %s"
-                          % ", ".join(sm["titled_phrases"])) if sm.get("titled_phrases") else "")))
+                          % ", ".join(sm["titled_phrases"])) if sm.get("titled_phrases") else "")
+                      + (("; %d paper(s) let in by the knowledge base, not the small model (their people "
+                          "measured this subject before)" % sm["known_people"]) if sm.get("known_people") else "")))
+        paid = sorted(((a, d) for a, d in (sm.get("arms") or {}).items() if d.get("this_run", [0])[0]),
+                      key=lambda x: (-x[1]["this_run"][1], x[0]))
+        if paid:
+            out.append("ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean "
+                       "value of one paper over all runs): %s%s"
+                       % ("; ".join("%s %d / %.1f / %.2f" % (a, d["this_run"][0], d["this_run"][1],
+                                                              d["value"] / max(d["papers"], 1)) for a, d in paid[:8]),
+                          ("; the lesson moved an ask ahead of the plan's order %d time(s)" % sm["arm_jumps"])
+                          if sm.get("arm_jumps") else ""))
     dv = report.get("david")
     if dv:
         ex, sur = dv.get("paper_exam") or {}, dv.get("surprise") or {}

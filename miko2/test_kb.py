@@ -22,7 +22,7 @@ U = "https://x.org/page"
 Q = "pyramid razor"
 FIRST = "The first blade stayed sharp."            # a sentence that still says something when it is read again
 LOADED0 = {"facts": 0, "visits": 0, "bad_lines": 0, "left_out": 0, "turned": 0, "kinds_dropped": 0,
-           "undirected": 0}
+           "undirected": 0, "regraded": 0}
 
 
 def _kb(folder=None):
@@ -588,3 +588,99 @@ def test_a_paper_is_filed_under_the_kind_most_of_its_sentences_name():
             {"kind": "page", "outcome": "growth"}]
     assert KBM.source_outcome(page, page[0]) == "sharpness"         # a page: the sentence's own kind
     assert KBM.source_outcome([], None) is None
+
+
+
+# ---------------------------------------------------------------- rule: known experimenter; facts by id; a model's numbers
+GAS = "The gas concentration at the pyramid apex differed from the control point (p = 0.006)."
+
+
+def _takagi(kb, n=3, **kw):
+    """n measured sentences of one paper of the series (three make its people known)."""
+    for i in range(n):
+        f = dict(url="https://doi.org/t1", claim=GAS if i == 0 else "%s Run %d." % (GAS, i), grade="controlled",
+                 polarity="for", kind="paper", verified=1, outcome="biosensor", qkey="pyramid razor",
+                 authors=["Osamu Takagi", "Masamichi Sakamoto"], title="Potential Power of the Pyramidal Structure")
+        f.update(kw)
+        kb.add_fact(f)
+
+
+def test_a_paper_of_people_who_measured_the_subject_before_is_on_the_question():
+    kb, _ = _kb()
+    _takagi(kb)
+    head = ["pyramid", "power"]
+    for names in (["Osamu Takagi"], ["O. Takagi", "K. Kokubo"], ["Takagi O", "Kokubo K"]):       # the indexes' spellings
+        got = kb.known_experimenter({"url": "https://doi.org/t2", "authors": names}, head, _has)
+        assert got and got["url"] == "https://doi.org/t1"
+    assert kb.known_experimenter({"url": "https://doi.org/x", "authors": ["Hiroshi Takagi"]}, head, _has) is None   # a namesake
+    assert kb.known_experimenter({"url": "https://doi.org/x", "authors": ["Song Bai"]}, head, _has) is None
+    assert kb.known_experimenter({"url": "https://doi.org/x", "authors": []}, head, _has) is None
+    # the same paper met again under another question needs no author at all
+    assert kb.known_experimenter({"url": "https://doi.org/t1", "authors": []}, head, _has)["url"] == "https://doi.org/t1"
+    # the held sentence must be about THIS subject
+    assert kb.known_experimenter({"url": "https://doi.org/t2", "authors": ["Osamu Takagi"]}, ["orgone"], _has) is None
+
+
+def test_only_a_verified_measured_sentence_under_a_named_kind_makes_a_known_experimenter():
+    w = {"url": "https://doi.org/t2", "authors": ["Osamu Takagi"]}
+    for change in (dict(grade="anecdote"), dict(outcome=None), dict(verified=0), dict(kind="page")):
+        kb, _ = _kb()
+        _takagi(kb, **change)
+        assert kb.known_experimenter(w, ["pyramid"], _has) is None, change
+    kb, _ = _kb()
+    _takagi(kb, n=2)                                    # one or two sentences are a stray, not a record
+    assert kb.known_experimenter(w, ["pyramid"], _has) is None
+    kb.add_fact(dict(url="https://doi.org/t0", claim="The pyramid effect on the biosensors was significant (p = 0.01).",
+                     grade="uncontrolled", kind="paper", verified=1, outcome="biosensor", authors=["O. Takagi"]))
+    assert kb.known_experimenter(w, ["pyramid"], _has)["grade"] == "controlled"       # the third, from another paper of his
+
+
+def test_surnames_in_every_spelling_of_the_indexes():
+    assert K._surnames(["Osamu Takagi", "Takagi O", "O. Takagi", "Sakamoto MK"]) == {"takagi", "sakamoto"}
+    assert K._name_keys(["Osamu Takagi", "Takagi O", "O. Takagi"]) == {("takagi", "o")}
+    assert K._name_keys(["Plato", ""]) == set()
+    a = dict(url="https://a", authors=["Takagi O"])                  # one record from Europe PMC, one from OpenAlex
+    assert K.same_group(a, dict(url="https://b", authors=["Osamu Takagi"]))
+    assert not K.same_group(a, dict(url="https://b", authors=["Okada Olivia"]))
+
+
+def test_facts_by_id_brings_a_sentence_kept_under_another_question():
+    kb, _ = _kb()
+    _takagi(kb)
+    fid = K.fact_id("https://doi.org/t1", GAS)
+    assert kb.facts_of_question("another question") == []
+    assert [f["claim"] for f in kb.facts_by_id([fid, fid, "no such id"])] == [GAS]
+    assert kb.facts_by_id([]) == [] and kb.facts_by_id(None) == []
+
+
+def test_a_models_numbers_kept_as_a_measurement_are_read_again_as_computed(tmp_path):
+    model = ("Resonant response of the Great Pyramid interacting with external electromagnetic waves of the radio "
+             "frequency range (the wavelength range is 200-600 m) is theoretically investigated.")
+    kb = _file(tmp_path, [dict(url="https://doi.org/b1", claim=model, grade="uncontrolled", kind="paper",
+                               outcome="physics", polarity="for"),
+                          dict(url="https://doi.org/p1", grade="uncontrolled", kind="paper", outcome="physics",
+                               claim="This is my proposal for an experiment on the magnetic field of the Great Pyramid."),
+                          dict(url="https://doi.org/t1", claim=GAS, grade="controlled", kind="paper", polarity="for",
+                               outcome="biosensor")])
+    assert kb.loaded == dict(LOADED0, facts=3, regraded=2)
+    plan = kb.facts_of("https://doi.org/p1")[0]
+    assert plan["grade"] == "theory" and plan["tags"] == ["a plan, not run"]
+    f = kb.facts_of("https://doi.org/b1")[0]
+    assert (f["grade"], f["rank"], f["rel"], f["polarity"]) == ("theory", K.RANK["theory"], "proposes", None)
+    assert "computed, not measured" in f["tags"]
+    assert kb.facts_of("https://doi.org/t1")[0]["grade"] == "controlled"
+
+
+def test_a_kept_outline_sentence_is_left_out_or_read_as_a_proposal(tmp_path):
+    book = ("Answering the question of why reforms have failed, this book examines the existence of conflicting forms "
+            "of knowledge within public bureaucracies and the ways these systems preserve managerial control.")
+    idea = "This paper proposes a hypothesis that large pyramidal stone structures may act as antennas."
+    kb = _file(tmp_path, [dict(url="https://b/1", claim=book, grade="controlled", polarity="against", kind="paper",
+                               outcome="preservation"),
+                          dict(url="https://i/1", claim=idea, grade="anecdote", polarity="for", kind="paper"),
+                          dict(url="https://t/1", claim=GAS, grade="controlled", kind="paper", polarity="for",
+                               outcome="biosensor")])
+    assert kb.loaded == dict(LOADED0, facts=2, left_out=1, regraded=1)
+    assert kb.facts_of("https://b/1") == []
+    f = kb.facts_of("https://i/1")[0]
+    assert f["grade"] == "theory" and f["polarity"] is None and f["tags"] == ["an outline, not a result"]

@@ -20,6 +20,7 @@ except Exception:                                       # the layer is optional
 
 R = EV.RANK
 MAX_MEASURED, MAX_SAID, MAX_PER_SOURCE = 14, 6, 3
+MAX_NO_SIDE, MAX_COMPUTED = 6, 5      # lines of the two short lists under the sugya
 
 
 def meta_of(f):
@@ -119,6 +120,24 @@ def _fact_lines(f, new_ids, q_terms, term_in):
     return out
 
 
+def _few(facts, cap, new_ids, q_terms, term_in, per_source=2):
+    """a short list: the sentences that carry most of the question's own words first (the paper the question
+    names comes before a neighbour's), at most per_source of one source, cap lines in all."""
+    def near(f):
+        text = " ".join([f.get("claim") or "", f.get("title") or "", " ".join(f.get("authors") or []),
+                         str(f.get("year") or "")])
+        return sum(1 for t in (q_terms or ()) if term_in and term_in(t, text))
+    out, per = [], {}
+    for f in sorted(_order(facts), key=lambda f: -near(f)):          # the sort is stable: _order breaks ties
+        if per.get(f.get("url"), 0) >= per_source or len(out) >= cap:
+            continue
+        per[f.get("url")] = per.get(f.get("url"), 0) + 1
+        out.append(_fact_lines(f, new_ids, q_terms, term_in)[0])
+    if len(facts) > len(out):
+        out.append("  (+%d more in the knowledge base)" % (len(facts) - len(out)))
+    return out
+
+
 def render(question, facts, new_ids=(), q_terms=(), term_in=None, legacy_body="", kb_line=""):
     """the finding text. facts: every kept sentence on this question (this run + what the knowledge base
     already held); legacy_body: the old 'Verified / not yet verified' text for the sentences with no evidence."""
@@ -130,6 +149,12 @@ def render(question, facts, new_ids=(), q_terms=(), term_in=None, legacy_body=""
     if use_sugya and (measured or said):
         lines += [""] + SG.render(SG.build(facts, q_terms, term_in, question=question), new_ids,
                                     tag_of=lambda f: tag_of(f, q_terms, term_in))
+        # the sugya lays out who says FOR and who AGAINST; a measured line that takes no side had no place in
+        # it and was not printed at all (05.12.2026: the paper a question named was missing from its finding)
+        no_side = [f for f in measured if f.get("polarity") not in ("for", "against")]
+        if no_side:
+            lines += ["", "MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against):"]
+            lines += _few(no_side, MAX_NO_SIDE, new_ids, q_terms, term_in)
     else:
         if measured:
             # source by source (strongest source first), a few sentences of each: one group with thirty
@@ -155,6 +180,10 @@ def render(question, facts, new_ids=(), q_terms=(), term_in=None, legacy_body=""
                 lines += _fact_lines(f, new_ids, q_terms, term_in)
             if len(said) > MAX_SAID:
                 lines.append("  (+%d more in the knowledge base)" % (len(said) - MAX_SAID))
+    computed = [f for f in facts if f.get("rank", 0) == R["theory"]]
+    if computed:
+        lines += ["", "COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):"]
+        lines += _few(computed, MAX_COMPUTED, new_ids, q_terms, term_in)
     if legacy_body:
         lines += ["", "BACKGROUND (true to the page; no experiment in the sentence):", legacy_body]
     if kb_line:

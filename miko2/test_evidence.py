@@ -280,3 +280,37 @@ def test_a_direction_read_from_a_p_value_alone_needs_a_kind_of_thing():
     words = "With control protocols in place, there was no significant difference between items in pyramids and items outside."
     assert g(words)["polarity"] == "against" and "outcome" not in g(words)   # its own words give the direction
     assert EV.number_alone_has_a_side(CUBITS, "growth") and not EV.number_alone_has_a_side(CUBITS, None)
+
+
+def test_a_models_numbers_are_computed_not_measured():
+    """the paper a question named ('... is theoretically investigated', wavelength 200-600 m) was filed 'measured'."""
+    model = ("Resonant response of the Great Pyramid interacting with external electromagnetic waves of the radio "
+             "frequency range (the wavelength range is 200-600 m) is theoretically investigated.")
+    ev = EV.grade_claim(model, model, "work", {})
+    assert ev["grade"] == "theory" and "computed, not measured" in ev["tags"] and "polarity" not in ev
+    sim = "Numerical simulations show that the field inside the chamber increased by 40 %."
+    assert g(sim)["grade"] == "theory" and EV.computed_not_measured(sim)
+    # an experiment that names its simulation, or carries its own statistics, is still an experiment
+    lab = "Measured field strength agreed with the numerical simulations within 5 % (n = 12)."
+    assert not EV.computed_not_measured(lab) and EV.RANK[g(lab)["grade"]] >= EV.EMPIRICAL_FROM
+    stat = "The simulated and observed groups differed significantly (p = 0.01)."
+    assert not EV.computed_not_measured(stat)
+    assert not EV.computed_not_measured("Seeds under the pyramid germinated faster than the controls.")
+
+
+def test_what_a_text_is_about_is_not_what_it_found():
+    """a book on public bureaucracies stood 'controlled, against the claim, on preservation' for this sentence."""
+    book = ("Answering the question of why management reforms over the past century have failed on their own terms, "
+            "this book examines the existence of conflicting forms of knowledge within public bureaucracies, how these "
+            "perspectives interact (or fail to interact), and the ways in which these systems preserve managerial control.")
+    ev = EV.grade_claim(book, book, "work", {})
+    assert ev["grade"] == "background" and "polarity" not in ev and EV.outline_only(book)
+    assert g("This paper proposes a hypothesis that large pyramidal stone structures may act as antennas.")["grade"] == "theory"
+    said = "This paper proposes a mathematical reconstruction of that claim using the octonions."     # was 'anecdote'
+    ev = g(said)
+    assert ev["grade"] == "theory" and EV.OUTLINE_TAG in ev["tags"] and "polarity" not in ev
+    # a sentence that opens the same way but carries the result's own numbers is a result
+    res = "This study examines 40 blades and found that the pyramid group was no sharper than the control group (p = 0.6)."
+    assert not EV.outline_only(res) and g(res)["grade"] == "controlled" and g(res)["polarity"] == "against"
+    assert not EV.outline_only("Seeds under the pyramid germinated faster than the controls.")
+    assert EV.not_a_measurement(book) == EV.OUTLINE_TAG and EV.not_a_measurement(res) is None
