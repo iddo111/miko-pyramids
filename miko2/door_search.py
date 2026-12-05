@@ -4471,6 +4471,9 @@ def render_report_text(report):
                          if sm.get("treatment_rule") else "")))
         paid = sorted(((a, d) for a, d in (sm.get("arms") or {}).items() if d.get("this_run", [0])[0]),
                       key=lambda x: (-x[1]["this_run"][1], x[0]))
+        out.append("OPENALEX: %d ask(s) this run, limit %s, own key %s"
+                   % (sm.get("oa_asks", 0), os.environ.get("MIKO_OA_ASKS") or (20 if os.environ.get("OPENALEX_API_KEY") else OA_ASKS),
+                      "yes" if os.environ.get("OPENALEX_API_KEY") else "no"))
         if paid:
             out.append("ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean "
                        "value of one paper over all runs): %s%s"
