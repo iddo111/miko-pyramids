@@ -1,6 +1,6 @@
 QUESTION: pyramid energy practical use building a test pyramid controlled blinded measurement
-run 20261205-023938-pyramid-energy-practical-use-building-a -- 28 page(s) read (budget 80 / 25.0 min), depth 3, 625.4s, stopped by budget [brain=miko logic=False]
-REWARD -3.454 (verified 0, unverified 16, rejected 0, new domains 15, primary 6, contradictions resolved 0, dead ends 20, fetch fails 11, time -6.25)
+run 20261205-040056-pyramid-energy-practical-use-building-a -- 28 page(s) read (budget 80 / 25.0 min), depth 3, 631.2s, stopped by budget [brain=miko logic=False]
+REWARD -3.512 (verified 0, unverified 16, rejected 0, new domains 15, primary 6, contradictions resolved 0, dead ends 20, fetch fails 11, time -6.31)
 
 No sentence I read passed the logic checks -- from the pages, NOT verified:
 - The Pyramid Complex of Saqqara is also a great masterpiece of architectural design, for it contains the first monumental stone building ever constructed and the first pyramid ever built (the Pyramid of Djoser, or the Step Pyramid). [https://whc.unesco.org/en/list/86/]
@@ -32,7 +32,7 @@ No sentence I read passed the logic checks -- from the pages, NOT verified:
 - https://wikishootme.toolforge.org/#q=Q12508&main_commons_category=Giza_pyramid_complex -- robots: disallowed by robots.txt (guided pick from https://commons.wikimedia.org/wiki/Giza_pyramid_complex)
 - https://overpass-api.de/api/interpreter?data=%5Bout%3Acustom%5D%3Brel%5Bwikidata%3DQ37200%5D%3Bif%28count%28relations%29%3D%3D0%29%7Bway%5Bwikidata%3DQ37200%5D%3Bif%28count%28ways%29%3D%3D0%29%7Bnode%5Bwikidata%3DQ37200%5D%3B%7D%3B%7D%3Bout%201%3B -- robots: disallowed by robots.txt (guided pick from https://commons.wikimedia.org/wiki/Great_Pyramid_of_Giza)
 - https://doi.org/10.1177/1745691610369474 -- HTTP 403 (guided pick from https://api.openalex.org/works?search=pyramid%20power&per-page=25)
-- https://eric.ed.gov/?id=EJ392469 -- robots: robots.txt unreachable -- skipped (fail closed) (guided pick from https://api.openalex.org/works?search=pyramid%20power&per-page=25)
+- https://eric.ed.gov/?id=EJ392469 -- Remote end closed connection without response (guided pick from https://api.openalex.org/works?search=pyramid%20power&per-page=25)
 - http://www.cridder.com/morgue/press/news/neurophone.html -- HTTP 404 (guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan)
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-023938-pyramid-energy-practical-use-building-a/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-040056-pyramid-energy-practical-use-building-a/journal.jsonl
