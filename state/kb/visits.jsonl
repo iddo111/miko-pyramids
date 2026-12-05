@@ -2839,3 +2839,130 @@
 {"kind": "page", "n_claims": 3, "n_evidence": 1, "n_verified": 3, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-05 12:56:53", "url": "https://en.wikipedia.org/wiki/Alexander_Golod"}
 {"kind": "page", "n_claims": 1, "n_evidence": 1, "n_verified": 1, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-05 12:57:15", "url": "https://en.wikipedia.org/wiki/Pyramid_power"}
 {"error": "model: NO", "kind": "page", "ok": 1, "qkey": "golod pyramids russian", "relevant": 0, "t": "2026-12-05 12:57:17", "url": "https://en.wikipedia.org/wiki/Great_Pyramids_of_Giza"}
+{"kind": "page", "n_claims": 1, "n_evidence": 1, "n_verified": 1, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-05 12:57:45", "url": "https://en.wikipedia.org/wiki/Pyramid_power"}
+{"kind": "page", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-05 12:58:06", "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"}
+{"kind": "page", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-05 12:58:11", "url": "https://en.wikipedia.org/wiki/Memphis_and_its_Necropolis_%E2%80%93_the_Pyramid_Fields_from_Giza_to_Dahshur"}
+{"kind": "page", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-05 12:58:28", "url": "https://en.wikipedia.org/wiki/Pyramid"}
+{"kind": "page", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-05 12:58:48", "url": "https://en.wikivoyage.org/wiki/Pyramids"}
+{"kind": "page", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-05 12:59:05", "url": "https://en.wikiversity.org/wiki/The_Pyramid"}
+{"error": "non-html content-type: application/gpx+xml", "kind": "page", "ok": 0, "qkey": "energy pyramid", "t": "2026-12-05 12:59:08", "url": "https://tools.wmflabs.org/wikivoyage/w/poi2gpx.php?print=gpx&lang=en&name=Pyramids"}
+{"error": "words: neither its title nor its opening names the question's subject", "kind": "page", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 12:59:08", "url": "https://meta.wikimedia.org/wiki/Wikivoyage/Lounge"}
+{"kind": "page", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-05 12:59:15", "url": "https://commons.wikimedia.org/wiki/Great_Pyramid_of_Giza"}
+{"error": "model: NO", "kind": "page", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 12:59:18", "url": "https://en.wikipedia.org/wiki/Energy_%28esotericism%29"}
+{"error": "model: NO", "kind": "page", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 12:59:18", "url": "https://en.wikipedia.org/wiki/Energy_(esotericism)"}
+{"kind": "page", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-05 12:59:29", "url": "https://en.wikipedia.org/wiki/Pyramid_Power_%28game%29"}
+{"error": "robots: robots.txt unreachable -- skipped (fail closed)", "kind": "page", "ok": 0, "qkey": "energy pyramid", "t": "2026-12-05 12:59:30", "url": "http://www.boardgamegeek.com/boardgame/37581"}
+{"error": "words: neither its title nor its opening names the question's subject", "kind": "page", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 12:59:31", "url": "https://en.wikipedia.org/wiki/Human_nutrition"}
+{"error": "words: neither its title nor its opening names the question's subject", "kind": "page", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 12:59:33", "url": "https://en.wikipedia.org/wiki/Iodine"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 12:59:35", "url": "https://doi.org/10.1002/pip.3319"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 12:59:37", "url": "https://doi.org/10.1051/0004-6361/202141632"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 12:59:38", "url": "https://doi.org/10.31526/jais.2022.240"}
+{"kind": "work", "n_claims": 3, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-05 12:59:42", "url": "https://doi.org/10.3929/ethz-b-000279203"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 12:59:43", "url": "https://doi.org/10.23919/amtap.2019.8906386"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 12:59:44", "url": "https://doi.org/10.1038/s41598-025-06107-5"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 12:59:46", "url": "https://doi.org/10.1086/649647"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 12:59:47", "url": "https://doi.org/10.4028/www.scientific.net/amr.605-607.244"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 12:59:48", "url": "https://doi.org/10.1109/tap.2020.3008653"}
+{"kind": "work", "n_claims": 4, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-05 12:59:51", "url": "https://doi.org/10.1063/1.3373917"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 12:59:53", "url": "https://doi.org/10.1523/jneurosci.19-01-00274.1999"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 12:59:54", "url": "https://doi.org/10.1136/jnnp.65.4.446"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 12:59:56", "url": "https://doi.org/10.48550/arxiv.1512.04628"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 12:59:58", "url": "https://doi.org/10.1109/jlt.2004.825343"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 12:59:59", "url": "https://doaj.org/article/636b811bb86747ca915e94aa975f36b7"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:00:00", "url": "https://doi.org/10.69573/jqsc.2023.1.1.31.96-117"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:00:02", "url": "https://doi.org/10.1051/0004-6361/202347220"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:00:04", "url": "https://doi.org/10.1177/0007650312474928"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:00:05", "url": "https://doi.org/10.1002/bse.3254"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:00:06", "url": "https://doi.org/10.3115/1220835.1220884"}
+{"kind": "work", "n_claims": 4, "n_evidence": 1, "n_verified": 1, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-05 13:00:13", "url": "https://doi.org/10.5281/zenodo.23490553"}
+{"kind": "work", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-05 13:00:19", "url": "https://doi.org/10.5281/zenodo.23971915"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:00:20", "url": "https://doi.org/10.5281/zenodo.24272292"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:00:22", "url": "https://doi.org/10.4236/ad.2024.122008"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:00:23", "url": "https://doi.org/10.5281/zenodo.18148567"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:00:24", "url": "https://ir.uitm.edu.my/id/eprint/143935/1/143935.pdf"}
+{"kind": "work", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-05 13:00:29", "url": "https://assets.cambridge.org/97811080/65726/copyright/9781108065726_copyright_info.pdf"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:00:30", "url": "https://doi.org/10.21608/mjthr.2022.128449.1032"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:00:32", "url": "https://doi.org/10.1093/nq/s2-viii.203.425f"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:00:33", "url": "https://vixra.org/pdf/2109.0009v1.pdf"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:00:35", "url": "https://doi.org/10.6084/m9.figshare.30973153"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:00:36", "url": "https://doi.org/10.5281/zenodo.22009808"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:00:37", "url": "https://doi.org/10.31526/jais.2022.306"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:00:38", "url": "https://doi.org/10.5281/zenodo.21322082"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:00:40", "url": "https://doi.org/10.58286/31708"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:00:41", "url": "https://doi.org/10.1126/science.179.4076.892"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:00:42", "url": "https://doi.org/10.17265/2328-2193/2017.04.002"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:00:44", "url": "https://doi.org/10.65521/mjret.v12i2.2787"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:00:45", "url": "https://doi.org/10.65521/ijaece.v14i2.2699"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:00:46", "url": "https://doi.org/10.65521/itsi-teee.v14i2.2827"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:00:48", "url": "https://doi.org/10.65521/intjournalrecadvengtech.v12i1.2211"}
+{"kind": "work", "n_claims": 1, "n_evidence": 1, "n_verified": 1, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-05 13:00:53", "url": "https://doi.org/10.1016/j.rineng.2023.101157"}
+{"kind": "page", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-05 13:00:53", "url": "https://linkinghub.elsevier.com/retrieve/pii/S2590123023002840"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:00:54", "url": "https://doi.org/10.3390/en11040813"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:00:56", "url": "https://academicjournals.org/journal/BMBR/article-abstract/226183611416"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:00:57", "url": "https://doi.org/10.1016/j.aej.2022.12.006"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:00:58", "url": "https://doi.org/10.3390/su15032480"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:01:00", "url": "https://doi.org/10.1177/1470593113489192"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:01:01", "url": "https://oversea.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=HNSW201301013"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:01:02", "url": "https://oversea.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=CMJJ201101014"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:01:04", "url": "https://doi.org/10.1098/rstb.2023.0231"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:01:05", "url": "https://doi.org/10.5281/zenodo.22991131"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:01:06", "url": "https://doi.org/10.59857/twsz4248"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:01:08", "url": "https://doi.org/10.1108/13683040911006792"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:01:09", "url": "https://doi.org/10.1515/9783111444529-004"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:01:10", "url": "https://doi.org/10.1117/1.jatis.6.1.010901"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:01:12", "url": "https://doi.org/10.1017/s0007680500002191"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:01:13", "url": "https://doi.org/10.1016/j.rineng.2026.109289"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:01:15", "url": "https://doi.org/10.1016/j.rineng.2024.103049"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:01:16", "url": "https://doi.org/10.1016/j.sciaf.2025.e02733"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:01:18", "url": "https://doi.org/10.1038/s41598-025-93148-5"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:01:19", "url": "https://doi.org/10.1002/ep.70264"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:01:20", "url": "https://doi.org/10.1016/j.tsep.2026.104532"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:01:22", "url": "https://doi.org/10.5281/zenodo.22122083"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:01:23", "url": "https://doi.org/10.17613/xczz5-8t726"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:01:25", "url": "https://doi.org/10.5860/choice.51-5169"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:01:26", "url": "https://doi.org/10.1784/insi.2021.63.1.12"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:01:28", "url": "https://doi.org/10.5281/zenodo.23587178"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:01:30", "url": "https://doi.org/10.1021/acsami.1c03424"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:01:31", "url": "https://doi.org/10.1108/jsm-06-2020-0254"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:01:32", "url": "https://doi.org/10.1063/5.0248391"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:01:34", "url": "https://doi.org/10.3390/s23031525"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:01:35", "url": "https://doi.org/10.1016/j.icte.2026.07.005"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:01:36", "url": "https://doi.org/10.16997/jdd.82"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:01:37", "url": "https://doi.org/10.1088/2058-7058/27/12/35"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:01:38", "url": "https://doi.org/10.1523/jneurosci.0245-16.2016"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:01:40", "url": "https://doi.org/10.48550/arxiv.2106.14694"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:01:41", "url": "https://doi.org/10.1093/cercor/bhj041"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:01:42", "url": "https://doi.org/10.1515/jdh-2021-1008"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:01:44", "url": "http://hdl.handle.net/10252/4969"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:01:45", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9282199/"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:01:46", "url": "https://doi.org/10.3991/ijes.v9i2.22497"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:01:48", "url": "https://doi.org/10.5539/ijms.v10n4p13"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:01:49", "url": "https://scholarlycommons.law.case.edu/caselrev/vol67/iss2/8/"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:01:50", "url": "https://doi.org/10.1083/jcb.39.3.604"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:01:51", "url": "https://doi.org/10.48550/arxiv.1311.4410"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:01:53", "url": "https://doi.org/10.1177/1086026616647174"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:01:54", "url": "https://doi.org/10.1109/edtm53872.2022.9798339"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:01:55", "url": "https://doi.org/10.7202/1120888ar"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:01:56", "url": "https://doi.org/10.1007/s40618-022-01748-z"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:01:57", "url": "https://doi.org/10.24108/preprints-3114280"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:01:59", "url": "https://doi.org/10.7907/z92r3pmw"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:02:00", "url": "https://aaltodoc.aalto.fi/handle/123456789/8952"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:02:01", "url": "https://doi.org/10.1038/s41377-024-01543-w"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:02:03", "url": "https://doi.org/10.48550/arxiv.2207.01453"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:02:04", "url": "https://doi.org/10.1109/icip.2013.6738011"}
+{"kind": "work", "n_claims": 5, "n_evidence": 1, "n_verified": 2, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-05 13:02:11", "url": "https://doi.org/10.5281/zenodo.20172528"}
+{"kind": "page", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-05 13:02:18", "url": "https://zenodo.org/records/20172529"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:02:19", "url": "https://doi.org/10.24963/ijcai.2021/129"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:02:20", "url": "https://doi.org/10.1093/schbul/16.3.537"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:02:22", "url": "https://doi.org/10.1002/ajmg.a.34038"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:02:23", "url": "https://doi.org/10.5281/zenodo.19951008"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:02:24", "url": "https://doi.org/10.20948/graphicon-2021-3027-962-970"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:02:26", "url": "https://doi.org/10.1109/vcip47243.2019.8965754"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:02:27", "url": "https://doi.org/10.1007/s00521-022-07874-2"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:02:29", "url": "https://doi.org/10.5281/zenodo.23012799"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:02:31", "url": "https://doi.org/10.13140/rg.2.2.28140.49288"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:02:32", "url": "https://doi.org/10.1111/jfpe.14117"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:02:34", "url": "https://doi.org/10.3390/info13020071"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:02:35", "url": "https://doi.org/10.1523/jneurosci.1838-05.2005"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:02:36", "url": "https://doi.org/10.1142/s0217732315300098"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 13:02:38", "url": "https://doi.org/10.3390/nu14010074"}
