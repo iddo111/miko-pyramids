@@ -1,39 +1,34 @@
 QUESTION: pyramid shape effects measurements controlled studies razor blade food preservation plants
-run 20261205-011347-pyramid-shape-effects-measurements-contr -- 17 page(s) read (budget 80 / 25.0 min), depth 3, 485.3s, stopped by budget [brain=miko logic=False]
-REWARD -4.053 (verified 0, unverified 6, rejected 0, new domains 8, primary 4, contradictions resolved 0, dead ends 15, fetch fails 3, time -4.85)
+run 20261205-020700-pyramid-shape-effects-measurements-contr -- 19 page(s) read (budget 80 / 25.0 min), depth 3, 510.9s, stopped by budget [brain=miko logic=False]
+REWARD -3.609 (verified 0, unverified 10, rejected 0, new domains 9, primary 5, contradictions resolved 0, dead ends 15, fetch fails 7, time -5.11)
 
 No sentence I read passed the logic checks -- from the pages, NOT verified:
 - Pyramid power is the pseudoscientific belief that the pyramids of ancient Egypt and objects of similar shape can confer a variety of benefits. [https://en.wikipedia.org/wiki/Pyramid_power]
+- Although PYRAMID has been implemented with a pattern shape modification technique, its correction algorithms are not limited to Effect of pyramid shape and incident angle on temperature distribution in pyramidal radio wave absorber (2015). [https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25]
 - Among these supposed properties are the ability to preserve foods,[1] sharpen or maintain the sharpness of razor blades,[2] improve health,[3] function "as a thought-form incubator",[4] trigger sexual urges,[5] and cause other effects. [https://en.wikipedia.org/wiki/Pyramid_power]
 - Such unverified conjectures regarding pyramids are collectively known as pyramidology. [https://en.wikipedia.org/wiki/Pyramid_power]
 - A straight razor is a razor with a blade that can fold into its handle. [https://en.wikipedia.org/wiki/Straight_razor]
 - They are also called open razors and cut-throat razors. [https://en.wikipedia.org/wiki/Straight_razor]
-- The predecessors of the modern straight razors include bronze razors, with cutting edges and fixed handles, produced by craftsmen from Ancient Egypt during the New Kingdom (1569–1081 BC). [https://en.wikipedia.org/wiki/Straight_razor]
 
 -- top pages this run --
 1. Pyramid power - Wikipedia -- https://en.wikipedia.org/wiki/Pyramid_power [seed: wiki-search, depth 0, 3 claim(s), 0 verified, guard suspicious]
 2. Straight razor - Wikipedia -- https://en.wikipedia.org/wiki/Straight_razor [seed: wiki-search, depth 0, 3 claim(s), 0 verified, guard suspicious]
-3. https://www.semanticscholar.org/paper/36abf9b9c8b1a2e3c772fb613190a4592637109e -- https://www.semanticscholar.org/paper/36abf9b9c8b1a2e3c772fb613190a4592637109e [seed: semanticscholar, depth 0, 0 claim(s), 0 verified, guard suspicious]
-4. https://api.openalex.org/works?search=orgone%20accumulator&per-page=25 -- https://api.openalex.org/works?search=orgone%20accumulator&per-page=25 [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
-5. orgone accumulator - Search Results - PMC
-  
+3. https://api.openalex.org/works?search=pyramid%20power&per-page=25 -- https://api.openalex.org/works?search=pyramid%20power&per-page=25 [seed: extra-seed, depth 0, 3 claim(s), 0 verified, guard suspicious]
+4. https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25 -- https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25 [seed: extra-seed, depth 0, 1 claim(s), 0 verified, guard suspicious]
+5. https://api.openalex.org/works?search=great%20pyramid%20electromagnetic&per-page=25 -- https://api.openalex.org/works?search=great%20pyramid%20electromagnetic&per-page=25 [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
+6. Ancient Egypt - Wikipedia -- https://en.wikipedia.org/wiki/Ancient_Egypt [evidence link from https://en.wikipedia.org/wiki/Pyramid_power, depth 1, 0 claim(s), 0 verified, guard suspicious]
+7. 北見工業大学学術機関リポジトリ（KIT-R） -- https://kitami-it.repo.nii.ac.jp/records/8407 [guided pick from https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25, depth 1, 0 claim(s), 0 verified, guard suspicious]
+8. Enhancement of nonlinear optic effect of the second harmonic generation in plasmonic waveguide using graphene and pyramid-shape gold nanoparticles | Journal of Optics | Springer Nature Link -- https://link.springer.com/article/10.1007/s12596-024-02073-9?error=cookies_not_supported&code=006ccb39-7c4b-4607-ba18-25635a7d296b [guided pick from https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25, depth 1, 0 claim(s), 0 verified, guard suspicious]
+9. 岩手医科大学リポジトリ -- https://iwatemed.repo.nii.ac.jp/records/5666 [guided pick from https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25, depth 1, 0 claim(s), 0 verified, guard suspicious]
+10. Checking your browser... -- https://pubmed.ncbi.nlm.nih.gov/1379269/ [guided pick from https://api.openalex.org/works?search=pyramid%20power&per-page=25, depth 1, 0 claim(s), 0 verified, guard suspicious]
 
-        Lock -- https://pmc.ncbi.nlm.nih.gov/search/?term=orgone%20accumulator [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
-6. https://api.openalex.org/works?search=qigong%20external%20qi&per-page=25 -- https://api.openalex.org/works?search=qigong%20external%20qi&per-page=25 [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
-7. qigong external qi - Search Results - PMC
-  
-
-        Lock -- https://pmc.ncbi.nlm.nih.gov/search/?term=qigong%20external%20qi [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
-8. https://api.openalex.org/works?search=pranayama&per-page=25 -- https://api.openalex.org/works?search=pranayama&per-page=25 [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
-9. pranayama - Search Results - PMC
-  
-
-        Lock -- https://pmc.ncbi.nlm.nih.gov/search/?term=pranayama [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard clean]
-10. Ancient Egypt - Wikipedia -- https://en.wikipedia.org/wiki/Ancient_Egypt [evidence link from https://en.wikipedia.org/wiki/Pyramid_power, depth 1, 0 claim(s), 0 verified, guard suspicious]
-
--- could not open (3) --
+-- could not open (7) --
 - https://www.sciencedirect.com/science/article/pii/S1877042814011410/pdf -- robots: disallowed by robots.txt (seed: openalex)
-- https://www.google.com/search?tbm=bks&q=%22The+Amazing+Life+Force%22 -- robots: disallowed by robots.txt (seed: extra-seed)
-- https://openlibrary.org/search?q=%22the+amazing+life+force%22 -- robots: disallowed by robots.txt (seed: extra-seed)
+- https://arxiv.org/search/?query=great+pyramid+electromagnetic&searchtype=all -- robots: disallowed by robots.txt (seed: extra-seed)
+- https://doi.org/10.21608/bvmj.2024.270643.1789 -- <urlopen error timed out> (guided pick from https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25)
+- https://inis.iaea.org/search/search.aspx?orig_q=RN:42057558 -- HTTP 403 (guided pick from https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25)
+- https://www.ieice.org/ken/paper/20181018y16e/eng/ -- HTTP 405 (guided pick from https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25)
+- https://doi.org/10.1177/1745691610369474 -- HTTP 403 (guided pick from https://api.openalex.org/works?search=pyramid%20power&per-page=25)
+- https://eric.ed.gov/?id=EJ392469 -- robots: robots.txt unreachable -- skipped (fail closed) (guided pick from https://api.openalex.org/works?search=pyramid%20power&per-page=25)
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-011347-pyramid-shape-effects-measurements-contr/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-020700-pyramid-shape-effects-measurements-contr/journal.jsonl
