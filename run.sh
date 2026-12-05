@@ -8,7 +8,11 @@ export PYTHONIOENCODING=utf-8 TZ=Asia/Jerusalem MIKO_BRAIN=v2 MIKO_LLM_NOTHINK=1
 export MIKO_STATE_DIR=$ROOT/state MIKO_GUARD_DIR=$ROOT/guard ETZMIND_PATH=$ROOT/david-minds ALMASAVE_DIR=$ROOT/david-infra
 export MIKO_IGNORE_STOP=1 MIKO_FROZEN=0 MIKO_EXTRA_SEEDS=$ROOT/seeds.tsv
 export MIKO_FLEET_NAME=gh-ollama MIKO_FLEET_URL=http://127.0.0.1:11434/v1/chat/completions MIKO_FLEET_MODEL=${MIKO_FLEET_MODEL:-qwen3:1.7b}
-export MIKO_NO_DDG=1 MIKO_SCHOLAR_SEEDS=1 MIKO_WIKI_CAP=25 MIKO_DOMAIN_CAP=15
+export MIKO_NO_DDG=1 MIKO_SCHOLAR_SEEDS=1 MIKO_WIKI_CAP=${MIKO_WIKI_CAP:-8} MIKO_DOMAIN_CAP=${MIKO_DOMAIN_CAP:-6}
+# SMART (05.12.2026, Iddo "לעשות אותו חכם באמת"): papers are read one by one as their own sources, every kept
+# sentence gets an evidence grade, its numbers are recomputed, and the facts are kept in state/kb between runs.
+# All of it off: MIKO_SMART=0.  One part off: MIKO_WORKS=0  MIKO_KB=0  MIKO_SUGYA=0  MIKO_REFILL=0
+export MIKO_SMART=${MIKO_SMART:-1}
 mkdir -p "$ROOT/findings"
 P=$ROOT/findings/progress.log
 cd "$ROOT/miko2"

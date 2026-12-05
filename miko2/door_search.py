@@ -93,6 +93,28 @@ from brain_stub import load_brain, PRIMARY_HINTS  # noqa: E402
 
 RUNS_DIR = os.path.join(HERE, "runs")
 
+# SMART 05.12.2026 (Iddo: "לעשות אותו חכם באמת" + "יש AI סטטיסטי" + database/logic + "לוגיקה באמצעות קוד"):
+# the statistical evidence grader, the number checks in code, the knowledge base with its rules, the finding
+# writer. All of it is switched on by MIKO_SMART=1 (run.sh); without it the door behaves exactly as before.
+# Per-organ switches (set to 0): MIKO_WORKS (papers as their own sources), MIKO_KB (memory between runs),
+# MIKO_SUGYA (the Gemara layout), MIKO_REFILL (ask for more when the frontier runs dry).
+# Rollback: unset MIKO_SMART, or restore door_search.py.bak-smart-20261205.
+try:
+    import evidence as EV    # noqa: E402
+    import numcheck as NC    # noqa: E402
+    import kb as KBM         # noqa: E402
+    import finding as FND    # noqa: E402
+except Exception:            # the door still runs without them
+    EV = NC = KBM = FND = None
+
+
+def _smart(organ=None):
+    """is the SMART layer on (and this organ of it not switched off)?"""
+    if EV is None or os.environ.get("MIKO_SMART") != "1":
+        return False
+    return organ is None or os.environ.get("MIKO_" + organ, "1") != "0"
+
+
 UA = ("Mozilla/5.0 (compatible; MikoSearchDoor/2.0; "
       "+local single-user non-commercial research reader; text only)")
 MIN_GAP_SEC = 2.0
@@ -110,9 +132,16 @@ DEPTH_CAP = 3
 
 
 def cap_for_domain(dom):
-    if any(dom == d or dom.endswith("." + d) for d in _WIKI_FAMILY):
-        return MAX_PER_WIKI_DOMAIN
-    return MAX_PER_DOMAIN
+    """pages per domain in one run. MIKO_WIKI_CAP / MIKO_DOMAIN_CAP override the two caps (05.12.2026: run.sh
+    had exported them for weeks and nothing read them -- every run stayed at 4 and 3)."""
+    wiki = any(dom == d or dom.endswith("." + d) for d in _WIKI_FAMILY)
+    try:
+        v = int(os.environ.get("MIKO_WIKI_CAP" if wiki else "MIKO_DOMAIN_CAP", "") or 0)
+    except ValueError:
+        v = 0
+    if v > 0:
+        return v
+    return MAX_PER_WIKI_DOMAIN if wiki else MAX_PER_DOMAIN
 
 # he.wiki Vector-2022 puts a multi-KB TOC before the lead (measured: the lead
 # of בינה_מלאכותית starts ~6.1K chars in, its history section ~16K; en.wiki
@@ -187,6 +216,7 @@ def fleet_endpoints():
 # LLM-dependent step takes its non-LLM path at once (lexical claim ranking,
 # no entity seeds, no reformulation), with one journal line saying so.
 _LLM_DEAD = {}            # (url, model) -> why
+_NO_REASONING_FIELD = set()   # endpoints that answered HTTP 400 to "reasoning_effort"
 _ENERGY = {"hook": None}  # v3-B: miko_tree sets hook(endpoint, seconds, where)
 _LLM_FALLBACK_LOGGED = [False]
 
@@ -243,15 +273,29 @@ def _call_endpoint(ep, messages, max_tokens=400, temperature=0.2, timeout=90.0,
                "keep_alive": "30m"}
     if os.environ.get("MIKO_LLM_NOTHINK") == "1":   # qwen3-style thinking models (llama.cpp honours it)
         payload["chat_template_kwargs"] = {"enable_thinking": False}
-    data = json.dumps(payload).encode("utf-8")
-    req = urllib.request.Request(
-        url, data=data, method="POST",
-        headers={"Content-Type": "application/json",
-                 "User-Agent": "miko2-door/1.0"})
+        # 05.12.2026, measured on the cloud's ollama + qwen3:1.7b: its /v1 door ignores the line above, the model
+        # spent all 40 tokens thinking and every reply was '' (12 of 12 pages). It honours only this field.
+        if _ep_key(ep) not in _NO_REASONING_FIELD:
+            payload["reasoning_effort"] = "none"
+
+    def _post(pl):
+        req = urllib.request.Request(
+            url, data=json.dumps(pl).encode("utf-8"), method="POST",
+            headers={"Content-Type": "application/json",
+                     "User-Agent": "miko2-door/1.0"})
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            return json.loads(r.read().decode("utf-8", "replace"))
+
     _t_call = time.time()
     try:
-        with urllib.request.urlopen(req, timeout=timeout) as r:
-            resp = json.loads(r.read().decode("utf-8", "replace"))
+        try:
+            resp = _post(payload)
+        except urllib.error.HTTPError as e400:
+            if e400.code != 400 or "reasoning_effort" not in payload:
+                raise
+            _NO_REASONING_FIELD.add(_ep_key(ep))    # this server refuses the field: ask once more without it
+            payload.pop("reasoning_effort", None)
+            resp = _post(payload)
     except Exception as e:
         if _is_outage(e):
             _mark_dead(ep, "%s: %s" % (type(e).__name__, e), where)
@@ -781,7 +825,7 @@ def fetch_page(url, timeout=FETCH_TIMEOUT):
                         _y = _w.get("publication_year") or _w.get("year") or ""
                         _a = ""
                         _ai = _w.get("abstract_inverted_index")
-                        if _ai:
+                        if _ai and not _smart("WORKS"):   # SMART: an index page lists papers; it is not a source
                             _pos = sorted((i, wd) for wd, ix in _ai.items() for i in ix)
                             _a = " ".join(wd for _, wd in _pos)[:700]
                         _o.append('<p><a href="%s">%s</a> (%s). %s</p>' % (_h.escape(str(_u)), _h.escape(_t), _y, _h.escape(_a)))
@@ -799,7 +843,24 @@ def fetch_page(url, timeout=FETCH_TIMEOUT):
     # The crawl keeps the real page. Only the text handed to the model is fenced.
     return {"ok": True, "url": final_url, "orig_url": url,
             "title": raw_title, "text": raw_text, "links": raw_links,
-            "model_title": model_title, "model_text": model_text, "guard": guard}
+            "model_title": model_title, "model_text": model_text, "guard": guard,
+            "index": bool(_json_api)}
+
+
+def _work_page(work):
+    """SMART: one paper as a read page -- its title and abstract from the index record, no fetch.
+    The text still passes the guard before the model sees it (it is somebody else's text)."""
+    title = (work.get("title") or "").strip()
+    text = (work.get("abstract") or "").strip()
+    url = work.get("url") or ""
+    model_title, model_text, _links, guard = _guard_fetched(title, text, [], url)
+    return {"ok": True, "url": url, "orig_url": url, "title": title, "text": text, "links": [],
+            "model_title": model_title, "model_text": model_text, "guard": guard, "index": False, "work": True}
+
+
+def _work_meta(work):
+    return {k: work.get(k) for k in ("title", "year", "authors", "institutions", "funders", "type", "venue",
+                                     "retracted", "preprint", "cited_by", "oa_id") if work.get(k) not in (None, "", [])}
 
 
 def filter_candidate_links(links, own_domain, allow_he=True):
@@ -1480,18 +1541,109 @@ def _names_subject_x(question, title, sentence):
 _GENERIC_Q = {"claims", "claim", "evidence", "experiments", "experiment", "history",
               "criticism", "critici", "studies", "study", "measurements", "effects",
               "effect", "scientific", "replications", "practical", "use", "building",
-              "test", "control", "controlled", "and", "the", "of"}
+              "test", "control", "controlled", "and", "the", "of",
+              # 05.12 SMART: the singular forms and the other research-frame words ('replication' + 'results'
+              # made a sentence "on the question" for any topic that asked for replications)
+              "measurement", "replication", "results", "result", "independent", "critique",
+              "review", "overview", "validity", "research", "analysis", "blinded", "blind"}
+
+
+def _specific_terms(question):
+    """the question's own subject words (no question frame, no generic research words), in question order."""
+    return [t for t in _q_terms(question) if not _is_weak(t) and t not in _GENERIC_Q]
 
 
 def _on_question(question, sentence):
     """A verified sentence must answer the QUESTION: it carries at least two
     of the question's specific terms (one when the question has only one)."""
-    terms = [t for t in _q_terms(question) if not _is_weak(t) and t not in _GENERIC_Q]
+    terms = _specific_terms(question)
     if not terms:
         return True
     sf = _sent_forms(sentence)
     hits = sum(1 for t in terms if _term_in_x(t, sf))
     return hits >= min(2, len(terms))
+
+
+def _term_in_text(term, text):
+    """one word matcher for the knowledge base and the finding (the same meaning of 'on topic' everywhere)."""
+    return _term_in_x(term, _sent_forms(text or ""))
+
+
+def _own_page(question, title):
+    """is this the subject's OWN page? Its title carries every word of one of this run's subject phrases
+    ('Pyramid power'). 'Great Pyramid of Giza' carries one word of it and is not: on 05.12.2026 that page gave
+    'Estimates significantly narrowed in the 20th century' as evidence for pyramid power."""
+    tf = _sent_forms(title or "")
+    for p in (_SM.get("subjects") or []):
+        ws = p.split()
+        if len(ws) >= 2 and all(_term_in_x(w, tf) for w in ws):
+            return True
+    return False
+
+
+def _evidence_picks(question, cands, scope="page", k=3, min_score=3.0, title=""):
+    """SMART: the page's sentences that carry EVIDENCE (a number, a p-value, a control, a result), best first.
+    A paper judged on the question lends that to its own result sentences ('The treated group showed a 23%
+    reduction, p < 0.05' names no topic word); so does the subject's own page (its title names the head of the
+    question). On any other web page the sentence must carry one of the question's own words."""
+    if not _smart():
+        return []
+    need_word = scope not in ("work", "paper") and not _own_page(question, title)
+    terms = _specific_terms(question)
+    scored = []
+    for i, s in enumerate(cands):
+        sc = EV.evidence_score(s)
+        if sc < min_score or s.rstrip().endswith("?"):
+            continue
+        if need_word and terms:
+            sf = _sent_forms(s)
+            if not any(_term_in_x(t, sf) for t in terms):
+                continue
+        scored.append((-sc, i, s))
+    out, bags = [], []
+    for _, _, s in sorted(scored):
+        bag = set(re.findall(r"[a-z0-9]{3,}", s.lower()))
+        # a paper says its main result three times (abstract, results, conclusions): one of them is enough
+        if any(len(bag & b) >= 0.7 * min(len(bag), len(b)) for b in bags):
+            continue
+        out.append(s)
+        bags.append(bag)
+        if len(out) >= k:
+            break
+    return out
+
+
+JUDGE_SYS = ("You decide whether a paper is relevant to a research topic. "
+             "Reply with exactly one word: YES or NO.")
+
+
+def _work_relevant(question, title, text, gloss="", what="paper"):
+    """SMART: is this paper (or web page) about the question? Two gates: the question's own words (_words_gate),
+    then the small model's YES / NO (measured 05.12.2026 on 40 real abstracts: with the subject's one-line
+    description it turned away 'base of the pyramid', pyramidal neurons, the food pyramid and a pyramid-shaped
+    solar dryer, and kept the pyramid-power papers). Returns (bool, why)."""
+    if not _words_gate(question, title, text):
+        return False, "words: too few of the question's own words"
+    if not live_endpoints():
+        return True, "words only (no model alive)"
+    topic = question + ((". Background: " + gloss) if gloss else "")
+    if what == "page":
+        user = ("TOPIC: %s\nPAGE TITLE: %s\nPAGE START: %s\n\nDoes this page study or discuss the topic directly? "
+                "Reply YES or NO." % (topic[:900], title[:300], text[:700]))
+    else:
+        user = ("TOPIC: %s\nPAPER TITLE: %s\nABSTRACT: %s\n\nDoes this paper study or discuss the topic directly? "
+                "Reply YES or NO." % (topic[:900], title[:300], text[:700]))
+    try:
+        _, _, out = call_fleet([{"role": "system", "content": JUDGE_SYS}, {"role": "user", "content": user}],
+                               max_tokens=4, temperature=0.0, timeout=60, where="judge_work")
+    except Exception as e:
+        return True, "words only (model error: %s)" % str(e)[:60]
+    ans = (out or "").strip().upper()
+    if ans.startswith("NO"):
+        return False, "model: NO"
+    if ans.startswith("YES"):
+        return True, "model: YES"
+    return True, "words only (model said %r)" % (out or "")[:20]
 
 
 def _anchored_x(question, title):
@@ -1740,12 +1892,13 @@ def _model_window(cands):
     return cands[:MODEL_WINDOW]
 
 
-def extract_claims(question, url, title, text, max_chars=CANDIDATE_CHARS, timeout=100):
+def extract_claims(question, url, title, text, max_chars=CANDIDATE_CHARS, timeout=100, scope="page"):
+    """scope='work' (SMART): the text is one paper's abstract, already judged on the question."""
     cands = _claim_candidates(text, max_chars, title=title)
     # A page that never names the subject yields nothing: no model call, no
     # heq span, no picks -- so it is a dead end, its links are never expanded
     # and the crawl's yield_last3 can reach 0 (brain_stub reformulates).
-    topical = _page_topical(question, title, cands)
+    topical = True if scope == "work" else _page_topical(question, title, cands)
     if not topical:
         log_event(_STATE["run_dir"] or HERE, "off_topic_page", url=url, title=title[:80])
     best = []
@@ -1789,13 +1942,26 @@ def extract_claims(question, url, title, text, max_chars=CANDIDATE_CHARS, timeou
     # or boilerplate ("similar artists List", a dev question) and is dropped. Only on a
     # topical page: heq's score is 0.0 on every page (measured 22:55), so the
     # span itself proves nothing about the page.
-    span = heq_span(question, text, 6000) if topical else None
+    span = heq_span(question, text, 6000) if (topical and scope != "work") else None
     host = _heq_host(span, cands)
+    lead = _lead_block(question, title, cands, text) if scope != "work" else []
+    # SMART: sentences that carry evidence are kept even when neither the model nor the word ranker picked them.
+    # scope='paper': a paper's own page (full text): its results sit deep in the page, so all of it is looked at
+    wide = scope == "paper" and _smart()
+    evid_cands = _claim_candidates(text, 160000, max_n=700, title=title) if wide else cands
+    evid = _evidence_picks(question, evid_cands, scope, k=4 if scope == "work" else (6 if wide else 3),
+                           title=title) if topical else []
     out = []
-    for s in _lead_block(question, title, cands, text) + ([host] if host else []) + best:
-        if s not in out:
-            out.append(s)
-    return out[:5]
+    for s in lead[:2] + evid + lead[2:] + ([host] if host else []) + best:
+        if s in out:
+            continue
+        # SMART, web pages: a sentence that is neither evidence nor on the question (two of its words, one from
+        # its head) is not kept at all -- it used to stay as an "unverified" line and as a reason to dig on
+        if _smart() and scope != "work" and s not in evid \
+                and not (_on_question(question, s) and _on_subject(question, s, title)):
+            continue
+        out.append(s)
+    return out[:5 + (len(evid) if wide else min(len(evid), 2))]
 
 
 REFORM_SYS = (
@@ -2405,6 +2571,8 @@ def _more_eyes(question, run_dir, add):
     try:
         from david import eyes as _E
         for name, fn in _E.EYES.items():
+            if name == "openalex" and _smart("WORKS"):
+                continue                         # SMART: papers come in as their own sources (see _work_seeds)
             res, err = fn(question)
             log_event(run_dir, "seed_eye", eye=name, n=len(res), error=err)
             for r in res:
@@ -2437,6 +2605,9 @@ def _gather_seeds_real(question, run_dir, ddg_n=8, entities=None, sources=None):
     ents = {"v": entities}
 
     def _ddg():
+        if os.environ.get("MIKO_NO_DDG") == "1":   # 05.12.2026: the switch run.sh always set, read at last
+            log_event(run_dir, "seed_ddg", n=0, error="switched off (MIKO_NO_DDG=1)")
+            return
         if _eye_closed("ddg"):
             log_event(run_dir, "seed_ddg", n=0, error="eye resting: failed %d runs in a row" % EYE_FAILS)
             return
@@ -2509,6 +2680,12 @@ def gather_seeds(question, run_dir, ddg_n=8, entities=None, sources=None):
     return seeds
 
 
+# SMART: what a resumed run needs back (the paper asks already made, the subject's one-line description ...)
+_SMART_KEYS = ("qkey", "subjects", "api_seeds", "refill_plan", "refills", "works_queued", "gloss",
+               "web_since_refill", "smart_n", "new_fact_ids", "arms_run", "cited_asked", "works_pool",
+               "oa_asks", "asks_resting", "asks_cached", "paper_pages_queued")
+
+
 def _payload(state, brain):
     return {"version": 2, "question": state["question"],
             "max_pages": state["max_pages"], "max_minutes": state["max_minutes"],
@@ -2529,6 +2706,7 @@ def _payload(state, brain):
             "fresh_brain": state.get("fresh_brain", False),
             "keep_run_brain": state.get("keep_run_brain", True),
             "raw_question": state.get("raw_question", state["question"]),
+            "smart": {k: state[k] for k in _SMART_KEYS if k in state},
             # v3: the 4.3 MB per-run brain pickle is opt-in (--keep-run-brain);
             # otherwise state.json points at the persistent mind
             "brain": (brain.state() if state.get("keep_run_brain", True)
@@ -2678,6 +2856,8 @@ def door_begin(question, max_pages=10, max_minutes=8.0, k_links=4,
                   pages_read=len(state["pages_read"]), fresh_brain=fresh_brain,
                   mind_round=mind_round)
         _STATE["run_dir"] = run_dir
+        state.update(saved.get("smart") or {})
+        _open_kb(state, run_dir, fresh_brain)
         probe_endpoints(run_dir)
     else:
         run_id = time.strftime("%Y%m%d-%H%M%S") + "-" + slugify(question)
@@ -2727,6 +2907,7 @@ def door_begin(question, max_pages=10, max_minutes=8.0, k_links=4,
                   brain_step=_brain_counter(brain),
                   weights_norm=_brain_norm(brain))
         probe_endpoints(run_dir)
+        _open_kb(state, run_dir, fresh_brain)
         if gather:
             _door_seed_queue(question, run_dir, brain, state, gather_seeds(question, run_dir))
     allow_he = question_allows_hebrew(state["question"])
@@ -2764,25 +2945,450 @@ def door_begin(question, max_pages=10, max_minutes=8.0, k_links=4,
             "lemmatizer": lemmatizer, "allow_he": allow_he}
 
 
+# ------------------------------------------------- SMART: papers as their own sources, and the refill
+# The asks: which paper index, which words. The order below is only the starting order: every ask is an arm
+# whose reward (evidence per paper read) the reinforcement piece keeps between runs (see _arm_pick).
+REFILL_TEMPLATES = ("", "experiment", "controlled", "replication", "no effect", "blind", "measurement", "review")
+WORKS_PER_REFILL = 8     # papers queued at one refill (the rest of an index's answer waits in the pool)
+MAX_ASKS = 30            # asks per run, all indexes together (env MIKO_REFILLS)
+OA_ASKS = 8              # of them to OpenAlex without a key: its free budget is small and per network address
+_SM = {"kb": None, "subjects": []}   # this run's knowledge base and subject phrases (door_begin sets them)
+
+
+def _words_gate(question, title, text=""):
+    """may this source be about the question? Its title names the HEAD of the question (one of its first two
+    specific words: 'pyramid' / 'shape', 'orgone' / 'accumulator', 'Robert' / 'Pavlita'), or its text carries
+    two of the question's specific words, one of them from the head. Two words alone were not enough:
+    'A straight razor is a razor with a blade' carried two words of a pyramid question."""
+    terms = _specific_terms(question)
+    if not terms:
+        return True
+    tf = _sent_forms(title or "")
+    if any(_term_in_x(t, tf) for t in terms[:2]):
+        return True
+    sf = _sent_forms("%s %s" % (title or "", text or ""))
+    hits = sum(1 for t in terms if _term_in_x(t, sf))
+    return hits >= min(2, len(terms)) and any(_term_in_x(t, sf) for t in terms[:2])
+
+
+def _on_subject(question, sentence, title=""):
+    """the sentence, or the title of its page, names the head of the question."""
+    head = _specific_terms(question)[:2]
+    if not head:
+        return True
+    sf = _sent_forms("%s %s" % (sentence or "", title or ""))
+    return any(_term_in_x(t, sf) for t in head)
+
+
+def _subject_phrases(question, seeds=()):
+    """short search phrases for the question's subject, best first: the title of the subject's own
+    encyclopedia page when a seed has one ('Pyramid power': the name people give the claim), then the
+    question's first specific words. A title counts only when it carries the question's FIRST specific word
+    (the head of the question: 'Straight razor' is not the subject of a pyramid question)."""
+    terms = _specific_terms(question)
+    if not terms:
+        return []
+    named, bare = [], []
+    ranked = sorted(seeds, key=lambda s: (0 if str(s.get("source", "")).startswith("wiki-search") else 1,
+                                          s.get("ws_rank", 9)))
+    for s in ranked:
+        t = re.sub(r"^(?:Wikipedia|OpenAlex|arXiv|PMC)\s+", "", (s.get("title") or "").strip())
+        t = re.sub(r"\s*\([^)]*\)", "", t.replace("_", " ")).strip()
+        if not t or len(t.split()) > 4 or not _is_encyclopedic(s.get("url", "")):
+            continue
+        if not _term_in_x(terms[0], _sent_forms(t)):
+            continue
+        (named if len(t.split()) >= 2 else bare).append(t.lower())
+    out = named[:2] + [" ".join(terms[:3])] + ([" ".join(terms[:2])] if len(terms) > 3 else []) + bare[:1]
+    uniq = []
+    for p in out:
+        if p and p not in uniq:
+            uniq.append(p)
+    return uniq[:4]
+
+
+def _queue_works(state, run_dir, limit=WORKS_PER_REFILL):
+    """the next papers from the pool -> seed items that pop before graph links (right behind the top seeds
+    already waiting). A paper is dropped when its words do not pass the gate, or when the knowledge base
+    remembers it was judged off this question. Returns the number queued."""
+    pool = state.setdefault("works_pool", [])
+    if not pool:
+        return 0
+    q, key, kb = state["question"], state.get("qkey", ""), _SM.get("kb")
+    at = 0
+    while at < len(state["seed_queue"]) and state["seed_queue"][at].get("top"):
+        at += 1
+    n = looked = 0
+    skip = {"seen": 0, "words": 0, "kb_off_topic": 0}
+    while pool and n < limit:
+        it = pool.pop(0)
+        w = it["w"]
+        looked += 1
+        if normalize_url(w.get("url") or "") in state["visited"]:
+            skip["seen"] += 1
+            continue
+        if not _words_gate(q, w.get("title") or "", w.get("abstract") or ""):
+            skip["words"] += 1
+            continue
+        if kb is not None and kb.judged_off_topic(w["url"], key):
+            skip["kb_off_topic"] += 1
+            continue
+        item = _seed_item(w["url"], it.get("reason") or "paper", q, w.get("title") or "", True)
+        item["work"] = w
+        item["arm"] = it.get("arm")
+        state["seed_queue"].insert(at, item)
+        at += 1
+        n += 1
+    log_event(run_dir, "refill", queued=n, looked=looked, skipped=skip, pool_left=len(pool))
+    return n
+
+
+def _refill_plan(state):
+    if "refill_plan" not in state:
+        subs = state.get("subjects") or _subject_phrases(state["question"])
+        plan, asked = [], set()
+        for u in state.get("api_seeds", []):
+            asked.add((dict(urllib.parse.parse_qsl(urllib.parse.urlsplit(u).query)).get("search") or "").lower())
+            plan.append({"src": "openalex", "kind": "api", "url": u, "arm": "openalex:seed-file"})
+        for i, tpl in enumerate(REFILL_TEMPLATES):
+            for s in subs[:2]:
+                q = (s + " " + tpl).strip()
+                if q.lower() not in asked:
+                    asked.add(q.lower())
+                    plan.append({"src": "openalex", "kind": "search", "q": q, "page": 1,
+                                 "arm": "openalex:" + (tpl or "plain")})
+            if i == 0:
+                for s in subs[:3]:   # the medical library knows a trial's type; it takes the subject's words alone
+                    plan.append({"src": "pubmed", "kind": "search", "q": s, "page": 1, "arm": "pubmed:plain"})
+            if i in (1, 2) and subs:  # the loosest index last
+                plan.append({"src": "crossref", "kind": "search", "q": subs[0] + " " + tpl, "page": 1,
+                             "arm": "crossref:" + tpl})
+        state["refill_plan"] = plan
+    return state["refill_plan"]
+
+
+def _refill(state, run_dir):
+    """The frontier is dry (or it is the papers' turn) and budget is left: more papers from the pool, and when
+    the pool is empty the next ask to a paper index (05.12.2026: runs ended after 1 of their 25 minutes and
+    still said 'stopped by budget'). An ask this machine already made today is answered from its cache and
+    costs no budget. Returns the number of papers queued."""
+    if not (_smart("WORKS") and _smart("REFILL")):
+        return 0
+    try:
+        from david import eyes as _E
+    except Exception as e:
+        log_event(run_dir, "refill_error", error=str(e)[:160])
+        return 0
+    pool = state.setdefault("works_pool", [])
+    known = state.setdefault("works_queued", [])
+    plan = _refill_plan(state)
+    max_asks = int(os.environ.get("MIKO_REFILLS", MAX_ASKS))
+    oa_max = int(os.environ.get("MIKO_OA_ASKS", 20 if os.environ.get("OPENALEX_API_KEY") else OA_ASKS))
+    queued = _queue_works(state, run_dir)
+    while not queued and plan and state.get("refills", 0) < max_asks:
+        ask = _arm_pick(state, plan)
+        src = ask.get("src", "openalex")
+        if ask["kind"] == "api":
+            kw = {"api_url": ask["url"]}
+        elif ask["kind"] == "cites":
+            kw = {"cites": ask["id"], "n": 25}
+        else:
+            kw = {"query": ask["q"], "n": _E.PAPER_BATCH.get(src, 20), "page": ask.get("page", 1)}
+        if _E.cached(src, **kw) is None:                   # a new ask: it costs the index's budget
+            if src == "openalex" and state.get("oa_asks", 0) >= oa_max:
+                continue                                   # over its small budget for one run: not asked
+            if _E.resting(src):
+                state["asks_resting"] = state.get("asks_resting", 0) + 1
+                continue                                   # that index said it is out of budget: not asked
+        try:
+            works, err, from_cache = _E.ask_papers(src, **kw)
+        except Exception as e:                             # an eye must never stop the run
+            works, err, from_cache = [], "%s: %s" % (type(e).__name__, str(e)[:120]), False
+        if from_cache:
+            state["asks_cached"] = state.get("asks_cached", 0) + 1
+        else:
+            state["refills"] = state.get("refills", 0) + 1
+            if src == "openalex":
+                state["oa_asks"] = state.get("oa_asks", 0) + 1
+        reason = "paper (%s: %s)" % (src, ask.get("q") or ask.get("why") or "seed list")
+        fresh = 0
+        for w in works:
+            nu = normalize_url(w.get("url") or "")
+            if not nu or nu in state["visited"] or nu in known:
+                continue
+            known.append(nu)
+            pool.append({"w": w, "reason": reason, "arm": ask.get("arm")})
+            fresh += 1
+        log_event(run_dir, "paper_ask", ask={k: v for k, v in ask.items() if k != "url"}, found=len(works),
+                  new=fresh, error=err, cached=from_cache)
+        if ask["kind"] == "search" and src != "openalex" and ask.get("page", 1) < 2 \
+                and len(works) >= _E.PAPER_BATCH.get(src, 20):
+            plan.append(dict(ask, page=ask.get("page", 1) + 1))      # a rich free ask: its next page, later
+        queued = _queue_works(state, run_dir)
+    state["web_since_refill"] = 0
+    return queued
+
+
+WEB_PAGES_PER_REFILL = 3     # after this many web pages the paper index is asked again (papers get their turn)
+
+
+def _arm_pick(state, plan):
+    """which ask next: the plan's own order (the reinforcement piece replaces this with the learned arms)."""
+    return plan.pop(0)
+
+
+def _arm_reward(state, cand, reward):
+    """what the paper this ask brought was worth (the reinforcement piece keeps it between runs)."""
+    arm = cand.get("arm") if isinstance(cand, dict) else None
+    if not arm:
+        return
+    a = state.setdefault("arms_run", {}).setdefault(arm, {"n": 0, "sum": 0.0})
+    a["n"] += 1
+    a["sum"] = round(a["sum"] + float(reward), 4)
+
+
+def _verbatim_in(claim, text):
+    """word for word in the text (white space aside)."""
+    c = re.sub(r"\s+", " ", claim or "").strip()
+    return bool(c) and c in re.sub(r"\s+", " ", text or "")
+
+
+def _number_notes(text):
+    """the deterministic number checks on a text (numcheck.py), as plain lines: 'ok: ...' / 'FAIL: ...'."""
+    return [("ok: " if c.get("ok") else "FAIL: ") + c["note"] for c in NC.check_text(text or "")]
+
+
+# what one verified sentence of each evidence grade is worth to the ask that found it (and, with the
+# reinforcement piece, to the run's reward): an experiment with a control outweighs any number of say-sos
+EVIDENCE_VALUE = {"anecdote": 0.3, "uncontrolled": 1.0, "controlled": 2.0, "blinded": 3.0, "replicated": 3.0}
+
+
+BACKGROUND_LINES = 12        # background sentences in a graded finding (the evidence comes first)
+PAPER_PAGES_PER_RUN = 4      # full texts opened per run: each is one fetch that may fail (a publisher's wall)
+
+
+def _queue_paper_page(state, work, cand, run_dir):
+    """A paper judged on the question whose abstract carried a MEASUREMENT: its own page (the full text: the
+    numbers, the controls, the null results the abstract leaves out) is read next, as a web page graded with the
+    paper's own design. Measured 05.12.2026: 'Natural Science' pages open in 2 s and give sentences such as
+    'no significant difference between ... (p = 0.088)'."""
+    url = work.get("page") or work.get("url") or ""
+    if not url or state.get("paper_pages_queued", 0) >= PAPER_PAGES_PER_RUN:
+        return False
+    if work.get("src") == "openalex" and not work.get("open"):
+        return False                                    # the index says its page is closed: no fetch wasted
+    kb = _SM.get("kb")
+    if _domain_failed(state, url) or (kb is not None and kb.known_dead(url)):
+        return False
+    item = _seed_item(url, "paper page (the full text of a paper judged on the question)", state["question"],
+                      work.get("title") or "", True)
+    item.update({"paper_page": True, "paper_meta": _work_meta(work), "paper_abstract": work.get("abstract") or "",
+                 "paper_url": work.get("url") or url, "arm": cand.get("arm")})
+    state["seed_queue"].insert(0, item)
+    state["paper_pages_queued"] = state.get("paper_pages_queued", 0) + 1
+    log_event(run_dir, "paper_page_queued", url=url, title=(work.get("title") or "")[:120])
+    return True
+
+
+def _grade_page(state, res, verdicts, work, kb, run_dir, logic_on=True, meta=None, context=None, source_url=None):
+    """SMART: grade every kept sentence of a read page (evidence.py), recompute its numbers (numcheck.py),
+    and put what is evidence into the knowledge base (kb.py). The page was judged on the question before it
+    was read, so an EVIDENCE sentence of it (a test, a result, a claim) that is word for word on the page and
+    was rejected by no gate counts as verified without repeating the question's words
+    ('MythBusters tested it and found no effect').
+    Returns ({claim: grade record}, verified evidence sentences, verified measured sentences, their value)."""
+    # meta + context without work: a paper read at its own page. The index says who wrote it, its abstract says
+    # how the study was built, the page is the text: one paper = one study, so its design goes with its results.
+    meta = _work_meta(work) if work else (meta or {})
+    is_paper = bool(work or meta)
+    scope = "work" if (work or (is_paper and context)) else "page"
+    design_text = res["text"] if work else (context or res["text"])
+    src_url = source_url or res["url"]          # a paper's own page files its facts under the paper's address
+    sn = state["smart_n"]
+    evs, best = {}, None
+    for v in verdicts:
+        if v["ok"] is False:
+            continue
+        c = v["claim"]
+        ev = EV.grade_claim(c, design_text, scope, meta)
+        notes = _number_notes(c)
+        if notes:
+            ev["checks"] = notes
+        evs[c] = ev
+        if best is None or EV.RANK[ev["grade"]] > EV.RANK[evs[best]["grade"]]:
+            best = c
+        if not work and v["ok"] is None and v["rejected_by"] is None and logic_on \
+                and EV.RANK[ev["grade"]] >= EV.EVIDENCE_FROM and _verbatim_in(c, res["text"]):
+            v["ok"] = True
+    if work and best is not None and EV.RANK[evs[best]["grade"]] >= EV.EMPIRICAL_FROM:
+        # a paper's numbers may sit in another sentence of its abstract: those checks go to its strongest sentence
+        extra = [n for n in _number_notes(res["text"]) if n not in (evs[best].get("checks") or [])]
+        if extra:
+            evs[best]["checks"] = (evs[best].get("checks") or []) + extra[:3]
+    n_ev = n_meas = 0
+    value = 0.0
+    for v in verdicts:
+        ev = evs.get(v["claim"])
+        if ev is None:
+            continue
+        rank = EV.RANK[ev["grade"]]
+        ok = v["ok"] is True
+        for note in ev.get("checks") or []:
+            sn["number_checks"] = sn.get("number_checks", 0) + 1
+            sn["number_fails"] = sn.get("number_fails", 0) + (1 if note.startswith("FAIL") else 0)
+        if ok and rank >= EV.EVIDENCE_FROM:
+            n_ev += 1
+            value += EVIDENCE_VALUE.get(ev["grade"], 0.0)
+        if ok and rank >= EV.EMPIRICAL_FROM:
+            n_meas += 1
+        if kb is None or not (rank >= EV.EVIDENCE_FROM or (ok and rank >= EV.RANK["theory"])):
+            continue
+        new = kb.add_fact({
+            "qkey": state.get("qkey", ""), "topic": state["question"][:200], "url": src_url,
+            "title": (res["title"] or "")[:200], "kind": "paper" if is_paper else "page", "owner": ev.get("owner"),
+            "authors": meta.get("authors") or [], "insts": meta.get("institutions") or [],
+            "funders": meta.get("funders") or [], "year": meta.get("year"), "wtype": meta.get("type"),
+            "preprint": 1 if meta.get("preprint") else None, "retracted": 1 if meta.get("retracted") else None,
+            "claim": v["claim"], "verified": 1 if ok else 0, "grade": ev["grade"], "polarity": ev.get("polarity"),
+            "outcome": ev.get("outcome"), "n": ev.get("n"), "p": ev.get("p"), "sig": ev.get("sig"),
+            "effect": ev.get("effect"), "hearsay": 1 if ev.get("hearsay") else None, "tags": ev.get("tags") or [],
+            "checks": ev.get("checks") or [], "conf_named": ev.get("conf_named") or [],
+            "conf_missing": ev.get("conf_missing") or []})
+        if new:
+            state.setdefault("new_fact_ids", []).append(KBM.fact_id(src_url, v["claim"]))
+    sn["evidence"] = sn.get("evidence", 0) + n_ev
+    sn["measured"] = sn.get("measured", 0) + n_meas
+    if kb is not None:
+        kb.add_visit(url=res["url"], qkey=state.get("qkey", ""), kind="work" if work else "page", ok=1, relevant=1,
+                     n_claims=len(verdicts), n_verified=sum(1 for v in verdicts if v["ok"] is True),
+                     n_evidence=n_ev)
+    log_event(run_dir, "graded", url=res["url"], source="paper" if is_paper else "page", evidence=n_ev, measured=n_meas,
+              grades=[{"claim": c[:90], "grade": e["grade"], "polarity": e.get("polarity"), "n": e.get("n"),
+                       "p": e.get("p"), "checks": len(e.get("checks") or [])} for c, e in evs.items()])
+    return evs, n_ev, n_meas, round(value, 3)
+
+
+def _smart_finish(state, run_dir, stopped_by=""):
+    """SMART: keep what this run learned (the knowledge base file) and write the graded finding: every fact
+    she holds on this question, this run's and earlier runs', with its evidence grade. -> (text, report)."""
+    kb = _SM.get("kb")
+    q = state["question"]
+    terms = _specific_terms(q)
+    sn = state.get("smart_n") or {}
+    new_ids = list(state.get("new_fact_ids") or [])
+    facts = []
+    n_f = n_s = saved = 0
+    if kb is not None:
+        pool = {}
+        for f in kb.facts_of_question(state.get("qkey", "")) + kb.facts_about(terms, _term_in_text):
+            pool.setdefault(f["id"], f)
+        facts = list(pool.values())
+        n_f, n_s = kb.count()
+        saved = kb.save()
+    shown = set(f["claim"] for f in facts if f.get("rank", 0) >= EV.EVIDENCE_FROM)
+    # with evidence on the board the background is short: what a source IS about, two sentences of each, a
+    # dozen in all. With no evidence found, every kept sentence is shown as before.
+    rest, room, per = {}, (BACKGROUND_LINES if shown else 10 ** 6), (2 if shown else 10 ** 6)
+    for url, info in state["claims_by_url"].items():
+        keep = [c for c in info.get("claims") or [] if c not in shown][:min(per, room)]
+        if keep:
+            rest[url] = dict(info, claims=keep, verified=[c for c in info.get("verified") or [] if c in keep])
+            room -= len(keep)
+        if room <= 0:
+            break
+    legacy = synthesize(q, rest) if (rest or not shown) else ""
+    kb_line = ("KNOWLEDGE BASE: %d fact(s) from %d source(s) kept between runs (%d new this run, %d written to "
+               "the file); %d paper(s) were already read for this question and were recalled, not read again."
+               % (n_f, n_s, len(new_ids), saved, sn.get("recalled", 0)))
+    text, beliefs = FND.render(q, facts, new_ids=new_ids, q_terms=terms, term_in=_term_in_text,
+                               legacy_body=legacy, kb_line=kb_line)
+    rep = {"papers_read": sn.get("works_read", 0), "papers_off_topic": sn.get("works_off_topic", 0),
+           "pages_off_topic": sn.get("pages_off_topic", 0), "kb_off_skips": sn.get("kb_off_skips", 0),
+           "oa_asks": state.get("oa_asks", 0), "asks_resting": state.get("asks_resting", 0),
+           "asks_cached": state.get("asks_cached", 0), "paper_pages": sn.get("paper_pages", 0),
+           "recalled": sn.get("recalled", 0), "evidence_sentences": sn.get("evidence", 0),
+           "measured_sentences": sn.get("measured", 0), "number_checks": sn.get("number_checks", 0),
+           "number_fails": sn.get("number_fails", 0), "kb_dead_skips": sn.get("kb_dead_skips", 0),
+           "asks": state.get("refills", 0), "kb_facts": n_f, "kb_sources": n_s, "kb_new": len(new_ids),
+           "facts_on_question": len(facts), "beliefs": beliefs, "arms": state.get("arms_run") or {},
+           "subjects": state.get("subjects"), "gloss": state.get("gloss")}
+    log_event(run_dir, "smart_finish", stopped_by=stopped_by, **{k: v for k, v in rep.items() if k != "gloss"})
+    return text, rep
+
+
+def _open_kb(state, run_dir, fresh):
+    """SMART: this run's knowledge base. A fresh / frozen run (exams, the frozen twin) or MIKO_KB=0 gets an
+    empty one in memory: nothing read from disk, nothing written."""
+    _SM["kb"] = None
+    _SM["subjects"] = state.get("subjects") or []       # a resumed run brings its own; a new one sets them at the seeds
+    if not _smart():
+        return None
+    state.setdefault("qkey", KBM.qkey(_specific_terms(state["question"])))
+    state.setdefault("smart_n", {"works_read": 0, "works_off_topic": 0, "recalled": 0, "evidence": 0,
+                                 "measured": 0, "kb_dead_skips": 0, "number_checks": 0, "number_fails": 0})
+    state.setdefault("new_fact_ids", [])
+    mem = bool(fresh) or not _smart("KB") or _env_flag("MIKO_FROZEN")
+    try:
+        _SM["kb"] = KBM.KB(memory_only=mem)
+        facts, sources = _SM["kb"].count()
+        log_event(run_dir, "kb_open", folder=_SM["kb"].folder, memory_only=mem, facts=facts, sources=sources,
+                  loaded=_SM["kb"].loaded, qkey=state["qkey"])
+    except Exception as e:
+        log_event(run_dir, "kb_error", where="open", error="%s: %s" % (type(e).__name__, str(e)[:160]))
+        try:
+            _SM["kb"] = KBM.KB(memory_only=True)
+        except Exception:
+            _SM["kb"] = None
+    return _SM["kb"]
+
+
+def _seed_on_topic(question, seed):
+    """does this seed's title or address name one of the question's subject words?"""
+    strong = _specific_terms(question)
+    if not strong:
+        return True
+    blob = (seed.get("title", "") + " " + urllib.parse.unquote(urllib.parse.urlparse(seed["url"]).path)
+            + " " + urllib.parse.unquote(urllib.parse.urlparse(seed["url"]).query))
+    forms = _sent_forms(blob.replace("_", " ").replace("+", " "))
+    return any(_term_in_x(t, forms) for t in strong)
+
+
 def _door_seed_queue(question, run_dir, brain, state, _seeds0):
     """v3-B: seeds -> the run's seed queue (extra seeds, brain order, journal)."""
     _xs = os.environ.get("MIKO_EXTRA_SEEDS")   # file: one "url<TAB>title" per line (28.10)
+    _dropped = 0
     if _xs and os.path.exists(_xs):
         for _ln in open(_xs, encoding="utf-8"):
             _p = _ln.strip().split(chr(9))
             if _p and _p[0].startswith("http"):
-                _seeds0.append({"url": _p[0], "title": _p[1] if len(_p) > 1 else "",
-                                "source": "extra-seed", "top": True})
+                _s = {"url": _p[0], "title": _p[1] if len(_p) > 1 else "",
+                      "source": "extra-seed", "top": True}
+                if _smart():
+                    # SMART: the seed file is shared by every topic of the repo; a seed that names none of
+                    # THIS question's subject words was read anyway, in every topic, and was a dead end
+                    if not _seed_on_topic(question, _s):
+                        _dropped += 1
+                        continue
+                    if _smart("WORKS") and urllib.parse.urlparse(_s["url"]).netloc == "api.openalex.org":
+                        state.setdefault("api_seeds", []).append(_s["url"])   # a list of papers, not a page
+                        continue
+                _seeds0.append(_s)
     seeds = brain_rank_seeds(brain, question, _seeds0)
     by_source = {}
     for s in seeds:
         key = s["source"].split(" ")[0].split("(")[0]
         by_source[key] = by_source.get(key, 0) + 1
-    log_event(run_dir, "seeds_total", count=len(seeds), by_source=by_source)
+    log_event(run_dir, "seeds_total", count=len(seeds), by_source=by_source,
+              extra_seeds_off_topic=_dropped, paper_lists=len(state.get("api_seeds", [])))
     state["seed_queue"] = [
         _seed_item(s["url"], "seed: %s" % s["source"], question,
                    s.get("title") or "", bool(s.get("top")))
         for s in seeds]
+    if _smart("WORKS"):
+        state["subjects"] = _subject_phrases(question, seeds)
+        _SM["subjects"] = state["subjects"]
+        log_event(run_dir, "subjects", phrases=state["subjects"])
+        _refill(state, run_dir)                 # the first papers stand right behind the seed pages
     return state["seed_queue"]
 
 
@@ -2820,36 +3426,86 @@ def door_crawl(D, page_cap=None, stop_fn=None):
     DEPTH_CAP_ = D.get("depth_cap", DEPTH_CAP)
     page_cap = state["max_pages"] if page_cap is None else min(int(page_cap), state["max_pages"])
     stopped_by = "budget"
-    while (state["dig_stack"] or state["seed_queue"]) \
-            and len(state["pages_read"]) < page_cap \
-            and time.time() < deadline:
+    smart = _smart()
+    kb = _SM.get("kb") if smart else None
+    qk = state.get("qkey", "")
+    sn = state.get("smart_n") or {}
+    while len(state["pages_read"]) < page_cap and time.time() < deadline:
+        if not (state["dig_stack"] or state["seed_queue"]):
+            if _refill(state, run_dir):          # SMART: a dry frontier asks the paper index again
+                continue
+            if smart:
+                stopped_by = "frontier empty (nothing left to read)"
+            break
+        if smart and state.get("web_since_refill", 0) >= WEB_PAGES_PER_REFILL \
+                and not (state["seed_queue"] and state["seed_queue"][0].get("top")):
+            _refill(state, run_dir)              # the papers' turn: web pages must not eat the whole budget
         cand = _pop_next(state["dig_stack"], state["seed_queue"])
         nu = normalize_url(cand["url"])
-        if nu in state["visited"]:
-            continue
+        if nu in state["visited"] and not cand.get("paper_page"):
+            continue                 # (a paper's own page has its paper's address: the abstract was read, not the page)
         state["visited"].add(nu)
+        work = cand.get("work") if (smart and _smart("WORKS")) else None
 
-        dom = dom_key(cand["url"])
-        if state["domain_count"].get(dom, 0) >= cap_for_domain(dom):
-            log_event(run_dir, "skip_domain_cap", url=cand["url"], domain=dom)
-            continue
-        if _domain_failed(state, cand["url"]):   # seeds too, not only ranked picks
-            log_event(run_dir, "skip_domain_failed", url=cand["url"], domain=dom,
-                      fails=state["fail_count"].get(dom, 0))
-            continue
-
+        dom = "paper-index" if work else dom_key(cand["url"])
         _dv = _david(run_dir)
-        if _dv is not None:
-            try:
-                _why = _dv.turn_back(cand["url"], cand.get("depth", 0), (cand.get("dv") or {}).get("src_url", ""))
-            except Exception as e:
-                _why = None
-                log_event(run_dir, "david_error", where="hod", error=str(e)[:200])
-            if _why:
-                log_event(run_dir, "skip_hod", url=cand["url"], why=_why)
+        if work:
+            # a paper from the index: its abstract is the text (no fetch, so no domain cap and no failed road)
+            if kb is not None and kb.judged_off_topic(cand["url"], qk):
+                log_event(run_dir, "skip_kb_off_topic", url=cand["url"])
+                continue
+            _seen = kb.read_before(cand["url"], qk) if kb is not None else None
+            if _seen:
+                sn["recalled"] = sn.get("recalled", 0) + 1     # her facts from it are already in the base
+                log_event(run_dir, "kb_recall", url=cand["url"], read_at=_seen.get("t"),
+                          n_evidence=_seen.get("n_evidence"))
+                continue
+            res = _work_page(work)
+            _rel, _why_rel = _work_relevant(state["question"], res["model_title"], res["model_text"],
+                                            state.get("gloss", ""))
+            if not _rel:
+                sn["works_off_topic"] = sn.get("works_off_topic", 0) + 1
+                if kb is not None:
+                    kb.add_visit(url=res["url"], qkey=qk, kind="work", ok=1, relevant=0, error=_why_rel[:80])
+                log_event(run_dir, "work_off_topic", url=res["url"], title=res["title"][:120], why=_why_rel,
+                          ask=cand.get("arm"))
+                _arm_reward(state, cand, 0.0)
+                continue
+            sn["works_read"] = sn.get("works_read", 0) + 1
+        else:
+            if state["domain_count"].get(dom, 0) >= cap_for_domain(dom):
+                log_event(run_dir, "skip_domain_cap", url=cand["url"], domain=dom)
+                continue
+            if _domain_failed(state, cand["url"]):   # seeds too, not only ranked picks
+                log_event(run_dir, "skip_domain_failed", url=cand["url"], domain=dom,
+                          fails=state["fail_count"].get(dom, 0))
+                continue
+            _dead = kb.known_dead(cand["url"]) if kb is not None else None
+            if _dead:                                # RULE dead road: it failed before, every time
+                sn["kb_dead_skips"] = sn.get("kb_dead_skips", 0) + 1
+                log_event(run_dir, "skip_kb_dead", url=cand["url"], why=_dead)
+                continue
+            if kb is not None and _smart("JUDGE") and kb.judged_off_topic(cand["url"], qk):
+                sn["kb_off_skips"] = sn.get("kb_off_skips", 0) + 1   # RULE: judged off this question before
+                log_event(run_dir, "skip_kb_off_topic", url=cand["url"])
                 continue
 
-        res = fetch_page(cand["url"])
+            if _dv is not None:
+                try:
+                    _why = _dv.turn_back(cand["url"], cand.get("depth", 0), (cand.get("dv") or {}).get("src_url", ""))
+                except Exception as e:
+                    _why = None
+                    log_event(run_dir, "david_error", where="hod", error=str(e)[:200])
+                if _why:
+                    log_event(run_dir, "skip_hod", url=cand["url"], why=_why)
+                    continue
+
+            if smart and _smart("WORKS") and urllib.parse.urlparse(cand["url"]).netloc == "api.openalex.org":
+                # a list of papers reached by a link: its papers are asked for one by one, the list is no page
+                _refill_plan(state).insert(0, {"kind": "api", "url": cand["url"], "arm": "ask:link"})
+                continue
+            res = fetch_page(cand["url"])
+            state["web_since_refill"] = state.get("web_since_refill", 0) + 1
         page_reward = 0.0
         if not res["ok"]:
             state["errors"].append({"url": cand["url"], "error": res["error"],
@@ -2857,6 +3513,8 @@ def door_crawl(D, page_cap=None, stop_fn=None):
             state["reward_parts"]["fetch_fails"] += 1
             page_reward += C_FETCH_FAIL
             n_fail = _note_fetch_fail(state, p5, cand["url"])
+            if kb is not None:
+                kb.add_visit(url=cand["url"], qkey=qk, kind="page", ok=0, error=str(res["error"])[:80])
             log_event(run_dir, "fetch_fail", url=cand["url"], error=res["error"],
                       domain_fails=n_fail)
             _live_observe(cand, page_reward)
@@ -2887,21 +3545,71 @@ def door_crawl(D, page_cap=None, stop_fn=None):
                   guard=_guard.get("label", "clean"),
                   guard_score=_guard.get("score", 0.0))
 
-        claims = extract_claims(state["question"], res["url"],
-                                res.get("model_title") or res["title"],
-                                res.get("model_text") or res["text"])
+        # SMART: a web page is judged on the question before it is read, like a paper (the word gate, then the
+        # small model's YES / NO on its title and opening). A page off the question gives no sentences, its
+        # links stay closed, and the knowledge base remembers it so the next run does not fetch it again.
+        page_off = None
+        if smart and not work and not cand.get("paper_page") and _smart("JUDGE") and not res.get("index"):
+            _lead = (res.get("model_text") or res["text"] or "")[:1200]
+            if not _words_gate(state["question"], res["title"] or "", _lead):
+                page_off = "words: neither its title nor its opening names the question's subject"
+            else:
+                _rel, _why_rel = _work_relevant(state["question"], res.get("model_title") or res["title"] or "",
+                                                _lead, state.get("gloss", ""), what="page")
+                if not _rel:
+                    page_off = _why_rel
+            if page_off:
+                sn["pages_off_topic"] = sn.get("pages_off_topic", 0) + 1
+                log_event(run_dir, "page_off_topic", url=res["url"], title=(res["title"] or "")[:120], why=page_off)
+
+        claims = [] if page_off else extract_claims(state["question"], res["url"],
+                                                    res.get("model_title") or res["title"],
+                                                    res.get("model_text") or res["text"],
+                                                    scope="work" if work else (
+                                                        "paper" if cand.get("paper_page") else "page"))
         verdicts, resolved = verify_claims(logic_mod, state["question"], res["url"],
                                            res["title"], res["text"], claims)
-        # 05.12 Iddo "תסגור את החור": true to the page but off the QUESTION
-        # drops to unverified, never counted or shown as verified.
+        # 05.12 Iddo "תסגור את החור": a sentence true to its page but off the
+        # QUESTION ('pyramid of needs', 'a straight razor is...') is not an
+        # answer -- it drops to unverified, never counted or shown as verified.
         for v in verdicts:
-            if v["ok"] is True and not _on_question(state["question"], v["claim"]):
+            if work or (smart and cand.get("paper_page")):
+                # SMART: the paper as a whole was judged on the question, so its own sentence need not repeat
+                # the question's words ('The treated group showed a 23% reduction'): word for word in the
+                # abstract and not rejected by a gate = true to the source.
+                if v["ok"] is None and v["rejected_by"] is None and logic_mod is not None \
+                        and _verbatim_in(v["claim"], res["text"]):
+                    v["ok"] = True
+            elif v["ok"] is True and not (_on_question(state["question"], v["claim"])
+                                          and (not smart or _on_subject(state["question"], v["claim"], res["title"]))):
                 v["ok"] = None
+        evs, n_evidence, n_measured, ev_value = {}, 0, 0, 0.0
+        if smart and not page_off:
+            try:
+                evs, n_evidence, n_measured, ev_value = _grade_page(state, res, verdicts, work, kb, run_dir,
+                                                                    logic_on=logic_mod is not None,
+                                                                    meta=cand.get("paper_meta"),
+                                                                    context=cand.get("paper_abstract"),
+                                                                    source_url=cand.get("paper_url"))
+            except Exception as e:
+                log_event(run_dir, "smart_error", where="grade", url=res["url"],
+                          error="%s: %s" % (type(e).__name__, str(e)[:200]))
+            if not work and not state.get("gloss") and claims and _is_encyclopedic(res["url"]):
+                _head = _specific_terms(state["question"])[:1]
+                if _head and _term_in_x(_head[0], _sent_forms(res["title"] or "")):
+                    # the subject's own one-line description: the paper judge reads it as background
+                    state["gloss"] = " ".join([v["claim"] for v in verdicts if v["ok"] is not False][:2])[:420]
+                    log_event(run_dir, "gloss", url=res["url"], text=state["gloss"])
+        elif smart and kb is not None:
+            for _u in sorted({res["url"], cand["url"]}):
+                kb.add_visit(url=_u, qkey=qk, kind="page", ok=1, relevant=0, error=str(page_off)[:80])
         n_verified = sum(1 for v in verdicts if v["ok"] is True)
         n_rejected = sum(1 for v in verdicts if v["ok"] is False)
         n_unverified = sum(1 for v in verdicts if v["ok"] is None)
 
         rp = state["reward_parts"]
+        if smart:
+            rp["evidence_claims"] = rp.get("evidence_claims", 0) + n_evidence
         rp["verified_claims"] += n_verified
         rp["unverified_claims"] += n_unverified
         rp["rejected_claims"] += n_rejected
@@ -2927,6 +3635,9 @@ def door_crawl(D, page_cap=None, stop_fn=None):
                                     "guard_label": _gpage.get("label", "clean"),
                                     "guard_score": _gpage.get("score", 0.0),
                                     "guard_reasons": list(_gpage.get("reasons") or [])[:6]})
+        if smart:
+            state["pages_read"][-1].update({"kind": "paper" if work else "page", "n_evidence": n_evidence,
+                                            "n_measured": n_measured})
         # the synthesis may only hear claims the logic layer did not REJECT
         # (verified + unverified). Measured run 20260925-153808: the old
         # all-claims synthesis named Astral Projection as a genre creator
@@ -2939,6 +3650,10 @@ def door_crawl(D, page_cap=None, stop_fn=None):
                                               "rejected": [v["claim"] for v in verdicts if v["ok"] is False],
                                               "guard": _gpage.get("label", "clean"),
                                               "depth": cand["depth"]}
+        if smart:
+            state["claims_by_url"][res["url"]].update({"ev": evs, "kind": "paper" if work else "page",
+                                                       "meta": _work_meta(work) if work
+                                                       else (cand.get("paper_meta") or {})})
         state["max_depth_reached"] = max(state["max_depth_reached"], cand["depth"])
         state["recent_yields"].append(len(claims))
         state["recent_yields"] = state["recent_yields"][-3:]
@@ -2955,6 +3670,29 @@ def door_crawl(D, page_cap=None, stop_fn=None):
             page_reward += C_DEAD_END
             log_event(run_dir, "dead_end", url=res["url"])
 
+        if work:
+            # a paper: no link was followed and nothing was fetched, so the link brains, the road prior and
+            # Hod learn nothing from it; the ask that brought it gets the credit
+            _arm_reward(state, cand, ev_value)
+            if n_measured:
+                _queue_paper_page(state, work, cand, run_dir)  # the full text of an experiment is read next
+            _csrc, _cid = (("openalex", work.get("oa_id")) if work.get("oa_id") else ("pubmed", work.get("pmid")))
+            if n_measured and _cid and _cid not in state.setdefault("cited_asked", []):
+                state["cited_asked"].append(_cid)              # who cites an experiment? its replications
+                _refill_plan(state).insert(0, {"src": _csrc, "kind": "cites", "id": _cid, "arm": _csrc + ":cites",
+                                               "why": "who cites %s" % ((work.get("authors") or ["?"])[0])})
+            _why_stop = stop_fn(D) if stop_fn else None
+            _STATE["payload"] = _payload(state, brain)
+            save_state(run_dir, _STATE["payload"])
+            if _why_stop:
+                stopped_by = "netzach: %s" % _why_stop
+                break
+            continue
+
+        if smart and cand.get("arm"):               # a paper's own page: the ask that brought it gets the credit
+            _arm_reward(state, cand, ev_value)
+            if cand.get("paper_page"):
+                sn["paper_pages"] = sn.get("paper_pages", 0) + 1
         guide_reward = (W_VERIFIED_CLAIM * n_verified
                         + W_UNVERIFIED_CLAIM * n_unverified
                         + C_REJECTED_CLAIM * n_rejected
@@ -3007,7 +3745,13 @@ def door_crawl(D, page_cap=None, stop_fn=None):
         # miss, model abstain). en.wiki/History_of_artificial_intelligence was
         # such a page on a dev question: its SNARC / Marvin_Minsky links died with it.
         expand = bool(claims)
-        if not expand and cand["depth"] < DEPTH_CAP_ and _is_encyclopedic(res["url"]):
+        if page_off or (smart and cand.get("paper_page")):
+            # SMART: judged off the question -- its links stay closed. A paper's own page: its links are the
+            # publisher's own (LinkedIn, a citation finder ...); who cites the paper comes from the index
+            expand = False
+        elif not expand and smart and _smart("JUDGE"):
+            expand = True                       # judged on the question: its links are worth a look
+        elif not expand and cand["depth"] < DEPTH_CAP_ and _is_encyclopedic(res["url"]):
             expand = page_is_topical(state["question"], res["title"], res["text"])
         hot_anchors = set()
         evidence_anchors = set()
@@ -3214,6 +3958,14 @@ def door_finish(D, bonus=0.0, synthesis=None, extra=None):
               stopped_by=stopped_by, **rp,
               elapsed_sec=round(elapsed, 1))
 
+    smart_rep = None
+    if _smart():
+        try:
+            _text, smart_rep = _smart_finish(state, run_dir, stopped_by)
+            if synthesis is None:
+                synthesis = _text
+        except Exception as e:
+            log_event(run_dir, "smart_error", where="finish", error="%s: %s" % (type(e).__name__, str(e)[:300]))
     if synthesis is None:
         synthesis = synthesize(state["question"], state["claims_by_url"])
     if p5 is not None:
@@ -3253,6 +4005,8 @@ def door_finish(D, bonus=0.0, synthesis=None, extra=None):
         "mind": ({k: mind_res[k] for k in ("round", "merge", "runs")} if mind_res else None),
         "llm_dead": {"%s|%s" % k: v[:120] for k, v in _LLM_DEAD.items()},
     }
+    if smart_rep:
+        report["smart"] = smart_rep
     report.update(extra or {})
     with open(os.path.join(run_dir, "report.json"), "w", encoding="utf-8") as fh:
         json.dump(report, fh, ensure_ascii=False, indent=2)
@@ -3308,6 +4062,22 @@ def render_report_text(report):
                   r["rejected_claims"], r["new_domains"], r["primary_pages"],
                   r["contradictions_resolved"], r["dead_ends"],
                   r["fetch_fails"], r["time_cost"]))
+    sm = report.get("smart")
+    if sm:
+        out.append("SMART: %d paper(s) read as their own source (%d more judged off the question, %d recalled from "
+                   "memory), %d paper page(s) opened at their own address; %d web page(s) judged off the question, "
+                   "%d skipped from memory (off the question: %d, dead road: %d); %d evidence sentence(s) verified "
+                   "of which %d measured; %d number check(s) recomputed (%d did not fit); %d ask(s) to the paper "
+                   "indexes (+%d answered from today's cache, %d skipped: the index was out of budget); "
+                   "knowledge base: %d fact(s) from %d source(s), %d new this run"
+                   % (sm.get("papers_read", 0), sm.get("papers_off_topic", 0), sm.get("recalled", 0),
+                      sm.get("paper_pages", 0),
+                      sm.get("pages_off_topic", 0), sm.get("kb_off_skips", 0) + sm.get("kb_dead_skips", 0),
+                      sm.get("kb_off_skips", 0), sm.get("kb_dead_skips", 0),
+                      sm.get("evidence_sentences", 0), sm.get("measured_sentences", 0), sm.get("number_checks", 0),
+                      sm.get("number_fails", 0), sm.get("asks", 0), sm.get("asks_cached", 0),
+                      sm.get("asks_resting", 0), sm.get("kb_facts", 0),
+                      sm.get("kb_sources", 0), sm.get("kb_new", 0)))
     out.append("")
     out.append(report["synthesis"])
     out.append("")

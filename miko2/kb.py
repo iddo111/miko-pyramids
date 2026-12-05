@@ -1,0 +1,372 @@
+# -*- coding: utf-8 -*-
+"""kb.py -- MIKO's knowledge base: facts she keeps between runs, and logic rules over them (05.12.2026).
+
+Iddo 05.12.2026 08:33: "ויש דאטאבייס, יש AI שעובד על... כמו מין דאטאבייס או לוגיקה".
+
+Vanilla: an append-only text file of facts, loaded into an in-memory SQLite table; rules are plain Python
+         over SQL rows (symbolic AI, no model).
+Novel:   nothing here. What is new for MIKO: she REMEMBERS across runs who measured what with what result,
+         and the rules change what she does next (which page she skips, what she asks for, what she believes).
+
+A fact is one kept sentence with its triple:  owner --relation--> outcome = result
+   owner     who measured / claimed it (the first author, or the person the sentence names)
+   relation  measured (a number behind it) | reviewed (pooled trials) | claims (a say-so) | proposes | states
+   outcome   what kind of thing (sharpness, preservation, growth ...), result: for / against / none
+plus its evidence grade, n, p, the source and who ran / paid for it.
+
+Files (text, so git merges them line by line):  <state>/kb/facts.jsonl   <state>/kb/visits.jsonl
+Rules: contradiction, independent replication, conflict of interest, retraction, known dead road.
+Honest limits: "same group" is decided by shared author names or institutions as the index spells them.
+stdlib only. Rollback: delete this file and the state/kb folder.
+"""
+import hashlib
+import json
+import os
+import re
+import sqlite3
+import time
+
+GRADES = ("background", "theory", "anecdote", "uncontrolled", "controlled", "blinded", "replicated")
+RANK = {g: i for i, g in enumerate(GRADES)}
+_FACT_COLS = ("id", "t", "qkey", "topic", "url", "title", "kind", "owner", "authors", "insts", "funders", "year",
+              "wtype", "preprint", "retracted", "claim", "verified", "grade", "rank", "polarity", "outcome", "rel",
+              "n", "p", "sig", "effect", "hearsay", "tags", "checks", "conf_named", "conf_missing")
+_VISIT_COLS = ("t", "url", "qkey", "kind", "ok", "relevant", "n_claims", "n_verified", "n_evidence", "error", "gloss")
+_JSON_COLS = ("authors", "insts", "funders", "tags", "checks", "conf_named", "conf_missing")
+_COMPANY_RE = re.compile(r"\b(?:Inc|Ltd|LLC|GmbH|Corp|Corporation|Company|Pty)\b|\bCo\.|\bS\.A\.")
+
+
+def state_dir():
+    return os.path.join(os.path.expanduser(os.environ.get("MIKO_STATE_DIR", "~/miko-v4/state")), "kb")
+
+
+def qkey(terms):
+    """one question = its specific terms, sorted (so the same question asked twice has the same key)."""
+    return " ".join(sorted(set(t for t in (terms or []) if t)))
+
+
+def fact_id(url, claim):
+    return hashlib.sha1(((url or "") + "|" + (claim or "")).encode("utf-8", "replace")).hexdigest()[:16]
+
+
+def relation_of(grade, pooled=False):
+    r = RANK.get(grade, 0)
+    if pooled or grade == "replicated":
+        return "reviewed"
+    if r >= RANK["uncontrolled"]:
+        return "measured"
+    if grade == "anecdote":
+        return "claims"
+    if grade == "theory":
+        return "proposes"
+    return "states"
+
+
+def _surnames(names):
+    out = set()
+    for nm in names or []:
+        parts = [p for p in re.split(r"[\s,]+", (nm or "").strip()) if p]
+        if parts:
+            out.add(parts[-1].lower().strip("."))
+    return out
+
+
+class KB:
+    def __init__(self, folder=None, now=None, memory_only=False):
+        """memory_only: nothing is read from or written to disk (exams, a frozen run, the switch MIKO_KB=0)."""
+        self.folder = None if memory_only else (folder or state_dir())
+        self.now = now or time.time
+        self.db = sqlite3.connect(":memory:")
+        self.db.row_factory = sqlite3.Row
+        self.db.execute("CREATE TABLE facts (%s, PRIMARY KEY (id))" % ", ".join(_FACT_COLS))
+        self.db.execute("CREATE TABLE visits (%s)" % ", ".join(_VISIT_COLS))
+        self.db.execute("CREATE INDEX v_url ON visits (url)")
+        self.db.execute("CREATE INDEX f_url ON facts (url)")
+        self._new_facts, self._new_visits = [], []
+        self.loaded = {"facts": 0, "visits": 0, "bad_lines": 0}
+        self._load("facts.jsonl", self._insert_fact, "facts")
+        self._load("visits.jsonl", self._insert_visit, "visits")
+
+    # ------------------------------------------------------------------ files
+    def _load(self, name, insert, counter):
+        if not self.folder:
+            return
+        p = os.path.join(self.folder, name)
+        if not os.path.exists(p):
+            return
+        with open(p, encoding="utf-8", errors="replace") as fh:
+            for line in fh:
+                line = line.strip()
+                if not line or line.startswith(("<<<<<<<", "=======", ">>>>>>>")):
+                    continue
+                try:
+                    rec = json.loads(line)
+                except ValueError:
+                    self.loaded["bad_lines"] += 1
+                    continue
+                if insert(rec):
+                    self.loaded[counter] += 1
+
+    def _insert_fact(self, f):
+        if not f.get("id"):
+            f["id"] = fact_id(f.get("url"), f.get("claim"))
+        f.setdefault("rank", RANK.get(f.get("grade"), 0))
+        row = [json.dumps(f.get(c) or [], ensure_ascii=False) if c in _JSON_COLS else f.get(c) for c in _FACT_COLS]
+        try:
+            self.db.execute("INSERT INTO facts VALUES (%s)" % ",".join("?" * len(_FACT_COLS)), row)
+            return True
+        except sqlite3.IntegrityError:
+            return False                                # known already
+
+    def _insert_visit(self, v):
+        self.db.execute("INSERT INTO visits VALUES (%s)" % ",".join("?" * len(_VISIT_COLS)),
+                        [v.get(c) for c in _VISIT_COLS])
+        return True
+
+    def save(self):
+        """append what this run learned (text lines; nothing already written is ever changed)."""
+        if not self.folder or not (self._new_facts or self._new_visits):
+            n = len(self._new_facts)
+            self._new_facts, self._new_visits = [], []
+            return n if self.folder else 0
+        os.makedirs(self.folder, exist_ok=True)
+        for name, rows in (("facts.jsonl", self._new_facts), ("visits.jsonl", self._new_visits)):
+            if rows:
+                with open(os.path.join(self.folder, name), "a", encoding="utf-8") as fh:
+                    for r in rows:
+                        fh.write(json.dumps(r, ensure_ascii=False, sort_keys=True) + "\n")
+        n = len(self._new_facts)
+        self._new_facts, self._new_visits = [], []
+        return n
+
+    # ------------------------------------------------------------------ writing
+    def add_fact(self, f):
+        """True when the fact is new to her."""
+        f = dict(f)
+        f["id"] = fact_id(f.get("url"), f.get("claim"))
+        f.setdefault("t", time.strftime("%Y-%m-%d %H:%M:%S", time.localtime(self.now())))
+        f["rank"] = RANK.get(f.get("grade"), 0)
+        f.setdefault("rel", relation_of(f.get("grade")))
+        if self._insert_fact(dict(f)):
+            self._new_facts.append({k: v for k, v in f.items() if v not in (None, [], "")})
+            return True
+        return False
+
+    def add_visit(self, **v):
+        v.setdefault("t", time.strftime("%Y-%m-%d %H:%M:%S", time.localtime(self.now())))
+        self._insert_visit(v)
+        self._new_visits.append({k: x for k, x in v.items() if x not in (None, "")})
+
+    # ------------------------------------------------------------------ reading
+    @staticmethod
+    def _fact(row):
+        d = dict(row)
+        for c in _JSON_COLS:
+            try:
+                d[c] = json.loads(d[c]) if d.get(c) else []
+            except (TypeError, ValueError):
+                d[c] = []
+        if d.get("sig") is not None:                    # the table keeps 0 / 1: give back False / True
+            d["sig"] = bool(d["sig"])                   # ("sig is False" was never true: 'p<0.18' for p = 0.18)
+        return d
+
+    def _since(self, days):
+        return time.strftime("%Y-%m-%d %H:%M:%S", time.localtime(self.now() - days * 86400.0))
+
+    def count(self):
+        return (self.db.execute("SELECT COUNT(*) FROM facts").fetchone()[0],
+                self.db.execute("SELECT COUNT(DISTINCT url) FROM facts").fetchone()[0])
+
+    def facts_of(self, url):
+        return [self._fact(r) for r in self.db.execute("SELECT * FROM facts WHERE url = ? ORDER BY rank DESC", (url,))]
+
+    def facts_of_question(self, key):
+        """every fact kept under this same question (this run's and earlier runs')."""
+        if not key:
+            return []
+        return [self._fact(r) for r in self.db.execute("SELECT * FROM facts WHERE qkey = ? ORDER BY rank DESC, t DESC",
+                                                       (key,))]
+
+    def facts_about(self, terms, term_in, min_hits=2, limit=400):
+        """facts whose sentence or source title carries at least min_hits of the question's specific terms.
+        term_in(term, text) -> bool is the caller's own word matcher (one meaning of 'on topic' everywhere)."""
+        terms = list(terms or [])
+        need = min(min_hits, max(len(terms), 1))
+        out = []
+        for r in self.db.execute("SELECT * FROM facts ORDER BY rank DESC, t DESC"):
+            blob = "%s %s" % (r["claim"] or "", r["title"] or "")
+            if sum(1 for t in terms if term_in(t, blob)) >= need:
+                out.append(self._fact(r))
+                if len(out) >= limit:
+                    break
+        return out
+
+    # ------------------------------------------------------------------ rules that change what she does
+    def known_dead(self, url, days=7.0, need=2):
+        """RULE dead road: the fetch failed `need` times in the last `days` days and never worked -> do not try."""
+        rows = self.db.execute("SELECT ok, error FROM visits WHERE url = ? AND t >= ? AND kind != 'work'",
+                               (url, self._since(days))).fetchall()
+        fails = [r for r in rows if not r["ok"]]
+        if len(fails) >= need and len(fails) == len(rows):
+            return "failed %d times in %g days (%s)" % (len(fails), days, (fails[-1]["error"] or "")[:60])
+        return None
+
+    def judged_off_topic(self, url, key, days=14.0):
+        """RULE: a paper already judged off this question is not judged (or read) again."""
+        r = self.db.execute("SELECT COUNT(*) FROM visits WHERE url = ? AND qkey = ? AND relevant = 0 AND t >= ?",
+                            (url, key, self._since(days))).fetchone()
+        return r[0] > 0
+
+    def read_before(self, url, key, hours=20.0):
+        """RULE no double work: this source was read for this same question in the last `hours` hours.
+        Returns the visit row (dict) or None."""
+        r = self.db.execute("SELECT * FROM visits WHERE url = ? AND qkey = ? AND ok = 1 AND relevant != 0 AND t >= ? "
+                            "ORDER BY t DESC LIMIT 1", (url, key, self._since(hours / 24.0))).fetchone()
+        return dict(r) if r else None
+
+    def owners_for(self, facts, min_rank=RANK["anecdote"], limit=4):
+        """the people behind the directional claims (for follow-up questions: who else tested what X claims?)."""
+        seen, out = set(), []
+        for f in facts:
+            if f.get("rank", 0) < min_rank or f.get("polarity") not in ("for", "against"):
+                continue
+            names = ([f["owner"]] if f.get("owner") else []) + list(f.get("authors") or [])[:1]
+            for nm in names:
+                sn = ((nm or "").split() or [""])[-1]
+                if len(sn) >= 4 and sn.lower() not in seen:
+                    seen.add(sn.lower())
+                    out.append(sn)
+        return out[:limit]
+
+
+# ---------------------------------------------------------------------- rules (plain Python over fact rows)
+def same_group(a, b):
+    """two facts come from the same people: the same source, a shared author, or a shared institution."""
+    if a.get("url") and a.get("url") == b.get("url"):
+        return True
+    if _surnames(a.get("authors")) & _surnames(b.get("authors")):
+        return True
+    ia, ib = set(x.lower() for x in a.get("insts") or []), set(x.lower() for x in b.get("insts") or [])
+    return bool(ia & ib)
+
+
+def groups(facts):
+    """facts -> independent groups (union of everything that shares a source, an author or an institution)."""
+    out = []
+    for f in facts:
+        hit = [g for g in out if any(same_group(f, x) for x in g)]
+        merged = [f]
+        for g in hit:
+            merged += g
+            out.remove(g)
+        out.append(merged)
+    return out
+
+
+def source_direction(facts):
+    """the direction ONE source takes: at its best evidence grade, the side most of its sentences are on.
+    Returns (polarity or None, best fact)."""
+    dirs = [f for f in facts if f.get("polarity") in ("for", "against") and f.get("rank", 0) >= RANK["anecdote"]]
+    if not dirs:
+        return None, None
+    top = max(f["rank"] for f in dirs)
+    best = [f for f in dirs if f["rank"] == top]
+    n_for = sum(1 for f in best if f["polarity"] == "for")
+    n_against = len(best) - n_for
+    if n_for == n_against:
+        return None, None                               # the source pulls both ways at its best grade
+    pol = "for" if n_for > n_against else "against"
+    return pol, next(f for f in best if f["polarity"] == pol)
+
+
+def by_source(facts):
+    d = {}
+    for f in facts:
+        d.setdefault(f.get("url"), []).append(f)
+    return d
+
+
+def rule_conflict(fact, question_terms=(), term_in=None):
+    """RULE conflict of interest: reasons to trust this fact less because of who is behind it."""
+    why = []
+    au, fu = _surnames(fact.get("authors")), [x.lower() for x in fact.get("funders") or []]
+    if any(s in f for s in au for f in fu if len(s) >= 4):
+        why.append("an author is also the funder")
+    names = list(fact.get("authors") or []) + ([fact["owner"]] if fact.get("owner") else [])
+    if term_in is not None:
+        for nm in names:
+            sn = ((nm or "").split() or [""])[-1]
+            if len(sn) >= 4 and any(term_in(t, sn) for t in question_terms if len(t) >= 4):
+                why.append("the claimant's own data (%s)" % sn)
+                break
+    for x in list(fact.get("insts") or []) + list(fact.get("funders") or []):
+        if _COMPANY_RE.search(x or ""):
+            why.append("company-linked (%s)" % x[:40])
+            break
+    return why
+
+
+def rule_contradictions(facts, min_rank=RANK["anecdote"]):
+    """RULE contradiction: two sources, the same outcome, opposite results. Strongest pairs first."""
+    src = by_source(facts)
+    sides = []
+    for url, fs in src.items():
+        pol, best = source_direction(fs)
+        if pol and best["rank"] >= min_rank:
+            sides.append((pol, best))
+    out = []
+    for pa, a in sides:
+        if pa != "for":
+            continue
+        for pb, b in sides:
+            if pb != "against" or same_group(a, b):
+                continue
+            if a.get("outcome") and b.get("outcome") and a["outcome"] != b["outcome"]:
+                continue
+            out.append((a, b))
+    out.sort(key=lambda ab: -(ab[0]["rank"] + ab[1]["rank"]))
+    return out
+
+
+def rule_replication(facts, polarity="for", min_rank=RANK["uncontrolled"]):
+    """RULE independent replication: how many INDEPENDENT groups measured the same direction.
+    Returns {"groups": n, "sources": m, "who": [first author / title of each group]}."""
+    src = by_source(facts)
+    bests = []
+    for url, fs in src.items():
+        pol, best = source_direction(fs)
+        if pol == polarity and best["rank"] >= min_rank:
+            bests.append(best)
+    gs = groups(bests)
+    who = []
+    for g in gs:
+        b = max(g, key=lambda f: f["rank"])
+        who.append((b.get("authors") or [b.get("owner") or (b.get("title") or "?")[:40]])[0])
+    return {"groups": len(gs), "sources": len(bests), "who": who}
+
+
+def studies_for_belief(facts, question_terms=(), term_in=None):
+    """one entry per INDEPENDENT group and direction (its strongest source); a second source of the same group
+    counts once more at a quarter weight ('the same people repeated it'), never as a new study."""
+    src = by_source(facts)
+    bests = []
+    for url, fs in src.items():
+        pol, best = source_direction(fs)
+        if pol:
+            bests.append(dict(best, polarity=pol))
+    out = []
+    for g in groups(bests):
+        for pol in ("for", "against"):
+            side = sorted((f for f in g if f["polarity"] == pol), key=lambda f: -f["rank"])
+            if not side:
+                continue
+            b = side[0]
+            label = "%s%s" % ((b.get("authors") or [b.get("owner") or (b.get("title") or "?")[:30]])[0],
+                              " %s" % b["year"] if b.get("year") else "")
+            st = {"grade": b["grade"], "polarity": pol, "n": b.get("n"), "preprint": bool(b.get("preprint")),
+                  "retracted": bool(b.get("retracted")), "label": label, "url": b.get("url"),
+                  "outcome": b.get("outcome") or "", "coi": bool(rule_conflict(b, question_terms, term_in))}
+            out.append(st)
+            if len(side) > 1:
+                out.append(dict(st, same_group=True, w=0.5, label=label + " (same group again)"))
+    return out

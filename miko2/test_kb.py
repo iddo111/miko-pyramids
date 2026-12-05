@@ -1,0 +1,462 @@
+# -*- coding: utf-8 -*-
+"""kb.py: the facts MIKO keeps between runs, the three memory questions, and the plain-Python logic rules.
+
+No network, and never the real state folder: every KB here lives in memory or in pytest's tmp_path, on a hand-set clock.
+Run from the repo root:  python -m pytest -q miko2/test_kb.py
+"""
+import calendar
+import hashlib
+import json
+import os
+import re
+import sys
+import time
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import kb as K  # noqa: E402
+
+T0 = calendar.timegm((2026, 7, 15, 12, 0, 0))     # "now" in every test; mid-July, so no clock change is near
+DAY, HOUR = 86400.0, 3600.0
+U = "https://x.org/page"
+Q = "pyramid razor"
+
+
+def _kb(folder=None):
+    """a KB on a hand-set clock (clock[0] is 'now'); in memory unless a folder is given."""
+    clock = [T0]
+    return K.KB(folder=folder, now=lambda: clock[0], memory_only=folder is None), clock
+
+
+def _visit(kb, clock, ago, **v):
+    """record a visit that happened `ago` seconds before 'now'."""
+    clock[0] = T0 - ago
+    kb.add_visit(**v)
+    clock[0] = T0
+
+
+def _stamp(ago):
+    """the 'YYYY-MM-DD HH:MM:SS' local time kb writes, `ago` seconds before 'now'."""
+    return time.strftime("%Y-%m-%d %H:%M:%S", time.localtime(T0 - ago))
+
+
+def _fact(url, claim="a kept sentence", grade="controlled", **kw):
+    return dict(url=url, claim=claim, grade=grade, **kw)
+
+
+def _row(url, grade="controlled", polarity="for", **kw):
+    """a fact as the rules read it: the rank is filled from the grade, the way KB does."""
+    return dict(url=url, grade=grade, rank=K.RANK[grade], polarity=polarity, **kw)
+
+
+def _has(term, text):
+    """the caller's own word matcher (door_search brings its own)."""
+    return term.lower() in text.lower()
+
+
+# ---------------------------------------------------------------- facts: add, read, save, reload
+def test_add_fact_new_then_duplicate():
+    kb, _ = _kb()
+    f = _fact("https://a.org/1", "Razors stayed sharp.", title="first")
+    assert kb.add_fact(f) is True
+    assert kb.add_fact(f) is False                                    # the same page and sentence: known already
+    assert kb.add_fact(dict(f, title="other title")) is False         # only url + claim decide
+    assert kb.count() == (1, 1)
+    assert kb.facts_of("https://a.org/1")[0]["title"] == "first"      # the first copy stays
+    assert kb.add_fact(_fact("https://a.org/1", "Another sentence.")) is True       # same page, new sentence
+    assert kb.add_fact(_fact("https://b.org/2", "Razors stayed sharp.")) is True    # same sentence, other page
+    assert kb.count() == (3, 2)                                       # (facts, distinct pages)
+    assert "id" not in f and "rank" not in f                          # the caller's dict is left alone
+
+
+def test_add_fact_fills_id_rank_relation_and_time():
+    kb, clock = _kb()
+    kb.add_fact(_fact("u1", "c1", grade="controlled"))
+    f = kb.facts_of("u1")[0]
+    assert f["id"] == K.fact_id("u1", "c1")
+    assert (f["rank"], f["rel"]) == (K.RANK["controlled"], "measured")
+    assert re.fullmatch(r"\d{4}-\d\d-\d\d \d\d:\d\d:\d\d", f["t"])
+    clock[0] = T0 + 2 * DAY
+    kb.add_fact(_fact("u2", "c2"))
+    assert kb.facts_of("u2")[0]["t"] > f["t"]                         # a later clock stamps a later time
+    kb.add_fact(_fact("u3", "c3", t="2001-01-01 00:00:00"))
+    assert kb.facts_of("u3")[0]["t"] == "2001-01-01 00:00:00"         # a stamp the caller gives is kept
+    kb.add_fact({"url": "u4", "claim": "c4"})                         # no grade at all: the weakest rung
+    assert (kb.facts_of("u4")[0]["rank"], kb.facts_of("u4")[0]["rel"]) == (0, "states")
+
+
+def test_facts_of_and_facts_of_question_come_back_strongest_first():
+    kb, _ = _kb()
+    kb.add_fact(_fact("u1", "weak", grade="anecdote", qkey="Q"))
+    kb.add_fact(_fact("u1", "best", grade="blinded", qkey="Q"))
+    kb.add_fact(_fact("u1", "good", grade="controlled", qkey="Q"))
+    kb.add_fact(_fact("u2", "fair", grade="uncontrolled", qkey="Q"))
+    kb.add_fact(_fact("u3", "elsewhere", grade="controlled", qkey="R"))
+    kb.add_fact(_fact("u4", "asked without a key", grade="controlled", qkey=""))
+    assert [f["claim"] for f in kb.facts_of("u1")] == ["best", "good", "weak"]
+    assert [f["claim"] for f in kb.facts_of_question("Q")] == ["best", "good", "fair", "weak"]
+    assert kb.facts_of("nope") == []
+    assert kb.facts_of_question("") == [] and kb.facts_of_question(None) == [] and kb.facts_of_question("zzz") == []
+    # (an empty key means 'no question', not 'the question with the empty key')
+
+
+def test_save_then_reload_gives_the_same_facts(tmp_path):
+    kb, _ = _kb(str(tmp_path))
+    kb.add_fact(_fact("https://a.org/1", "Razors stayed sharp.", title="Pyramid razor study", qkey=Q,
+                      authors=["Ann Hartmann", "Bo Lee"], insts=["Uni A"], funders=["Fund X"], year=2019, n=40, p=0.03,
+                      polarity="for", outcome="sharpness", owner="Ann Hartmann", verified=True, preprint=False))
+    kb.add_fact(_fact("https://a.org/2", "אינפקטד מאשרום היא להקה", grade="anecdote", authors=["עידו פרץ"]))
+    before = kb.facts_of("https://a.org/1") + kb.facts_of("https://a.org/2")
+    assert before[0]["authors"] == ["Ann Hartmann", "Bo Lee"] and before[0]["insts"] == ["Uni A"]
+    assert before[1]["insts"] == [] and before[1]["authors"] == ["עידו פרץ"]     # list fields are lists, empty when absent
+    assert kb.save() == 2
+    assert "אינפקטד מאשרום" in (tmp_path / "facts.jsonl").read_text(encoding="utf-8")   # readable text, not \u escapes
+    again, _ = _kb(str(tmp_path))                                     # a later run on the same folder
+    assert again.loaded == {"facts": 2, "visits": 0, "bad_lines": 0}
+    assert again.facts_of("https://a.org/1") + again.facts_of("https://a.org/2") == before
+    assert again.count() == (2, 2)
+
+
+def test_save_only_appends_and_known_facts_stay_known(tmp_path):
+    folder = tmp_path / "state" / "kb"                                # created by the first save
+    path = folder / "facts.jsonl"
+    kb, _ = _kb(str(folder))
+    kb.add_fact(_fact("u1", "first"))
+    assert kb.save() == 1
+    first = path.read_text(encoding="utf-8")
+    line = json.loads(first)
+    assert list(line) == sorted(line)                                 # sorted keys: one fact always writes one line
+    assert kb.save() == 0 and path.read_text(encoding="utf-8") == first         # nothing new, nothing written
+    again, _ = _kb(str(folder))
+    assert again.add_fact(_fact("u1", "first")) is False              # known from the last run
+    assert again.add_fact(_fact("u2", "second")) is True
+    assert again.save() == 1
+    second = path.read_text(encoding="utf-8")
+    assert second.startswith(first) and second.count("\n") == 2       # one line appended, nothing rewritten
+    assert not (folder / "visits.jsonl").exists()                     # no visits, no visits file
+
+
+def test_memory_only_never_touches_the_disk(tmp_path):
+    folder = tmp_path / "kb"
+    kb = K.KB(folder=str(folder), memory_only=True)                   # memory_only wins over a given folder
+    assert kb.folder is None
+    assert kb.add_fact(_fact("u", "c")) is True
+    kb.add_visit(url="u", kind="page", ok=1, relevant=1)
+    assert kb.save() == 0
+    assert not folder.exists()
+    assert kb.count() == (1, 1)                                       # still a working KB in memory
+
+
+def test_load_skips_merge_markers_bad_lines_and_duplicates(tmp_path):
+    one = {"url": "https://a/1", "claim": "c1", "grade": "controlled", "t": "2026-07-15 12:00:00"}
+    two = {"url": "https://a/2", "claim": "c2", "grade": "anecdote", "t": "2026-07-15 12:00:00"}
+    lines = [json.dumps(one), "<<<<<<< HEAD", "this is not json", "", "=======", json.dumps(one), json.dumps(two),
+             ">>>>>>> branch", "{broken"]
+    (tmp_path / "facts.jsonl").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    kb, _ = _kb(str(tmp_path))
+    assert kb.loaded == {"facts": 2, "visits": 0, "bad_lines": 2}     # markers and blanks are not 'bad'; a repeat is not new
+    assert kb.count() == (2, 2)
+    f = kb.facts_of("https://a/2")[0]
+    assert f["id"] == K.fact_id("https://a/2", "c2") and f["rank"] == K.RANK["anecdote"]   # a bare line gets both
+
+
+# ---------------------------------------------------------------- visits and the three memory questions
+def test_known_dead_needs_repeated_failures_inside_the_window():
+    kb, clock = _kb()
+    assert kb.known_dead(U) is None                                   # never visited
+    _visit(kb, clock, 3 * DAY, url=U, kind="page", ok=0, error="HTTP 503")
+    assert kb.known_dead(U) is None                                   # one failure is not a dead road (need = 2)
+    _visit(kb, clock, 2 * DAY, url=U, kind="page", ok=0, error="HTTP 503")
+    why = kb.known_dead(U)
+    assert why.startswith("failed 2 times in 7 days") and "HTTP 503" in why
+    assert kb.known_dead(U, need=3) is None
+    assert kb.known_dead(U, days=2.5) is None                         # only the failure 2 days ago is inside 2.5 days
+    old = "https://x.org/old"
+    for _ in range(2):
+        kb.add_visit(url=old, kind="page", ok=0, error="timeout", t=_stamp(10 * DAY))   # a stamp the caller gives is kept
+    assert kb.known_dead(old) is None                                 # both are older than the 7 days
+    assert kb.known_dead(old, days=14).startswith("failed 2 times in 14 days")
+    wordy = "https://x.org/wordy"
+    for _ in range(2):
+        kb.add_visit(url=wordy, kind="page", ok=0, error="E" * 100)
+    assert "(" + "E" * 60 + ")" in kb.known_dead(wordy)              # the reason is cut at 60 characters
+
+
+def test_known_dead_is_cleared_by_a_success_and_ignores_work_visits():
+    kb, _ = _kb()
+    for _ in range(2):
+        kb.add_visit(url=U, kind="page", ok=0, error="x")
+    assert kb.known_dead(U)
+    kb.add_visit(url=U, kind="page", ok=1, relevant=1)
+    assert kb.known_dead(U) is None                                   # it worked once: not a dead road
+    paper = "https://x.org/paper"
+    for _ in range(3):
+        kb.add_visit(url=paper, kind="work", ok=0, error="x")
+    assert kb.known_dead(paper) is None                               # a 'work' visit is an index record, not a fetch
+
+
+def test_judged_off_topic_is_per_page_question_and_window():
+    kb, clock = _kb()
+    _visit(kb, clock, 10 * DAY, url=U, qkey=Q, kind="work", ok=1, relevant=0)
+    assert kb.judged_off_topic(U, Q) is True                          # default window: 14 days
+    assert kb.judged_off_topic(U, Q, days=7) is False                 # ... but not inside a 7-day memory
+    assert kb.judged_off_topic(U, "another question") is False        # off topic for one question says nothing on another
+    assert kb.judged_off_topic("https://x.org/other", Q) is False
+    _visit(kb, clock, HOUR, url="https://x.org/on", qkey=Q, kind="work", ok=1, relevant=1)
+    assert kb.judged_off_topic("https://x.org/on", Q) is False        # judged on topic
+
+
+def test_read_before_returns_the_latest_good_read_inside_the_window():
+    kb, clock = _kb()
+    assert kb.read_before(U, Q) is None
+    _visit(kb, clock, 10 * HOUR, url=U, qkey=Q, kind="page", ok=1, relevant=1, n_claims=1)
+    _visit(kb, clock, 2 * HOUR, url=U, qkey=Q, kind="page", ok=1, relevant=1, n_claims=7)
+    seen = kb.read_before(U, Q)
+    assert seen["url"] == U and seen["n_claims"] == 7                 # the most recent read, as a plain dict
+    assert kb.read_before(U, Q, hours=1) is None                      # not read within the last hour
+    assert kb.read_before(U, "another question") is None
+    assert kb.read_before("https://x.org/other", Q) is None
+    old = "https://x.org/old"
+    _visit(kb, clock, 30 * HOUR, url=old, qkey=Q, kind="page", ok=1, relevant=1)
+    assert kb.read_before(old, Q) is None                             # the default window is 20 hours
+    assert kb.read_before(old, Q, hours=48) is not None
+    _visit(kb, clock, HOUR, url="https://x.org/failed", qkey=Q, kind="page", ok=0, relevant=1, error="x")
+    _visit(kb, clock, HOUR, url="https://x.org/off", qkey=Q, kind="page", ok=1, relevant=0)
+    assert kb.read_before("https://x.org/failed", Q) is None          # a failed fetch and an off-topic read
+    assert kb.read_before("https://x.org/off", Q) is None             # are not 'read before'
+
+
+def test_memory_questions_survive_save_and_reload(tmp_path):
+    kb, clock = _kb(str(tmp_path))
+    dead, off, read = "https://x.org/dead", "https://x.org/off", "https://x.org/read"
+    _visit(kb, clock, DAY, url=dead, kind="page", ok=0, error="timeout")
+    _visit(kb, clock, DAY, url=dead, kind="page", ok=0, error="timeout")
+    _visit(kb, clock, 2 * DAY, url=off, qkey=Q, kind="work", ok=1, relevant=0)
+    _visit(kb, clock, 3 * HOUR, url=read, qkey=Q, kind="page", ok=1, relevant=1)
+    kb.save()
+    assert len((tmp_path / "visits.jsonl").read_text(encoding="utf-8").splitlines()) == 4
+    later, _ = _kb(str(tmp_path))                                     # the next run, same hour
+    assert later.loaded["visits"] == 4
+    assert later.known_dead(dead) and later.judged_off_topic(off, Q) and later.read_before(read, Q)
+    assert not later.known_dead(read) and not later.judged_off_topic(read, Q) and later.read_before(dead, Q) is None
+
+
+# ---------------------------------------------------------------- asking the facts
+def test_facts_about_counts_distinct_terms_in_claim_or_title():
+    kb, _ = _kb()
+    kb.add_fact(_fact("u1", "Pyramid razor sharpness was kept.", grade="controlled"))        # 3 terms
+    kb.add_fact(_fact("u2", "A razor in a pyramid stayed sharp.", grade="uncontrolled"))     # 2 terms
+    kb.add_fact(_fact("u3", "Pyramids are big.", grade="background"))                        # 1 term
+    kb.add_fact(_fact("u4", "Nothing relevant.", grade="anecdote", title="Razor sharpness in pyramids"))   # title only
+    terms = ["pyramid", "razor", "sharpness"]
+
+    def urls(**kw):
+        return [f["url"] for f in kb.facts_about(terms, _has, **kw)]
+
+    assert urls() == ["u1", "u2", "u4"]                               # default min_hits = 2, strongest grade first
+    assert urls(min_hits=1) == ["u1", "u2", "u4", "u3"]
+    assert urls(min_hits=3) == ["u1", "u4"]
+    assert urls(min_hits=9) == ["u1", "u4"]                           # never more hits than there are terms
+    assert urls(min_hits=1, limit=2) == ["u1", "u2"]
+    assert [f["url"] for f in kb.facts_about(["razor"], _has)] == ["u1", "u2", "u4"]   # one term: one hit is enough
+    assert kb.facts_about([], _has) == [] and kb.facts_about(None, _has) == []
+    assert kb.facts_about(terms, lambda term, text: False) == []      # 'on topic' is the caller's matcher
+
+
+def test_owners_for_names_the_people_behind_directional_claims():
+    kb, _ = _kb()
+    facts = [
+        _row("u1", "controlled", "for", owner="Ann Hartmann", authors=["Bo Leeman"]),
+        _row("u2", "anecdote", "against", owner="Cy Lee", authors=["Dee Hartmann"]),   # "Lee" is too short, Hartmann known
+        _row("u3", "controlled", None, owner="Eve Stone"),                             # no direction
+        _row("u4", "theory", "for", owner="Fay Rock"),                                 # below anecdote
+        _row("u5", "blinded", "for", owner="Gus Moore", authors=["Hal Kent-Smith", "Ian Zander"]),   # first author only
+        _row("u6", "blinded", "for", owner="Jo Pike"),
+    ]
+    assert kb.owners_for(facts) == ["Hartmann", "Leeman", "Moore", "Kent-Smith"]       # the default limit of 4 cuts "Pike"
+    assert kb.owners_for(facts, limit=10) == ["Hartmann", "Leeman", "Moore", "Kent-Smith", "Pike"]
+    assert kb.owners_for(facts, limit=2) == ["Hartmann", "Leeman"]
+    assert kb.owners_for(facts, min_rank=K.RANK["blinded"]) == ["Moore", "Kent-Smith", "Pike"]
+    assert kb.owners_for([]) == []
+
+
+# ---------------------------------------------------------------- grades, keys, ids
+def test_grade_ladder_and_relation_of():
+    assert K.GRADES == ("background", "theory", "anecdote", "uncontrolled", "controlled", "blinded", "replicated")
+    assert [K.RANK[g] for g in K.GRADES] == list(range(7))            # weakest to strongest
+    assert [K.relation_of(g) for g in K.GRADES] == ["states", "proposes", "claims", "measured", "measured",
+                                                     "measured", "reviewed"]
+    assert K.relation_of("anecdote", pooled=True) == "reviewed"       # pooled trials are a review at any grade
+    assert K.relation_of(None) == "states"
+    import evidence                                                   # the grader whose grades kb stores: one ladder
+    assert (K.GRADES, K.RANK) == (evidence.GRADES, evidence.RANK)
+
+
+def test_qkey_and_fact_id_are_stable():
+    assert K.qkey(["razor", "pyramid"]) == K.qkey(["pyramid", "razor", "razor"]) == "pyramid razor"   # order, repeats
+    assert K.qkey(["b", "a", "", None]) == "a b"                      # empty terms are dropped
+    assert K.qkey(("z", "y")) == "y z"
+    assert K.qkey([]) == "" and K.qkey(None) == ""
+    assert K.qkey(["pyramid"]) != K.qkey(["pyramid", "razor"])        # another question, another key
+    fid = K.fact_id("https://a.org/1", "Razors stayed sharp.")
+    assert fid == hashlib.sha1("https://a.org/1|Razors stayed sharp.".encode("utf-8")).hexdigest()[:16]   # saved files rely on it
+    assert fid == K.fact_id("https://a.org/1", "Razors stayed sharp.") and len(fid) == 16
+    assert fid != K.fact_id("https://a.org/2", "Razors stayed sharp.")
+    assert fid != K.fact_id("https://a.org/1", "Razors stayed dull.")
+    assert K.fact_id(None, None) == K.fact_id("", "")                 # a missing part is the empty string
+    assert K.fact_id("u", "אינפקטד") == hashlib.sha1("u|אינפקטד".encode("utf-8")).hexdigest()[:16]
+
+
+# ---------------------------------------------------------------- the rules
+def test_same_group_means_same_page_author_surname_or_institution():
+    a = _row("u1", authors=["Ann Hartmann"], insts=["MIT"])
+    assert K.same_group(a, _row("u1"))                                # the same page
+    assert K.same_group(a, _row("u2", authors=["bo HARTMANN"]))       # a shared surname, in any case
+    assert K.same_group(a, _row("u2", insts=["mit"]))                 # a shared institution, in any case
+    assert not K.same_group(a, _row("u2", authors=["Bo Lee"], insts=["Oxford"]))
+    assert not K.same_group(_row("u1"), _row("u2"))                   # nothing known about either
+    assert not K.same_group(_row(None), _row(None))                   # two pages without an address are not one page
+    assert not K.same_group(_row("u1", authors=[""]), _row("u2", authors=[""]))     # empty names never match
+
+
+def test_groups_merge_everything_connected_through_shared_authors():
+    one, two = _row("u1", authors=["A One"]), _row("u2", authors=["B Two"])
+    three, four = _row("u3", authors=["C Three", "A One"]), _row("u4", authors=["D Four"])
+
+    def urls(facts):
+        return sorted(sorted(f["url"] for f in g) for g in K.groups(facts))
+
+    assert urls([one, two, four]) == [["u1"], ["u2"], ["u4"]]         # three independent groups
+    assert urls([one, two, three, four]) == [["u1", "u3"], ["u2"], ["u4"]]
+    bridge = _row("u5", authors=["B Two", "C Three"])                 # links two and three, which link one
+    assert urls([one, two, bridge, three]) == [["u1", "u2", "u3", "u5"]]
+    x = _row("x1", authors=["A One", "C Three"])
+    y = _row("x2", authors=["A One", "B Two"])
+    z = _row("x3", authors=["C Three"])
+    assert urls([x, y, z]) == [["x1", "x2", "x3"]]                    # z matches only x, a member of the x + y group
+    assert K.groups([]) == []
+
+
+def test_by_source_groups_facts_by_page():
+    a1, a2, b1 = _row("a"), _row("a", "blinded"), _row("b")
+    got = K.by_source([a1, b1, a2])
+    assert got["a"] == [a1, a2] and got["b"] == [b1]                  # the order inside a page is kept
+    assert K.by_source([]) == {}
+
+
+def test_source_direction_best_grade_decides_then_the_majority():
+    assert K.source_direction([]) == (None, None)
+    assert K.source_direction([_row("u", "background", "for"), _row("u", "theory", "against")]) == (None, None)
+    assert K.source_direction([_row("u", "controlled", None)]) == (None, None)       # no direction at all
+    pol, best = K.source_direction([_row("u", "controlled", "for", claim="c1")])
+    assert (pol, best["claim"]) == ("for", "c1")
+    # the strongest grade decides, however many weaker sentences disagree
+    pol, best = K.source_direction([_row("u", "anecdote", "for", claim="a1"), _row("u", "anecdote", "for", claim="a2"),
+                                    _row("u", "controlled", "against", claim="c1")])
+    assert (pol, best["claim"]) == ("against", "c1")
+    # at that grade the majority decides
+    pol, best = K.source_direction([_row("u", "controlled", "for"), _row("u", "controlled", "for"),
+                                    _row("u", "controlled", "against"), _row("u", "anecdote", "against")])
+    assert (pol, best["polarity"]) == ("for", "for")
+    # a tie at the strongest grade: the source pulls both ways, so it takes no side
+    assert K.source_direction([_row("u", "controlled", "for"), _row("u", "controlled", "against")]) == (None, None)
+
+
+def test_rule_conflict_gives_reasons_to_trust_a_fact_less():
+    assert K.rule_conflict({}) == []
+    assert K.rule_conflict({"authors": ["Ann Hartmann"], "funders": ["Hartmann Foundation"]}) == \
+        ["an author is also the funder"]
+    assert K.rule_conflict({"authors": ["Bo Lee"], "funders": ["Lee Fund"]}) == []   # a surname under 4 letters is too short
+    for company in ("Acme Corp", "Acme Inc.", "Foo GmbH", "Foo LLC", "Foo Pty", "Acme Company"):
+        why = K.rule_conflict({"insts": [company]})
+        assert len(why) == 1 and why[0].startswith("company-linked"), company
+    assert K.rule_conflict({"insts": ["University of Tel Aviv"]}) == []
+    fact = {"authors": ["Ann Hartmann"]}                              # the claimant's own data needs the caller's matcher
+    assert K.rule_conflict(fact, ["hartmann", "razor"]) == []
+    why = K.rule_conflict(fact, ["hartmann", "razor"], _has)
+    assert len(why) == 1 and "own data" in why[0] and "Hartmann" in why[0]
+    assert K.rule_conflict(fact, ["har"], _has) == []                 # question terms under 4 letters are ignored
+    anything = (lambda term, text: True)                              # with a matcher that matches everything:
+    assert K.rule_conflict({"authors": ["Bo Lee"]}, ["razor"], anything) == []        # a 3-letter surname still is too short
+    assert len(K.rule_conflict(fact, ["razor"], anything)) == 1
+    assert "own data" in K.rule_conflict({"owner": "Ann Hartmann"}, ["hartmann"], _has)[0]     # the owner counts too
+    assert len(K.rule_conflict({"insts": ["Acme Corp"], "funders": ["Foo GmbH"]})) == 1       # one company reason is enough
+    both = {"authors": ["Ann Hartmann"], "funders": ["Hartmann GmbH"]}
+    assert len(K.rule_conflict(both, ["hartmann"], _has)) == 3        # funder, own data and company-linked together
+
+
+def test_rule_contradictions_pairs_independent_sources_with_opposite_results():
+    yes = _row("u1", "controlled", "for", authors=["A One"], insts=["I1"], outcome="sharpness")
+    no = _row("u2", "controlled", "against", authors=["B Two"], insts=["I2"], outcome="sharpness")
+    assert K.rule_contradictions([yes, no]) == [(yes, no)]            # (the 'for' side, the 'against' side)
+    assert K.rule_contradictions([yes, dict(no, polarity="for")]) == []              # the same direction: no clash
+    assert K.rule_contradictions([yes, dict(no, insts=["i1"])]) == []                # one group arguing with itself
+    assert K.rule_contradictions([yes, dict(no, outcome="growth")]) == []            # another outcome: no clash
+    assert K.rule_contradictions([yes, no], min_rank=K.RANK["blinded"]) == []        # both below the asked grade
+    assert K.rule_contradictions([]) == []
+    say_yes = _row("u5", "anecdote", "for", authors=["E Five"], outcome="sharpness")
+    say_no = _row("u6", "anecdote", "against", authors=["F Six"], outcome="sharpness")
+    assert K.rule_contradictions([say_yes, say_no]) == [(say_yes, say_no)]            # two say-sos clash by default
+    assert K.rule_contradictions([say_yes, say_no], min_rank=K.RANK["controlled"]) == []
+    strong_no = _row("u3", "blinded", "against", authors=["C Three"], insts=["I3"], outcome="sharpness")
+    strong_yes = _row("u4", "replicated", "for", authors=["D Four"], insts=["I4"], outcome="sharpness")
+    pairs = K.rule_contradictions([yes, no, strong_no, strong_yes])
+    assert [(a["url"], b["url"]) for a, b in pairs] == [("u4", "u3"), ("u4", "u2"), ("u1", "u3"), ("u1", "u2")]
+
+
+def test_rule_replication_counts_independent_groups_not_sources():
+    facts = [
+        _row("u1", "controlled", "for", authors=["A One"], insts=["I1"]),
+        _row("u2", "blinded", "for", authors=["B Two"], insts=["I1"]),          # the same institution as u1: one group
+        _row("u3", "controlled", "for", authors=["C Three", "E Extra"], owner="Z Owner", insts=["I3"]),
+        _row("u4", "controlled", "against", authors=["D Four"], insts=["I4"]),
+    ]
+    got = K.rule_replication(facts)
+    assert (got["groups"], got["sources"]) == (2, 3)                  # three sources, two independent groups
+    assert sorted(got["who"]) == ["B Two", "C Three"]                 # a group is named by its strongest source's first author
+    against = K.rule_replication(facts, "against")
+    assert (against["groups"], against["sources"], against["who"]) == (1, 1, ["D Four"])
+    say_so = [_row("u1", "anecdote", "for", authors=["A One"])]
+    assert K.rule_replication(say_so)["groups"] == 0                  # a say-so is not a measurement (min_rank)
+    assert K.rule_replication(say_so, min_rank=K.RANK["anecdote"])["groups"] == 1
+    assert K.rule_replication([]) == {"groups": 0, "sources": 0, "who": []}
+    one_source = [_row("u1", "controlled", "for", authors=["A One"]), _row("u1", "blinded", "for", authors=["A One"])]
+    assert K.rule_replication(one_source)["sources"] == 1             # two sentences of one page are one source
+    assert K.rule_replication([_row("u1", "controlled", "for", owner="Ann Hartmann")])["who"] == ["Ann Hartmann"]
+
+
+def test_studies_for_belief_one_entry_per_independent_group_and_direction():
+    assert K.studies_for_belief([]) == []
+    facts = [
+        _row("u1", "controlled", "for", authors=["Ann Hartmann"], year=2019, n=40),
+        _row("u2", "blinded", "for", authors=["Cy Hartmann"], year=2020, n=60),     # a shared surname: the same people
+        _row("u3", "uncontrolled", "for", authors=["Di Hartmann"], year=2021),      # and again
+        _row("u4", "controlled", "against", authors=["Bo Lee"], year=2018),
+        _row("u5", "theory", "for", authors=["Cy Doe"]),                            # below anecdote: not a study
+    ]
+    got = K.studies_for_belief(facts)
+    fresh = {s["label"]: s for s in got if not s.get("same_group")}
+    repeat = [s for s in got if s.get("same_group")]
+    assert sorted(fresh) == ["Bo Lee 2018", "Cy Hartmann 2020"]       # the strongest source stands for its group
+    best = fresh["Cy Hartmann 2020"]
+    assert (best["polarity"], best["grade"], best["n"]) == ("for", "blinded", 60)
+    assert fresh["Bo Lee 2018"]["polarity"] == "against"
+    assert len(repeat) == 1                                           # the others count once more, not once each
+    assert repeat[0]["label"] == "Cy Hartmann 2020 (same group again)" and 0 < repeat[0]["w"] < 1
+
+
+def test_studies_for_belief_labels_and_flags():
+    facts = [
+        _row("u1", "controlled", "for", owner="Ann Hartmann", funders=["Foo Inc"], retracted=1),
+        _row("u2", "blinded", "against", authors=["Bo Lee"], year=2021, preprint=1, outcome="sharpness"),
+        _row("u3", "controlled", "for", title="x" * 50, year=2000),
+    ]
+    by = {s["url"]: s for s in K.studies_for_belief(facts)}
+    assert by["u1"]["label"] == "Ann Hartmann"                        # no authors: the owner; no year: no suffix
+    assert (by["u1"]["retracted"], by["u1"]["coi"]) == (True, True)   # a company is paying
+    assert (by["u2"]["preprint"], by["u2"]["coi"], by["u2"]["retracted"]) == (True, False, False)
+    assert by["u3"]["label"] == "x" * 30 + " 2000"                    # no authors, no owner: the title, cut at 30
+    assert (by["u2"]["outcome"], by["u3"]["outcome"]) == ("sharpness", "")     # what kind of thing it measured, if known
+    own = [_row("u9", "controlled", "for", authors=["Ann Hartmann"])]      # the claimant's own data, via the matcher
+    assert K.studies_for_belief(own, ["hartmann"], _has)[0]["coi"] is True
+    assert K.studies_for_belief(own)[0]["coi"] is False

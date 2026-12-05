@@ -23,7 +23,7 @@ jobs:
           (ollama serve > /tmp/ollama.log 2>&1 &) ; sleep 5
           ollama pull qwen3:1.7b
       - name: miko crawl
-        env: {MINUTES: "25", BUDGET_MIN: "320"}
+        env: {MINUTES: "25", BUDGET_MIN: "320", OPENALEX_API_KEY: "${{ secrets.OPENALEX_API_KEY }}"}
         run: |
           git config user.name "miko-pyramids"; git config user.email "miko-pyramids@users.noreply.github.com"
           bash loop.sh

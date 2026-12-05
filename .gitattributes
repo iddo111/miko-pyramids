@@ -1,0 +1,2 @@
+# the knowledge base is append-only text: two runs that both added lines keep both
+state/kb/*.jsonl merge=union
