@@ -1,6 +1,6 @@
 QUESTION: Robert Pavlita Czechoslovak psychotronic generators shape energy claims and evidence
-run 20261205-101209-robert-pavlita-czechoslovak-psychotronic -- 10 page(s) read (budget 80 / 25.0 min), depth 1, 261.3s, stopped by budget [brain=miko logic=True]
-REWARD -2.813 (verified 1, unverified 1, rejected 0, new domains 5, primary 2, contradictions resolved 0, dead ends 9, fetch fails 3, time -2.61)
+run 20261205-105952-robert-pavlita-czechoslovak-psychotronic -- 11 page(s) read (budget 80 / 25.0 min), depth 1, 199.8s, stopped by budget [brain=miko logic=True]
+REWARD -1.698 (verified 1, unverified 1, rejected 0, new domains 5, primary 3, contradictions resolved 0, dead ends 10, fetch fails 3, time -2.00)
 
 Verified (passed the logic checks):
 - Devices allegedly suppressed include perpetual motion machines, cold fusion generators, torus-based generators, reverse-engineered extraterrestrial technology, anti-gravity propulsion systems, and other generally unproven or physically impossible, low-cost energy sources. [https://en.wikipedia.org/wiki/Free_energy_suppression_conspiracy_theory]
@@ -12,19 +12,19 @@ From the pages, not yet verified:
 1. Free energy suppression conspiracy theory - Wikipedia -- https://en.wikipedia.org/wiki/Free_energy_suppression_conspiracy_theory [seed: wiki-search, depth 0, 2 claim(s), 1 verified, guard suspicious]
 2. Pyramid power - Wikipedia -- https://en.wikipedia.org/wiki/Pyramid_power [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
 3. Patrick Flanagan - Wikipedia -- https://en.wikipedia.org/wiki/Patrick_Flanagan [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
-4. Pyramidology - Wikipedia -- https://en.wikipedia.org/wiki/Pyramidology [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
-5. Alan Parsons Project – Six Expanded Edition CDs – Arista/Legacy - Audiophile Audition -- https://web.archive.org/web/20150923090222/http%3A//audaud.com/2009/02/alan-parsons-project-six-expanded-edition-cds-%E2%80%93-aristalegacy/ [guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan, depth 1, 0 claim(s), 0 verified, guard suspicious]
-6. The Anchorage Press -- https://web.archive.org/web/20161021062331/http%3A//www.cridder.com/morgue/press/news/neurophone.html [guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan, depth 1, 0 claim(s), 0 verified, guard suspicious]
-7. Making sure you're not a bot! -- https://portal.dnb.de/opac.htm?method=simpleSearch&cqlMode=true&query=nid%3D119513080 [guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan, depth 1, 0 claim(s), 0 verified, guard suspicious]
-8. Patrick Flanagan - Deutsche Digitale Bibliothek -- https://www.deutsche-digitale-bibliothek.de/person/gnd/119513080 [guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan, depth 1, 0 claim(s), 0 verified, guard suspicious]
+4. https://api.openalex.org/works?search=pyramid%20power&per-page=25 -- https://api.openalex.org/works?search=pyramid%20power&per-page=25 [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
+5. https://api.openalex.org/works?search=great%20pyramid%20electromagnetic&per-page=25 -- https://api.openalex.org/works?search=great%20pyramid%20electromagnetic&per-page=25 [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
+6. Pyramidology - Wikipedia -- https://en.wikipedia.org/wiki/Pyramidology [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
+7. https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25 -- https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25 [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
+8. PhiSciences Founded by Dr. G. Patrick Flanagan
+American ExpressApple PayDiners ClubDiscoverMastercardPayPalShop PayVenmoVisa -- https://www.phisciences.com/ [guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan, depth 1, 0 claim(s), 0 verified, guard suspicious]
 9. PhiSciences Founded by Dr. G. Patrick Flanagan
 American ExpressApple PayDiners ClubDiscoverMastercardPayPalShop PayVenmoVisa -- https://www.phisciences.com/ [guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan, depth 1, 0 claim(s), 0 verified, guard suspicious]
-10. PhiSciences Founded by Dr. G. Patrick Flanagan
-American ExpressApple PayDiners ClubDiscoverMastercardPayPalShop PayVenmoVisa -- https://www.phisciences.com/ [guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan, depth 1, 0 claim(s), 0 verified, guard suspicious]
+10. Making sure you're not a bot! -- https://portal.dnb.de/opac.htm?method=simpleSearch&cqlMode=true&query=nid%3D119513080 [guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan, depth 1, 0 claim(s), 0 verified, guard suspicious]
 
 -- could not open (3) --
-- https://api.openalex.org/works?search=pyramid%20power&per-page=25 -- HTTP 429 (seed: extra-seed)
-- https://api.openalex.org/works?search=great%20pyramid%20electromagnetic&per-page=25 -- HTTP 429 (seed: extra-seed)
 - https://arxiv.org/search/?query=great+pyramid+electromagnetic&searchtype=all -- robots: disallowed by robots.txt (seed: extra-seed)
+- https://web.archive.org/web/20150923090222/http://audaud.com/2009/02/alan-parsons-project-six-expanded-edition-cds-%E2%80%93-aristalegacy/ -- robots: robots.txt unreachable -- skipped (fail closed) (guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan)
+- https://web.archive.org/web/20161021062331/http://www.cridder.com/morgue/press/news/neurophone.html -- robots: robots.txt unreachable -- skipped (fail closed) (guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan)
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-101209-robert-pavlita-czechoslovak-psychotronic/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-105952-robert-pavlita-czechoslovak-psychotronic/journal.jsonl
