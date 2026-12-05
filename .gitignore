@@ -1,3 +1,4 @@
-__pycache__/
+*.bak-*
 *.pyc
+__pycache__/
 miko2/runs/

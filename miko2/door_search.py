@@ -1477,6 +1477,23 @@ def _names_subject_x(question, title, sentence):
     return any(_term_in_x(t, sf) for t in strong)
 
 
+_GENERIC_Q = {"claims", "claim", "evidence", "experiments", "experiment", "history",
+              "criticism", "critici", "studies", "study", "measurements", "effects",
+              "effect", "scientific", "replications", "practical", "use", "building",
+              "test", "control", "controlled", "and", "the", "of"}
+
+
+def _on_question(question, sentence):
+    """A verified sentence must answer the QUESTION: it carries at least two
+    of the question's specific terms (one when the question has only one)."""
+    terms = [t for t in _q_terms(question) if not _is_weak(t) and t not in _GENERIC_Q]
+    if not terms:
+        return True
+    sf = _sent_forms(sentence)
+    hits = sum(1 for t in terms if _term_in_x(t, sf))
+    return hits >= min(2, len(terms))
+
+
 def _anchored_x(question, title):
     """Ranking-only anchor (FIX3): the question's strong terms the page title
     names EXACTLY or through a bridge. he.wiki בינה מלאכותית is the subject's
@@ -2875,6 +2892,11 @@ def door_crawl(D, page_cap=None, stop_fn=None):
                                 res.get("model_text") or res["text"])
         verdicts, resolved = verify_claims(logic_mod, state["question"], res["url"],
                                            res["title"], res["text"], claims)
+        # 05.12 Iddo "תסגור את החור": true to the page but off the QUESTION
+        # drops to unverified, never counted or shown as verified.
+        for v in verdicts:
+            if v["ok"] is True and not _on_question(state["question"], v["claim"]):
+                v["ok"] = None
         n_verified = sum(1 for v in verdicts if v["ok"] is True)
         n_rejected = sum(1 for v in verdicts if v["ok"] is False)
         n_unverified = sum(1 for v in verdicts if v["ok"] is None)
