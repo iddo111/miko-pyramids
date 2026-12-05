@@ -1,6 +1,6 @@
 QUESTION: Russian pyramids Golod effects claims and measurements
-run 20261205-065425-russian-pyramids-golod-effects-claims-an -- 12 page(s) read (budget 80 / 25.0 min), depth 1, 406.2s, stopped by budget [brain=miko logic=True]
-REWARD -0.762 (verified 3, unverified 1, rejected 0, new domains 7, primary 5, contradictions resolved 0, dead ends 11, fetch fails 6, time -4.06)
+run 20261205-082056-russian-pyramids-golod-effects-claims-an -- 13 page(s) read (budget 80 / 25.0 min), depth 1, 400.6s, stopped by budget [brain=miko logic=True]
+REWARD -0.206 (verified 3, unverified 1, rejected 0, new domains 8, primary 5, contradictions resolved 0, dead ends 12, fetch fails 5, time -4.01)
 
 Verified (passed the logic checks):
 - Alexander Golod is a Ukrainian former defense contractor and current scientist and alternative healer, focusing on pyramid research. [https://en.wikipedia.org/wiki/Alexander_Golod]
@@ -20,15 +20,13 @@ From the pages, not yet verified:
 7. https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25 -- https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25 [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
 8. Alan Parsons Project – Six Expanded Edition CDs – Arista/Legacy - Audiophile Audition -- https://web.archive.org/web/20150923090222/http%3A//audaud.com/2009/02/alan-parsons-project-six-expanded-edition-cds-%E2%80%93-aristalegacy/ [guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan, depth 1, 0 claim(s), 0 verified, guard suspicious]
 9. Making sure you're not a bot! -- https://portal.dnb.de/opac.htm?method=simpleSearch&cqlMode=true&query=nid%3D119513080 [guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan, depth 1, 0 claim(s), 0 verified, guard suspicious]
-10. PhiSciences Founded by Dr. G. Patrick Flanagan
-American ExpressApple PayDiners ClubDiscoverMastercardPayPalShop PayVenmoVisa -- https://www.phisciences.com/ [guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan, depth 1, 0 claim(s), 0 verified, guard suspicious]
+10. https://dbn.bn.org.pl/descriptor-details/9810547085005606 -- https://dbn.bn.org.pl/descriptor-details/9810547085005606 [guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan, depth 1, 0 claim(s), 0 verified, guard suspicious]
 
--- could not open (6) --
+-- could not open (5) --
 - https://arxiv.org/search/?query=great+pyramid+electromagnetic&searchtype=all -- robots: disallowed by robots.txt (seed: extra-seed)
 - https://web.archive.org/web/20161021062331/http://www.cridder.com/morgue/press/news/neurophone.html -- <urlopen error timed out> (guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan)
-- https://www.jstor.org/action/doBasicSearch?Query=%22Patrick+Flanagan%22&acc=on&wc=on -- robots: disallowed by robots.txt (guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan)
-- https://lux.collections.yale.edu/view/person/bad0ea99-7cb0-4a31-ad87-7dfe6c7c5a49 -- robots: robots.txt unreachable -- skipped (fail closed) (guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan)
-- http://archive.boston.com/news/world/europe/articles/2008/08/10/russians_seek_wisdom_powers_peace_of_the_mysterious_pyramid/ -- robots: disallowed by robots.txt (guided pick from https://en.wikipedia.org/wiki/Alexander_Golod)
+- https://www.deutsche-digitale-bibliothek.de/person/gnd/119513080 -- robots: robots.txt unreachable -- skipped (fail closed) (guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan)
 - http://www.pyramids.ru/english.html -- robots: robots.txt unreachable -- skipped (fail closed) (guided pick from https://en.wikipedia.org/wiki/Alexander_Golod)
+- http://www.abo.ru/english.html -- robots: robots.txt unreachable -- skipped (fail closed) (guided pick from https://en.wikipedia.org/wiki/Alexander_Golod)
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-065425-russian-pyramids-golod-effects-claims-an/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-082056-russian-pyramids-golod-effects-claims-an/journal.jsonl
