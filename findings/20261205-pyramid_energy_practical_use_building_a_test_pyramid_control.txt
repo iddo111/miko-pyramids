@@ -1,6 +1,6 @@
 QUESTION: pyramid energy practical use building a test pyramid controlled blinded measurement
-run 20261205-040056-pyramid-energy-practical-use-building-a -- 28 page(s) read (budget 80 / 25.0 min), depth 3, 631.2s, stopped by budget [brain=miko logic=False]
-REWARD -3.512 (verified 0, unverified 16, rejected 0, new domains 15, primary 6, contradictions resolved 0, dead ends 20, fetch fails 11, time -6.31)
+run 20261205-052253-pyramid-energy-practical-use-building-a -- 23 page(s) read (budget 80 / 25.0 min), depth 3, 509.9s, stopped by budget [brain=miko logic=False]
+REWARD -4.099 (verified 0, unverified 15, rejected 0, new domains 14, primary 3, contradictions resolved 0, dead ends 16, fetch fails 11, time -5.10)
 
 No sentence I read passed the logic checks -- from the pages, NOT verified:
 - The Pyramid Complex of Saqqara is also a great masterpiece of architectural design, for it contains the first monumental stone building ever constructed and the first pyramid ever built (the Pyramid of Djoser, or the Step Pyramid). [https://whc.unesco.org/en/list/86/]
@@ -16,23 +16,23 @@ No sentence I read passed the logic checks -- from the pages, NOT verified:
 3. Great Pyramid of Giza - Wikipedia -- https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza [seed: extra-seed, depth 0, 3 claim(s), 0 verified, guard suspicious]
 4. Great Pyramid of Giza - Wikimedia Commons -- https://commons.wikimedia.org/wiki/Great_Pyramid_of_Giza [guided pick from https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza, depth 1, 2 claim(s), 0 verified, guard suspicious]
 5. Memphis and its Necropolis – the Pyramid Fields from Giza to Dahshur - UNESCO World Heritage Centre -- https://whc.unesco.org/en/list/86/ [guided pick from https://commons.wikimedia.org/wiki/Giza_pyramid_complex, depth 3, 2 claim(s), 0 verified, guard suspicious]
-6. https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25 -- https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25 [seed: extra-seed, depth 0, 1 claim(s), 0 verified, guard suspicious]
+6. The Pyramid - Wikiversity -- https://en.wikiversity.org/wiki/The_Pyramid [guided pick from https://commons.wikimedia.org/wiki/Pyramid, depth 3, 1 claim(s), 0 verified, guard suspicious]
 7. The Pyramid - Wikiversity -- https://en.wikiversity.org/wiki/The_Pyramid [guided pick from https://commons.wikimedia.org/wiki/Pyramid, depth 3, 1 claim(s), 0 verified, guard suspicious]
-8. The Pyramid - Wikiversity -- https://en.wikiversity.org/wiki/The_Pyramid [guided pick from https://commons.wikimedia.org/wiki/Pyramid, depth 3, 1 claim(s), 0 verified, guard suspicious]
-9. Patrick Flanagan - Wikipedia -- https://en.wikipedia.org/wiki/Patrick_Flanagan [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
-10. https://api.openalex.org/works?search=great%20pyramid%20electromagnetic&per-page=25 -- https://api.openalex.org/works?search=great%20pyramid%20electromagnetic&per-page=25 [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
+8. Patrick Flanagan - Wikipedia -- https://en.wikipedia.org/wiki/Patrick_Flanagan [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
+9. https://api.openalex.org/works?search=great%20pyramid%20electromagnetic&per-page=25 -- https://api.openalex.org/works?search=great%20pyramid%20electromagnetic&per-page=25 [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
+10. Pyramidology - Wikipedia -- https://en.wikipedia.org/wiki/Pyramidology [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
 
 -- could not open (11) --
 - https://arxiv.org/search/?query=great+pyramid+electromagnetic&searchtype=all -- robots: disallowed by robots.txt (seed: extra-seed)
-- https://inis.iaea.org/search/search.aspx?orig_q=RN:42057558 -- HTTP 403 (guided pick from https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25)
-- https://doi.org/10.21608/bvmj.2024.270643.1789 -- <urlopen error timed out> (guided pick from https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25)
-- https://www.ieice.org/ken/paper/20181018y16e/eng/ -- HTTP 405 (guided pick from https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25)
+- https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25 -- HTTP 429 (seed: extra-seed)
 - https://overpass-api.de/api/interpreter?data=%5Bout%3Acustom%5D%3Brel%5Bwikidata%3DQ12508%5D%3Bif%28count%28relations%29%3D%3D0%29%7Bway%5Bwikidata%3DQ12508%5D%3Bif%28count%28ways%29%3D%3D0%29%7Bnode%5Bwikidata%3DQ12508%5D%3B%7D%3B%7D%3Bout%201%3B -- robots: disallowed by robots.txt (guided pick from https://commons.wikimedia.org/wiki/Giza_pyramid_complex)
-- https://geohack.toolforge.org/geohack.php?pagename=Giza_pyramid_complex&params=29.976111_N_31.132778_E_globe:Earth_&language=en -- robots: disallowed by robots.txt (guided pick from https://commons.wikimedia.org/wiki/Giza_pyramid_complex)
+- https://kmlexport.toolforge.org/?project=commons&article=Giza+pyramid+complex -- robots: robots.txt unreachable -- skipped (fail closed) (guided pick from https://commons.wikimedia.org/wiki/Giza_pyramid_complex)
 - https://wikishootme.toolforge.org/#q=Q12508&main_commons_category=Giza_pyramid_complex -- robots: disallowed by robots.txt (guided pick from https://commons.wikimedia.org/wiki/Giza_pyramid_complex)
 - https://overpass-api.de/api/interpreter?data=%5Bout%3Acustom%5D%3Brel%5Bwikidata%3DQ37200%5D%3Bif%28count%28relations%29%3D%3D0%29%7Bway%5Bwikidata%3DQ37200%5D%3Bif%28count%28ways%29%3D%3D0%29%7Bnode%5Bwikidata%3DQ37200%5D%3B%7D%3B%7D%3Bout%201%3B -- robots: disallowed by robots.txt (guided pick from https://commons.wikimedia.org/wiki/Great_Pyramid_of_Giza)
 - https://doi.org/10.1177/1745691610369474 -- HTTP 403 (guided pick from https://api.openalex.org/works?search=pyramid%20power&per-page=25)
-- https://eric.ed.gov/?id=EJ392469 -- Remote end closed connection without response (guided pick from https://api.openalex.org/works?search=pyramid%20power&per-page=25)
+- https://philpapers.org/rec/JUNTPP -- HTTP 403 (guided pick from https://api.openalex.org/works?search=pyramid%20power&per-page=25)
+- https://philpapers.org/rec/NASTPP-3 -- HTTP 403 (guided pick from https://api.openalex.org/works?search=pyramid%20power&per-page=25)
+- https://eric.ed.gov/?id=EJ392469 -- robots: robots.txt unreachable -- skipped (fail closed) (guided pick from https://api.openalex.org/works?search=pyramid%20power&per-page=25)
 - http://www.cridder.com/morgue/press/news/neurophone.html -- HTTP 404 (guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan)
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-040056-pyramid-energy-practical-use-building-a/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-052253-pyramid-energy-practical-use-building-a/journal.jsonl
