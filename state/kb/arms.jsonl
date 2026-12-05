@@ -169,3 +169,11 @@
 {"arm": "openalex:seed-file", "n": 2, "qkey": "energy pyramid", "sum": 0.0, "t": "2026-12-05 22:30:02"}
 {"arm": "pubmed:cites", "n": 1, "qkey": "energy pyramid", "sum": 0.0, "t": "2026-12-05 22:30:02"}
 {"arm": "pubmed:plain", "n": 9, "qkey": "energy pyramid", "sum": 4.3, "t": "2026-12-05 22:30:02"}
+{"arm": "openalex:blind", "n": 2, "qkey": "golden mean pyramid shape torsion", "sum": 0.0, "t": "2026-12-05 22:33:31"}
+{"arm": "openalex:controlled", "n": 1, "qkey": "golden mean pyramid shape torsion", "sum": 0.0, "t": "2026-12-05 22:33:31"}
+{"arm": "openalex:experiment", "n": 2, "qkey": "golden mean pyramid shape torsion", "sum": 0.0, "t": "2026-12-05 22:33:31"}
+{"arm": "openalex:learned", "n": 1, "qkey": "golden mean pyramid shape torsion", "sum": 0.0, "t": "2026-12-05 22:33:31"}
+{"arm": "openalex:replication", "n": 2, "qkey": "golden mean pyramid shape torsion", "sum": 0.3, "t": "2026-12-05 22:33:31"}
+{"arm": "openalex:review", "n": 2, "qkey": "golden mean pyramid shape torsion", "sum": 0.0, "t": "2026-12-05 22:33:31"}
+{"arm": "openalex:seed-file", "n": 2, "qkey": "golden mean pyramid shape torsion", "sum": 0.0, "t": "2026-12-05 22:33:31"}
+{"arm": "pubmed:plain", "n": 13, "qkey": "golden mean pyramid shape torsion", "sum": 4.3, "t": "2026-12-05 22:33:31"}
