@@ -1,30 +1,19 @@
 QUESTION: Robert Pavlita Czechoslovak psychotronic generators shape energy claims and evidence
-run 20261205-105952-robert-pavlita-czechoslovak-psychotronic -- 11 page(s) read (budget 80 / 25.0 min), depth 1, 199.8s, stopped by budget [brain=miko logic=True]
-REWARD -1.698 (verified 1, unverified 1, rejected 0, new domains 5, primary 3, contradictions resolved 0, dead ends 10, fetch fails 3, time -2.00)
+run 20261205-122820-robert-pavlita-czechoslovak-psychotronic -- 1 page(s) read (budget 80 / 25.0 min), depth 0, 75.4s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD -0.754 (verified 0, unverified 0, rejected 0, new domains 1, primary 0, contradictions resolved 0, dead ends 1, fetch fails 0, time -0.75)
+SMART: 0 paper(s) read as their own source (6 more judged off the question, 0 recalled from memory), 0 paper page(s) opened at their own address; 1 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 15 ask(s) to the paper indexes (+1 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 177 fact(s) from 82 source(s), 0 new this run
+DAVID: Daat (the JEPA) has lived 2201 moment(s), 366 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.75 over 1, papers 0.74 over 6; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 0 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.76, the vanilla twin 0.65, over 366 paper(s))
 
-Verified (passed the logic checks):
-- Devices allegedly suppressed include perpetual motion machines, cold fusion generators, torus-based generators, reverse-engineered extraterrestrial technology, anti-gravity propulsion systems, and other generally unproven or physically impossible, low-cost energy sources. [https://en.wikipedia.org/wiki/Free_energy_suppression_conspiracy_theory]
+EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
+- measured: 0 sentence(s) from 0 source(s), 0 independent group(s): 0 for, 0 against, 0 with no direction; strongest grade: none
+- said, not measured: 1 sentence(s)
+- BELIEF that the claimed effect is real: no number -- I found no study with a direction (for or against) to weigh.
 
-From the pages, not yet verified:
-- Free energy suppression (or new energy suppression) is a conspiracy theory that technologically viable, pollution-free, no-cost energy sources are being suppressed by governments, corporations, or advocacy groups. [https://en.wikipedia.org/wiki/Free_energy_suppression_conspiracy_theory]
+SUGYA (every claim, who says it, what is asked against it, what stands)
+
+KNOWLEDGE BASE: 177 fact(s) from 82 source(s) kept between runs (0 new this run, 0 written to the file); 0 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Free energy suppression conspiracy theory - Wikipedia -- https://en.wikipedia.org/wiki/Free_energy_suppression_conspiracy_theory [seed: wiki-search, depth 0, 2 claim(s), 1 verified, guard suspicious]
-2. Pyramid power - Wikipedia -- https://en.wikipedia.org/wiki/Pyramid_power [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
-3. Patrick Flanagan - Wikipedia -- https://en.wikipedia.org/wiki/Patrick_Flanagan [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
-4. https://api.openalex.org/works?search=pyramid%20power&per-page=25 -- https://api.openalex.org/works?search=pyramid%20power&per-page=25 [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
-5. https://api.openalex.org/works?search=great%20pyramid%20electromagnetic&per-page=25 -- https://api.openalex.org/works?search=great%20pyramid%20electromagnetic&per-page=25 [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
-6. Pyramidology - Wikipedia -- https://en.wikipedia.org/wiki/Pyramidology [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
-7. https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25 -- https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25 [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
-8. PhiSciences Founded by Dr. G. Patrick Flanagan
-American ExpressApple PayDiners ClubDiscoverMastercardPayPalShop PayVenmoVisa -- https://www.phisciences.com/ [guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan, depth 1, 0 claim(s), 0 verified, guard suspicious]
-9. PhiSciences Founded by Dr. G. Patrick Flanagan
-American ExpressApple PayDiners ClubDiscoverMastercardPayPalShop PayVenmoVisa -- https://www.phisciences.com/ [guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan, depth 1, 0 claim(s), 0 verified, guard suspicious]
-10. Making sure you're not a bot! -- https://portal.dnb.de/opac.htm?method=simpleSearch&cqlMode=true&query=nid%3D119513080 [guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan, depth 1, 0 claim(s), 0 verified, guard suspicious]
+1. Free energy suppression conspiracy theory - Wikipedia -- https://en.wikipedia.org/wiki/Free_energy_suppression_conspiracy_theory [seed: wiki-search, depth 0, 0 claim(s), 0 verified, guard suspicious]
 
--- could not open (3) --
-- https://arxiv.org/search/?query=great+pyramid+electromagnetic&searchtype=all -- robots: disallowed by robots.txt (seed: extra-seed)
-- https://web.archive.org/web/20150923090222/http://audaud.com/2009/02/alan-parsons-project-six-expanded-edition-cds-%E2%80%93-aristalegacy/ -- robots: robots.txt unreachable -- skipped (fail closed) (guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan)
-- https://web.archive.org/web/20161021062331/http://www.cridder.com/morgue/press/news/neurophone.html -- robots: robots.txt unreachable -- skipped (fail closed) (guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan)
-
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-105952-robert-pavlita-czechoslovak-psychotronic/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-122820-robert-pavlita-czechoslovak-psychotronic/journal.jsonl
