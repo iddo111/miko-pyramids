@@ -1,6 +1,6 @@
 QUESTION: pyramid energy pyramid power experiments history and criticism
-run 20261205-015617-pyramid-energy-pyramid-power-experiments -- 31 page(s) read (budget 80 / 25.0 min), depth 3, 641.0s, stopped by budget [brain=miko logic=False]
-REWARD -0.010 (verified 0, unverified 18, rejected 0, new domains 16, primary 8, contradictions resolved 0, dead ends 21, fetch fails 9, time -6.41)
+run 20261205-031747-pyramid-energy-pyramid-power-experiments -- 30 page(s) read (budget 80 / 25.0 min), depth 3, 628.0s, stopped by budget [brain=miko logic=False]
+REWARD -0.380 (verified 0, unverified 18, rejected 0, new domains 15, primary 8, contradictions resolved 0, dead ends 20, fetch fails 10, time -6.28)
 
 No sentence I read passed the logic checks -- from the pages, NOT verified:
 - Pyramid energy was popularized in the early 1970s, particularly by New Age authors such as Patrick Flanagan (Pyramid Power: The Millennium Science, 1973), Max Toth and Greg Nielsen (Pyramid Power, 1974) and Warren Smith (Secret Forces of the Pyramids, 1975). [https://en.wikipedia.org/wiki/Pyramidology]
@@ -22,7 +22,7 @@ No sentence I read passed the logic checks -- from the pages, NOT verified:
 9. The Pyramid - Wikiversity -- https://en.wikiversity.org/wiki/The_Pyramid [guided pick from https://commons.wikimedia.org/wiki/Pyramid, depth 3, 1 claim(s), 0 verified, guard suspicious]
 10. The Pyramid - Wikiversity -- https://en.wikiversity.org/wiki/The_Pyramid [guided pick from https://commons.wikimedia.org/wiki/Pyramid, depth 3, 1 claim(s), 0 verified, guard suspicious]
 
--- could not open (9) --
+-- could not open (10) --
 - https://doi.org/10.5465/amle.2017.0351 -- HTTP 403 (seed: openalex)
 - https://arxiv.org/search/?query=great+pyramid+electromagnetic&searchtype=all -- robots: disallowed by robots.txt (seed: extra-seed)
 - https://inis.iaea.org/search/search.aspx?orig_q=RN:42057558 -- HTTP 403 (guided pick from https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25)
@@ -31,6 +31,7 @@ No sentence I read passed the logic checks -- from the pages, NOT verified:
 - https://geohack.toolforge.org/geohack.php?pagename=Giza_pyramid_complex&params=29.976111_N_31.132778_E_globe:Earth_&language=en -- robots: disallowed by robots.txt (guided pick from https://commons.wikimedia.org/wiki/Giza_pyramid_complex)
 - https://wikishootme.toolforge.org/#q=Q12508&main_commons_category=Giza_pyramid_complex -- robots: disallowed by robots.txt (guided pick from https://commons.wikimedia.org/wiki/Giza_pyramid_complex)
 - https://overpass-api.de/api/interpreter?data=%5Bout%3Acustom%5D%3Brel%5Bwikidata%3DQ37200%5D%3Bif%28count%28relations%29%3D%3D0%29%7Bway%5Bwikidata%3DQ37200%5D%3Bif%28count%28ways%29%3D%3D0%29%7Bnode%5Bwikidata%3DQ37200%5D%3B%7D%3B%7D%3Bout%201%3B -- robots: disallowed by robots.txt (guided pick from https://commons.wikimedia.org/wiki/Great_Pyramid_of_Giza)
+- https://eric.ed.gov/?id=EJ392469 -- Remote end closed connection without response (guided pick from https://api.openalex.org/works?search=pyramid%20power&per-page=25)
 - http://www.cridder.com/morgue/press/news/neurophone.html -- HTTP 404 (guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan)
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-015617-pyramid-energy-pyramid-power-experiments/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-031747-pyramid-energy-pyramid-power-experiments/journal.jsonl
