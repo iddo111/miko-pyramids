@@ -425,6 +425,23 @@ def test_rule_replication_counts_independent_groups_not_sources():
     assert K.rule_replication([_row("u1", "controlled", "for", owner="Ann Hartmann")])["who"] == ["Ann Hartmann"]
 
 
+def test_rule_replication_per_kind_of_thing_measured():
+    """a rat's blood and a cucumber's gas are two claims: a group that measured one has not repeated the other."""
+    facts = [
+        _row("u1", "controlled", "for", authors=["A One"], outcome="biosensor", kind="paper"),
+        _row("u2", "controlled", "for", authors=["A One"], outcome="biosensor", kind="paper"),
+        _row("u3", "controlled", "for", authors=["B Two"], outcome="health", kind="paper"),
+        _row("u4", "controlled", "for", authors=["C Three"], outcome="enzyme", kind="paper"),
+        _row("u5", "controlled", "for", authors=["D Four"], outcome="enzyme", kind="paper"),
+        _row("u6", "controlled", "for", authors=["E Five"], kind="page"),
+    ]
+    assert K.rule_replication(facts)["groups"] == 5                   # all kinds in one pot: it looks replicated
+    got = K.rule_replication(facts, by_outcome=True)
+    assert {k: (v["groups"], v["sources"]) for k, v in got.items()} == {
+        "biosensor": (1, 2), "health": (1, 1), "enzyme": (2, 2), "": (1, 1)}
+    assert K.rule_replication([], by_outcome=True) == {}
+
+
 def test_studies_for_belief_one_entry_per_independent_group_and_direction():
     assert K.studies_for_belief([]) == []
     facts = [
@@ -460,3 +477,14 @@ def test_studies_for_belief_labels_and_flags():
     own = [_row("u9", "controlled", "for", authors=["Ann Hartmann"])]      # the claimant's own data, via the matcher
     assert K.studies_for_belief(own, ["hartmann"], _has)[0]["coi"] is True
     assert K.studies_for_belief(own)[0]["coi"] is False
+
+
+def test_a_paper_is_filed_under_the_kind_most_of_its_sentences_name():
+    import kb as KBM
+    paper = [{"kind": "paper", "outcome": "biosensor"}, {"kind": "paper", "outcome": "biosensor"},
+             {"kind": "paper", "outcome": "health"}]
+    assert KBM.source_outcome(paper, paper[2]) == "biosensor"
+    page = [{"kind": "page", "outcome": "sharpness"}, {"kind": "page", "outcome": "growth"},
+            {"kind": "page", "outcome": "growth"}]
+    assert KBM.source_outcome(page, page[0]) == "sharpness"         # a page: the sentence's own kind
+    assert KBM.source_outcome([], None) is None

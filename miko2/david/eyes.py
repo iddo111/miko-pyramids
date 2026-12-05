@@ -331,13 +331,17 @@ def pubmed_works(query=None, n=20, page=1, cites=None, timeout=12.0, **_):
 
 
 # ---- Crossref: every DOI, no key, no budget; its search is loose, so it is the last index asked
-def crossref_works(query=None, n=20, page=1, timeout=12.0, **_):
-    """papers WITH an abstract, matched loosely on all their fields (the loosest of the three indexes)."""
+def crossref_works(query=None, n=20, page=1, timeout=12.0, bare=False, **_):
+    """papers WITH an abstract, matched loosely on all their fields (the loosest of the indexes).
+    bare=True: journal articles whatever their record holds -- many small journals give Crossref a title and no
+    abstract ('Potential Power of the Pyramidal Structure'); such a record carries "bare": True and an empty
+    abstract, and is only an address to open, never a text to grade."""
     if not query:
         return [], None
-    txt, err = _ask("crossref", "https://api.crossref.org/works?" + urllib.parse.urlencode(
-        {"query.bibliographic": query, "filter": "has-abstract:true", "rows": n, "offset": (page - 1) * n,
-         "select": "DOI,title,abstract,author,issued,type,container-title,funder,is-referenced-by-count"}), timeout)
+    params = {"query.bibliographic": query, "rows": n, "offset": (page - 1) * n,
+              "filter": "type:journal-article" if bare else "has-abstract:true",
+              "select": "DOI,title,abstract,author,issued,type,container-title,funder,is-referenced-by-count"}
+    txt, err = _ask("crossref", "https://api.crossref.org/works?" + urllib.parse.urlencode(params), timeout)
     if err:
         return [], err
     try:
@@ -362,14 +366,78 @@ def crossref_works(query=None, n=20, page=1, timeout=12.0, **_):
                         "type": w.get("type") or "", "venue": (w.get("container-title") or [""])[0],
                         "cited_by": w.get("is-referenced-by-count"), "retracted": False,
                         "preprint": w.get("type") == "posted-content", "oa_id": "", "src": "crossref"})
+        if bare:
+            return [dict(r, bare=True) for r in out if r.get("url") and r.get("title")
+                    and len((r.get("abstract") or "").split()) < MIN_ABSTRACT_WORDS], None
         return _keep(out), None
     except Exception as e:
         return [], "%s: %s" % (type(e).__name__, str(e)[:120])
 
 
+# ---- Europe PMC: PubMed + preprints + agricultural records, WITH abstracts, no key. It also searches the full
+# text of open papers, so a field's own phrase ('pyramidal structure') finds experiments that never use the
+# popular name ('pyramid power'). Measured 05.12.2026: that phrase brought two enzyme experiments of a group
+# no other index had shown. It answered HTTP 503 twice that morning: an error is one skipped ask, no more.
+_EPMC = "https://www.ebi.ac.uk/europepmc/webservices/rest/search?"
+
+
+def _plain(s):
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html.unescape(html.unescape(s or "")))).strip()
+
+
+def _epmc_record(r):
+    types = [t for t in ((r.get("pubTypeList") or {}).get("pubType") or []) if isinstance(t, str)]
+    types.sort(key=lambda t: 0 if _PM_DESIGN_RE.search(t) else 1)
+    aus = (r.get("authorList") or {}).get("author") or []
+    insts = []
+    for a in aus:
+        for af in ((a.get("authorAffiliationDetailsList") or {}).get("authorAffiliation") or []):
+            x = _short_inst(af.get("affiliation"))
+            if x and x not in insts:
+                insts.append(x)
+    doi = r.get("doi") or ""
+    page = ""
+    for u in ((r.get("fullTextUrlList") or {}).get("fullTextUrl") or []):
+        if u.get("availabilityCode") in ("OA", "F") and u.get("documentStyle") in ("html", "doi"):
+            page = u.get("url") or ""
+            break
+    return {"url": ("https://doi.org/" + doi) if doi else "https://europepmc.org/article/%s/%s" % (
+                r.get("source") or "MED", r.get("id") or ""),
+            "title": _plain(r.get("title")).rstrip("."), "year": int(r["pubYear"]) if str(r.get("pubYear") or "").isdigit() else None,
+            "abstract": _plain(r.get("abstractText")),
+            "authors": [a.get("fullName") for a in aus if a.get("fullName")][:6], "institutions": insts[:3],
+            "funders": sorted(set(g.get("agency") for g in ((r.get("grantsList") or {}).get("grant") or [])
+                                  if g.get("agency")))[:3],
+            "type": "; ".join(types[:3]), "venue": (((r.get("journalInfo") or {}).get("journal") or {}).get("title")) or "",
+            "cited_by": r.get("citedByCount"), "retracted": any("retract" in t.lower() for t in types),
+            "preprint": r.get("source") == "PPR", "oa_id": "", "src": "epmc",
+            "open": r.get("isOpenAccess") == "Y", "page": page}
+
+
+def epmc_works(query=None, n=20, page=1, timeout=25.0, **_):   # it answers in 2 s or in 24 s (measured 05.12.2026)
+    """query: the subject's words (tried as one phrase first, then as separate words) -> papers WITH an abstract."""
+    words = re.findall(r"[A-Za-z0-9'-]{2,}", query or "")
+    if not words or page > 1:
+        return [], None
+    terms = (['"%s"' % " ".join(words)] if len(words) > 1 else []) + [" AND ".join(words)]
+    try:
+        for term in terms:
+            txt, err = _ask("epmc", _EPMC + urllib.parse.urlencode(
+                {"query": "(%s) AND HAS_ABSTRACT:y" % term, "format": "json", "resultType": "core",
+                 "pageSize": n}), timeout)
+            if err:
+                return [], err
+            got = _keep([_epmc_record(r) for r in ((json.loads(txt).get("resultList") or {}).get("result") or [])])
+            if got:
+                return got, None
+        return [], None
+    except Exception as e:
+        return [], "%s: %s" % (type(e).__name__, str(e)[:120])
+
+
 # the paper indexes, by name: fn(query=..., n=..., page=..., cites=...) -> ([record], error or None)
-PAPER_EYES = {"openalex": openalex_works, "pubmed": pubmed_works, "crossref": crossref_works}
-PAPER_BATCH = {"openalex": 50, "pubmed": 20, "crossref": 20}
+PAPER_EYES = {"openalex": openalex_works, "pubmed": pubmed_works, "crossref": crossref_works, "epmc": epmc_works}
+PAPER_BATCH = {"openalex": 50, "pubmed": 20, "crossref": 20, "epmc": 20}
 
 # ---- one answer per ask per machine per day: a repeated ask costs no budget and no waiting. The twelve
 # pyramid topics ask the same few phrases; within one cloud job they share this folder (it is never committed).

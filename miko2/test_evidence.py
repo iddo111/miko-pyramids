@@ -170,3 +170,56 @@ def test_belief_trusts_the_same_group_less_and_counts_it_once():
     assert one["posterior"] < two["posterior"] < indep["posterior"]
     assert two["n_for"] == 1 and indep["n_for"] == 2
     assert EV.belief([{"grade": "blinded", "polarity": "for", "retracted": True}])["posterior"] == 0.5
+
+
+# ---------------------------------------------------------------- one study, one kind of outcome
+def test_a_paper_is_about_the_kind_of_thing_it_names_most():
+    abstract = ("We used cucumber sections as biosensors and measured the gas emitted by the biosensors at the apex "
+                "and at a calibration control point. The biosensors showed a significant difference (p < 0.01). "
+                "The effect on the biosensors changed when the test subject went from a sleep state to an awake state.")
+    assert EV.dominant_outcome(abstract) == "biosensor"
+    ev = g("A change was detected during the transition from a sleep state to an awake state (p < 0.01).",
+           "work", abstract)
+    assert ev["outcome"] == "biosensor"                     # not 'health' because one sentence says 'sleep'
+    assert EV.dominant_outcome("Razor blades, milk, seeds and plants were all said to be affected.") is None
+    # a web page talks about many things: the sentence keeps its own kind
+    assert g("Seedlings under the pyramid grew faster than seedlings under the box.", "page", abstract)["outcome"] == "growth"
+
+
+def test_potential_power_is_a_name_not_a_hedge():
+    s = "The presence of the potential power of the pyramidal structure was demonstrated with 1% significance."
+    assert "hedged" not in (g(s, "work", s).get("tags") or [])
+    s = "Pyramids may improve sleep, and this has the potential to help patients (p = 0.04)."
+    assert "hedged" in (g(s, "work", s).get("tags") or [])
+
+
+# ---------------------------------------------------------------- the cloud's first graded finding (05.12.2026)
+def test_a_named_owner_who_believes_it_is_on_the_for_side():
+    ev = g("Golod believes that the pyramid shape channels Earth's magnetic fields and creates positive energy "
+           "fields that can be harnessed and controlled for man's use.")
+    assert (ev["grade"], ev["owner"], ev["polarity"]) == ("anecdote", "Golod", "for") and "hearsay" not in ev
+    ev = g("Bovis claimed that a pyramid of the same proportions mummified dead cats.")
+    assert ev["polarity"] == "for"
+    ev = g("Randi said that the pyramid claims are nonsense.")
+    assert ev.get("polarity") != "for"
+
+
+def test_the_word_folklore_is_not_a_say_so():
+    s = ("It then focuses on Elena Polenova's concept of children's book illustrations, which reflected her "
+         "profound knowledge of Russian crafts and folklore.")
+    assert g(s, "work", s)["grade"] == "background"
+    assert g("According to legend, the pyramid kept the pharaoh's food fresh.")["grade"] == "anecdote"
+
+
+def test_an_enzyme_under_a_microscope_is_its_own_kind_of_outcome():
+    """05.12.2026: an AFM study of an enzyme near a pyramid was filed as 'biosensor' and counted as an independent
+    repeat of a cucumber-gas experiment. It is another measurement."""
+    s = ("By AFM, we have revealed an increase in the relative content of HRP oligomers adsorbed onto mica "
+         "substrates after the incubation of the HRP solutions below the apex in comparison with the control "
+         "HRP solution.")
+    assert EV.outcome_of(s) == "enzyme"
+    assert EV.outcome_of("The pyramid effects on the biosensors were significant.") == "biosensor"
+    assert EV.outcome_of("The CHRPS index rose.") is None                         # HRP only as a whole word
+    ev = EV.grade_claim(s, s, "work", {})
+    assert ev["outcome"] == "enzyme" and "same-volume control of another shape" in ev["conf_missing"]
+    assert "a control sample away from the object" in ev["conf_named"]

@@ -77,18 +77,18 @@ def board(facts, q_terms=(), term_in=None):
         if one["n_for"] or one["n_against"]:
             b[oc or "unspecified"] = one["posterior"]
         lines.append("- " + EV.belief_line(one, oc))
-    for pol in ("for", "against"):
-        rep = KBM.rule_replication(facts, pol)
-        if not rep["sources"]:
-            continue
-        if rep["groups"] >= 2:
-            lines.append("- replication (%s): %d independent groups measured it: %s"
-                         % (pol, rep["groups"], "; ".join(rep["who"][:4])))
-        elif rep["sources"] >= 2:
-            lines.append("- replication (%s): %d sources but ONE group (%s): not replicated outside the group"
-                         % (pol, rep["sources"], rep["who"][0]))
-        else:
-            lines.append("- replication (%s): one source only (%s): not replicated" % (pol, rep["who"][0]))
+    for pol in ("for", "against"):                      # per KIND of thing measured, as the beliefs are
+        reps = KBM.rule_replication(facts, pol, by_outcome=True)
+        for oc in sorted(reps, key=lambda k: (-reps[k]["groups"], -reps[k]["sources"], k)):
+            rep, tag = reps[oc], pol + (", on " + oc if oc else "")
+            if rep["groups"] >= 2:
+                lines.append("- replication (%s): %d independent groups measured it: %s"
+                             % (tag, rep["groups"], "; ".join(rep["who"][:4])))
+            elif rep["sources"] >= 2:
+                lines.append("- replication (%s): %d sources but ONE group (%s): not replicated outside the group"
+                             % (tag, rep["sources"], rep["who"][0]))
+            else:
+                lines.append("- replication (%s): one source only (%s): not replicated" % (tag, rep["who"][0]))
     said_twice = set()
     for a, c in KBM.rule_contradictions(facts, R["uncontrolled"]):         # two MEASURED results that clash
         same = a.get("outcome") and a.get("outcome") == c.get("outcome")
@@ -128,7 +128,8 @@ def render(question, facts, new_ids=(), q_terms=(), term_in=None, legacy_body=""
     said = _order([f for f in facts if f.get("rank", 0) == R["anecdote"]])
     use_sugya = SG is not None and os.environ.get("MIKO_SUGYA", "1") != "0"
     if use_sugya and (measured or said):
-        lines += [""] + SG.render(SG.build(facts, q_terms, term_in), new_ids, tag_of=lambda f: tag_of(f, q_terms, term_in))
+        lines += [""] + SG.render(SG.build(facts, q_terms, term_in, question=question), new_ids,
+                                    tag_of=lambda f: tag_of(f, q_terms, term_in))
     else:
         if measured:
             # source by source (strongest source first), a few sentences of each: one group with thirty

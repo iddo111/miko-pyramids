@@ -2683,7 +2683,8 @@ def gather_seeds(question, run_dir, ddg_n=8, entities=None, sources=None):
 # SMART: what a resumed run needs back (the paper asks already made, the subject's one-line description ...)
 _SMART_KEYS = ("qkey", "subjects", "api_seeds", "refill_plan", "refills", "works_queued", "gloss",
                "web_since_refill", "smart_n", "new_fact_ids", "arms_run", "cited_asked", "works_pool",
-               "oa_asks", "asks_resting", "asks_cached", "paper_pages_queued")
+               "oa_asks", "asks_resting", "asks_cached", "paper_pages_queued", "bare_pool", "bare_queued",
+               "phrases", "phrases_asked", "phrases_titled")
 
 
 def _payload(state, brain):
@@ -3060,11 +3061,137 @@ def _refill_plan(state):
             if i == 0:
                 for s in subs[:3]:   # the medical library knows a trial's type; it takes the subject's words alone
                     plan.append({"src": "pubmed", "kind": "search", "q": s, "page": 1, "arm": "pubmed:plain"})
+                for s in subs[:2]:   # PubMed + preprints, and it searches the full text of open papers
+                    plan.append({"src": "epmc", "kind": "search", "q": s, "page": 1, "arm": "epmc:plain"})
             if i in (1, 2) and subs:  # the loosest index last
                 plan.append({"src": "crossref", "kind": "search", "q": subs[0] + " " + tpl, "page": 1,
                              "arm": "crossref:" + tpl})
+        if subs:                      # papers an index knows by title only: a few are opened at their own address
+            plan.append({"src": "crossref", "kind": "bare", "q": subs[0], "page": 1, "arm": "crossref:titles"})
         state["refill_plan"] = plan
+        # what earlier runs learned: the field's own names, from the titles of papers that measured something
+        kb = _SM.get("kb")
+        if kb is not None:
+            seen = {}
+            for f in kb.facts_of_question(state.get("qkey", "")):
+                if f.get("kind") == "paper" and f.get("rank", 0) >= EV.EMPIRICAL_FROM and f.get("title"):
+                    seen.setdefault(f.get("url"), f["title"])
+            for url, title in sorted(seen.items()):
+                _learn_phrases(state, title, url, None)
     return state["refill_plan"]
+
+
+_PHRASE_STOP = frozenset("the and for with from near into onto over under after before during between about "
+                         "its their his her our your this that these those are was were been being has have had "
+                         "not due via per new study studies effect effects using use based".split())
+LEARNED_PHRASES_PER_RUN = 2   # new asks a run makes with the field's own names
+BARE_PAGES_PER_RUN = 3        # papers known by title only that a run opens at their own address
+
+
+def _title_phrases(title, question):
+    """the field's own two-word names in a paper's title: a word of the question with its neighbour
+    ('pyramidal structure', 'pyramid effects'). Classic relevance feedback: no model."""
+    terms = _specific_terms(question)
+    out = []
+    for part in re.split(r"[^A-Za-z\s-]+", title or ""):          # a name does not cross a comma or a colon
+        words = part.split()
+        for a, b in zip(words, words[1:]):
+            if len(a) < 3 or len(b) < 3 or a.lower() in _PHRASE_STOP or b.lower() in _PHRASE_STOP:
+                continue
+            if any(_term_in_x(t, _sent_forms(a)) or _term_in_x(t, _sent_forms(b)) for t in terms):
+                ph = ("%s %s" % (a, b)).lower()
+                if ph not in out:
+                    out.append(ph)
+    return out
+
+
+def _learn_phrases(state, title, url, run_dir):
+    """A paper on the question MEASURED something: the two-word names in its title are counted. A name ONE such
+    paper carries is asked of the titles-only route (cheap, and every title it brings is still judged): that is
+    how the rest of a series is found when no index gives abstracts. A name TWO such papers share becomes an ask
+    to the libraries (Europe PMC, OpenAlex) at the head of the plan. Measured 05.12.2026: 'pyramidal structure'
+    (from the titles of one group's papers) brought the enzyme experiments of another group, which the popular
+    name 'pyramid power' never found. Returns the number of names learned (shared by two papers) now."""
+    if "refill_plan" not in state:
+        return 0
+    seen = state.setdefault("phrases", {})
+    asked = state.setdefault("phrases_asked", [])
+    titled = state.setdefault("phrases_titled", [])
+    subs = [x.lower() for x in (state.get("subjects") or [])]
+    new = 0
+    for ph in _title_phrases(title, state["question"]):
+        urls = seen.setdefault(ph, [])
+        if url not in urls:
+            urls.append(url)
+        if ph in subs:
+            continue
+        if ph not in titled and len(titled) < LEARNED_PHRASES_PER_RUN:
+            titled.append(ph)
+            state["refill_plan"].insert(0, {"src": "crossref", "kind": "bare", "q": ph, "page": 1,
+                                            "arm": "crossref:learned-titles"})
+            if run_dir:
+                log_event(run_dir, "phrase_titles", phrase=ph)
+        if len(urls) < 2 or ph in asked or len(asked) >= LEARNED_PHRASES_PER_RUN:
+            continue
+        asked.append(ph)
+        new += 1
+        state["refill_plan"][0:0] = [
+            {"src": "epmc", "kind": "search", "q": ph, "page": 1, "arm": "epmc:learned"},
+            {"src": "openalex", "kind": "search", "q": ph, "page": 1, "arm": "openalex:learned"}]
+        if run_dir:
+            log_event(run_dir, "phrase_learned", phrase=ph, from_papers=len(urls))
+    return new
+
+
+def _only_the_name(state, title):
+    """the title is nothing but the subject's name ('Pyramid Power': on 05.12.2026 that was a food-pyramid
+    column in Nutrition Today and a news piece in Nature, and the small judge said YES to both)."""
+    words = sorted(w for w in re.findall(r"[a-z]+", (title or "").lower()) if len(w) > 2 and w not in _PHRASE_STOP)
+    return any(words == sorted(p.lower().split()) for p in (state.get("subjects") or []))
+
+
+def _bare_score(state, title):
+    """which title-only paper is opened first: one whose title carries a name already seen in the title of a
+    paper that MEASURED something this run, then one with more of the question's own words."""
+    low = (title or "").lower()
+    tf = _sent_forms(title or "")
+    known = sum(1 for ph in (state.get("phrases") or {}) if ph in low)
+    return 2.0 * min(known, 2) + min(3, sum(1 for t in _specific_terms(state["question"]) if _term_in_x(t, tf)))
+
+
+def _queue_bare(state, run_dir, limit=2):
+    """papers an index knows by title only. One is opened at its own address when its TITLE carries every word
+    of the subject's name and the judge lets the title in; the page itself is then judged like any web page
+    before a sentence is taken from it. Returns the number queued."""
+    pool = state.setdefault("bare_pool", [])
+    q, key, kb = state["question"], state.get("qkey", ""), _SM.get("kb")
+    n = 0
+    pool.sort(key=lambda it: -_bare_score(state, it["w"].get("title")))       # stable: the index's order within
+    while pool and n < limit and state.get("bare_queued", 0) < BARE_PAGES_PER_RUN:
+        it = pool.pop(0)
+        w = it["w"]
+        url, title = w.get("url") or "", w.get("title") or ""
+        if not url or normalize_url(url) in state["visited"] or not _own_page(q, title):
+            continue
+        if _only_the_name(state, title):
+            log_event(run_dir, "bare_off_topic", url=url, title=title[:120], why="the title is only the subject's name")
+            continue
+        if kb is not None and (kb.judged_off_topic(url, key) or kb.known_dead(url) or kb.read_before(url, key)):
+            continue
+        ok, why = _work_relevant(q, title, "", state.get("gloss", ""))
+        if not ok:
+            if kb is not None:
+                kb.add_visit(url=url, qkey=key, kind="work", ok=1, relevant=0, error=("title: " + why)[:80])
+            log_event(run_dir, "bare_off_topic", url=url, title=title[:120], why=why)
+            continue
+        item = _seed_item(url, "paper page (an index knows it by title only)", q, title, True)
+        item.update({"paper_page": True, "bare": True, "paper_meta": _work_meta(w), "paper_abstract": "",
+                     "paper_url": url, "arm": it.get("arm")})
+        state["seed_queue"].insert(0, item)
+        state["bare_queued"] = state.get("bare_queued", 0) + 1
+        n += 1
+        log_event(run_dir, "bare_queued", url=url, title=title[:120])
+    return n
 
 
 def _refill(state, run_dir):
@@ -3084,7 +3211,7 @@ def _refill(state, run_dir):
     plan = _refill_plan(state)
     max_asks = int(os.environ.get("MIKO_REFILLS", MAX_ASKS))
     oa_max = int(os.environ.get("MIKO_OA_ASKS", 20 if os.environ.get("OPENALEX_API_KEY") else OA_ASKS))
-    queued = _queue_works(state, run_dir)
+    queued = _queue_works(state, run_dir) or _queue_bare(state, run_dir)
     while not queued and plan and state.get("refills", 0) < max_asks:
         ask = _arm_pick(state, plan)
         src = ask.get("src", "openalex")
@@ -3092,6 +3219,8 @@ def _refill(state, run_dir):
             kw = {"api_url": ask["url"]}
         elif ask["kind"] == "cites":
             kw = {"cites": ask["id"], "n": 25}
+        elif ask["kind"] == "bare":
+            kw = {"query": ask["q"], "n": 20, "bare": True}
         else:
             kw = {"query": ask["q"], "n": _E.PAPER_BATCH.get(src, 20), "page": ask.get("page", 1)}
         if _E.cached(src, **kw) is None:                   # a new ask: it costs the index's budget
@@ -3117,14 +3246,17 @@ def _refill(state, run_dir):
             if not nu or nu in state["visited"] or nu in known:
                 continue
             known.append(nu)
-            pool.append({"w": w, "reason": reason, "arm": ask.get("arm")})
+            (state.setdefault("bare_pool", []) if w.get("bare") else pool).append(
+                {"w": w, "reason": reason, "arm": ask.get("arm")})
             fresh += 1
         log_event(run_dir, "paper_ask", ask={k: v for k, v in ask.items() if k != "url"}, found=len(works),
                   new=fresh, error=err, cached=from_cache)
+        if err and src != "openalex" and not ask.get("again") and not _E.resting(src):
+            plan.append(dict(ask, again=1))        # a free index that hiccuped (a timeout, HTTP 503): once more, later
         if ask["kind"] == "search" and src != "openalex" and ask.get("page", 1) < 2 \
                 and len(works) >= _E.PAPER_BATCH.get(src, 20):
             plan.append(dict(ask, page=ask.get("page", 1) + 1))      # a rich free ask: its next page, later
-        queued = _queue_works(state, run_dir)
+        queued = _queue_works(state, run_dir) or _queue_bare(state, run_dir)
     state["web_since_refill"] = 0
     return queued
 
@@ -3175,7 +3307,7 @@ def _queue_paper_page(state, work, cand, run_dir):
     url = work.get("page") or work.get("url") or ""
     if not url or state.get("paper_pages_queued", 0) >= PAPER_PAGES_PER_RUN:
         return False
-    if work.get("src") == "openalex" and not work.get("open"):
+    if work.get("src") in ("openalex", "epmc") and not work.get("open"):
         return False                                    # the index says its page is closed: no fetch wasted
     kb = _SM.get("kb")
     if _domain_failed(state, url) or (kb is not None and kb.known_dead(url)):
@@ -3217,9 +3349,15 @@ def _grade_page(state, res, verdicts, work, kb, run_dir, logic_on=True, meta=Non
         evs[c] = ev
         if best is None or EV.RANK[ev["grade"]] > EV.RANK[evs[best]["grade"]]:
             best = c
-        if not work and v["ok"] is None and v["rejected_by"] is None and logic_on \
-                and EV.RANK[ev["grade"]] >= EV.EVIDENCE_FROM and _verbatim_in(c, res["text"]):
+        is_ev = EV.RANK[ev["grade"]] >= EV.EVIDENCE_FROM
+        on_q = is_ev or not is_paper or _on_question(state["question"], c)
+        if v["ok"] is None and v["rejected_by"] is None and logic_on and _verbatim_in(c, res["text"]) \
+                and (is_ev or (is_paper and on_q)):
             v["ok"] = True
+        elif v["ok"] is True and is_paper and not on_q:
+            # a paper the small judge let in by mistake must not print its plain sentences as verified
+            # (05.12.2026, the cloud: 'Financial pyramids in the Russian economy' under a pyramid-power question)
+            v["ok"] = None
     if work and best is not None and EV.RANK[evs[best]["grade"]] >= EV.EMPIRICAL_FROM:
         # a paper's numbers may sit in another sentence of its abstract: those checks go to its strongest sentence
         extra = [n for n in _number_notes(res["text"]) if n not in (evs[best].get("checks") or [])]
@@ -3306,6 +3444,9 @@ def _smart_finish(state, run_dir, stopped_by=""):
            "pages_off_topic": sn.get("pages_off_topic", 0), "kb_off_skips": sn.get("kb_off_skips", 0),
            "oa_asks": state.get("oa_asks", 0), "asks_resting": state.get("asks_resting", 0),
            "asks_cached": state.get("asks_cached", 0), "paper_pages": sn.get("paper_pages", 0),
+           "learned_phrases": list(state.get("phrases_asked") or []),
+           "titled_phrases": [x for x in (state.get("phrases_titled") or [])
+                              if x not in (state.get("phrases_asked") or [])],
            "recalled": sn.get("recalled", 0), "evidence_sentences": sn.get("evidence", 0),
            "measured_sentences": sn.get("measured", 0), "number_checks": sn.get("number_checks", 0),
            "number_fails": sn.get("number_fails", 0), "kb_dead_skips": sn.get("kb_dead_skips", 0),
@@ -3549,7 +3690,8 @@ def door_crawl(D, page_cap=None, stop_fn=None):
         # small model's YES / NO on its title and opening). A page off the question gives no sentences, its
         # links stay closed, and the knowledge base remembers it so the next run does not fetch it again.
         page_off = None
-        if smart and not work and not cand.get("paper_page") and _smart("JUDGE") and not res.get("index"):
+        if smart and not work and (cand.get("bare") or not cand.get("paper_page")) and _smart("JUDGE") \
+                and not res.get("index"):
             _lead = (res.get("model_text") or res["text"] or "")[:1200]
             if not _words_gate(state["question"], res["title"] or "", _lead):
                 page_off = "words: neither its title nor its opening names the question's subject"
@@ -3574,12 +3716,10 @@ def door_crawl(D, page_cap=None, stop_fn=None):
         # answer -- it drops to unverified, never counted or shown as verified.
         for v in verdicts:
             if work or (smart and cand.get("paper_page")):
-                # SMART: the paper as a whole was judged on the question, so its own sentence need not repeat
-                # the question's words ('The treated group showed a 23% reduction'): word for word in the
-                # abstract and not rejected by a gate = true to the source.
-                if v["ok"] is None and v["rejected_by"] is None and logic_mod is not None \
-                        and _verbatim_in(v["claim"], res["text"]):
-                    v["ok"] = True
+                # SMART: the paper as a whole was judged on the question, so a sentence of it that is EVIDENCE
+                # need not repeat the question's words ('The treated group showed a 23% reduction'). That is
+                # decided in _grade_page, where the grade is known; its plain sentences still need the words.
+                pass
             elif v["ok"] is True and not (_on_question(state["question"], v["claim"])
                                           and (not smart or _on_subject(state["question"], v["claim"], res["title"]))):
                 v["ok"] = None
@@ -3589,14 +3729,26 @@ def door_crawl(D, page_cap=None, stop_fn=None):
                 evs, n_evidence, n_measured, ev_value = _grade_page(state, res, verdicts, work, kb, run_dir,
                                                                     logic_on=logic_mod is not None,
                                                                     meta=cand.get("paper_meta"),
-                                                                    context=cand.get("paper_abstract"),
+                                                                    # a paper known by title only: its own page
+                                                                    # opens with its abstract, which says how the
+                                                                    # study was built
+                                                                    context=cand.get("paper_abstract") or (
+                                                                        (res["text"] or "")[:3000]
+                                                                        if cand.get("bare") else None),
                                                                     source_url=cand.get("paper_url"))
             except Exception as e:
                 log_event(run_dir, "smart_error", where="grade", url=res["url"],
                           error="%s: %s" % (type(e).__name__, str(e)[:200]))
             if not work and not state.get("gloss") and claims and _is_encyclopedic(res["url"]):
-                _head = _specific_terms(state["question"])[:1]
-                if _head and _term_in_x(_head[0], _sent_forms(res["title"] or "")):
+                # the subject's own page: its title names the question's first word, or the encyclopedia's own
+                # search put it first for this question and its title names one of the question's words
+                # ('Alexander Golod' for 'Russian pyramids Golod ...': on 05.12.2026 the cloud had no gloss for
+                # that question, and the judge with no gloss let 'Financial pyramids in the Russian economy' in;
+                # with this page's two sentences as the gloss it turned away all 9 wrong papers of that ask)
+                _head = _specific_terms(state["question"])
+                _tf = _sent_forms(res["title"] or "")
+                _searched = "wiki-search" in str(cand.get("reason", ""))
+                if _head and (_term_in_x(_head[0], _tf) or (_searched and any(_term_in_x(t, _tf) for t in _head))):
                     # the subject's own one-line description: the paper judge reads it as background
                     state["gloss"] = " ".join([v["claim"] for v in verdicts if v["ok"] is not False][:2])[:420]
                     log_event(run_dir, "gloss", url=res["url"], text=state["gloss"])
@@ -3676,6 +3828,7 @@ def door_crawl(D, page_cap=None, stop_fn=None):
             _arm_reward(state, cand, ev_value)
             if n_measured:
                 _queue_paper_page(state, work, cand, run_dir)  # the full text of an experiment is read next
+                _learn_phrases(state, work.get("title") or "", work.get("url") or cand["url"], run_dir)
             _csrc, _cid = (("openalex", work.get("oa_id")) if work.get("oa_id") else ("pubmed", work.get("pmid")))
             if n_measured and _cid and _cid not in state.setdefault("cited_asked", []):
                 state["cited_asked"].append(_cid)              # who cites an experiment? its replications
@@ -3693,6 +3846,8 @@ def door_crawl(D, page_cap=None, stop_fn=None):
             _arm_reward(state, cand, ev_value)
             if cand.get("paper_page"):
                 sn["paper_pages"] = sn.get("paper_pages", 0) + 1
+                if n_measured and cand.get("bare"):
+                    _learn_phrases(state, res["title"] or "", cand.get("paper_url") or cand["url"], run_dir)
         guide_reward = (W_VERIFIED_CLAIM * n_verified
                         + W_UNVERIFIED_CLAIM * n_unverified
                         + C_REJECTED_CLAIM * n_rejected
@@ -4069,7 +4224,7 @@ def render_report_text(report):
                    "%d skipped from memory (off the question: %d, dead road: %d); %d evidence sentence(s) verified "
                    "of which %d measured; %d number check(s) recomputed (%d did not fit); %d ask(s) to the paper "
                    "indexes (+%d answered from today's cache, %d skipped: the index was out of budget); "
-                   "knowledge base: %d fact(s) from %d source(s), %d new this run"
+                   "knowledge base: %d fact(s) from %d source(s), %d new this run%s"
                    % (sm.get("papers_read", 0), sm.get("papers_off_topic", 0), sm.get("recalled", 0),
                       sm.get("paper_pages", 0),
                       sm.get("pages_off_topic", 0), sm.get("kb_off_skips", 0) + sm.get("kb_dead_skips", 0),
@@ -4077,7 +4232,11 @@ def render_report_text(report):
                       sm.get("evidence_sentences", 0), sm.get("measured_sentences", 0), sm.get("number_checks", 0),
                       sm.get("number_fails", 0), sm.get("asks", 0), sm.get("asks_cached", 0),
                       sm.get("asks_resting", 0), sm.get("kb_facts", 0),
-                      sm.get("kb_sources", 0), sm.get("kb_new", 0)))
+                      sm.get("kb_sources", 0), sm.get("kb_new", 0),
+                      (("; asked the libraries with names learned from the papers: %s"
+                        % ", ".join(sm["learned_phrases"])) if sm.get("learned_phrases") else "")
+                      + (("; asked the title lists with a name from one measured paper: %s"
+                          % ", ".join(sm["titled_phrases"])) if sm.get("titled_phrases") else "")))
     out.append("")
     out.append(report["synthesis"])
     out.append("")

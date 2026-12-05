@@ -131,19 +131,30 @@ _RESULT_VERB_RE = re.compile(
     r"raised|stimulated|suppressed|promoted|protected|counteract(?:ed|s)?|prevented|sharpen(?:ed|s)?|extended|"
     r"remained|differed|changed|affected|altered|slowed|grew|decayed|dehydrated|mummified|spoiled|germinated|"
     r"healed|recovered|declined|rose|fell|dropped|doubled|halved|stayed|became)\b", re.I)
+# "legend has it", "according to folklore": a say-so. "her knowledge of crafts and folklore" is not one.
+_LORE = (r"\b(?:legend|folklore|tradition) (?:has it|says|holds|tells)\b|"
+         r"\b(?:in|from|according to) (?:popular |local |ancient )?(?:legend|folklore)\b")
 _ANECDOTE_RE = re.compile(
     r"\bclaim(?:ed|s|ing)?\b|\breported(?:ly)?\b|\balleged(?:ly)?\b|\bpurported(?:ly)?\b|\bsupposed(?:ly)?\b|"
     r"\bsaid to\b|\bbelieved to\b|\bbelie(?:f|ve[sd]?) that\b|\btestimon|\banecdot|\bproponents?\b|\badvocates?\b|"
     r"\bbelievers?\b|\benthusiasts?\b|\bit is said\b|\bnoticed that\b|\baccording to (?:him|her|them|proponents|"
     r"believers|the authors?|his|her|some|many|critics|skeptics|sceptics|supporters|advocates|legend|reports?|"
     r"(?-i:(?:Dr\.? |Prof\.? )?[A-Z][a-z]+))|\basserted\b|\bassert(?:s|ion)\b|\bcontend(?:s|ed)\b|\bmaintain(?:s|ed) that\b|"
-    r"\bcase reports?\b|\bstor(?:y|ies) of\b|\blegend\b|\bfolklore\b|\bpopulari[sz]ed\b|\bpromot(?:ed|es|ing)\b|"
+    r"\bcase reports?\b|\bstor(?:y|ies) of\b|" + _LORE + r"|\bpopulari[sz]ed\b|\bpromot(?:ed|es|ing)\b|"
     r"\breputed\b|\bso-called\b|\bregarded as\b|\brecogni[sz]ed as\b|\bdismissed as\b", re.I)
 _SAYSO_STRONG_RE = re.compile(
     r"\bclaim(?:ed|s|ing)?\b|\balleged(?:ly)?\b|\bpurported(?:ly)?\b|\bsupposed(?:ly)?\b|\bsaid to\b|"
     r"\bbelieved to\b|\bbelie(?:f|ve[sd]?) that\b|\btestimon|\banecdot|\bproponents?\b|\badvocates?\b|"
     r"\bbelievers?\b|\benthusiasts?\b|\bit is said\b|\basserted\b|\bassert(?:s|ion)\b|\bcontend(?:s|ed)\b|"
-    r"\bmaintain(?:s|ed) that\b|\blegend\b|\bfolklore\b|\breputed\b|\bso-called\b", re.I)
+    r"\bmaintain(?:s|ed) that\b|" + _LORE + r"|\breputed\b|\bso-called\b", re.I)
+# a named owner who CLAIMS an effect ("Golod believes that the shape channels ...") is on the 'for' side even
+# when no result word is in the sentence -- unless the sentence is his denial
+_CLAIMS_RE = re.compile(r"\b(?:claim(?:ed|s)?|believe[sd]?|assert(?:ed|s)?|maintain(?:ed|s)?|contend(?:ed|s)?|"
+                        r"insist(?:ed|s)?|allege[sd]?|argue[sd]?|promote[sd]?|sa(?:id|ys)|state[sd]?|reported|"
+                        r"propose[sd]?|suggest(?:ed|s)?)\s+(?:that\b|to have\b)", re.I)
+_DENIES_RE = re.compile(r"\b(?:not|never|no|nothing|denie[sd]|den(?:y|ies)|reject(?:s|ed)?|doubt(?:s|ed)?|"
+                        r"dispute[sd]?|dismiss(?:es|ed)?|nonsense|baseless|false|untrue|bogus|wrong|mistaken|"
+                        r"skeptic\w*|sceptic\w*|critic\w*)\b", re.I)
 _THEORY_RE = re.compile(
     r"\bpropos(?:e|es|ed|al)\b|\bhypothes[ie][sz]?(?:e[sd]?)?\b|\btheoretical(?:ly)?\b|\btheor(?:y|ies|i[sz]e[sd]?)\b|"
     r"\bsimulat(?:ed?|ions?|ing)\b|\bnumerical(?:ly)?\b|\bmathematical(?:ly)?\b|\bformali[sz]e[sd]?\b|\bframework\b|"
@@ -192,7 +203,8 @@ _OWNER_RE = re.compile(
     r"(?<![\w-])((?:[A-Z][a-zA-Z'’\-]+\.?\s+){0,2}[A-Z][a-zA-Z'’\-]{2,})(?:\s+et al\.?)?,?\s+(?:has |have |had |also |"
     r"later |first |himself |herself )?(?:claimed|claims|reported|reports|found|showed|shows|stated|states|asserted|"
     r"asserts|proposed|proposes|suggested|suggests|observed|demonstrated|argued|argues|concluded|tested|measured|"
-    r"built|patented|wrote|noticed|discovered|did a|conducted|carried out|performed|ran)\b")
+    r"built|patented|wrote|noticed|discovered|did a|conducted|carried out|performed|ran|believes|believed|"
+    r"maintains|maintained|contends|contended|insists|insisted|alleges|alleged|says|said|promoted|promotes)\b")
 _OWNER2_RE = re.compile(r"\b[Aa]ccording to\s+((?:[A-Z][a-zA-Z'’\-]+\.?\s+){0,2}[A-Z][a-zA-Z'’\-]{2,})")
 _NOT_A_NAME = frozenset(("The", "This", "These", "Those", "That", "It", "They", "We", "He", "She", "In", "On", "At",
                          "A", "An", "Our", "Their", "His", "Her", "Some", "Many", "Several", "Results", "Studies",
@@ -211,11 +223,15 @@ _NOT_A_NAME = frozenset(("The", "This", "These", "Those", "That", "It", "They", 
                          "What", "When", "While", "After", "Before", "Since", "Because", "If", "As", "By", "For",
                          "From", "With", "Without", "During", "Using", "Based", "Nothing", "Follow-up", "Laboratory",
                          "Study", "Test", "Experiment", "Review", "Report", "Science", "Scientific", "Modern"))
+# "potential power", "action potential", "potential energy" are names of things, not hedges
 _HEDGE_RE = re.compile(r"\bmay\b|\bmight\b|\bcould\b|\bpossibly\b|\bperhaps\b|\bappears? to\b|\bseems? to\b|"
-                       r"\bsuggests?\b|\bpreliminary\b|\bpotential(?:ly)?\b|\bis considered\b|\bwe expect\b", re.I)
+                       r"\bsuggests?\b|\bpreliminary\b|\bpotentially\b|\bis considered\b|\bwe expect\b|"
+                       r"\bpotential (?:benefits?|effects?|roles?|uses?|links?|risks?|mechanisms?|explanations?|"
+                       r"influences?|impacts?|applications?|for|to)\b", re.I)
 
 # the causal part: what kind of thing was measured -> the confounders an experiment on it must control
 OUTCOMES = (
+    ("enzyme", r"enzym|peroxidase|\bHRP\b|oligomer|protein aggregat|\bAFM\b|atomic force microscop"),
     ("biosensor", r"biosensors?|volatile components?|gas concentrations?|gas emitted|emission of gas"),
     ("sharpness", r"razor|blade|sharp|dull|cutting edge|shav"),
     ("preservation", r"preserv|spoil|decay|decompos|mummif|dehydrat|rot\b|rotting|putref|shelf[- ]life|microbial|"
@@ -233,6 +249,15 @@ _OUTCOME_RES = tuple((k, re.compile(p, re.I)) for k, p in OUTCOMES)
 _SHAPE_CTRL = (r"\bcub(?:e|ic|oid)|\bbox(?:es)?\b|non-?pyramid|other shapes?|different shapes?|control shape|"
                r"rectangular|spher|cylind|sham ")
 CONFOUNDERS = {
+    "enzyme": (("temperature", r"temperature|°\s?C|thermal|thermostat"),
+               ("same preparation of every sample", r"same (?:batch|solution|stock)|single batch|identical|"
+                r"standardi[sz]ed|aliquot"),
+               ("a control sample away from the object", r"control (?:solution|sample|experiment|group)s?|"
+                r"control HRP|control enzyme"),
+               ("same-volume control of another shape", _SHAPE_CTRL),
+               ("blind analysis", r"blind|masked"),
+               ("electromagnetic background", r"shield|faraday|background field|ambient field|"
+                r"electromagnetic background")),
     "biosensor": (("temperature", r"temperature|°\s?C|thermal|thermostat|incubat"),
                   ("humidity / airflow", r"humidit|moisture|air ?flow|ventilat|sealed|airtight"),
                   ("same preparation of every sample", r"evenly cut|same batch|single batch|identical|standardi[sz]ed"),
@@ -495,6 +520,17 @@ def outcome_of(text):
     return got[0] if got else None
 
 
+def dominant_outcome(text):
+    """The ONE kind of thing a study measured, when its text is clear about it: named at least 3 times and at
+    least 3 times as often as any other kind. A paper on gas from cucumber slices that once says 'sleep' is
+    still a biosensor study. None when the text is a mix (a review)."""
+    counts = sorted(((len(rx.findall(text or "")), -i, k) for i, (k, rx) in enumerate(_OUTCOME_RES)), reverse=True)
+    if not counts or counts[0][0] < 3:
+        return None
+    second = counts[1][0] if len(counts) > 1 else 0
+    return counts[0][2] if counts[0][0] >= 3 * second else None
+
+
 def confounders(text, outcome=None):
     """The causal part. For an experiment on `outcome`, which known confounders does the text NAME and which not.
     'named' is not 'controlled well' -- it only says the authors thought of it. Returns (named, not_named)."""
@@ -614,6 +650,9 @@ def grade_claim(sentence, context="", scope="page", meta=None):
         grade = "theory"                                # a plan is not a result
         tags.append("a plan, not run")
     polarity = None if question_form else fs.get("polarity")
+    if polarity is None and grade == "anecdote" and own and not question_form \
+            and _CLAIMS_RE.search(sentence) and not _DENIES_RE.search(sentence):
+        polarity = "for"                                # the owner's claim: he says the thing does something
     if fs.get("replication") == "failed":
         tags.append("failed replication")
     n = fs.get("n") or (fc.get("n") if scope == "work" else None)
@@ -637,6 +676,9 @@ def grade_claim(sentence, context="", scope="page", meta=None):
             tags.append("CI given")
     if RANK[grade] >= EVIDENCE_FROM:
         ocs = outcomes_of(sentence) or (outcomes_of(ctx)[:1] if scope == "work" else [])
+        top = dominant_outcome(ctx) if scope == "work" else None
+        if top:                                         # one study measures one kind of thing
+            ocs = [top] + [k for k in ocs if k != top]
         if ocs:
             out["outcome"] = ocs[0]
             if len(ocs) > 1:

@@ -286,6 +286,21 @@ def by_source(facts):
     return d
 
 
+def source_outcome(facts, best=None):
+    """the kind of thing ONE source measured. A paper is one study: the kind most of its sentences name
+    (one stray word in one sentence does not change what the study is about). A web page talks about many
+    things: only the sentence's own kind counts."""
+    own = (best or {}).get("outcome")
+    if not facts or any(f.get("kind") != "paper" for f in facts):
+        return own
+    vals = [f.get("outcome") for f in facts if f.get("outcome")]
+    top, n = own, 0
+    for v in sorted(set(vals)):
+        if vals.count(v) > n:
+            top, n = v, vals.count(v)
+    return top
+
+
 def rule_conflict(fact, question_terms=(), term_in=None):
     """RULE conflict of interest: reasons to trust this fact less because of who is behind it."""
     why = []
@@ -313,7 +328,7 @@ def rule_contradictions(facts, min_rank=RANK["anecdote"]):
     for url, fs in src.items():
         pol, best = source_direction(fs)
         if pol and best["rank"] >= min_rank:
-            sides.append((pol, best))
+            sides.append((pol, dict(best, outcome=source_outcome(fs, best))))
     out = []
     for pa, a in sides:
         if pa != "for":
@@ -328,21 +343,29 @@ def rule_contradictions(facts, min_rank=RANK["anecdote"]):
     return out
 
 
-def rule_replication(facts, polarity="for", min_rank=RANK["uncontrolled"]):
-    """RULE independent replication: how many INDEPENDENT groups measured the same direction.
-    Returns {"groups": n, "sources": m, "who": [first author / title of each group]}."""
-    src = by_source(facts)
-    bests = []
-    for url, fs in src.items():
-        pol, best = source_direction(fs)
-        if pol == polarity and best["rank"] >= min_rank:
-            bests.append(best)
+def _replication(bests):
     gs = groups(bests)
     who = []
     for g in gs:
         b = max(g, key=lambda f: f["rank"])
         who.append((b.get("authors") or [b.get("owner") or (b.get("title") or "?")[:40]])[0])
     return {"groups": len(gs), "sources": len(bests), "who": who}
+
+
+def rule_replication(facts, polarity="for", min_rank=RANK["uncontrolled"], by_outcome=False):
+    """RULE independent replication: how many INDEPENDENT groups measured the same direction.
+    Returns {"groups": n, "sources": m, "who": [first author / title of each group]}.
+    by_outcome=True: one such record per KIND of thing measured ({kind or "": record}) -- a rat's blood and a
+    cucumber's gas are two claims, and a group that measured one has not repeated the other."""
+    src = by_source(facts)
+    bests = {}
+    for url, fs in src.items():
+        pol, best = source_direction(fs)
+        if pol == polarity and best["rank"] >= min_rank:
+            bests.setdefault((source_outcome(fs, best) or "") if by_outcome else "", []).append(best)
+    if by_outcome:
+        return {oc: _replication(bs) for oc, bs in bests.items()}
+    return _replication(bests.get("", []))
 
 
 def studies_for_belief(facts, question_terms=(), term_in=None):
@@ -353,7 +376,7 @@ def studies_for_belief(facts, question_terms=(), term_in=None):
     for url, fs in src.items():
         pol, best = source_direction(fs)
         if pol:
-            bests.append(dict(best, polarity=pol))
+            bests.append(dict(best, polarity=pol, outcome=source_outcome(fs, best)))
     out = []
     for g in groups(bests):
         for pol in ("for", "against"):
