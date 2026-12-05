@@ -1,51 +1,40 @@
 QUESTION: pyramid energy practical use building a test pyramid controlled blinded measurement
-run 20261205-064353-pyramid-energy-practical-use-building-a -- 29 page(s) read (budget 80 / 25.0 min), depth 3, 629.6s, stopped by budget [brain=miko logic=True]
-REWARD 1.004 (verified 10, unverified 6, rejected 0, new domains 15, primary 6, contradictions resolved 0, dead ends 21, fetch fails 15, time -6.30)
+run 20261205-080955-pyramid-energy-practical-use-building-a -- 28 page(s) read (budget 80 / 25.0 min), depth 3, 658.8s, stopped by budget [brain=miko logic=True]
+REWARD -5.288 (verified 0, unverified 16, rejected 0, new domains 14, primary 6, contradictions resolved 0, dead ends 20, fetch fails 13, time -6.59)
 
-Verified (passed the logic checks):
-- Pyramid power is the pseudoscientific belief that the pyramids of ancient Egypt and objects of similar shape can confer a variety of benefits. [https://en.wikipedia.org/wiki/Pyramid_power]
-- Pyramid Power: A Reply to Commentaries (2010). [https://api.openalex.org/works?search=pyramid%20power&per-page=25]
-- Four thoughtful commentaries identify important issues and insights pertaining to the pyramid of needs presented by Kenrick, Griskevicius, Neuberg, and Schaller (2010, this issue). [https://api.openalex.org/works?search=pyramid%20power&per-page=25]
-- The Great Pyramid of Giza[a] is the largest of the Egyptian pyramids and the most famous landmark of the Giza pyramid complex in Giza, Egypt. [https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza]
-- The Great Pyramid served as the tomb of Egyptian Pharaoh Khufu ("Cheops"), who ruled during the Fourth Dynasty of the Old Kingdom. [https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza]
-- Although PYRAMID has been implemented with a pattern shape modification technique, its correction algorithms are not limited to Effect of pyramid shape and incident angle on temperature distribution in pyramidal radio wave absorber (2015). [https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25]
-- English: The Great Pyramid, also known as Pyramid of Khufu (Cheops), is one of the seven wonders of the world. [https://commons.wikimedia.org/wiki/Great_Pyramid_of_Giza]
-- See Pyramid of Djoser Description: This pyramid is considered to be the first full pyramid form and first stone clad structure of this type. [https://en.wikiversity.org/wiki/The_Pyramid]
+No sentence I read passed the logic checks -- from the pages, NOT verified:
 - The Pyramid Complex of Saqqara is also a great masterpiece of architectural design, for it contains the first monumental stone building ever constructed and the first pyramid ever built (the Pyramid of Djoser, or the Step Pyramid). [https://whc.unesco.org/en/list/86/]
-
-From the pages, not yet verified:
+- Pyramid power is the pseudoscientific belief that the pyramids of ancient Egypt and objects of similar shape can confer a variety of benefits. [https://en.wikipedia.org/wiki/Pyramid_power]
 - Such unverified conjectures regarding pyramids are collectively known as pyramidology. [https://en.wikipedia.org/wiki/Pyramid_power]
+- The Great Pyramid of Giza[a] is the largest of the Egyptian pyramids and the most famous landmark of the Giza pyramid complex in Giza, Egypt. [https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza]
 - It is the oldest of the Seven Wonders of the Ancient World, and the only wonder that has remained largely intact. [https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza]
-- It is one of the pyramids of a group of three Great Pyramids. [https://commons.wikimedia.org/wiki/Great_Pyramid_of_Giza]
-- The great statue of Rameses II at Mit Rahina and the pyramids of Dahshur are also outstanding structures. [https://whc.unesco.org/en/list/86/]
+- The Great Pyramid served as the tomb of Egyptian Pharaoh Khufu ("Cheops"), who ruled during the Fourth Dynasty of the Old Kingdom. [https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza]
 
 -- top pages this run --
-1. Pyramid power - Wikipedia -- https://en.wikipedia.org/wiki/Pyramid_power [seed: extra-seed, depth 0, 3 claim(s), 1 verified, guard suspicious]
-2. https://api.openalex.org/works?search=pyramid%20power&per-page=25 -- https://api.openalex.org/works?search=pyramid%20power&per-page=25 [seed: extra-seed, depth 0, 3 claim(s), 2 verified, guard suspicious]
-3. Great Pyramid of Giza - Wikipedia -- https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza [seed: extra-seed, depth 0, 3 claim(s), 2 verified, guard suspicious]
-4. Great Pyramid of Giza - Wikimedia Commons -- https://commons.wikimedia.org/wiki/Great_Pyramid_of_Giza [guided pick from https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza, depth 1, 2 claim(s), 1 verified, guard suspicious]
-5. Memphis and its Necropolis – the Pyramid Fields from Giza to Dahshur - UNESCO World Heritage Centre -- https://whc.unesco.org/en/list/86/ [guided pick from https://commons.wikimedia.org/wiki/Giza_pyramid_complex, depth 3, 2 claim(s), 1 verified, guard suspicious]
-6. https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25 -- https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25 [seed: extra-seed, depth 0, 1 claim(s), 1 verified, guard suspicious]
-7. The Pyramid - Wikiversity -- https://en.wikiversity.org/wiki/The_Pyramid [guided pick from https://commons.wikimedia.org/wiki/Pyramid, depth 3, 1 claim(s), 1 verified, guard suspicious]
-8. The Pyramid - Wikiversity -- https://en.wikiversity.org/wiki/The_Pyramid [guided pick from https://commons.wikimedia.org/wiki/Pyramid, depth 3, 1 claim(s), 1 verified, guard suspicious]
+1. Pyramid power - Wikipedia -- https://en.wikipedia.org/wiki/Pyramid_power [seed: extra-seed, depth 0, 3 claim(s), 0 verified, guard suspicious]
+2. https://api.openalex.org/works?search=pyramid%20power&per-page=25 -- https://api.openalex.org/works?search=pyramid%20power&per-page=25 [seed: extra-seed, depth 0, 3 claim(s), 0 verified, guard suspicious]
+3. Great Pyramid of Giza - Wikipedia -- https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza [seed: extra-seed, depth 0, 3 claim(s), 0 verified, guard suspicious]
+4. Great Pyramid of Giza - Wikimedia Commons -- https://commons.wikimedia.org/wiki/Great_Pyramid_of_Giza [guided pick from https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza, depth 1, 2 claim(s), 0 verified, guard suspicious]
+5. Memphis and its Necropolis – the Pyramid Fields from Giza to Dahshur - UNESCO World Heritage Centre -- https://whc.unesco.org/en/list/86/ [guided pick from https://commons.wikimedia.org/wiki/Giza_pyramid_complex, depth 3, 2 claim(s), 0 verified, guard suspicious]
+6. https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25 -- https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25 [seed: extra-seed, depth 0, 1 claim(s), 0 verified, guard suspicious]
+7. The Pyramid - Wikiversity -- https://en.wikiversity.org/wiki/The_Pyramid [guided pick from https://commons.wikimedia.org/wiki/Pyramid, depth 3, 1 claim(s), 0 verified, guard suspicious]
+8. The Pyramid - Wikiversity -- https://en.wikiversity.org/wiki/The_Pyramid [guided pick from https://commons.wikimedia.org/wiki/Pyramid, depth 3, 1 claim(s), 0 verified, guard suspicious]
 9. Patrick Flanagan - Wikipedia -- https://en.wikipedia.org/wiki/Patrick_Flanagan [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
 10. https://api.openalex.org/works?search=great%20pyramid%20electromagnetic&per-page=25 -- https://api.openalex.org/works?search=great%20pyramid%20electromagnetic&per-page=25 [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
 
--- could not open (15) --
+-- could not open (13) --
 - https://arxiv.org/search/?query=great+pyramid+electromagnetic&searchtype=all -- robots: disallowed by robots.txt (seed: extra-seed)
 - https://inis.iaea.org/search/search.aspx?orig_q=RN:42057558 -- robots: robots.txt unreachable -- skipped (fail closed) (guided pick from https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25)
-- https://www.ieice.org/ken/paper/20181018y16e/eng/ -- HTTP 405 (guided pick from https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25)
 - https://doi.org/10.1111/ele.13508 -- HTTP 403 (guided pick from https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25)
-- https://www.nli.org.il/en/authorities/987007550901505171 -- robots: robots.txt unreachable -- skipped (fail closed) (guided pick from https://commons.wikimedia.org/wiki/Pyramid)
-- https://aleph.nkp.cz/F/?func=find-c&local_base=aut&ccl_term=ica=ph124839 -- robots: disallowed by robots.txt (guided pick from https://commons.wikimedia.org/wiki/Pyramid)
-- https://babelnet.org/synset?id=bn%01247581n&lang=EN -- robots: disallowed by robots.txt (guided pick from https://commons.wikimedia.org/wiki/Giza_pyramid_complex)
-- https://reasonator.toolforge.org/?q=Q12508 -- robots: disallowed by robots.txt (guided pick from https://commons.wikimedia.org/wiki/Giza_pyramid_complex)
-- https://wikidocumentaries-demo.wmcloud.org/Q12508 -- robots: robots.txt unreachable -- skipped (fail closed) (guided pick from https://commons.wikimedia.org/wiki/Giza_pyramid_complex)
-- https://kmlexport.toolforge.org/?project=commons&article=Giza+pyramid+complex -- robots: disallowed by robots.txt (guided pick from https://commons.wikimedia.org/wiki/Giza_pyramid_complex)
-- https://aleph.nkp.cz/F/?func=find-c&local_base=aut&ccl_term=ica=ph1215980 -- robots: disallowed by robots.txt (guided pick from https://commons.wikimedia.org/wiki/Great_Pyramid_of_Giza)
-- https://babelnet.org/synset?id=bn%00370535n&lang=EN -- robots: disallowed by robots.txt (guided pick from https://commons.wikimedia.org/wiki/Great_Pyramid_of_Giza)
-- https://id.loc.gov/authorities/sh85057002 -- HTTP 403 (guided pick from https://commons.wikimedia.org/wiki/Great_Pyramid_of_Giza)
-- https://doi.org/10.1177/1745691610369474 -- HTTP 403 (guided pick from https://api.openalex.org/works?search=pyramid%20power&per-page=25)
-- https://isni.org/isni/0000000063838522 -- HTTP 403 (guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan)
+- https://thes.bncf.firenze.sbn.it/termine.php?id=30338 -- HTTP 403 (guided pick from https://commons.wikimedia.org/wiki/Pyramid)
+- https://kmlexport.toolforge.org/?project=commons&article=Giza+pyramid+complex -- robots: robots.txt unreachable -- skipped (fail closed) (guided pick from https://commons.wikimedia.org/wiki/Giza_pyramid_complex)
+- https://wikishootme.toolforge.org/#q=Q12508&main_commons_category=Giza_pyramid_complex -- robots: disallowed by robots.txt (guided pick from https://commons.wikimedia.org/wiki/Giza_pyramid_complex)
+- https://overpass-api.de/api/interpreter?data=%5Bout%3Acustom%5D%3Brel%5Bwikidata%3DQ12508%5D%3Bif%28count%28relations%29%3D%3D0%29%7Bway%5Bwikidata%3DQ12508%5D%3Bif%28count%28ways%29%3D%3D0%29%7Bnode%5Bwikidata%3DQ12508%5D%3B%7D%3B%7D%3Bout%201%3B -- robots: disallowed by robots.txt (guided pick from https://commons.wikimedia.org/wiki/Giza_pyramid_complex)
+- https://d-nb.info/gnd/4093545-0 -- HTTP 500 (guided pick from https://commons.wikimedia.org/wiki/Great_Pyramid_of_Giza)
+- https://eric.ed.gov/?id=EJ392469 -- robots: robots.txt unreachable -- skipped (fail closed) (guided pick from https://api.openalex.org/works?search=pyramid%20power&per-page=25)
+- https://philpapers.org/rec/JUNTPP -- HTTP 403 (guided pick from https://api.openalex.org/works?search=pyramid%20power&per-page=25)
+- https://philpapers.org/rec/NASTPP-3 -- HTTP 403 (guided pick from https://api.openalex.org/works?search=pyramid%20power&per-page=25)
+- https://www.jstor.org/action/doBasicSearch?Query=%22Patrick+Flanagan%22&acc=on&wc=on -- robots: disallowed by robots.txt (guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan)
+- https://lux.collections.yale.edu/view/person/bad0ea99-7cb0-4a31-ad87-7dfe6c7c5a49 -- robots: robots.txt unreachable -- skipped (fail closed) (guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan)
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-064353-pyramid-energy-practical-use-building-a/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-080955-pyramid-energy-practical-use-building-a/journal.jsonl
