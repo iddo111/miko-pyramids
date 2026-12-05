@@ -1,41 +1,79 @@
 QUESTION: Patrick Flanagan pyramid power scientific evidence claims and replications
-run 20261205-102757-patrick-flanagan-pyramid-power-scientifi -- 24 page(s) read (budget 80 / 25.0 min), depth 3, 439.5s, stopped by budget [brain=miko logic=True]
-REWARD 0.905 (verified 5, unverified 11, rejected 0, new domains 14, primary 1, contradictions resolved 0, dead ends 15, fetch fails 7, time -4.39)
+run 20261205-112207-patrick-flanagan-pyramid-power-scientifi -- 13 page(s) read (budget 80 / 25.0 min), depth 2, 191.6s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD -0.416 (verified 2, unverified 0, rejected 0, new domains 10, primary 2, contradictions resolved 0, dead ends 12, fetch fails 3, time -1.92)
+SMART: 1 paper(s) read as their own source (63 more judged off the question, 0 recalled from memory), 0 paper page(s) opened at their own address; 10 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 17 ask(s) to the paper indexes (+3 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 95 fact(s) from 28 source(s), 0 new this run
 
+EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
+- measured: 46 sentence(s) from 8 source(s), 3 independent group(s): 35 for, 7 against, 4 with no direction; strongest grade: controlled
+- said, not measured: 13 sentence(s)
+- BELIEF that the claimed effect on biosensor is real: 0.80 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
+- BELIEF that the claimed effect is real: 0.25 (start 0.50; 0 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
+- BELIEF that the claimed effect on growth is real: no number -- I found no study with a direction (for or against) to weigh.
+- BELIEF that the claimed effect on preservation is real: 0.25 (start 0.50; 0 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
+- replication (for, on biosensor): 6 sources but ONE group (Osamu Takagi): not replicated outside the group
+- replication (against): one source only (Pyramid power - Wikipedia): not replicated
+- replication (against, on preservation): one source only (David G. Carnevale): not replicated
+- contradiction: Osamu Takagi (2021) [controlled, for] against Pyramid power - Wikipedia [controlled, against]
+
+SUGYA (every claim, who says it, what is asked against it, what stands)
+S1 מימרא: Osamu Takagi et al. 2019-2023 (6 sources) [controlled | says there is an effect | on biosensor]
+   - From them we have demonstrated with high statistical accuracy the existence of the “pyramid power”, which was often recognized as having no scientific basis. [controlled | supports the claim | Osamu Takagi et al. 2019] [https://doi.org/10.4236/ns.2019.118026]
+   - 1) The presence of the potential power of the PS was demonstrated with 1% significance. [controlled | p<0.01 | supports the claim | hedged | Osamu Takagi et al. 2019] [https://doi.org/10.4236/ns.2019.118026]
+   - As a result of comparing winter and summer with respect to the pyramid effects that changed with the seasons, p = 1.8 × 10−3 was obtained, which was a statistically significant difference [9]. [controlled | p<0.0018 | supports the claim | Osamu Takagi et al. 2021] [https://doi.org/10.4236/ns.2021.137022]
+     (+32 more sentence(s) of this side in the knowledge base)
+   קושיא: no control of another shape with the same volume: the result may belong to any enclosure, not to this shape
+   קושיא: one group only: 6 sources, all from the same people; nobody outside measured it
+   קושיא: S2 Pyramid power - Wikipedia (nobody is named) measured the opposite [controlled]: “With control protocols in place, there was no significant difference between items in pyramids and items outside.”
+   קושיא: 3 p-values in one source of this side (many tests): is the best one more than luck?
+     תירוץ: by code: the smallest, p = 3.5e-06, times 3 tests = 1e-05: it survives the correction
+   קושיות קלות: not named: temperature, humidity / airflow, blind analysis, blinding (expectation), random assignment; small sample (n=5)
+   כלל ופרט: the claim is general; what was measured is biosensor only
+   => תיקו (open: no same-volume control of another shape; one group only; S2 measured the opposite)
+S2 מימרא: Pyramid power - Wikipedia (nobody is named) [controlled | says there is none]
+   - With control protocols in place, there was no significant difference between items in pyramids and items outside. [controlled | not significant | against the claim] [https://en.wikipedia.org/wiki/Pyramid_power]
+   - Pseudoscience belief that pyramids confer impossible powers A pyramid constructed in Sejlflod, Denmark, in 1980, inspired by the work of Patrick Flanagan. [anecdote | against the claim | nobody is named] [https://en.wikipedia.org/wiki/Pyramid_power]
+   - There is no evidence that pyramid power exists. [anecdote | against the claim] [https://en.wikipedia.org/wiki/Pyramid_power]
+   קושיא: S1 Osamu Takagi et al. 2019-2023 (6 sources) measured the opposite [controlled]: “From them we have demonstrated with high statistical accuracy the existence of the “pyramid power”, which was often recognized as having no scientific basis.”
+   קושיות קלות: secondhand: the page does not name who ran the test
+   תניא נמי הכי: S3 David G. Carnevale et al. 2019 [controlled]
+   => תיקו (open: S1 measured the opposite)
+S3 מימרא: David G. Carnevale et al. 2019 [controlled | says there is none | on preservation]
+   - Answering the question of why management reforms over the past century have failed on their own terms, this book examines the existence of conflicting forms of knowledge within public bureaucracies, how these contradictory perspectives interact (or fail to interact), and the ways in which these systems preserve managerial efforts to control workers. [controlled | against the claim | David G. Carnevale et al. 2019, University of Oklahoma] [https://doi.org/10.4324/9780429266485]
+   תניא נמי הכי: S2 Pyramid power - Wikipedia (nobody is named) [controlled]
+   => מסקנא (no effect on preservation stands)
+S4 מימרא: Yaser Al-Nasari et al. 2017 [anecdote | says there is an effect | on growth]
+   - Literature research yielded consistent and historical vetted cases where STEEP (social, technical, environmental, economic, political - sometimes abbreviated to PEST or PESTEL) perspectives were proven effective. [anecdote | supports the claim | not peer reviewed | Yaser Al-Nasari et al. 2017] [https://pdxscholar.library.pdx.edu/etm_studentprojects/125]
+   קושיא: said, not measured: no test and no number in the sentence
+   קושיא (קל וחומר): S2 Pyramid power - Wikipedia (nobody is named) measured the opposite [controlled]: “With control protocols in place, there was no significant difference between items in pyramids and items outside.”
+   קושיות קלות: not peer reviewed
+   => תיקו (open: not measured; S2 measured the opposite)
+מחלוקת: S1 Osamu Takagi et al. 2019-2023 (6 sources) [controlled] says there is an effect; S2 Pyramid power - Wikipedia (nobody is named) [controlled] says there is none. Not settled.
+לא קשיא: S1 measured biosensor, S3 measured preservation: they do not meet
+המוציא מחברו עליו הראיה: no claim of an effect stands here yet; what is missing: a same-volume control of another shape; the same result from an independent group
+
+BACKGROUND (true to the page; no experiment in the sentence):
 Verified (passed the logic checks):
 - Patrick Flanagan (October 11, 1944 – December 19, 2019) was an American New Age author and inventor. [https://en.wikipedia.org/wiki/Patrick_Flanagan]
 - Pyramid Power II: Scientific Evidence. [https://en.wikipedia.org/wiki/Patrick_Flanagan]
-- Pyramid power is the pseudoscientific belief that the pyramids of ancient Egypt and objects of similar shape can confer a variety of benefits. [https://en.wikipedia.org/wiki/Pyramid_power]
-- Pyramid energy was popularized in the early 1970s, particularly by New Age authors such as Patrick Flanagan (Pyramid Power: The Millennium Science, 1973), Max Toth and Greg Nielsen (Pyramid Power, 1974) and Warren Smith (Secret Forces of the Pyramids, 1975). [https://en.wikipedia.org/wiki/Pyramidology]
-- The batch of reissues starts out with Pyramid, which was inspired by the 70s rage of pyramidology spearheaded by Patrick Flanagan’s book Pyramid Power. [https://web.archive.org/web/20150923090222/http%3A//audaud.com/2009/02/alan-parsons-project-six-expanded-edition-cds-%E2%80%93-aristalegacy/]
 
-From the pages, not yet verified:
-- Such unverified conjectures regarding pyramids are collectively known as pyramidology. [https://en.wikipedia.org/wiki/Pyramid_power]
-- The Great Pyramid of Giza[a] is the largest of the Egyptian pyramids and the most famous landmark of the Giza pyramid complex in Giza, Egypt. [https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza]
-- It is the oldest of the Seven Wonders of the Ancient World, and the only wonder that has remained largely intact. [https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza]
-- The Great Pyramid served as the tomb of Egyptian Pharaoh Khufu ("Cheops"), who ruled during the Fourth Dynasty of the Old Kingdom. [https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza]
-- English: The Great Pyramid, also known as Pyramid of Khufu (Cheops), is one of the seven wonders of the world. [https://commons.wikimedia.org/wiki/Great_Pyramid_of_Giza]
-- It is one of the pyramids of a group of three Great Pyramids. [https://commons.wikimedia.org/wiki/Great_Pyramid_of_Giza]
+KNOWLEDGE BASE: 95 fact(s) from 28 source(s) kept between runs (0 new this run, 0 written to the file); 0 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Pyramid power - Wikipedia -- https://en.wikipedia.org/wiki/Pyramid_power [seed: wiki-search, depth 0, 3 claim(s), 1 verified, guard suspicious]
-2. Great Pyramid of Giza - Wikipedia -- https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza [seed: extra-seed, depth 0, 3 claim(s), 0 verified, guard suspicious]
-3. Patrick Flanagan - Wikipedia -- https://en.wikipedia.org/wiki/Patrick_Flanagan [seed: wiki-search, depth 0, 2 claim(s), 2 verified, guard suspicious]
-4. Great Pyramid of Giza - Wikimedia Commons -- https://commons.wikimedia.org/wiki/Great_Pyramid_of_Giza [guided pick from https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza, depth 1, 2 claim(s), 0 verified, guard suspicious]
-5. Memphis and its Necropolis – the Pyramid Fields from Giza to Dahshur - UNESCO World Heritage Centre -- https://whc.unesco.org/en/list/86/ [guided pick from https://commons.wikimedia.org/wiki/Giza_pyramid_complex, depth 3, 2 claim(s), 0 verified, guard suspicious]
-6. Pyramidology - Wikipedia -- https://en.wikipedia.org/wiki/Pyramidology [seed: extra-seed, depth 0, 1 claim(s), 1 verified, guard suspicious]
-7. Alan Parsons Project – Six Expanded Edition CDs – Arista/Legacy - Audiophile Audition -- https://web.archive.org/web/20150923090222/http%3A//audaud.com/2009/02/alan-parsons-project-six-expanded-edition-cds-%E2%80%93-aristalegacy/ [guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan, depth 1, 1 claim(s), 1 verified, guard suspicious]
-8. The Pyramid - Wikiversity -- https://en.wikiversity.org/wiki/The_Pyramid [guided pick from https://commons.wikimedia.org/wiki/Pyramid, depth 3, 1 claim(s), 0 verified, guard suspicious]
-9. The Pyramid - Wikiversity -- https://en.wikiversity.org/wiki/The_Pyramid [guided pick from https://commons.wikimedia.org/wiki/Pyramid, depth 3, 1 claim(s), 0 verified, guard suspicious]
-10. Pyramid power : Flanagan, G. Pat : Free Download, Borrow, and Streaming : Internet ArchiveHamburger iconInternet Archive logoWeb iconTexts iconVideo iconAudio iconSoftware iconImages iconDonate iconEllipses iconDonate iconUser iconUpload iconSearch iconSearch iconDonate icon -- https://archive.org/details/pyramidpower00flan [guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan, depth 1, 0 claim(s), 0 verified, guard clean]
+1. Patrick Flanagan - Wikipedia -- https://en.wikipedia.org/wiki/Patrick_Flanagan [seed: wiki-search, depth 0, 2 claim(s), 2 verified, guard suspicious]
+2. Pyramid power - Wikipedia -- https://en.wikipedia.org/wiki/Pyramid_power [seed: wiki-search, depth 0, 0 claim(s), 0 verified, guard suspicious]
+3. Great Pyramid of Giza - Wikipedia -- https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
+4. AUTHORʼS RESPONSE -- https://doi.org/10.1097/00008526-200307000-00005 [paper (openalex: patrick flanagan), depth 0, 0 claim(s), 0 verified, guard suspicious]
+5. Pyramid power : Flanagan, G. Pat : Free Download, Borrow, and Streaming : Internet ArchiveHamburger iconInternet Archive logoWeb iconTexts iconVideo iconAudio iconSoftware iconImages iconDonate iconEllipses iconDonate iconUser iconUpload iconSearch iconSearch iconDonate icon -- https://archive.org/details/pyramidpower00flan [guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan, depth 1, 0 claim(s), 0 verified, guard clean]
+6. Pyramid (The Alan Parsons Project album) - Wikipedia -- https://en.wikipedia.org/wiki/Pyramid_%28The_Alan_Parsons_Project_album%29 [guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan, depth 1, 0 claim(s), 0 verified, guard clean]
+7. Making sure you're not a bot! -- https://portal.dnb.de/opac.htm?method=simpleSearch&cqlMode=true&query=nid%3D119513080 [guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan, depth 1, 0 claim(s), 0 verified, guard suspicious]
+8. PhiSciences Founded by Dr. G. Patrick Flanagan
+American ExpressApple PayDiners ClubDiscoverMastercardPayPalShop PayVenmoVisa -- https://www.phisciences.com/ [guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan, depth 1, 0 claim(s), 0 verified, guard suspicious]
+9. Tell New York Times, The Atlantic, and USA Today to keep the crucial work of journalists in the Wayback Machine! -- https://www.savethearchive.com/NewsLeaders [guided pick from https://archive.org/details/pyramidpower00flan, depth 2, 0 claim(s), 0 verified, guard suspicious]
+10. Wayback Machine - Microsoft Edge Add-onsYour Privacy Choices Opt-Out Icon -- https://microsoftedge.microsoft.com/addons/detail/wayback-machine/kjmickeoogghaimmomagaghnogelpcpn?hl=en-US [guided pick from https://archive.org/details/pyramidpower00flan, depth 2, 0 claim(s), 0 verified, guard clean]
 
--- could not open (7) --
-- https://api.openalex.org/works?search=pyramid%20power&per-page=25 -- HTTP 429 (seed: extra-seed)
-- https://api.openalex.org/works?search=great%20pyramid%20electromagnetic&per-page=25 -- HTTP 429 (seed: extra-seed)
-- https://arxiv.org/search/?query=great+pyramid+electromagnetic&searchtype=all -- robots: disallowed by robots.txt (seed: extra-seed)
-- https://aleph.nkp.cz/F/?func=find-c&local_base=aut&ccl_term=ica=ph1215980 -- robots: disallowed by robots.txt (guided pick from https://commons.wikimedia.org/wiki/Great_Pyramid_of_Giza)
-- https://id.loc.gov/authorities/sh85057002 -- HTTP 403 (guided pick from https://commons.wikimedia.org/wiki/Great_Pyramid_of_Giza)
+-- could not open (3) --
+- https://www.tumblr.com/widgets/share/tool?posttype=link&title=Pyramid+power+%3A+Flanagan%2C+G.+Pat+%3A+Free+Download%2C+Borrow%2C+and+Streaming+%3A+Internet+Archive&caption=Pyramid+power+%3A+Flanagan%2C+G.+Pat+%3A+Free+Download%2C+Borrow%2C+and+Streaming+%3A+Internet+Archive&content=https://archive.org/details/pyramidpower00flan&canonicalUrl=https://archive.org/details/pyramidpower00flan -- robots: disallowed by robots.txt (guided pick from https://archive.org/details/pyramidpower00flan)
 - https://www.google.com/search?as_eq=wikipedia&q=%22Patrick+Flanagan%22 -- robots: disallowed by robots.txt (guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan)
-- https://web.archive.org/web/20150923090222/http://web.archive.org/screenshot/http://audaud.com/2009/02/alan-parsons-project-six-expanded-edition-cds-%E2%80%93-aristalegacy/ -- <urlopen error timed out> (guided pick from https://web.archive.org/web/20150923090222/http%3A//audaud.com/2009/02/alan-parsons-project-six-expanded-edition-cds-%E2%80%93-aristalegacy/)
+- https://doi.org/10.5694/j.1326-5377.1940.tb79361.x -- HTTP 403 (paper page (an index knows it by title only))
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-102757-patrick-flanagan-pyramid-power-scientifi/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-112207-patrick-flanagan-pyramid-power-scientifi/journal.jsonl
