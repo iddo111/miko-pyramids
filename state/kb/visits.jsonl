@@ -1754,3 +1754,7 @@
 {"error": "title: model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 12:05:12", "url": "https://doi.org/10.5860/choice.28-4113"}
 {"error": "title: model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 12:05:13", "url": "https://doi.org/10.1016/j.jsc.2015.09.003"}
 {"error": "title: model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-05 12:05:13", "url": "https://doi.org/10.1177/004005999702900614"}
+{"kind": "page", "n_claims": 5, "n_evidence": 3, "n_verified": 5, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-05 12:05:36", "url": "https://en.wikipedia.org/wiki/Alexander_Golod"}
+{"error": "HTTP 404", "kind": "page", "ok": 0, "qkey": "golod pyramids russian", "t": "2026-12-05 12:05:36", "url": "https://en.wikipedia.org/wiki/Golod_pyramids_measurements_claims_effects_Russian"}
+{"kind": "page", "n_claims": 1, "n_evidence": 1, "n_verified": 1, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-05 12:06:00", "url": "https://en.wikipedia.org/wiki/Pyramid_power"}
+{"error": "words: neither its title nor its opening names the question's subject", "kind": "page", "ok": 1, "qkey": "golod pyramids russian", "relevant": 0, "t": "2026-12-05 12:06:01", "url": "https://en.wikipedia.org/wiki/Crystal_healing"}
