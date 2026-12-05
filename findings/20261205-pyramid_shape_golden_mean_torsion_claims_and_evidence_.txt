@@ -1,10 +1,9 @@
 QUESTION: pyramid shape golden mean torsion claims and evidence
-run 20261205-083418-pyramid-shape-golden-mean-torsion-claims -- 30 page(s) read (budget 80 / 25.0 min), depth 3, 629.1s, stopped by budget [brain=miko logic=True]
-REWARD -3.091 (verified 2, unverified 14, rejected 0, new domains 16, primary 6, contradictions resolved 0, dead ends 22, fetch fails 12, time -6.29)
+run 20261205-100119-pyramid-shape-golden-mean-torsion-claims -- 20 page(s) read (budget 80 / 25.0 min), depth 3, 412.8s, stopped by budget [brain=miko logic=True]
+REWARD -6.328 (verified 1, unverified 11, rejected 0, new domains 9, primary 1, contradictions resolved 0, dead ends 14, fetch fails 10, time -4.13)
 
 Verified (passed the logic checks):
 - Pyramid power is the pseudoscientific belief that the pyramids of ancient Egypt and objects of similar shape can confer a variety of benefits. [https://en.wikipedia.org/wiki/Pyramid_power]
-- Although PYRAMID has been implemented with a pattern shape modification technique, its correction algorithms are not limited to Effect of pyramid shape and incident angle on temperature distribution in pyramidal radio wave absorber (2015). [https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25]
 
 From the pages, not yet verified:
 - Such unverified conjectures regarding pyramids are collectively known as pyramidology. [https://en.wikipedia.org/wiki/Pyramid_power]
@@ -16,28 +15,26 @@ From the pages, not yet verified:
 
 -- top pages this run --
 1. Pyramid power - Wikipedia -- https://en.wikipedia.org/wiki/Pyramid_power [seed: extra-seed, depth 0, 3 claim(s), 1 verified, guard suspicious]
-2. https://api.openalex.org/works?search=pyramid%20power&per-page=25 -- https://api.openalex.org/works?search=pyramid%20power&per-page=25 [seed: extra-seed, depth 0, 3 claim(s), 0 verified, guard suspicious]
-3. Great Pyramid of Giza - Wikipedia -- https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza [seed: extra-seed, depth 0, 3 claim(s), 0 verified, guard suspicious]
-4. Great Pyramid of Giza - Wikimedia Commons -- https://commons.wikimedia.org/wiki/Great_Pyramid_of_Giza [guided pick from https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza, depth 1, 2 claim(s), 0 verified, guard suspicious]
-5. Memphis and its Necropolis – the Pyramid Fields from Giza to Dahshur - UNESCO World Heritage Centre -- https://whc.unesco.org/en/list/86/ [guided pick from https://commons.wikimedia.org/wiki/Giza_pyramid_complex, depth 3, 2 claim(s), 0 verified, guard suspicious]
-6. https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25 -- https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25 [seed: extra-seed, depth 0, 1 claim(s), 1 verified, guard suspicious]
-7. The Pyramid - Wikiversity -- https://en.wikiversity.org/wiki/The_Pyramid [guided pick from https://commons.wikimedia.org/wiki/Pyramid, depth 3, 1 claim(s), 0 verified, guard suspicious]
-8. The Pyramid - Wikiversity -- https://en.wikiversity.org/wiki/The_Pyramid [guided pick from https://commons.wikimedia.org/wiki/Pyramid, depth 3, 1 claim(s), 0 verified, guard suspicious]
-9. Patrick Flanagan - Wikipedia -- https://en.wikipedia.org/wiki/Patrick_Flanagan [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
-10. https://api.openalex.org/works?search=great%20pyramid%20electromagnetic&per-page=25 -- https://api.openalex.org/works?search=great%20pyramid%20electromagnetic&per-page=25 [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
+2. Great Pyramid of Giza - Wikipedia -- https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza [seed: extra-seed, depth 0, 3 claim(s), 0 verified, guard suspicious]
+3. Great Pyramid of Giza - Wikimedia Commons -- https://commons.wikimedia.org/wiki/Great_Pyramid_of_Giza [guided pick from https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza, depth 1, 2 claim(s), 0 verified, guard suspicious]
+4. Memphis and its Necropolis – the Pyramid Fields from Giza to Dahshur - UNESCO World Heritage Centre -- https://whc.unesco.org/en/list/86/ [guided pick from https://commons.wikimedia.org/wiki/Giza_pyramid_complex, depth 3, 2 claim(s), 0 verified, guard suspicious]
+5. The Pyramid - Wikiversity -- https://en.wikiversity.org/wiki/The_Pyramid [guided pick from https://commons.wikimedia.org/wiki/Pyramid, depth 3, 1 claim(s), 0 verified, guard suspicious]
+6. The Pyramid - Wikiversity -- https://en.wikiversity.org/wiki/The_Pyramid [guided pick from https://commons.wikimedia.org/wiki/Pyramid, depth 3, 1 claim(s), 0 verified, guard suspicious]
+7. Patrick Flanagan - Wikipedia -- https://en.wikipedia.org/wiki/Patrick_Flanagan [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
+8. Pyramidology - Wikipedia -- https://en.wikipedia.org/wiki/Pyramidology [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
+9. Pyramid power : Flanagan, G. Pat : Free Download, Borrow, and Streaming : Internet ArchiveHamburger iconInternet Archive logoWeb iconTexts iconVideo iconAudio iconSoftware iconImages iconDonate iconEllipses iconDonate iconUser iconUpload iconSearch iconSearch iconDonate icon -- https://archive.org/details/pyramidpower00flan [guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan, depth 1, 0 claim(s), 0 verified, guard clean]
+10. Alan Parsons Project – Six Expanded Edition CDs – Arista/Legacy - Audiophile Audition -- https://web.archive.org/web/20150923090222/http%3A//audaud.com/2009/02/alan-parsons-project-six-expanded-edition-cds-%E2%80%93-aristalegacy/ [guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan, depth 1, 0 claim(s), 0 verified, guard suspicious]
 
--- could not open (12) --
+-- could not open (10) --
+- https://api.openalex.org/works?search=pyramid%20power&per-page=25 -- HTTP 429 (seed: extra-seed)
+- https://api.openalex.org/works?search=great%20pyramid%20electromagnetic&per-page=25 -- HTTP 429 (seed: extra-seed)
 - https://arxiv.org/search/?query=great+pyramid+electromagnetic&searchtype=all -- robots: disallowed by robots.txt (seed: extra-seed)
-- https://doi.org/10.1116/1.589634 -- HTTP 403 (guided pick from https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25)
-- https://inis.iaea.org/search/search.aspx?orig_q=RN:42057558 -- robots: robots.txt unreachable -- skipped (fail closed) (guided pick from https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25)
 - https://thes.bncf.firenze.sbn.it/termine.php?id=30338 -- HTTP 403 (guided pick from https://commons.wikimedia.org/wiki/Pyramid)
 - https://geohack.toolforge.org/geohack.php?pagename=Giza_pyramid_complex&params=29.976111_N_31.132778_E_globe:Earth_&language=en -- robots: disallowed by robots.txt (guided pick from https://commons.wikimedia.org/wiki/Giza_pyramid_complex)
-- https://kmlexport.toolforge.org/?project=commons&article=Giza+pyramid+complex -- robots: robots.txt unreachable -- skipped (fail closed) (guided pick from https://commons.wikimedia.org/wiki/Giza_pyramid_complex)
-- https://www.openstreetmap.org/way/73227488 -- robots: disallowed by robots.txt (guided pick from https://commons.wikimedia.org/wiki/Giza_pyramid_complex)
-- https://www.idref.fr/027334724 -- <urlopen error timed out> (guided pick from https://commons.wikimedia.org/wiki/Giza_pyramid_complex)
-- https://structurae.net/structures/20000997 -- HTTP 403 (guided pick from https://commons.wikimedia.org/wiki/Great_Pyramid_of_Giza)
-- https://philpapers.org/rec/JUNTPP -- HTTP 403 (guided pick from https://api.openalex.org/works?search=pyramid%20power&per-page=25)
+- https://www.idref.fr/027334724 -- robots: robots.txt unreachable -- skipped (fail closed) (guided pick from https://commons.wikimedia.org/wiki/Giza_pyramid_complex)
+- https://iw.toolforge.org/scholia/Q12508 -- robots: robots.txt unreachable -- skipped (fail closed) (guided pick from https://commons.wikimedia.org/wiki/Giza_pyramid_complex)
+- https://babelnet.org/synset?id=bn%01247581n&lang=EN -- robots: disallowed by robots.txt (guided pick from https://commons.wikimedia.org/wiki/Giza_pyramid_complex)
 - http://www.cridder.com/morgue/press/news/neurophone.html -- HTTP 404 (guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan)
 - http://audaud.com/2009/02/alan-parsons-project-six-expanded-edition-cds-%E2%80%93-aristalegacy/ -- robots: robots.txt unreachable -- skipped (fail closed) (guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan)
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-083418-pyramid-shape-golden-mean-torsion-claims/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-100119-pyramid-shape-golden-mean-torsion-claims/journal.jsonl
