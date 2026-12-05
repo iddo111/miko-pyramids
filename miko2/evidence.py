@@ -215,7 +215,8 @@ _FOR_RE = re.compile(
     # influences the properties of the protein" (05.12.2026: the abstract of a Scientific Reports paper gave 0 lines)
     r"\b(?:demonstrated|shown|showed|revealed|found|observed|established)\s+that\s+(?:[\w'’-]+,?\s+){0,30}?"
     r"(?:influences?|affects?|alters?|changes|modifies|increases|decreases|enhances|reduces|improves|inhibits|"
-    r"accelerates|stimulates|promotes)\b|"
+    r"accelerates|stimulates|promotes)\b(?!\s+(?:were|was|are|is|in|of|nothing|no|none|neither|little|not)\b)|"
+    # (not: 'the changes in weight were ...', 'the device changes nothing')
     r"\b(?:was|were|is|are|proved|proven|found to be)\s+(?:\w+\s+)?(?:effective|efficacious|beneficial)\b|"
     r"\bcounteract(?:s|ed)?\b|\bsuccessfully (?:\w+ )?(?:replicat|reproduc|demonstrat|preserv|sharpen|treat)|"
     r"\b(?:became|stayed|remained) (?:sharp|fresh|in good condition)|\bmuch longer than expected\b|"

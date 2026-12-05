@@ -387,3 +387,9 @@ def test_a_result_told_in_words_without_a_number_has_a_direction():
     assert EV.polarity_of("We showed that the pyramid does not affect the sharpness of razor blades.") == "against"
     assert EV.polarity_of("The study was designed to show that pyramids increase growth.") is None
     assert EV.polarity_of("It is often said that shape influences water.") is None
+
+
+def test_a_change_that_is_a_noun_or_changes_nothing_is_no_result_for_the_claim():
+    assert EV.polarity_of("We found that the changes in weight were not significant.") == "against"
+    assert EV.polarity_of("He showed that the device changes nothing.") is None
+    assert EV.polarity_of("It was shown that the pyramid increases the shelf life of milk.") == "for"
