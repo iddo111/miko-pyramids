@@ -1,12 +1,12 @@
 QUESTION: pyramid geometry great pyramid resonance electromagnetic studies Balezin 2018 Physical Review
-run 20261205-141610-pyramid-geometry-great-pyramid-resonance -- 0 page(s) read (budget 80 / 25.0 min), depth 0, 3.8s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD -0.038 (verified 0, unverified 0, rejected 0, new domains 0, primary 0, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.04)
-SMART: 0 paper(s) read as their own source (0 more judged off the question, 59 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 2 skipped from memory (off the question: 2, dead road: 0); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+32 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 364 fact(s) from 202 source(s), 0 new this run; asked the title lists with a name from one measured paper: pyramid interior, published geometry
-DAVID: Daat (the JEPA) has lived 4269 moment(s), 2352 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): none sensed; Hod turned back from 2 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 46 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.84, the vanilla twin 0.75, over 400 paper(s))
+run 20261205-142559-pyramid-geometry-great-pyramid-resonance -- 0 page(s) read (budget 80 / 25.0 min), depth 0, 3.7s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD -0.037 (verified 0, unverified 0, rejected 0, new domains 0, primary 0, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.04)
+SMART: 0 paper(s) read as their own source (0 more judged off the question, 59 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 2 skipped from memory (off the question: 2, dead road: 0); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+32 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 370 fact(s) from 205 source(s), 0 new this run; asked the title lists with a name from one measured paper: pyramid interior, published geometry
+DAVID: Daat (the JEPA) has lived 4421 moment(s), 2499 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): none sensed; Hod turned back from 2 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 22 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.88, the vanilla twin 0.72, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
-- measured: 17 sentence(s) from 15 source(s), 15 independent group(s): 9 for, 2 against, 6 with no direction; strongest grade: controlled
-- said, not measured: 28 sentence(s)
+- measured: 21 sentence(s) from 16 source(s), 16 independent group(s): 9 for, 2 against, 10 with no direction; strongest grade: controlled
+- said, not measured: 29 sentence(s)
 - BELIEF that the claimed effect is real: 0.65 (start 0.50; 2 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on physics is real: 0.75 (start 0.50; 2 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on health is real: 0.80 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
@@ -109,9 +109,10 @@ MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against)
 - - **Great Pyramid base-to-height ratio**: Measured base ≈ 230.33 m, height ≈ 146.6 m. [uncontrolled | not peer reviewed | Andrew Stewart Caldin 2026] [https://doi.org/10.5281/zenodo.23971915]
 - Petrie’s measurements yield a 2.303-m envelope and a 51.838° profile, differing from his historical comparisons by 1.69 mm and 23.7 arcsec. [uncontrolled | not peer reviewed | Ribeiro LG et al. 2026] [https://doi.org/10.21203/rs.3.rs-11530919/v1]
 - Statistical tests (Rayleigh, binomial, FDR-corrected) show clustering near 14-cubits (p < 0.05), while mechanical analysis supports the granite superstructure (Modules 6–8) as “strong-ground” working platforms. [controlled | p<0.05 | not peer reviewed | Joonas Saarinen 2025] [https://doi.org/10.5281/zenodo.17582185]
+- The increased number of transmitter–receiver combinations to 16 enables the generation of 120 A-Scans per measurement, up from 28. [uncontrolled | n=120 | Benedikt Maier et al. 2026, TUM School of Engineering and Design] [https://doi.org/10.1038/s41598-026-54151-6]
 - The effect remains resolved at the softer κ = 1 limit (0.97 ± 0.21 dB, ratio 321× the null) and across nine coupling-scaling forms tested for robustness. [uncontrolled | not peer reviewed | Marcin Gerwin 2026] [https://doi.org/10.6084/m9.figshare.32676888]
 - This study presents a comprehensive synthesis of archaeoastronomy, early metrology, and the material evidence associated with the Dixon Relics to reconstruct the function and historical significance of a previously unidentified Neolithic astronomical instrument. [uncontrolled | significant | Crichton Edward Macgregor Miller 2026, Chartered Institute of Logistics and Transport] [https://doi.org/10.5281/zenodo.22009808]
-- Geophysical measurements detect consistent emissions in the 28–30 kHz range and unusual electromagnetic behavior, especially during lunar events. [uncontrolled | Sam Osmanagich 2025] [https://doi.org/10.37871/jbres2106]
+  (+4 more in the knowledge base)
 
 COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - Resonant response of the Great Pyramid interacting with external electromagnetic waves of the radio frequency range (the wavelength range is 200–600 m) is theoretically investigated. [theory | computed, not measured | Mikhail Balezin et al. 2018, ITMO University, funder: Deutsche Forschungsgemeinschaft | the claimant's own data (Balezin)] [https://doi.org/10.1063/1.5026556]
@@ -121,9 +122,9 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - – Have the courage to use your own reason") — Immanuel Kant, 1784 Pauca sed matura, („Few, but ripe“), Carl Friedrich Gauß, 1796 🇬🇧 Call for Collaboration & Validation This framework combines thermodynamics and frequency technology to physically explain the function of the Great Pyramid and the Nile Paradox of mummification. [theory | Joerg Seidl 2026] [https://doi.org/10.5281/zenodo.22040624]
   (+17 more in the knowledge base)
 
-KNOWLEDGE BASE: 364 fact(s) from 202 source(s) kept between runs (0 new this run, 0 written to the file); 59 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 370 fact(s) from 205 source(s) kept between runs (0 new this run, 0 written to the file); 59 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
 (no page was successfully read)
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-141610-pyramid-geometry-great-pyramid-resonance/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-142559-pyramid-geometry-great-pyramid-resonance/journal.jsonl
