@@ -314,3 +314,12 @@ def test_what_a_text_is_about_is_not_what_it_found():
     assert not EV.outline_only(res) and g(res)["grade"] == "controlled" and g(res)["polarity"] == "against"
     assert not EV.outline_only("Seeds under the pyramid germinated faster than the controls.")
     assert EV.not_a_measurement(book) == EV.OUTLINE_TAG and EV.not_a_measurement(res) is None
+
+
+def test_a_list_of_hypotheses_to_test_is_a_plan():
+    s = ("Eight testable hypotheses with clear falsification criteria spanning archaeology (tomb excavation), "
+         "magnetospheric physics (144 Hz spectral signatures) and experimental physics (666 Hz anti-resonance).")
+    ev = EV.grade_claim(s, s, "work", {})
+    assert ev["grade"] == "theory" and "a plan, not run" in ev["tags"]
+    assert EV.not_a_measurement(s) == "a plan, not run"
+    assert EV.not_a_measurement("The 12 samples lost 5 % of their weight after 14 days.") is None

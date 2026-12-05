@@ -184,7 +184,7 @@ _PLANNED_RE = re.compile(
     # "this is my proposal for an experiment", a title "Experimental Proposal Testing the ..." (05.12.2026: kept
     # as a measurement on physics)
     r"\b(?:my|our|a|this|the) proposal (?:for|of) an? (?:experiment|study|trial|test)\b|\bexperimental proposal\b|"
-    r"\bproposal (?:testing|to test)\b", re.I)
+    r"\bproposal (?:testing|to test)\b|\btestable (?:hypothes[ie]s|predictions?)\b|\bfalsification criteri", re.I)
 
 _AGAINST_RE = re.compile(
     r"\bno (?:statistically |scientific |credible |convincing |reliable |empirical |clear |real |such |measurable |"

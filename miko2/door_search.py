@@ -3059,7 +3059,10 @@ def _queue_works(state, run_dir, limit=WORKS_PER_REFILL):
             if _sc:
                 _ord = sorted(range(len(pool)), key=lambda i: (-_sc[i], i))
                 _moved = sum(1 for pos, i in enumerate(_ord[:limit]) if i != pos)
-                state["daat_moved"] = state.get("daat_moved", 0) + sum(1 for v in _sc if v)
+                _sure = set(state.get("daat_sure") or ())           # each paper is counted once, however
+                _sure.update(pool[i]["w"].get("url") or "" for i in range(len(pool)) if _sc[i])   # long it waits
+                state["daat_sure"] = sorted(_sure)
+                state["daat_moved"] = len(_sure)
                 log_event(run_dir, "daat_papers", waiting=len(pool), moved_into_next=_moved,
                           first=[{"title": (pool[i]["w"].get("title") or "")[:70], "score": _sc[i]}
                                  for i in _ord[:3]])
