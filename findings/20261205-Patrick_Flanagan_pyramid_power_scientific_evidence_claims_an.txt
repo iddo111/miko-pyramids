@@ -1,17 +1,13 @@
 QUESTION: Patrick Flanagan pyramid power scientific evidence claims and replications
-run 20261205-091919-patrick-flanagan-pyramid-power-scientifi -- 35 page(s) read (budget 80 / 25.0 min), depth 3, 734.7s, stopped by budget [brain=miko logic=True]
-REWARD 4.453 (verified 9, unverified 16, rejected 0, new domains 21, primary 5, contradictions resolved 0, dead ends 22, fetch fails 13, time -7.35)
+run 20261205-102757-patrick-flanagan-pyramid-power-scientifi -- 24 page(s) read (budget 80 / 25.0 min), depth 3, 439.5s, stopped by budget [brain=miko logic=True]
+REWARD 0.905 (verified 5, unverified 11, rejected 0, new domains 14, primary 1, contradictions resolved 0, dead ends 15, fetch fails 7, time -4.39)
 
 Verified (passed the logic checks):
 - Patrick Flanagan (October 11, 1944 – December 19, 2019) was an American New Age author and inventor. [https://en.wikipedia.org/wiki/Patrick_Flanagan]
 - Pyramid Power II: Scientific Evidence. [https://en.wikipedia.org/wiki/Patrick_Flanagan]
 - Pyramid power is the pseudoscientific belief that the pyramids of ancient Egypt and objects of similar shape can confer a variety of benefits. [https://en.wikipedia.org/wiki/Pyramid_power]
-- Pyramid Power: A Reply to Commentaries (2010). [https://api.openalex.org/works?search=pyramid%20power&per-page=25]
 - Pyramid energy was popularized in the early 1970s, particularly by New Age authors such as Patrick Flanagan (Pyramid Power: The Millennium Science, 1973), Max Toth and Greg Nielsen (Pyramid Power, 1974) and Warren Smith (Secret Forces of the Pyramids, 1975). [https://en.wikipedia.org/wiki/Pyramidology]
-- The Patrick Flanagan Library is located in Sedona, AZ. [https://www.phisciences.com/]
-- Pyramid Power II - Scientific Evidence (1981) [https://www.phisciences.com/]
-- The Patrick Flanagan Library is located at 3190 West State Route Highway 89A, Suite 500, Sedona, AZ 86336 and open Monday, Friday, and Saturday, 11:00 am - 5:00 pm. [https://patrickflanaganlibrary.com/]
-- John Salvo, Ph.D. writes a Special Dedication to Dr. Flanagan in the forward of “The Complete Pyramid Sourcebook”: “Dr. Flanagan’s Pyramid Power book has been an inspiration to me… he was the first to apply the scientific method to this study and because of this book, millions of people all over the world know about the Great Pyramid and Pyramid Research. [https://www.phisciences.com/pages/dr-patrick-flanagan-life-magazine-article]
+- The batch of reissues starts out with Pyramid, which was inspired by the 70s rage of pyramidology spearheaded by Patrick Flanagan’s book Pyramid Power. [https://web.archive.org/web/20150923090222/http%3A//audaud.com/2009/02/alan-parsons-project-six-expanded-edition-cds-%E2%80%93-aristalegacy/]
 
 From the pages, not yet verified:
 - Such unverified conjectures regarding pyramids are collectively known as pyramidology. [https://en.wikipedia.org/wiki/Pyramid_power]
@@ -23,30 +19,23 @@ From the pages, not yet verified:
 
 -- top pages this run --
 1. Pyramid power - Wikipedia -- https://en.wikipedia.org/wiki/Pyramid_power [seed: wiki-search, depth 0, 3 claim(s), 1 verified, guard suspicious]
-2. https://api.openalex.org/works?search=pyramid%20power&per-page=25 -- https://api.openalex.org/works?search=pyramid%20power&per-page=25 [seed: extra-seed, depth 0, 3 claim(s), 1 verified, guard suspicious]
-3. Great Pyramid of Giza - Wikipedia -- https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza [seed: extra-seed, depth 0, 3 claim(s), 0 verified, guard suspicious]
-4. PhiSciences Founded by Dr. G. Patrick Flanagan
-American ExpressApple PayDiners ClubDiscoverMastercardPayPalShop PayVenmoVisa -- https://www.phisciences.com/ [guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan, depth 1, 3 claim(s), 2 verified, guard suspicious]
-5. Patrick Flanagan - Wikipedia -- https://en.wikipedia.org/wiki/Patrick_Flanagan [seed: wiki-search, depth 0, 2 claim(s), 2 verified, guard suspicious]
-6. Great Pyramid of Giza - Wikimedia Commons -- https://commons.wikimedia.org/wiki/Great_Pyramid_of_Giza [guided pick from https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza, depth 1, 2 claim(s), 0 verified, guard suspicious]
-7. Patrick Flanagan Library -- https://patrickflanaganlibrary.com/ [guided pick from https://www.phisciences.com/, depth 2, 2 claim(s), 1 verified, guard suspicious]
-8. Memphis and its Necropolis – the Pyramid Fields from Giza to Dahshur - UNESCO World Heritage Centre -- https://whc.unesco.org/en/list/86/ [guided pick from https://commons.wikimedia.org/wiki/Giza_pyramid_complex, depth 3, 2 claim(s), 0 verified, guard suspicious]
-9. Pyramidology - Wikipedia -- https://en.wikipedia.org/wiki/Pyramidology [seed: extra-seed, depth 0, 1 claim(s), 1 verified, guard suspicious]
-10. https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25 -- https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25 [seed: extra-seed, depth 0, 1 claim(s), 0 verified, guard suspicious]
+2. Great Pyramid of Giza - Wikipedia -- https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza [seed: extra-seed, depth 0, 3 claim(s), 0 verified, guard suspicious]
+3. Patrick Flanagan - Wikipedia -- https://en.wikipedia.org/wiki/Patrick_Flanagan [seed: wiki-search, depth 0, 2 claim(s), 2 verified, guard suspicious]
+4. Great Pyramid of Giza - Wikimedia Commons -- https://commons.wikimedia.org/wiki/Great_Pyramid_of_Giza [guided pick from https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza, depth 1, 2 claim(s), 0 verified, guard suspicious]
+5. Memphis and its Necropolis – the Pyramid Fields from Giza to Dahshur - UNESCO World Heritage Centre -- https://whc.unesco.org/en/list/86/ [guided pick from https://commons.wikimedia.org/wiki/Giza_pyramid_complex, depth 3, 2 claim(s), 0 verified, guard suspicious]
+6. Pyramidology - Wikipedia -- https://en.wikipedia.org/wiki/Pyramidology [seed: extra-seed, depth 0, 1 claim(s), 1 verified, guard suspicious]
+7. Alan Parsons Project – Six Expanded Edition CDs – Arista/Legacy - Audiophile Audition -- https://web.archive.org/web/20150923090222/http%3A//audaud.com/2009/02/alan-parsons-project-six-expanded-edition-cds-%E2%80%93-aristalegacy/ [guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan, depth 1, 1 claim(s), 1 verified, guard suspicious]
+8. The Pyramid - Wikiversity -- https://en.wikiversity.org/wiki/The_Pyramid [guided pick from https://commons.wikimedia.org/wiki/Pyramid, depth 3, 1 claim(s), 0 verified, guard suspicious]
+9. The Pyramid - Wikiversity -- https://en.wikiversity.org/wiki/The_Pyramid [guided pick from https://commons.wikimedia.org/wiki/Pyramid, depth 3, 1 claim(s), 0 verified, guard suspicious]
+10. Pyramid power : Flanagan, G. Pat : Free Download, Borrow, and Streaming : Internet ArchiveHamburger iconInternet Archive logoWeb iconTexts iconVideo iconAudio iconSoftware iconImages iconDonate iconEllipses iconDonate iconUser iconUpload iconSearch iconSearch iconDonate icon -- https://archive.org/details/pyramidpower00flan [guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan, depth 1, 0 claim(s), 0 verified, guard clean]
 
--- could not open (13) --
+-- could not open (7) --
+- https://api.openalex.org/works?search=pyramid%20power&per-page=25 -- HTTP 429 (seed: extra-seed)
+- https://api.openalex.org/works?search=great%20pyramid%20electromagnetic&per-page=25 -- HTTP 429 (seed: extra-seed)
 - https://arxiv.org/search/?query=great+pyramid+electromagnetic&searchtype=all -- robots: disallowed by robots.txt (seed: extra-seed)
-- https://doi.org/10.1002/sia.2110 -- HTTP 403 (guided pick from https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25)
-- https://inis.iaea.org/search/search.aspx?orig_q=RN:42057558 -- robots: robots.txt unreachable -- skipped (fail closed) (guided pick from https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25)
-- https://datos.bne.es/resource/XX526329 -- HTTP 403 (guided pick from https://commons.wikimedia.org/wiki/Pyramid)
-- https://iw.toolforge.org/scholia/Q12508 -- robots: robots.txt unreachable -- skipped (fail closed) (guided pick from https://commons.wikimedia.org/wiki/Giza_pyramid_complex)
-- https://reasonator.toolforge.org/?q=Q12508 -- robots: disallowed by robots.txt (guided pick from https://commons.wikimedia.org/wiki/Giza_pyramid_complex)
-- https://overpass-api.de/api/interpreter?data=%5Bout%3Acustom%5D%3Brel%5Bwikidata%3DQ12508%5D%3Bif%28count%28relations%29%3D%3D0%29%7Bway%5Bwikidata%3DQ12508%5D%3Bif%28count%28ways%29%3D%3D0%29%7Bnode%5Bwikidata%3DQ12508%5D%3B%7D%3B%7D%3Bout%201%3B -- robots: disallowed by robots.txt (guided pick from https://commons.wikimedia.org/wiki/Giza_pyramid_complex)
+- https://aleph.nkp.cz/F/?func=find-c&local_base=aut&ccl_term=ica=ph1215980 -- robots: disallowed by robots.txt (guided pick from https://commons.wikimedia.org/wiki/Great_Pyramid_of_Giza)
 - https://id.loc.gov/authorities/sh85057002 -- HTTP 403 (guided pick from https://commons.wikimedia.org/wiki/Great_Pyramid_of_Giza)
-- https://eric.ed.gov/?id=EJ392469 -- Remote end closed connection without response (guided pick from https://api.openalex.org/works?search=pyramid%20power&per-page=25)
-- https://philpapers.org/rec/JUNTPP -- HTTP 403 (guided pick from https://api.openalex.org/works?search=pyramid%20power&per-page=25)
 - https://www.google.com/search?as_eq=wikipedia&q=%22Patrick+Flanagan%22 -- robots: disallowed by robots.txt (guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan)
-- https://www.godaddy.com/websites/website-builder?isc=pwugc&utm_source=wsb&utm_medium=applications&utm_campaign=en-us_corp_applications_base -- robots: robots.txt unreachable -- skipped (fail closed) (guided pick from https://patrickflanaganlibrary.com/)
-- https://goo.gl/maps/G612X5w3MgCs1b34A?coh=178571&entry=tt -- robots: robots.txt unreachable -- skipped (fail closed) (guided pick from https://patrickflanaganlibrary.com/)
+- https://web.archive.org/web/20150923090222/http://web.archive.org/screenshot/http://audaud.com/2009/02/alan-parsons-project-six-expanded-edition-cds-%E2%80%93-aristalegacy/ -- <urlopen error timed out> (guided pick from https://web.archive.org/web/20150923090222/http%3A//audaud.com/2009/02/alan-parsons-project-six-expanded-edition-cds-%E2%80%93-aristalegacy/)
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-091919-patrick-flanagan-pyramid-power-scientifi/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-102757-patrick-flanagan-pyramid-power-scientifi/journal.jsonl
