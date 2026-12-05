@@ -1,29 +1,36 @@
 QUESTION: pyramid energy pyramid power experiments history and criticism
-run 20261205-010409-pyramid-energy-pyramid-power-experiments -- 16 page(s) read (budget 80 / 25.0 min), depth 3, 576.0s, stopped by budget [brain=miko logic=False]
-REWARD -6.660 (verified 0, unverified 2, rejected 0, new domains 5, primary 5, contradictions resolved 0, dead ends 15, fetch fails 3, time -5.76)
+run 20261205-015617-pyramid-energy-pyramid-power-experiments -- 31 page(s) read (budget 80 / 25.0 min), depth 3, 641.0s, stopped by budget [brain=miko logic=False]
+REWARD -0.010 (verified 0, unverified 18, rejected 0, new domains 16, primary 8, contradictions resolved 0, dead ends 21, fetch fails 9, time -6.41)
 
 No sentence I read passed the logic checks -- from the pages, NOT verified:
-- Energy is a fundamental concept in physics that is often defined as the capacity to do mechanical work — a definition disputed by many physicists. [https://en.wikiquote.org/wiki/Energy]
-- It also has a specific connotation of the forms of energy used for powering technological society. [https://en.wikiquote.org/wiki/Energy]
+- Pyramid energy was popularized in the early 1970s, particularly by New Age authors such as Patrick Flanagan (Pyramid Power: The Millennium Science, 1973), Max Toth and Greg Nielsen (Pyramid Power, 1974) and Warren Smith (Secret Forces of the Pyramids, 1975). [https://en.wikipedia.org/wiki/Pyramidology]
+- Pyramid Power: A Reply to Commentaries (2010). [https://api.openalex.org/works?search=pyramid%20power&per-page=25]
+- I am an independent researcher and this is my proposal for an experiment based on my theory that the Great Pyramid was constructed to function as an energy harvesting system during the Laschamp Geomagnetic Excursion approximately 42,000 years ago. [https://api.openalex.org/works?search=great%20pyramid%20electromagnetic&per-page=25]
+- Pyramid power is the pseudoscientific belief that the pyramids of ancient Egypt and objects of similar shape can confer a variety of benefits. [https://en.wikipedia.org/wiki/Pyramid_power]
+- Such unverified conjectures regarding pyramids are collectively known as pyramidology. [https://en.wikipedia.org/wiki/Pyramid_power]
+- The Great Pyramid of Giza[a] is the largest of the Egyptian pyramids and the most famous landmark of the Giza pyramid complex in Giza, Egypt. [https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza]
 
 -- top pages this run --
-1. Energy - Wikiquote -- https://en.wikiquote.org/wiki/Energy [guided pick from https://en.wikiquote.org/wiki/Wilhelm_Reich, depth 2, 2 claim(s), 0 verified, guard suspicious]
-2. [2201.00525] The gravitational potential energy of the Great Pyramid -- https://arxiv.org/abs/2201.00525 [seed: arxiv, depth 0, 0 claim(s), 0 verified, guard suspicious]
-3. [0906.2770] Combinatorial pyramids and discrete geometry for energy-minimizing segmentation -- https://arxiv.org/abs/0906.2770 [seed: arxiv, depth 0, 0 claim(s), 0 verified, guard suspicious]
-4. Qi - Wikipedia -- https://en.wikipedia.org/wiki/Qi [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
-5. Prana - Wikipedia -- https://en.wikipedia.org/wiki/Prana [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
-6. Orgone - Wikipedia -- https://en.wikipedia.org/wiki/Orgone [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
-7. Wilhelm Reich - Wikipedia -- https://en.wikipedia.org/wiki/Wilhelm_Reich [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
-8. https://api.openalex.org/works?search=orgone%20accumulator&per-page=25 -- https://api.openalex.org/works?search=orgone%20accumulator&per-page=25 [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
-9. orgone accumulator - Search Results - PMC
-  
+1. Pyramid power - Wikipedia -- https://en.wikipedia.org/wiki/Pyramid_power [seed: extra-seed, depth 0, 3 claim(s), 0 verified, guard suspicious]
+2. https://api.openalex.org/works?search=pyramid%20power&per-page=25 -- https://api.openalex.org/works?search=pyramid%20power&per-page=25 [seed: extra-seed, depth 0, 3 claim(s), 0 verified, guard suspicious]
+3. Great Pyramid of Giza - Wikipedia -- https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza [seed: extra-seed, depth 0, 3 claim(s), 0 verified, guard suspicious]
+4. Great Pyramid of Giza - Wikimedia Commons -- https://commons.wikimedia.org/wiki/Great_Pyramid_of_Giza [guided pick from https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza, depth 1, 2 claim(s), 0 verified, guard suspicious]
+5. Memphis and its Necropolis – the Pyramid Fields from Giza to Dahshur - UNESCO World Heritage Centre -- https://whc.unesco.org/en/list/86/ [guided pick from https://commons.wikimedia.org/wiki/Giza_pyramid_complex, depth 3, 2 claim(s), 0 verified, guard suspicious]
+6. https://api.openalex.org/works?search=great%20pyramid%20electromagnetic&per-page=25 -- https://api.openalex.org/works?search=great%20pyramid%20electromagnetic&per-page=25 [seed: extra-seed, depth 0, 1 claim(s), 0 verified, guard suspicious]
+7. Pyramidology - Wikipedia -- https://en.wikipedia.org/wiki/Pyramidology [seed: extra-seed, depth 0, 1 claim(s), 0 verified, guard suspicious]
+8. https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25 -- https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25 [seed: extra-seed, depth 0, 1 claim(s), 0 verified, guard suspicious]
+9. The Pyramid - Wikiversity -- https://en.wikiversity.org/wiki/The_Pyramid [guided pick from https://commons.wikimedia.org/wiki/Pyramid, depth 3, 1 claim(s), 0 verified, guard suspicious]
+10. The Pyramid - Wikiversity -- https://en.wikiversity.org/wiki/The_Pyramid [guided pick from https://commons.wikimedia.org/wiki/Pyramid, depth 3, 1 claim(s), 0 verified, guard suspicious]
 
-        Lock -- https://pmc.ncbi.nlm.nih.gov/search/?term=orgone%20accumulator [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
-10. https://api.openalex.org/works?search=qigong%20external%20qi&per-page=25 -- https://api.openalex.org/works?search=qigong%20external%20qi&per-page=25 [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
-
--- could not open (3) --
+-- could not open (9) --
 - https://doi.org/10.5465/amle.2017.0351 -- HTTP 403 (seed: openalex)
-- https://www.google.com/search?tbm=bks&q=%22The+Amazing+Life+Force%22 -- robots: disallowed by robots.txt (seed: extra-seed)
-- https://openlibrary.org/search?q=%22the+amazing+life+force%22 -- robots: disallowed by robots.txt (seed: extra-seed)
+- https://arxiv.org/search/?query=great+pyramid+electromagnetic&searchtype=all -- robots: disallowed by robots.txt (seed: extra-seed)
+- https://inis.iaea.org/search/search.aspx?orig_q=RN:42057558 -- HTTP 403 (guided pick from https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25)
+- https://www.ieice.org/ken/paper/20181018y16e/eng/ -- HTTP 405 (guided pick from https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25)
+- https://overpass-api.de/api/interpreter?data=%5Bout%3Acustom%5D%3Brel%5Bwikidata%3DQ12508%5D%3Bif%28count%28relations%29%3D%3D0%29%7Bway%5Bwikidata%3DQ12508%5D%3Bif%28count%28ways%29%3D%3D0%29%7Bnode%5Bwikidata%3DQ12508%5D%3B%7D%3B%7D%3Bout%201%3B -- robots: disallowed by robots.txt (guided pick from https://commons.wikimedia.org/wiki/Giza_pyramid_complex)
+- https://geohack.toolforge.org/geohack.php?pagename=Giza_pyramid_complex&params=29.976111_N_31.132778_E_globe:Earth_&language=en -- robots: disallowed by robots.txt (guided pick from https://commons.wikimedia.org/wiki/Giza_pyramid_complex)
+- https://wikishootme.toolforge.org/#q=Q12508&main_commons_category=Giza_pyramid_complex -- robots: disallowed by robots.txt (guided pick from https://commons.wikimedia.org/wiki/Giza_pyramid_complex)
+- https://overpass-api.de/api/interpreter?data=%5Bout%3Acustom%5D%3Brel%5Bwikidata%3DQ37200%5D%3Bif%28count%28relations%29%3D%3D0%29%7Bway%5Bwikidata%3DQ37200%5D%3Bif%28count%28ways%29%3D%3D0%29%7Bnode%5Bwikidata%3DQ37200%5D%3B%7D%3B%7D%3Bout%201%3B -- robots: disallowed by robots.txt (guided pick from https://commons.wikimedia.org/wiki/Great_Pyramid_of_Giza)
+- http://www.cridder.com/morgue/press/news/neurophone.html -- HTTP 404 (guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan)
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-010409-pyramid-energy-pyramid-power-experiments/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-015617-pyramid-energy-pyramid-power-experiments/journal.jsonl
