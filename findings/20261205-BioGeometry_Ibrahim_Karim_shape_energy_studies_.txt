@@ -1,6 +1,6 @@
 QUESTION: BioGeometry Ibrahim Karim shape energy studies
-run 20261205-070113-biogeometry-ibrahim-karim-shape-energy-s -- 14 page(s) read (budget 80 / 25.0 min), depth 1, 354.3s, stopped by budget [brain=miko logic=True]
-REWARD -3.043 (verified 0, unverified 0, rejected 0, new domains 8, primary 5, contradictions resolved 0, dead ends 14, fetch fails 3, time -3.54)
+run 20261205-082738-biogeometry-ibrahim-karim-shape-energy-s -- 14 page(s) read (budget 80 / 25.0 min), depth 1, 397.8s, stopped by budget [brain=miko logic=True]
+REWARD -3.478 (verified 0, unverified 0, rejected 0, new domains 8, primary 5, contradictions resolved 0, dead ends 14, fetch fails 3, time -3.98)
 
 I found no sentence in the pages I read that answers the question.
 
@@ -13,12 +13,12 @@ I found no sentence in the pages I read that answers the question.
 6. Great Pyramid of Giza - Wikipedia -- https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
 7. https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25 -- https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25 [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
 8. Great Pyramid of Giza - Wikimedia Commons -- https://commons.wikimedia.org/wiki/Great_Pyramid_of_Giza [guided pick from https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza, depth 1, 0 claim(s), 0 verified, guard suspicious]
-9. Alan Parsons Project – Six Expanded Edition CDs – Arista/Legacy - Audiophile Audition -- https://web.archive.org/web/20150923090222/http%3A//audaud.com/2009/02/alan-parsons-project-six-expanded-edition-cds-%E2%80%93-aristalegacy/ [guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan, depth 1, 0 claim(s), 0 verified, guard suspicious]
-10. The Anchorage Press -- https://web.archive.org/web/20161021062331/http%3A//www.cridder.com/morgue/press/news/neurophone.html [guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan, depth 1, 0 claim(s), 0 verified, guard suspicious]
+9. Making sure you're not a bot! -- https://portal.dnb.de/opac.htm?method=simpleSearch&cqlMode=true&query=nid%3D119513080 [guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan, depth 1, 0 claim(s), 0 verified, guard suspicious]
+10. Alan Parsons Project – Six Expanded Edition CDs – Arista/Legacy - Audiophile Audition -- https://web.archive.org/web/20150923090222/http%3A//audaud.com/2009/02/alan-parsons-project-six-expanded-edition-cds-%E2%80%93-aristalegacy/ [guided pick from https://en.wikipedia.org/wiki/Patrick_Flanagan, depth 1, 0 claim(s), 0 verified, guard suspicious]
 
 -- could not open (3) --
 - https://doi.org/10.21608/auej.2022.216824 -- <urlopen error timed out> (seed: openalex)
 - https://doi.org/10.21608/jdsaa.2022.96837.1134 -- <urlopen error timed out> (seed: openalex)
 - https://arxiv.org/search/?query=great+pyramid+electromagnetic&searchtype=all -- robots: disallowed by robots.txt (seed: extra-seed)
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-070113-biogeometry-ibrahim-karim-shape-energy-s/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-082738-biogeometry-ibrahim-karim-shape-energy-s/journal.jsonl
