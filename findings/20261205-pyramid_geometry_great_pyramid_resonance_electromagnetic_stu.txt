@@ -1,7 +1,7 @@
 [GUARD] ⚠ injection suspected in https://en.wikipedia.org/wiki/Schumann_resonances (score 0.62: role(+2.0),register shift 2.9 bits/char above the text's own average) - fenced as data
 QUESTION: pyramid geometry great pyramid resonance electromagnetic studies Balezin 2018 Physical Review
-run 20261205-013217-pyramid-geometry-great-pyramid-resonance -- 21 page(s) read (budget 80 / 25.0 min), depth 3, 452.4s, stopped by budget [brain=miko logic=False]
-REWARD -1.424 (verified 0, unverified 12, rejected 0, new domains 11, primary 6, contradictions resolved 0, dead ends 16, fetch fails 8, time -4.52)
+run 20261205-022537-pyramid-geometry-great-pyramid-resonance -- 22 page(s) read (budget 80 / 25.0 min), depth 3, 487.6s, stopped by budget [brain=miko logic=False]
+REWARD -1.276 (verified 0, unverified 12, rejected 0, new domains 12, primary 6, contradictions resolved 0, dead ends 17, fetch fails 7, time -4.88)
 
 No sentence I read passed the logic checks -- from the pages, NOT verified:
 - The great pyramid in Giza, Egypt, known also as "Khufu's pyramid" is the largest pyramid in the world. [https://api.openalex.org/works?search=great%20pyramid%20electromagnetic&per-page=25]
@@ -21,9 +21,9 @@ No sentence I read passed the logic checks -- from the pages, NOT verified:
 7. Macroscopic Geometry and Electromagnetic Waveguide Analysis: Computational Electromagnetics of the 51.51° Pyramidal Structure。 | Zenodo -- https://zenodo.org/records/23939525 [seed: openalex, depth 0, 0 claim(s), 0 verified, guard suspicious]
 8. [2511.06112] A computational framework for evaluating an edge-integrated, multi-ramp construction model of the Great Pyramid of Giza -- https://arxiv.org/abs/2511.06112 [seed: arxiv, depth 0, 0 claim(s), 0 verified, guard suspicious]
 9. Radiant energy - Wikipedia -- https://en.wikipedia.org/wiki/Electromagnetic_energy [guided pick from https://en.wikipedia.org/wiki/Schumann_resonances, depth 1, 0 claim(s), 0 verified, guard suspicious]
-10. FAQ statistics | Zenodo -- https://zenodo.org/help/statistics [guided pick from https://zenodo.org/records/23008005, depth 1, 0 claim(s), 0 verified, guard suspicious]
+10. Home | CERN -- https://home.cern [guided pick from https://zenodo.org/records/23008005, depth 1, 0 claim(s), 0 verified, guard suspicious]
 
--- could not open (8) --
+-- could not open (7) --
 - https://www.mdpi.com/2571-9408/6/8/308/pdf?version=1691983997 -- robots: robots.txt unreachable -- skipped (fail closed) (seed: openalex)
 - https://zenodo.org/search?q=metadata.subjects.subject:%22Great+pyramid%22 -- robots: disallowed by robots.txt (guided pick from https://zenodo.org/records/23008005)
 - https://www.authorea.com/doi/pdf/10.22541/au.177031408.80324694 -- HTTP 403 (seed: openalex)
@@ -31,6 +31,5 @@ No sentence I read passed the logic checks -- from the pages, NOT verified:
 - https://doi.org/10.15282/jmes.7.2014.11.0109 -- The read operation timed out (guided pick from https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25)
 - https://www.ieice.org/ken/paper/20181018y16e/eng/ -- HTTP 405 (guided pick from https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25)
 - https://inis.iaea.org/search/search.aspx?orig_q=RN:42057558 -- HTTP 403 (guided pick from https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25)
-- https://eric.ed.gov/?id=EJ392469 -- robots: robots.txt unreachable -- skipped (fail closed) (guided pick from https://api.openalex.org/works?search=pyramid%20power&per-page=25)
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-013217-pyramid-geometry-great-pyramid-resonance/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-022537-pyramid-geometry-great-pyramid-resonance/journal.jsonl
