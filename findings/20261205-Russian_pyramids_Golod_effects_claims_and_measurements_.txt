@@ -1,64 +1,33 @@
 QUESTION: Russian pyramids Golod effects claims and measurements
-run 20261205-130241-russian-pyramids-golod-effects-claims-an -- 4 page(s) read (budget 80 / 25.0 min), depth 0, 40.9s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 27.391 (verified 12, unverified 5, rejected 2, new domains 2, primary 3, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.41, evidence value 10.9)
-SMART: 3 paper(s) read as their own source (0 more judged off the question, 23 recalled from memory), 1 paper page(s) opened at their own address; 0 web page(s) judged off the question, 2 skipped from memory (off the question: 2, dead road: 0); 12 evidence sentence(s) verified of which 9 measured; 0 number check(s) recomputed (0 did not fit); 1 ask(s) to the paper indexes (+19 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 216 fact(s) from 100 source(s), 2 new this run; asked the title lists with a name from one measured paper: pyramid structure, pyramid power; 2 paper(s) let in by the knowledge base, not the small model (their people measured this subject before); 1 paper(s) let in by a rule, not the small model (the title itself says the subject was the treatment of a test)
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:seed-file 4 / 10.9 / 2.73; the lesson moved an ask ahead of the plan's order 13 time(s)
-DAVID: Daat (the JEPA) has lived 3022 moment(s), 1143 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.35 over 1, papers 0.34 over 3; Hod turned back from 3 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 23 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.87, the vanilla twin 0.78, over 400 paper(s))
+run 20261205-133516-russian-pyramids-golod-effects-claims-an -- 0 page(s) read (budget 80 / 25.0 min), depth 0, 2.7s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD -0.027 (verified 0, unverified 0, rejected 0, new domains 0, primary 0, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.03)
+SMART: 0 paper(s) read as their own source (0 more judged off the question, 27 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 1, dead road: 0); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+17 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 295 fact(s) from 145 source(s), 0 new this run; asked the title lists with a name from one measured paper: pyramid structure
+DAVID: Daat (the JEPA) has lived 3603 moment(s), 1707 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): none sensed; Hod turned back from 3 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 12 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.83, the vanilla twin 0.62, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
-- measured: 16 sentence(s) from 4 source(s), 3 independent group(s): 7 for, 3 against, 6 with no direction; strongest grade: controlled
-- said, not measured: 6 sentence(s)
+- measured: 8 sentence(s) from 3 source(s), 3 independent group(s): 3 for, 2 against, 3 with no direction; strongest grade: controlled
+- said, not measured: 4 sentence(s)
 - BELIEF that the claimed effect is real: 0.25 (start 0.50; 0 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
-- BELIEF that the claimed effect on biosensor is real: 0.55 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
-- replication (for, on biosensor): one source only (Osamu Takagi): not replicated
 - replication (against): one source only (Pyramid power - Wikipedia): not replicated
-- contradiction: Osamu Takagi (2023) [uncontrolled, for] against Pyramid power - Wikipedia [controlled, against]
 
 SUGYA (every claim, who says it, what is asked against it, what stands)
 S1 מימרא: Pyramid power - Wikipedia (nobody is named) [controlled | says there is none]
    - With control protocols in place, there was no significant difference between items in pyramids and items outside. [controlled | not significant | against the claim] [https://en.wikipedia.org/wiki/Pyramid_power]
    קושיא: one source only: nobody else measured it
-   קושיא: S2 Osamu Takagi et al. 2023 measured the opposite [uncontrolled]: “We have demonstrated the existence of a pyramid power and have revealed its characteristics by strictly scientific experiments using biosensors.”
    קושיות קלות: secondhand: the page does not name who ran the test
    => תיקו (open: one group only)
-S2 מימרא: Osamu Takagi et al. 2023 [uncontrolled | says there is an effect | on biosensor]
-   - We have demonstrated the existence of a pyramid power and have revealed its characteristics by strictly scientific experiments using biosensors. [uncontrolled | supports the claim | Osamu Takagi et al. 2023] [https://doi.org/10.4236/ns.2023.151003]
-   - In Table 3, the areas ①through ⑩, represented in yellow, are those where the correlation coefficient was greater than 0.959 and the correlation coefficient met the 1% significance level. [uncontrolled | p<0.01 | effect: correlation coefficient | supports the claim | Osamu Takagi et al. 2023] [https://doi.org/10.4236/ns.2023.151003]
-   - We chose the yellow part because, when the number of data was n = 5, the significance of the correlation coefficient was calculated and found to be 1% significant if the correlation coefficient was greater than 0.959. [uncontrolled | n=5 | significant | effect: correlation coefficient | supports the claim | small sample | Osamu Takagi et al. 2023] [https://doi.org/10.4236/ns.2023.151003]
-     (+1 more sentence(s) of this side in the knowledge base)
-   קושיא: no control: nothing was measured beside it under the same conditions
-   קושיא: no control of another shape with the same volume: the result may belong to any enclosure, not to this shape
-   קושיא: one source only: nobody else measured it
-   קושיא (קל וחומר): S1 Pyramid power - Wikipedia (nobody is named) measured the opposite [controlled]: “With control protocols in place, there was no significant difference between items in pyramids and items outside.”
-   קושיות קלות: not named: temperature, humidity / airflow, same preparation of every sample, a control point away from the object, blind analysis, control group; small sample (n=5)
-   כלל ופרט: the claim is general; what was measured is biosensor only
-   => תיקו (open: no control; no same-volume control of another shape; one group only; S1 measured the opposite)
-מחלוקת: S2 Osamu Takagi et al. 2023 [uncontrolled] says there is an effect; S1 Pyramid power - Wikipedia (nobody is named) [controlled] says there is none. Not settled.
-המוציא מחברו עליו הראיה: no claim of an effect stands here yet; what is missing: a control measured beside it; a same-volume control of another shape; the same result from an independent group
 
 MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against):
-- These results indicated that compared to the control, the pyramid power and the Bio-Entanglement reversed the magnitude of the correlation coefficient of gas concentration between the lower and upper layers. [controlled | effect: correlation coefficient | Osamu Takagi et al. 2023] [https://doi.org/10.4236/ns.2023.151003]
 - The ATP level of cells in the PS group was upregulated by 20% and 35% at 4h and 24h respectively (Figure 4a) compared to that of the control group. [controlled | effect: by 20% | Xuemei Bai 2022, ENN (China)] [https://doi.org/10.26717/bjstr.2022.41.006537]
 - Two groups of 293T cells culture were used, including a treatment group (cultured in the pyramid model and named as ‘PS’), and a control group, named CK (away from the pyramid model). [controlled | Xuemei Bai 2022, ENN (China)] [https://doi.org/10.26717/bjstr.2022.41.006537]
-- correlation coefficient ratios was calculated, yielding correlation coefficients of 0.954 and 0.946 with p-values of p = 6.8 × 10−11 and 2.9 × 10−10. [uncontrolled | p<6.8e-11 | effect: correlation coefficient | Osamu Takagi et al. 2023] [https://doi.org/10.4236/ns.2023.151003]
-- The entanglement affected the gas concentration of the biosensors 8 m away, but not the biosensors at the PS apex. [uncontrolled | Osamu Takagi et al. 2021] [https://doi.org/10.4236/ns.2021.1312046] (new this run)
-  (+1 more in the knowledge base)
+- The entanglement affected the gas concentration of the biosensors 8 m away, but not the biosensors at the PS apex. [uncontrolled | Osamu Takagi et al. 2021] [https://doi.org/10.4236/ns.2021.1312046]
 
 COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - The value of both top holding companies and their subsidiaries fall (rise) around the time of key legislative events suggesting a higher (lower) likelihood that PUHCA would be enacted, supporting the hypothesis that public shareholders benefited from the presence of a controlling shareholder. [theory | Paul G. Mahoney 2010] [https://doi.org/10.2139/ssrn.1687307]
 
-BACKGROUND (true to the page; no experiment in the sentence):
-No sentence I read passed the logic checks -- from the pages, NOT verified:
-- 1) The pyramid power shifted the phase of the periodic approximation curve representing the circadian rhythm by 43 minutes. [https://doi.org/10.4236/ns.2023.151003]
-- This technique is based on the mystery of the dimensional ratio of the Great Pyramid of Giza in Egypt and its effect on the growth of microorganisms when applied on pyramidal food packages and containers. [https://doi.org/10.1016/j.sbspro.2014.01.1124]
-- In order to detect the PS effects, a biosensor is made from cucumber fruit sections and the released volatile components are analyzed as gas concentration. [https://doi.org/10.4236/ns.2021.1312046]
-
-KNOWLEDGE BASE: 216 fact(s) from 100 source(s) kept between runs (2 new this run, 2 written to the file); 23 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 295 fact(s) from 145 source(s) kept between runs (0 new this run, 0 written to the file); 27 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Potential Power of the Pyramidal Structure VII: Effects of Pyramid Power and Bio-Entanglement on the Circadian Rhythm of Biosensors -- https://www.scirp.org/journal/paperinformation?paperid=122792 [paper page (the full text of a paper judged on the question), depth 0, 6 claim(s), 6 verified, guard suspicious]
-2. Potential Power of the Pyramidal Structure VII: Effects of Pyramid Power and Bio-Entanglement on the Circadian Rhythm of Biosensors -- https://doi.org/10.4236/ns.2023.151003 [paper (openalex: seed list), depth 0, 5 claim(s), 4 verified, guard suspicious]
-3. Potential Power of the Pyramidal Structure V: Seasonal Changes in the Periodicity of Diurnal Variation of Biosensors Caused by Entanglement Due to Pyramid Effects -- https://doi.org/10.4236/ns.2021.1312046 [paper (openalex: seed list), depth 0, 5 claim(s), 2 verified, guard suspicious]
-4. Pyramid Shape Power as a New Halal-compliant Food Preservation and Packaging Technique -- https://doi.org/10.1016/j.sbspro.2014.01.1124 [paper (openalex: seed list), depth 0, 3 claim(s), 0 verified, guard suspicious]
+(no page was successfully read)
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-130241-russian-pyramids-golod-effects-claims-an/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-133516-russian-pyramids-golod-effects-claims-an/journal.jsonl
