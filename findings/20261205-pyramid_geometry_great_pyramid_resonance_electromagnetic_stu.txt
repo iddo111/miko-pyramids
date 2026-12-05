@@ -1,13 +1,12 @@
 QUESTION: pyramid geometry great pyramid resonance electromagnetic studies Balezin 2018 Physical Review
-run 20261205-133352-pyramid-geometry-great-pyramid-resonance -- 5 page(s) read (budget 80 / 25.0 min), depth 0, 21.6s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 21.184 (verified 8, unverified 6, rejected 1, new domains 2, primary 2, contradictions resolved 0, dead ends 2, fetch fails 0, time -0.22, evidence value 9.9)
-SMART: 4 paper(s) read as their own source (0 more judged off the question, 55 recalled from memory), 1 paper page(s) opened at their own address; 1 web page(s) judged off the question, 5 skipped from memory (off the question: 5, dead road: 0); 8 evidence sentence(s) verified of which 5 measured; 0 number check(s) recomputed (0 did not fit); 2 ask(s) to the paper indexes (+33 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 295 fact(s) from 145 source(s), 0 new this run; asked the title lists with a name from one measured paper: pyramid interior, published geometry; 2 paper(s) let in by the knowledge base, not the small model (their people measured this subject before); 2 paper(s) let in by a rule, not the small model (the title itself says the subject was the treatment of a test)
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): pubmed:plain 2 / 8.6 / 0.67; openalex:seed-file 2 / 1.3 / 2.22; crossref:learned-titles 1 / 0.0 / 0.00; the lesson moved an ask ahead of the plan's order 27 time(s)
-DAVID: Daat (the JEPA) has lived 3595 moment(s), 1702 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.93 over 1, papers 0.18 over 4; Hod turned back from 2 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 11 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.83, the vanilla twin 0.62, over 400 paper(s))
+run 20261205-140117-pyramid-geometry-great-pyramid-resonance -- 0 page(s) read (budget 80 / 25.0 min), depth 0, 13.1s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD -0.131 (verified 0, unverified 0, rejected 0, new domains 0, primary 0, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.13)
+SMART: 0 paper(s) read as their own source (0 more judged off the question, 59 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 2 skipped from memory (off the question: 2, dead road: 0); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+32 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 335 fact(s) from 176 source(s), 0 new this run; asked the title lists with a name from one measured paper: pyramid interior, published geometry
+DAVID: Daat (the JEPA) has lived 4140 moment(s), 2233 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): none sensed; Hod turned back from 2 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 48 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.82, the vanilla twin 0.67, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
-- measured: 20 sentence(s) from 15 source(s), 13 independent group(s): 12 for, 3 against, 5 with no direction; strongest grade: controlled
-- said, not measured: 27 sentence(s)
+- measured: 16 sentence(s) from 14 source(s), 14 independent group(s): 9 for, 2 against, 5 with no direction; strongest grade: controlled
+- said, not measured: 28 sentence(s)
 - BELIEF that the claimed effect is real: 0.65 (start 0.50; 2 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on physics is real: 0.75 (start 0.50; 2 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on health is real: 0.80 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
@@ -15,21 +14,19 @@ EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote
 - BELIEF that the claimed effect on growth is real: 0.75 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - replication (for): 2 independent groups measured it: Franc Zalewski; H. H. Otto
 - replication (for, on physics): 2 independent groups measured it: Abdullah Demirli; Griff gurwell
-- replication (for, on health): 2 sources but ONE group (Surekha Bhat): not replicated outside the group
 - replication (for, on biosensor): one source only (Osamu Takagi): not replicated
 - replication (for, on growth): one source only (Beverly Rubik): not replicated
+- replication (for, on health): one source only (B G Rao): not replicated
 - replication (against): one source only (Jenny Baur): not replicated
 - replication (against, on physics): one source only (Pierre Smolarek): not replicated
-- contradiction: B G Rao (1997) [controlled, for] against Jenny Baur (2026) [uncontrolled, against]
-- contradiction: Surekha Bhat (2003) [controlled, for] against Jenny Baur (2026) [uncontrolled, against]
 - contradiction on physics: Abdullah Demirli (2025) [controlled, for] against Pierre Smolarek (2026) [uncontrolled, against]
+- contradiction: Abdullah Demirli (2025) [controlled, for] against Jenny Baur (2026) [uncontrolled, against]
+- contradiction: B G Rao (1997) [controlled, for] against Jenny Baur (2026) [uncontrolled, against]
 
 SUGYA (every claim, who says it, what is asked against it, what stands)
 S1 מימרא: B G Rao 1997-2003 (2 sources) [controlled | says there is an effect | on health]
    - The Great pyramid of Egypt has evoked a keen interest, both for its architectural marvel and mystical significance. [controlled | n=12 | significant | supports the claim | B G Rao 1997, Kasturba Medical College] [https://pubmed.ncbi.nlm.nih.gov/10225034/]
-   - Erythrocyte malondialdehyde and plasma cortisol levels were significantly decreased in rats kept within the pyramid as compared to the normal control and those within the square box. [controlled | significant | supports the claim | Surekha Bhat et al. 2003, International Centre for Health Sciences] [https://pubmed.ncbi.nlm.nih.gov/15332499/]
-   - Erythrocyte reduced glutathione levels, erythrocyte glutathione peroxidase and superoxide dismutase activities were significantly increased in the rats kept in the pyramid as compared to the other two groups. [controlled | significant | supports the claim | Surekha Bhat et al. 2003, International Centre for Health Sciences] [https://pubmed.ncbi.nlm.nih.gov/15332499/]
-     (+2 more sentence(s) of this side in the knowledge base)
+   - Research done with such pyramid models has shown that they induced greater relaxation in human subjects, promoted better wound healing in rats and afforded protection against stress-induced neurodegnerative changes in mice. [anecdote | supports the claim | Surekha Bhat et al. 2003, International Centre for Health Sciences | nobody is named] [https://pubmed.ncbi.nlm.nih.gov/15332499/]
    קושיא: one group only: 2 sources, all from the same people; nobody outside measured it
    קושיא: no placebo or sham: expectation alone may give this result
      תירוץ: its source names one
@@ -105,7 +102,7 @@ S8 מימרא: Jenny Baur 2026 [uncontrolled | says there is none]
 לא קשיא: S1 measured health, S9 measured physics: they do not meet
 לא קשיא: S3 measured growth, S9 measured physics: they do not meet
 לא קשיא: S5 measured biosensor, S9 measured physics: they do not meet
-(+2 more claim(s) in the knowledge base)
+(+3 more claim(s) in the knowledge base)
 המוציא מחברו עליו הראיה: no claim of an effect stands here yet; what is missing: the same result from an independent group; a blank / empty control run; a same-volume control of another shape; a control measured beside it
 
 MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against):
@@ -113,7 +110,7 @@ MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against)
 - Petrie’s measurements yield a 2.303-m envelope and a 51.838° profile, differing from his historical comparisons by 1.69 mm and 23.7 arcsec. [uncontrolled | not peer reviewed | Ribeiro LG et al. 2026] [https://doi.org/10.21203/rs.3.rs-11530919/v1]
 - Statistical tests (Rayleigh, binomial, FDR-corrected) show clustering near 14-cubits (p < 0.05), while mechanical analysis supports the granite superstructure (Modules 6–8) as “strong-ground” working platforms. [controlled | p<0.05 | not peer reviewed | Joonas Saarinen 2025] [https://doi.org/10.5281/zenodo.17582185]
 - The effect remains resolved at the softer κ = 1 limit (0.97 ± 0.21 dB, ratio 321× the null) and across nine coupling-scaling forms tested for robustness. [uncontrolled | not peer reviewed | Marcin Gerwin 2026] [https://doi.org/10.6084/m9.figshare.32676888]
-- The entanglement affected the gas concentration of the biosensors 8 m away, but not the biosensors at the PS apex. [uncontrolled | Osamu Takagi et al. 2021] [https://doi.org/10.4236/ns.2021.1312046]
+- This study presents a comprehensive synthesis of archaeoastronomy, early metrology, and the material evidence associated with the Dixon Relics to reconstruct the function and historical significance of a previously unidentified Neolithic astronomical instrument. [uncontrolled | significant | Crichton Edward Macgregor Miller 2026, Chartered Institute of Logistics and Transport] [https://doi.org/10.5281/zenodo.22009808]
 
 COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - Resonant response of the Great Pyramid interacting with external electromagnetic waves of the radio frequency range (the wavelength range is 200–600 m) is theoretically investigated. [theory | computed, not measured | Mikhail Balezin et al. 2018, ITMO University, funder: Deutsche Forschungsgemeinschaft | the claimant's own data (Balezin)] [https://doi.org/10.1063/1.5026556]
@@ -123,19 +120,9 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - – Have the courage to use your own reason") — Immanuel Kant, 1784 Pauca sed matura, („Few, but ripe“), Carl Friedrich Gauß, 1796 🇬🇧 Call for Collaboration & Validation This framework combines thermodynamics and frequency technology to physically explain the function of the Great Pyramid and the Nile Paradox of mummification. [theory | Joerg Seidl 2026] [https://doi.org/10.5281/zenodo.22040624]
   (+17 more in the knowledge base)
 
-BACKGROUND (true to the page; no experiment in the sentence):
-No sentence I read passed the logic checks -- from the pages, NOT verified:
-- The experiments use a pyramidal structure (PS). [https://doi.org/10.4236/ns.2021.1312046]
-- The Giza pyramids of Egypt have been the subject of much research. [https://pubmed.ncbi.nlm.nih.gov/15332499/]
-- The controls were kept in the usual rat cages while the 'test group' within a wooden pyramid (18" x 28.25" x 26.9"). [https://pubmed.ncbi.nlm.nih.gov/10225034/]
-
-KNOWLEDGE BASE: 295 fact(s) from 145 source(s) kept between runs (0 new this run, 0 written to the file); 55 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 335 fact(s) from 176 source(s) kept between runs (0 new this run, 0 written to the file); 59 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Effect of housing rats within a pyramid on stress parameters -- https://pubmed.ncbi.nlm.nih.gov/15332499/ [paper (pubmed: great pyramid), depth 0, 7 claim(s), 5 verified, guard suspicious]
-2. Potential Power of the Pyramidal Structure V: Seasonal Changes in the Periodicity of Diurnal Variation of Biosensors Caused by Entanglement Due to Pyramid Effects -- https://doi.org/10.4236/ns.2021.1312046 [paper (openalex: seed list), depth 0, 5 claim(s), 2 verified, guard suspicious]
-3. Biological phenomena within a pyramid model--a preliminary study on wound healing -- https://pubmed.ncbi.nlm.nih.gov/10225034/ [paper (pubmed: great pyramid), depth 0, 3 claim(s), 1 verified, guard suspicious]
-4. Pyramid Shape Power as a New Halal-compliant Food Preservation and Packaging Technique -- https://doi.org/10.1016/j.sbspro.2014.01.1124 [paper (openalex: seed list), depth 0, 0 claim(s), 0 verified, guard suspicious]
-5. Redirecting -- https://linkinghub.elsevier.com/retrieve/pii/135901899190211Y [paper page (an index knows it by title only), depth 0, 0 claim(s), 0 verified, guard suspicious]
+(no page was successfully read)
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-133352-pyramid-geometry-great-pyramid-resonance/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-140117-pyramid-geometry-great-pyramid-resonance/journal.jsonl
