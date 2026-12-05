@@ -1,9 +1,8 @@
 QUESTION: Russian pyramids Golod experiments claims and evidence
-run 20261205-151140-russian-pyramids-golod-experiments-claim -- 6 page(s) read (budget 80 / 25.0 min), depth 0, 101.8s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 10.082 (verified 1, unverified 14, rejected 3, new domains 1, primary 6, contradictions resolved 0, dead ends 0, fetch fails 0, time -1.02, evidence value 0.3)
-SMART: 6 paper(s) read as their own source (25 more judged off the question, 25 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 3 skipped from memory (off the question: 1, dead road: 2); 1 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 8 ask(s) to the paper indexes (+15 answered from today's cache, 8 skipped: the index was out of budget); knowledge base: 373 fact(s) from 207 source(s), 1 new this run; asked the title lists with a name from one measured paper: pyramid structure, caestia pyramid
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): crossref:experiment 28 / 0.3 / 0.19; crossref:controlled 1 / 0.0 / 0.00; epmc:plain 2 / 0.0 / 0.27; the lesson moved an ask ahead of the plan's order 20 time(s)
-DAVID: Daat (the JEPA) has lived 4544 moment(s), 2594 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): papers 0.70 over 31; Hod turned back from 4 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 4 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.87, the vanilla twin 0.70, over 400 paper(s))
+run 20261205-151443-russian-pyramids-golod-experiments-claim -- 0 page(s) read (budget 80 / 25.0 min), depth 0, 13.0s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD -0.130 (verified 0, unverified 0, rejected 0, new domains 0, primary 0, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.13)
+SMART: 0 paper(s) read as their own source (0 more judged off the question, 30 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 3 skipped from memory (off the question: 1, dead road: 2); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+22 answered from today's cache, 6 skipped: the index was out of budget); knowledge base: 373 fact(s) from 207 source(s), 0 new this run; asked the title lists with a name from one measured paper: pyramid structure, caestia pyramid
+DAVID: Daat (the JEPA) has lived 4545 moment(s), 2594 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): none sensed; Hod turned back from 4 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 4 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.87, the vanilla twin 0.70, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 10 sentence(s) from 5 source(s), 5 independent group(s): 3 for, 3 against, 4 with no direction; strongest grade: controlled
@@ -29,7 +28,7 @@ S3 מימרא: A.V. Ashikhmin 2021 [anecdote | says there is an effect]
    קושיא: S4 Edward H. Adelson et al. 1987 says the opposite
    => תיובתא (a named party measured the opposite with a control (S1))
 S4 מימרא: Edward H. Adelson et al. 1987 [anecdote | says there is none]
-   - Unlike ordinary pyramids, there is no increase in the number of samples needed to represent an image, and the sampling functions are identical to the basis functions. [anecdote | against the claim | Edward H. Adelson et al. 1987] [https://doi.org/10.1364/oam.1987.wl6] (new this run)
+   - Unlike ordinary pyramids, there is no increase in the number of samples needed to represent an image, and the sampling functions are identical to the basis functions. [anecdote | against the claim | Edward H. Adelson et al. 1987] [https://doi.org/10.1364/oam.1987.wl6]
    קושיא: said, not measured: no test and no number in the sentence
    קושיא: S3 A.V. Ashikhmin 2021 says the opposite
    => תיקו (open: not measured)
@@ -44,23 +43,9 @@ MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against)
 COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - The value of both top holding companies and their subsidiaries fall (rise) around the time of key legislative events suggesting a higher (lower) likelihood that PUHCA would be enacted, supporting the hypothesis that public shareholders benefited from the presence of a controlling shareholder. [theory | Paul G. Mahoney 2010] [https://doi.org/10.2139/ssrn.1687307]
 
-BACKGROUND (true to the page; no experiment in the sentence):
-No sentence I read passed the logic checks -- from the pages, NOT verified:
-- Abstract This article examines aspects of the environmental history of the Russian steppes in the long term and in a comparative framework by focusing on the work of the prominent Russian scientist Vasilii Dokuchaev in response to the drought and harvest failure that afflicted large parts of the steppes in 1891. [https://doi.org/10.1017/s0080440105000320]
-- A group of persons initiated the publishing of the “Collection of the Russian Historical Society” in 148 volumes and the “Russian Biographical Dictionary” in 25 volu­mes. [https://doi.org/10.22204/2587-8956-2020-098-01-21-37]
-- In half a century of publishing efforts of a few persons, the Society has laid the foundation of Russian historical science. [https://doi.org/10.22204/2587-8956-2020-098-01-21-37]
-- We have developed a new class of pyramid transform using quadrature mirror filter kernels. [https://doi.org/10.1364/oam.1987.wl6]
-- The Russian Archaeological Society (RAO), established in 1846, played an invaluable role in the development of Russian archaeology and the formation of this branch of knowledge as a science. [https://doi.org/10.47475/2542-0275-2026-11-2-93-110]
-- The study publishes a fragment of the memoirs of the outstanding Russian historian, archaeographer, organizer of the work of a number of scientifi c societies, V. G. Druzhinin, the fragment being written during his administrative exile in Rostov. [https://doi.org/10.47475/2542-0275-2026-11-2-93-110]
-
-KNOWLEDGE BASE: 373 fact(s) from 207 source(s) kept between runs (1 new this run, 1 written to the file); 25 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 373 fact(s) from 207 source(s) kept between runs (0 new this run, 0 written to the file); 30 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. THE RUSSIAN ARCHAEOLOGICAL SOCIETY IN THE MEMOIRS OF V.G. DRUZHININ -- https://doi.org/10.47475/2542-0275-2026-11-2-93-110 [paper (crossref: russian pyramids historical society experiment), depth 0, 5 claim(s), 0 verified, guard suspicious]
-2. QMF pyramids: a new class of orthogonal pyramid transform -- https://doi.org/10.1364/oam.1987.wl6 [paper (crossref: russian pyramids historical society experiment), depth 0, 4 claim(s), 1 verified, guard suspicious]
-3. Publishing of the Russian Historical Society -- https://doi.org/10.22204/2587-8956-2020-098-01-21-37 [paper (crossref: russian pyramids historical society experiment), depth 0, 3 claim(s), 0 verified, guard suspicious]
-4. The Oldest Monument of Russian Travel -- https://doi.org/10.2307/3678151 [paper (crossref: russian pyramids historical society controlled), depth 0, 3 claim(s), 0 verified, guard suspicious]
-5. Pyramids and basements. -- https://doi.org/10.1121/1.3508236 [paper (crossref: russian pyramids historical society experiment), depth 0, 2 claim(s), 0 verified, guard suspicious]
-6. THE ENVIRONMENTAL HISTORY OF THE RUSSIAN STEPPES: VASILII DOKUCHAEV AND THE HARVEST FAILURE OF 1891 -- https://doi.org/10.1017/s0080440105000320 [paper (crossref: russian pyramids historical society experiment), depth 0, 1 claim(s), 0 verified, guard suspicious]
+(no page was successfully read)
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-151140-russian-pyramids-golod-experiments-claim/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-151443-russian-pyramids-golod-experiments-claim/journal.jsonl
