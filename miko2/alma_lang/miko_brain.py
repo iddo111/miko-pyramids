@@ -213,7 +213,14 @@ class MikoBrain:
         self._journal: deque = deque(maxlen=64)
         self.mode_hb = "awake"
 
-        self._clock = clock if clock is not None else self.cal.now
+        # Iddo 05.12.2026: "היא לא עמדה על סיני" -- no Shabbat or holiday rest in an AI brain. The calendar organ
+        # still senses night and the time of day; from the real clock its rest flag is not passed on (measured
+        # that day: all 17 steps of a run answered 'shabbat:listen-only', nothing ranked, nothing learned).
+        # A clock handed in by a caller (the tests, a lab) is used as it is. MIKO_REST=1 = the old rule.
+        if clock is not None or os.environ.get("MIKO_REST") == "1":
+            self._clock = clock if clock is not None else self.cal.now
+        else:
+            self._clock = lambda: dict(self.cal.now(), shabbat=False, rest_kind=None)
         self._ckpt_path = None
         self._edit_log = None
         self._ckpt_min_s = float(ckpt_min_s)

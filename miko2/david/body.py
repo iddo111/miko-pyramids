@@ -11,6 +11,21 @@ Novel:   the David 3 body for a search worm: eleven brains (ten sefirot + Daat),
 Who learns with cells here: daat (JEPA), hod (turn back), netzach (go somewhere new), tiferet (the balance).
 The other seven are the etzmind tree stages (code + trust tables); here they get a file, a counter and a switch.
 
+05.12.2026 (claude-fable-5-2, Iddo "במיוחד ג'פה"):
+  * the lived moments (moments.jsonl) are the memory and the weight files are a cache: with no weight file (a
+    fresh cloud checkout never commits them) every kept moment is lived again in order and the same weights
+    come back. The cloud MIKO was born on a Shabbat under the old rest rule: 1739 moments waited, Daat was zero.
+  * no Shabbat rest (Iddo that day: "היא לא עמדה על סיני").
+  * Daat also predicts "this page will carry a measurement" (Y_EVID); papers are moments too (the title is the
+    link, the abstract is the page). Daat moves a waiting paper ahead ONLY when she is sure of it (a score
+    above what she gave to 95 of 100 papers that then gave nothing) and ONLY while her own running exam says so: every paper is scored before it is learned, and her score
+    must separate the papers that gave a verified sentence better than the vanilla twin does (title words
+    shared with the question). Measured 05.12 on the first 75 real papers: her 0.85, the twin 0.73 -- what she
+    has is the rest of a series whose first papers measured something ("... Pyramidal Structure II, III, IV");
+    for a title of a kind never met her score is noise, so such a paper keeps the index's place.
+  * Hod turns back from a road that gave nothing (a page with no sentence), not only from a fetch that failed;
+    one turned-back road in ten is walked anyway, so a road that changed is learned again.
+
 Switches (David 3 style):  <home>/ctl/SILENCE-<brain>   <home>/ctl/LEARN-OFF-<brain>   <home>/ctl/RL-OFF-<brain>
   or per process: MIKO_SILENCE=daat,hod  MIKO_LEARN_OFF=...  MIKO_RL_OFF=...
 Env: MIKO_DAVID=1 turns the body on (door_search hooks). MIKO_DAVID_FROZEN=1 = no learning, no writes (exams).
@@ -20,6 +35,7 @@ import json
 import os
 import shutil
 import time
+import zlib
 
 import numpy as np
 
@@ -27,10 +43,16 @@ from . import cells as C
 
 BRAINS = ("keter", "chochmah", "binah", "daat", "chesed", "gevurah", "tiferet", "netzach", "hod", "yesod", "malchut")
 CODE = 2048                      # Daat's page code (what a page is about)
-Y_ALIVE, Y_CLAIMS, Y_VERIFIED, Y_NEW = CODE, CODE + 1, CODE + 2, CODE + 3
-DAAT_IN, DAAT_OUT = 8192, CODE + 4
+Y_ALIVE, Y_CLAIMS, Y_VERIFIED, Y_NEW, Y_EVID = CODE, CODE + 1, CODE + 2, CODE + 3, CODE + 4
+DAAT_IN, DAAT_OUT = 8192, CODE + 5
 LEG_IN = 2048
 HOD_P, HOD_EVIDENCE = 0.80, 4    # turn back when p(fail) >= HOD_P and the domain was met >= HOD_EVIDENCE times
+HOD_P_NOTHING = float(os.environ.get("MIKO_HOD_NOTHING", "0.90"))   # ... or p(fail) + p(no sentence) >= this
+HOD_EXPLORE = 10                 # one turned-back road in this many is walked anyway
+RELIVE_CAP = 20000               # the newest moments lived again when the weights are rebuilt
+LEDGER_BYTES = 24 * 1024 * 1024  # the ledger lives in the repo: past this only the newest RELIVE_CAP moments stay
+PAPER_EXAM_KEEP, PAPER_EXAM_MIN, PAPER_EXAM_POS = 400, 40, 5     # Daat's running exam on papers (see rank_papers)
+PAPER_SURE = 0.2                 # she moves a waiting paper ahead only when she is sure of it: never under this
 ALPHA0, ALPHA_MAX = 0.25, 0.60
 MOMENTS_CAP = 60000
 
@@ -38,10 +60,10 @@ _BODY = None
 
 
 def _shabbat_now():
-    """MIKO's own law (her calendar organ): on Shabbat and holidays she listens, she does not learn.
-    What she lived is kept and learned after havdalah. Calendar unreadable = treated as Shabbat (her rule).
-    MIKO_DAVID_LAB=1 is for lab copies only (the builder's bench, never her living state)."""
-    if os.environ.get("MIKO_DAVID_LAB") == "1":
+    """Iddo 05.12.2026: "היא לא עמדה על סיני" -- no Shabbat or holiday rest in an AI brain. Always False.
+    What waited from the days of the old rule (moments-pending.jsonl) is learned at the next opening.
+    MIKO_REST=1 brings the old rule back (her calendar organ; unreadable = rest)."""
+    if os.environ.get("MIKO_REST") != "1" or os.environ.get("MIKO_DAVID_LAB") == "1":
         return False
     try:
         from alma_lang.calendar import Calendar
@@ -52,6 +74,16 @@ def _shabbat_now():
 
 def get():
     return _BODY
+
+
+def _auc(scores, labels):
+    """the chance that a paper WITH the thing got a higher score than one without (a tie counts half).
+    None when one of the two kinds is missing."""
+    pos = [s for s, l in zip(scores, labels) if l]
+    neg = [s for s, l in zip(scores, labels) if not l]
+    if not pos or not neg:
+        return None
+    return sum((a > b) + 0.5 * (a == b) for a in pos for b in neg) / float(len(pos) * len(neg))
 
 
 def _flags(env_name):
@@ -75,9 +107,14 @@ class Body:
         self.S = {"alpha": ALPHA0, "base": 0.5, "n_pages": 0, "df": [0] * CODE,
                   "brains": {b: {"life": 0} for b in BRAINS}, "born": time.strftime("%Y-%m-%d %H:%M:%S")}
         self.listen_only = False
+        self._reliving = False
+        self._pending_done = None
+        self.relived = 0
         if self.explore:
             self._take_lock()
         self._load()
+        if self._no_weights and not twin:
+            self._relive()
         if self.explore:
             self.listen_only = _shabbat_now()
             if not self.listen_only:
@@ -99,6 +136,9 @@ class Body:
     def _take_lock(self):
         try:
             import fcntl
+        except ImportError:                     # no flock on this system (a Windows bench): one writer is assumed
+            return
+        try:
             self._lock = open(os.path.join(self.home, ".lock"), "a+")
             fcntl.flock(self._lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         except Exception:                       # another MIKO (or her night) is learning: this run only reads
@@ -113,9 +153,45 @@ class Body:
                 self.S.update(json.load(fh))
         for b in BRAINS:
             self.S["brains"].setdefault(b, {"life": 0})
+        got = []
         for sh in (self.daat, self.hod, self.netzach):
-            sh.load(self.src)
+            try:
+                got.append(bool(sh.load(self.src)))
+            except Exception as e:              # the brain's shape changed (or a torn file): rebuilt from the moments
+                got.append(False)
+                self.log("david_weights_unreadable", brain=sh.name, error=str(e)[:160])
+        self._no_weights = not all(got)
         self.df = np.asarray(self.S["df"], dtype=np.float32)
+
+    def _relive(self):
+        """The lived moments are the memory; the weight files are a cache. With no weight file every kept moment
+        is lived again in the order it happened and the same weights come back. Everything learned starts from
+        zero first, so nothing is learned twice. Returns the number of moments lived again."""
+        p = os.path.join(self.home, "moments.jsonl")
+        for name, sh in (("daat", self.daat), ("hod", self.hod), ("netzach", self.netzach)):
+            setattr(self, name, C.Sheet(sh.name, sh.n_in, sh.n_out, sh.eta_bio, sh.eta_rl))
+        self.S.update({"alpha": ALPHA0, "base": 0.5, "n_pages": 0, "df": [0] * CODE})
+        self.df = np.zeros(CODE, dtype=np.float32)
+        if not os.path.exists(p):
+            return 0
+        from collections import deque
+        with open(p, encoding="utf-8", errors="replace") as fh:
+            lines = deque(fh, maxlen=RELIVE_CAP)
+        t0, n = time.time(), 0
+        self._reliving = True
+        try:
+            for line in lines:
+                try:
+                    m = json.loads(line)
+                except ValueError:
+                    continue
+                self.learn_moment(m)
+                n += 1
+        finally:
+            self._reliving = False
+        self.relived = n
+        self.log("david_relived", moments=n, seconds=round(time.time() - t0, 2))
+        return n
 
     def save(self):
         """every brain writes its own file; body.json holds what is shared; creature.json is the pulse."""
@@ -136,6 +212,7 @@ class Body:
             self.hod.save(self.home)
         if not self.learn_off("netzach"):
             self.netzach.save(self.home)
+        self._no_weights = False
         self.S["df"] = [int(v) for v in self.df]
         self.S["brains"]["daat"]["cells_life"] = self.daat.life
         self.S["brains"]["hod"]["cells_life"] = self.hod.life
@@ -155,6 +232,30 @@ class Body:
                 for m in self.moments:
                     fh.write(json.dumps(m, ensure_ascii=False) + "\n")
             self.moments = []
+            self._trim_ledger()
+        if self._pending_done:                  # what waited is in the ledger now: the waiting list goes
+            try:
+                os.remove(self._pending_done)
+            except OSError:
+                pass
+            self._pending_done = None
+
+    def _trim_ledger(self):
+        """the ledger is committed with the state: past LEDGER_BYTES only the newest RELIVE_CAP moments stay
+        (exactly what a rebuild of the weights lives again), so the repo never meets the host's file limit."""
+        p = os.path.join(self.home, "moments.jsonl")
+        try:
+            if os.path.getsize(p) <= LEDGER_BYTES:
+                return
+            with open(p, encoding="utf-8", errors="replace") as fh:
+                keep = fh.readlines()[-RELIVE_CAP:]
+            tmp = os.path.join(self.home, ".moments.jsonl.%d.tmp" % os.getpid())
+            with open(tmp, "w", encoding="utf-8") as fh:
+                fh.writelines(keep)
+            os.replace(tmp, p)
+            self.log("david_ledger_trimmed", kept=len(keep))
+        except OSError as e:
+            self.log("david_ledger_error", error=str(e)[:160])
 
     def _atomic(self, name, obj):
         tmp = os.path.join(self.home, ".%s.%d.tmp" % (name, os.getpid()))
@@ -189,10 +290,13 @@ class Body:
         return self._sw("SILENCE", brain)
 
     def learn_off(self, brain):
+        if self._reliving:                      # rebuilding the cache from the ledger is not a new lesson
+            return self._sw("LEARN-OFF", brain)
         return (not self.explore) or self.listen_only or self._sw("LEARN-OFF", brain)
 
     def _drain_pending(self):
-        """after havdalah: what she lived while resting is learned now, in the order it happened."""
+        """what she lived while the old rest rule held is learned now, in the order it happened. Each moment's
+        surprise is measured before its lesson, so the list itself is her first learning curve."""
         p = os.path.join(self.home, "moments-pending.jsonl")
         if not os.path.exists(p):
             return
@@ -206,8 +310,9 @@ class Body:
                 m["surprise"] = self.learn_moment(m)
                 self.moments.append(m)
                 n += 1
-        os.replace(p, p + ".drained")
+        self._pending_done = p                  # removed once save() has put these moments in the ledger
         self.count("yesod", drained_after_rest=n)
+        self.log("david_drained", moments=n)
 
     def rl_off(self, brain):
         return self._sw("RL-OFF", brain)
@@ -226,6 +331,8 @@ class Body:
         return {"silence": self.silenced(brain), "learn_off": self._sw("LEARN-OFF", brain), "rl_off": self.rl_off(brain)}
 
     def count(self, brain, **inc):
+        if self._reliving:
+            return
         d = self.S["brains"].setdefault(brain, {"life": 0})
         for k, v in inc.items():
             d[k] = d.get(k, 0) + v
@@ -289,7 +396,8 @@ class Body:
                 y = self.daat.fire(C.code(self.link_feats(u, a, src_title, ov), DAAT_IN), rl=rl)
                 if len(qd):
                     rel[i] = float((y[qd] * idf[qd]).sum() / max(float(idf[qd].sum()), 1e-6))
-                val[i] = float(min(max(y[Y_VERIFIED], 0.0), 1.0))
+                # worth: a page that will carry a verified sentence, or a measurement
+                val[i] = float(min(max(y[Y_VERIFIED], y[Y_EVID], 0.0), 1.0))
             if nz_on and not seen(u):
                 nz[i] = float(min(max(self.netzach.fire(
                     C.code(self.leg_feats(u, depth + 1, src_url), LEG_IN), rl=not self.rl_off("netzach"))[0], 0.0), 1.0))
@@ -320,23 +428,89 @@ class Body:
         dx = C.code(["d:" + C.domain(url)], LEG_IN)
         if self.hod.evidence(dx) < HOD_EVIDENCE:
             return None
-        p = float(self.hod.fire(C.code(self.leg_feats(url, depth, src_url), LEG_IN), rl=not self.rl_off("hod"))[0])
-        if p >= HOD_P:
+        y = self.hod.fire(C.code(self.leg_feats(url, depth, src_url), LEG_IN), rl=not self.rl_off("hod"))
+        p_fail, p_nothing = float(y[0]), float(y[0]) + float(y[1])     # the two ends exclude each other
+        why = None
+        if p_fail >= HOD_P:
+            why = "hod: this road failed before (p=%.2f)" % p_fail
+        elif p_nothing >= HOD_P_NOTHING:
+            why = "hod: this road gave nothing before (p=%.2f)" % min(p_nothing, 1.0)
+        if why and zlib.crc32((url or "").encode("utf-8", "replace")) % HOD_EXPLORE == 0:
+            self.count("hod", walked_anyway=1)  # one road in ten is walked anyway: a road may have changed
+            return None
+        if why:
             self.count("hod", turned_back=1)
-            return "hod: this road failed before (p=%.2f)" % p
-        return None
+        return why
+
+    # ------------------------------------------------------------------ Daat orders the papers that wait
+    @staticmethod
+    def paper_note(question, title, src=""):
+        """a paper's 'link': its title is the anchor, the index that named it is where the link stood."""
+        ql = set(C.tokens(question, 40))
+        return {"anchor": (title or "")[:160], "src_title": ("paper index " + (src or "")).strip()[:160],
+                "src_url": "", "ov": sum(1 for t in C.tokens(title, 12) if t in ql)}
+
+    def paper_exam(self):
+        """Daat's running exam on papers, each scored BEFORE it was learned:
+        (her AUC, the vanilla twin's AUC, papers in the exam, of them with a verified sentence).
+        The AUCs are None until the exam holds enough papers of both kinds."""
+        ex = self.S.get("paper_exam") or []
+        pos = sum(1 for e in ex if e[2])
+        if len(ex) < PAPER_EXAM_MIN or pos < PAPER_EXAM_POS:
+            return None, None, len(ex), pos
+        lab = [e[2] for e in ex]
+        return _auc([e[0] for e in ex], lab), _auc([e[1] for e in ex], lab), len(ex), pos
+
+    def paper_sure(self):
+        """the score above which Daat is sure of a waiting paper (see rank_papers)."""
+        wrong = sorted(e[0] for e in (self.S.get("paper_exam") or []) if not e[2])
+        return max(PAPER_SURE, wrong[int(0.95 * (len(wrong) - 1))]) if wrong else 1.0
+
+    def rank_papers(self, question, papers):
+        """papers: [(url, title, index name)] waiting to be judged. Returns one score per paper: Daat's
+        prediction, from the title alone, that the abstract will carry a verified sentence or a measurement --
+        or 0.0 where she is not sure: a paper she knows nothing of keeps the index's place (measured 05.12: her
+        scores for titles of a kind never met were 0.05-0.2, noise). Sure = a score above what she gave to 95
+        of 100 papers in her exam that then had no verified sentence (and never under PAPER_SURE). None (the
+        index's own order stays) when Daat is silenced, when she is sure of none, or while her running exam on
+        papers she had not yet learned does not beat the vanilla twin (title words shared with the question)."""
+        if self.silenced("daat") or not papers:
+            return None
+        mine, twin, _n, _pos = self.paper_exam()
+        if mine is None or twin is None or mine <= twin:
+            return None
+        rl = not self.rl_off("daat")
+        sure = self.paper_sure()
+        out = []
+        for u, title, src in papers:
+            n = self.paper_note(question, title, src)
+            y = self.daat.fire(C.code(self.link_feats(u, n["anchor"], n["src_title"], n["ov"]), DAAT_IN), rl=rl)
+            v = float(min(max(y[Y_VERIFIED], y[Y_EVID], 0.0), 1.0))
+            out.append(round(v, 4) if v > sure else 0.0)
+        if not any(out):
+            return None
+        self.count("daat", papers_ranked=len(papers), papers_moved_ahead=sum(1 for v in out if v))
+        return out
 
     # ------------------------------------------------------------------ the sensed result of the step (the closed loop)
     def sense(self, question, cand, ok, url=None, title="", claims=(), n_verified=0, new_domain=False, error=None,
-              run=None):
+              run=None, n_measured=None, kind=None, page_text=None):
+        """kind="paper": a paper read from an index (no fetch): its title was the link, its abstract is the page
+        (page_text). Only Daat learns from it. n_measured: verified sentences that carry a measurement
+        (None = not sensed)."""
         dv = cand.get("dv") or {}
         m = {"t": time.strftime("%Y-%m-%d %H:%M:%S"), "run": run, "q": (question or "")[:300],
              "url": cand.get("url"), "final_url": url, "depth": cand.get("depth", 0),
              "anchor": dv.get("anchor", ""), "src_title": dv.get("src_title", ""), "src_url": dv.get("src_url", ""),
              "ov": dv.get("ov", 0), "pp": dv.get("pp"), "dp": dv.get("dp"),
              "ok": bool(ok), "error": (error or "")[:120] if not ok else None,
-             "title": (title or "")[:200], "claims": " ".join(claims or ())[:900],
+             "title": (title or "")[:200],
+             "claims": (page_text if page_text is not None else " ".join(claims or ()))[:900],
              "n_claims": len(claims or ()), "n_verified": int(n_verified or 0), "new_domain": bool(new_domain)}
+        if n_measured is not None:
+            m["n_measured"] = int(n_measured)
+        if kind:
+            m["kind"] = kind
         m["surprise"] = self.learn_moment(m)
         if self.explore:
             self.moments.append(m)
@@ -347,6 +521,8 @@ class Body:
         Returns Daat's surprise (1 - cos of predicted and real page code), measured BEFORE the lesson."""
         ok = bool(m.get("ok"))
         good = 1.0 if ok and m.get("n_verified", 0) > 0 else 0.0
+        paper = m.get("kind") == "paper"
+        daat_only = daat_only or paper          # no road was walked to a paper: the legs learn nothing from it
         x = C.code(self.link_feats(m.get("url") or "", m.get("anchor"), m.get("src_title"), m.get("ov", 0)), DAAT_IN)
         rl = not self.rl_off("daat")
         target = np.zeros(DAAT_OUT, dtype=np.float32)
@@ -359,9 +535,20 @@ class Body:
             target[Y_CLAIMS] = 1.0 if m.get("n_claims", 0) > 0 else 0.0
             target[Y_VERIFIED] = good
             target[Y_NEW] = good if m.get("new_domain") else 0.0
+            if m.get("n_measured") is not None:
+                target[Y_EVID] = 1.0 if m["n_measured"] > 0 else 0.0
+            else:                               # a moment from before this sense existed: it teaches nothing there
+                mask = np.ones(DAAT_OUT, dtype=np.float32)
+                mask[Y_EVID] = 0.0
             pred = self.daat.fire(x, rl=rl)
             surprise = round(1.0 - C.cos(pred[:CODE], target[:CODE]), 4)
-        else:                                   # a failed fetch: the page was never seen, only the four facts were
+            if paper and not self._reliving and not self.learn_off("daat"):
+                # her exam: what she said of this paper before the lesson, the vanilla twin's guess, what came
+                ex = self.S.setdefault("paper_exam", [])
+                ex.append([round(float(min(max(pred[Y_VERIFIED], pred[Y_EVID], 0.0), 1.0)), 4),
+                           int(m.get("ov") or 0), int(good)])
+                del ex[:-PAPER_EXAM_KEEP]
+        else:                                   # a failed fetch: the page was never seen, only the facts were
             mask = np.zeros(DAAT_OUT, dtype=np.float32)
             mask[CODE:] = 1.0
         if not self.learn_off("daat"):
@@ -369,6 +556,8 @@ class Body:
             if ok:
                 self.df[yi] += 1
                 self.S["n_pages"] += 1
+            if paper:
+                self.count("daat", papers_lived=1)
         if daat_only:
             return surprise
         if not self.learn_off("hod"):

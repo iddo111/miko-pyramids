@@ -2,3 +2,8 @@
 *.pyc
 __pycache__/
 miko2/runs/
+# the David body: the lived moments (moments.jsonl) are the memory and are committed; the weight files are a
+# cache rebuilt from them (67 MB a file: never committed)
+state/david/*.npz
+state/david/twin/
+state/david/.*.tmp*

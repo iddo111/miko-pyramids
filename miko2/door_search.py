@@ -3008,6 +3008,31 @@ def _subject_phrases(question, seeds=()):
     return uniq[:4]
 
 
+def _surprise(state, sp, what):
+    """Daat's surprise in this run (her prediction error, measured before each lesson), kept for the report."""
+    if isinstance(sp, (int, float)):
+        d = state.setdefault("daat_surprise", {})
+        n, tot = d.get(what) or (0, 0.0)
+        d[what] = [n + 1, tot + float(sp)]
+
+
+def _sense_paper(dv, state, cand, work, res, run_dir, claims=(), n_verified=0, n_measured=0):
+    """the closed loop of Daat on papers: before the judge read it, Daat predicted this paper from its title;
+    now the judge's verdict and the grader's count come back as the lived moment (kind 'paper')."""
+    if dv is None:
+        return
+    try:
+        if not cand.get("dv"):
+            cand["dv"] = dv.paper_note(state["question"], work.get("title") or "", work.get("src") or "")
+        sp = dv.sense(state["question"], cand, True, url=res["url"], title=res["title"], claims=claims,
+                      n_verified=n_verified, new_domain=False, run=os.path.basename(run_dir),
+                      n_measured=n_measured, kind="paper", page_text=(work.get("abstract") or "")[:900])
+        log_event(run_dir, "daat", url=res["url"], surprise=sp, paper=True)
+        _surprise(state, sp, "paper")
+    except Exception as e:
+        log_event(run_dir, "david_error", where="sense_paper", error=str(e)[:200])
+
+
 def _queue_works(state, run_dir, limit=WORKS_PER_REFILL):
     """the next papers from the pool -> seed items that pop before graph links (right behind the top seeds
     already waiting). A paper is dropped when its words do not pass the gate, or when the knowledge base
@@ -3021,6 +3046,24 @@ def _queue_works(state, run_dir, limit=WORKS_PER_REFILL):
         at += 1
     n = looked = 0
     skip = {"seen": 0, "words": 0, "kb_off_topic": 0}
+    _dv = _david(run_dir)
+    if _dv is not None and len(pool) > 1:
+        # Daat (the JEPA) may move ahead a waiting paper she is sure of: from the title alone she predicts
+        # whether the abstract will carry a verified sentence or a measurement. A paper she is not sure of keeps
+        # the index's place, and she moves nothing while her own running exam does not beat the vanilla twin
+        try:
+            _sc = _dv.rank_papers(q, [(it["w"].get("url") or "", it["w"].get("title") or "",
+                                       it["w"].get("src") or "") for it in pool])
+            if _sc:
+                _ord = sorted(range(len(pool)), key=lambda i: (-_sc[i], i))
+                _moved = sum(1 for pos, i in enumerate(_ord[:limit]) if i != pos)
+                state["daat_moved"] = state.get("daat_moved", 0) + sum(1 for v in _sc if v)
+                log_event(run_dir, "daat_papers", waiting=len(pool), moved_into_next=_moved,
+                          first=[{"title": (pool[i]["w"].get("title") or "")[:70], "score": _sc[i]}
+                                 for i in _ord[:3]])
+                pool[:] = [pool[i] for i in _ord]
+        except Exception as e:
+            log_event(run_dir, "david_error", where="rank_papers", error=str(e)[:200])
     while pool and n < limit:
         it = pool.pop(0)
         w = it["w"]
@@ -3037,6 +3080,8 @@ def _queue_works(state, run_dir, limit=WORKS_PER_REFILL):
         item = _seed_item(w["url"], it.get("reason") or "paper", q, w.get("title") or "", True)
         item["work"] = w
         item["arm"] = it.get("arm")
+        if _dv is not None:
+            item["dv"] = _dv.paper_note(q, w.get("title") or "", w.get("src") or "")
         state["seed_queue"].insert(at, item)
         at += 1
         n += 1
@@ -3547,7 +3592,8 @@ def _david(run_dir=None):
             _DAVID = _B.Body.open(log=(lambda kind, **f: log_event(run_dir, kind, **f)) if run_dir else None)
             if run_dir:
                 log_event(run_dir, "david_body", explore=_DAVID.explore, listen_only=_DAVID.listen_only,
-                          moments_lived=_DAVID.daat.life, alpha=round(float(_DAVID.S["alpha"]), 3),
+                          moments_lived=_DAVID.daat.life, relived=getattr(_DAVID, "relived", 0),
+                          alpha=round(float(_DAVID.S["alpha"]), 3),
                           silenced=[b for b in _B.BRAINS if _DAVID.silenced(b)],
                           rl_off=[b for b in _B.BRAINS if _DAVID.rl_off(b)])
         except Exception as e:
@@ -3611,6 +3657,7 @@ def door_crawl(D, page_cap=None, stop_fn=None):
                 log_event(run_dir, "work_off_topic", url=res["url"], title=res["title"][:120], why=_why_rel,
                           ask=cand.get("arm"))
                 _arm_reward(state, cand, 0.0)
+                _sense_paper(_dv, state, cand, work, res, run_dir, claims=(), n_verified=0, n_measured=0)
                 continue
             sn["works_read"] = sn.get("works_read", 0) + 1
         else:
@@ -3631,7 +3678,7 @@ def door_crawl(D, page_cap=None, stop_fn=None):
                 log_event(run_dir, "skip_kb_off_topic", url=cand["url"])
                 continue
 
-            if _dv is not None:
+            if _dv is not None and not cand.get("paper_page"):   # a paper judged on the question is always opened
                 try:
                     _why = _dv.turn_back(cand["url"], cand.get("depth", 0), (cand.get("dv") or {}).get("src_url", ""))
                 except Exception as e:
@@ -3639,6 +3686,7 @@ def door_crawl(D, page_cap=None, stop_fn=None):
                     log_event(run_dir, "david_error", where="hod", error=str(e)[:200])
                 if _why:
                     log_event(run_dir, "skip_hod", url=cand["url"], why=_why)
+                    state["hod_skips"] = state.get("hod_skips", 0) + 1
                     continue
 
             if smart and _smart("WORKS") and urllib.parse.urlparse(cand["url"]).netloc == "api.openalex.org":
@@ -3826,6 +3874,8 @@ def door_crawl(D, page_cap=None, stop_fn=None):
             # a paper: no link was followed and nothing was fetched, so the link brains, the road prior and
             # Hod learn nothing from it; the ask that brought it gets the credit
             _arm_reward(state, cand, ev_value)
+            _sense_paper(_dv, state, cand, work, res, run_dir, claims=[c for c in claims if isinstance(c, str)],
+                         n_verified=n_verified, n_measured=n_measured)
             if n_measured:
                 _queue_paper_page(state, work, cand, run_dir)  # the full text of an experiment is read next
                 _learn_phrases(state, work.get("title") or "", work.get("url") or cand["url"], run_dir)
@@ -3861,8 +3911,10 @@ def door_crawl(D, page_cap=None, stop_fn=None):
             try:
                 _sp = _dv.sense(state["question"], cand, True, url=res["url"], title=res["title"],
                                 claims=[c for c in claims if isinstance(c, str)], n_verified=n_verified,
-                                new_domain=new_domain, run=os.path.basename(run_dir))
+                                new_domain=new_domain, run=os.path.basename(run_dir),
+                                n_measured=(n_measured if smart else None))
                 log_event(run_dir, "daat", url=res["url"], surprise=_sp)
+                _surprise(state, _sp, "web")
             except Exception as e:
                 log_event(run_dir, "david_error", where="sense", error=str(e)[:200])
         _trust_update(state, cand, guide_reward, run_dir,
@@ -4131,11 +4183,23 @@ def door_finish(D, bonus=0.0, synthesis=None, extra=None):
     mind_res = _commit_mind("end")
     _STATE["mind"] = None
     _dv = _david(run_dir)
+    david_rep = None
     if _dv is not None:
         try:
             _dv.close(state["run_id"], {"pages": len(state["pages_read"]), "rejected": rp["rejected_claims"]})
-            log_event(run_dir, "david_saved", explore=_dv.explore, listen_only=_dv.listen_only,
-                      moments_lived=_dv.daat.life, alpha=round(float(_dv.S["alpha"]), 3))
+            _mine, _twin, _n_ex, _pos = _dv.paper_exam()
+            _sur = state.get("daat_surprise") or {}
+            david_rep = {
+                "moments_lived": _dv.daat.life, "papers_lived": _dv.S["brains"]["daat"].get("papers_lived", 0),
+                "relived": getattr(_dv, "relived", 0), "alpha": round(float(_dv.S["alpha"]), 3),
+                "silenced": [b for b in ("daat", "hod") if _dv.silenced(b)],
+                "hod_turned_back": state.get("hod_skips", 0), "papers_moved_ahead": state.get("daat_moved", 0),
+                "surprise": {k: [v[0], round(v[1] / max(v[0], 1), 3)] for k, v in _sur.items()},
+                "paper_exam": {"daat": (round(_mine, 3) if _mine is not None else None),
+                               "twin": (round(_twin, 3) if _twin is not None else None),
+                               "papers": _n_ex, "with_verified": _pos,
+                               "daat_leads": bool(_mine is not None and _twin is not None and _mine > _twin)}}
+            log_event(run_dir, "david_saved", explore=_dv.explore, listen_only=_dv.listen_only, **david_rep)
         except Exception as e:
             log_event(run_dir, "david_error", where="close", error=str(e)[:200])
     top_pages = sorted(state["pages_read"],
@@ -4162,6 +4226,8 @@ def door_finish(D, bonus=0.0, synthesis=None, extra=None):
     }
     if smart_rep:
         report["smart"] = smart_rep
+    if david_rep:
+        report["david"] = david_rep
     report.update(extra or {})
     with open(os.path.join(run_dir, "report.json"), "w", encoding="utf-8") as fh:
         json.dump(report, fh, ensure_ascii=False, indent=2)
@@ -4237,6 +4303,28 @@ def render_report_text(report):
                         % ", ".join(sm["learned_phrases"])) if sm.get("learned_phrases") else "")
                       + (("; asked the title lists with a name from one measured paper: %s"
                           % ", ".join(sm["titled_phrases"])) if sm.get("titled_phrases") else "")))
+    dv = report.get("david")
+    if dv:
+        ex, sur = dv.get("paper_exam") or {}, dv.get("surprise") or {}
+        if ex.get("daat") is None or ex.get("twin") is None:
+            order = ("the index's own (Daat's exam holds %d paper(s), %d with a verified sentence: too few to judge "
+                     "her)" % (ex.get("papers", 0), ex.get("with_verified", 0)))
+        elif ex.get("daat_leads"):
+            order = ("the index's own, and Daat moved ahead %d paper(s) she was sure of (in her exam on papers she "
+                     "had not yet learned she scored %.2f, the vanilla twin %.2f, over %d paper(s))"
+                     % (dv.get("papers_moved_ahead", 0), ex["daat"], ex["twin"], ex.get("papers", 0)))
+        else:
+            order = ("the index's own (in her exam on papers she had not yet learned Daat scored %.2f, the vanilla "
+                     "twin %.2f, over %d paper(s): she moves nothing)" % (ex["daat"], ex["twin"], ex.get("papers", 0)))
+        out.append("DAVID: Daat (the JEPA) has lived %d moment(s), %d of them papers%s; her surprise this run (how far "
+                   "a page was from what she predicted before it was opened; 1.0 = no idea): %s; Hod turned back "
+                   "from %d road(s) that gave nothing before; order of the waiting papers: %s%s"
+                   % (dv.get("moments_lived", 0), dv.get("papers_lived", 0),
+                      (" (the weights were rebuilt from %d kept moment(s))" % dv["relived"]) if dv.get("relived") else "",
+                      ", ".join("%s %.2f over %d" % (("web pages" if k == "web" else "papers"), v[1], v[0])
+                                for k, v in sorted(sur.items(), reverse=True)) or "none sensed",
+                      dv.get("hod_turned_back", 0), order,
+                      ("; SILENCED this run: %s" % ", ".join(dv["silenced"])) if dv.get("silenced") else ""))
     out.append("")
     out.append(report["synthesis"])
     out.append("")
