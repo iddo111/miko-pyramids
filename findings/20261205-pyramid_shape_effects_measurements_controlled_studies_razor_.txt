@@ -1,7 +1,7 @@
 [GUARD] ⚠ injection suspected in https://en.wikipedia.org/wiki/Nile (score 0.99: authority(+2.5),zero-width(+1.5),urgency(+1.0),register shift 2.6 bits/char above the text's own average) - fenced as data
 QUESTION: pyramid shape effects measurements controlled studies razor blade food preservation plants
-run 20261205-060855-pyramid-shape-effects-measurements-contr -- 25 page(s) read (budget 80 / 25.0 min), depth 3, 471.8s, stopped by budget [brain=miko logic=True]
-REWARD -0.018 (verified 6, unverified 4, rejected 0, new domains 14, primary 5, contradictions resolved 0, dead ends 21, fetch fails 8, time -4.72)
+run 20261205-073541-pyramid-shape-effects-measurements-contr -- 23 page(s) read (budget 80 / 25.0 min), depth 3, 474.5s, stopped by budget [brain=miko logic=True]
+REWARD 0.455 (verified 6, unverified 4, rejected 0, new domains 13, primary 5, contradictions resolved 0, dead ends 19, fetch fails 8, time -4.75)
 
 Verified (passed the logic checks):
 - Pyramid power is the pseudoscientific belief that the pyramids of ancient Egypt and objects of similar shape can confer a variety of benefits. [https://en.wikipedia.org/wiki/Pyramid_power]
@@ -25,17 +25,17 @@ From the pages, not yet verified:
 6. Ancient Egypt - Wikipedia -- https://en.wikipedia.org/wiki/Ancient_Egypt [evidence link from https://en.wikipedia.org/wiki/Pyramid_power, depth 1, 0 claim(s), 0 verified, guard suspicious]
 7. 北見工業大学学術機関リポジトリ（KIT-R） -- https://kitami-it.repo.nii.ac.jp/records/8407 [guided pick from https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25, depth 1, 0 claim(s), 0 verified, guard suspicious]
 8. 岩手医科大学リポジトリ -- https://iwatemed.repo.nii.ac.jp/records/5666 [guided pick from https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25, depth 1, 0 claim(s), 0 verified, guard suspicious]
-9. 知网节 -- https://oversea.cnki.net/kcms2/article/abstract?v=kYympRBskEop8dWT2-B-RK6SqcOWnAHUaFuta5pVLg44i6imzFpN6FyngT0t0fZka0Z0-0MF1t7uF3ItODE4KCLxmdPDtL2dYfhf5UdwFlFCKJQPdy2W0GF5GuGEhCy8Qj2cyJFixSVq3FJMTD1pK0nogtzXSK902OmHbHiheOs=&uniplatform=OVERSEA&language=EN [guided pick from https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25, depth 1, 0 claim(s), 0 verified, guard clean]
-10. Pyramid Power : Nutrition Today -- https://www.ovid.com/jnls/nutritiontodayonline/abstract/00017285-199403000-00011~pyramid-power?redirectionsource=fulltextview [guided pick from https://api.openalex.org/works?search=pyramid%20power&per-page=25, depth 1, 0 claim(s), 0 verified, guard suspicious]
+9. 知网节 -- https://oversea.cnki.net/kcms2/article/abstract?v=kYympRBskErPMFnVY-u3qkAY80pu61natjRzAMsswkqZvJJrY-kKyshGfPPeiHhS4qO3EoaasPSSCeId5-Wnha7vo3EoUXCY0oit9uYklQNOK4N-3zqfWnPM7krTMvDiW-nwwHiDPeCvewcgWe6cYcte9NMEIzappgQbm5TLYco=&uniplatform=OVERSEA&language=EN [guided pick from https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25, depth 1, 0 claim(s), 0 verified, guard clean]
+10. Checking your browser... -- https://pubmed.ncbi.nlm.nih.gov/1379269/ [guided pick from https://api.openalex.org/works?search=pyramid%20power&per-page=25, depth 1, 0 claim(s), 0 verified, guard suspicious]
 
 -- could not open (8) --
 - https://www.mediawiki.org/wiki/Special:MyLanguage/Parsoid -- robots: disallowed by robots.txt (guided pick from https://en.wikiquote.org/wiki/Ancient_Egypt)
 - https://www.sciencedirect.com/science/article/pii/S1877042814011410/pdf -- robots: disallowed by robots.txt (seed: openalex)
 - https://arxiv.org/search/?query=great+pyramid+electromagnetic&searchtype=all -- robots: disallowed by robots.txt (seed: extra-seed)
-- https://www.ieice.org/ken/paper/20181018y16e/eng/ -- HTTP 405 (guided pick from https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25)
-- https://inis.iaea.org/search/search.aspx?orig_q=RN:42057558 -- HTTP 403 (guided pick from https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25)
 - https://doi.org/10.21608/bvmj.2024.270643.1789 -- <urlopen error timed out> (guided pick from https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25)
-- https://doi.org/10.1177/1745691610369474 -- HTTP 403 (guided pick from https://api.openalex.org/works?search=pyramid%20power&per-page=25)
+- https://doi.org/10.1111/ele.13508 -- HTTP 403 (guided pick from https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25)
+- https://www.ieice.org/ken/paper/20181018y16e/eng/ -- HTTP 405 (guided pick from https://api.openalex.org/works?search=pyramid%20shape%20effect&per-page=25)
+- https://eric.ed.gov/?id=EJ392469 -- Remote end closed connection without response (guided pick from https://api.openalex.org/works?search=pyramid%20power&per-page=25)
 - https://philpapers.org/rec/JUNTPP -- HTTP 403 (guided pick from https://api.openalex.org/works?search=pyramid%20power&per-page=25)
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-060855-pyramid-shape-effects-measurements-contr/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-073541-pyramid-shape-effects-measurements-contr/journal.jsonl
