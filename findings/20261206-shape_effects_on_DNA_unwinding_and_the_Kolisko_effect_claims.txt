@@ -1,10 +1,9 @@
 QUESTION: shape effects on DNA unwinding and the Kolisko effect claims
-run 20261206-003745-shape-effects-on-dna-unwinding-and-the-k -- 80 page(s) read (budget 80 / 25.0 min), depth 0, 1140.6s, stopped by budget [brain=miko logic=True]
-REWARD 206.294 (verified 48, unverified 223, rejected 29, new domains 2, primary 77, contradictions resolved 0, dead ends 11, fetch fails 2, time -11.41, evidence value 40.0)
-SMART: 79 paper(s) read as their own source (63 more judged off the question, 376 recalled from memory), 1 paper page(s) opened at their own address; 0 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 36 evidence sentence(s) verified of which 26 measured; 0 number check(s) recomputed (0 did not fit); 16 ask(s) to the paper indexes (+35 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 640 fact(s) from 392 source(s), 37 new this run; asked the libraries with names learned from the papers: dna origami, dna polymerase; asked the title lists with a name from one measured paper: shape readout; 2 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
-OPENALEX: 16 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:cites 70 / 21.1 / 0.29; openalex:blind 73 / 18.9 / 0.08; the lesson moved an ask ahead of the plan's order 28 time(s)
-DAVID: Daat (the JEPA) has lived 5696 moment(s), 3694 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.93 over 1, papers 0.64 over 142; Hod turned back from 1 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 127 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.70, the vanilla twin 0.60, over 400 paper(s))
+run 20261206-005828-shape-effects-on-dna-unwinding-and-the-k -- 0 page(s) read (budget 80 / 25.0 min), depth 0, 12.4s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD -0.124 (verified 0, unverified 0, rejected 0, new domains 0, primary 0, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.12)
+SMART: 0 paper(s) read as their own source (0 more judged off the question, 411 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 1 ask(s) to the paper indexes (+36 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 640 fact(s) from 392 source(s), 0 new this run; asked the libraries with names learned from the papers: dna origami, dna polymerase; asked the title lists with a name from one measured paper: petal shape
+OPENALEX: 0 ask(s) this run, limit 20, own key yes
+DAVID: Daat (the JEPA) has lived 5697 moment(s), 3694 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): none sensed; Hod turned back from 1 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 358 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.70, the vanilla twin 0.60, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 234 sentence(s) from 174 source(s), 55 independent group(s): 69 for, 25 against, 140 with no direction; strongest grade: replicated
@@ -35,7 +34,7 @@ SUGYA (every claim, who says it, what is asked against it, what stands)
 S1 מימרא: Julia M. Sidorova et al. 1990-2025 (24 sources) [replicated | says there is an effect | on physics]
    - Moreover, replication track analysis of individual, stretched DNA fibers showed that WRN depletion significantly reduced the speed at which replication forks elongated in vivo after MMS or HU treatment. [replicated | significant | supports the claim | Julia M. Sidorova et al. 2008, University of Washington, funder: U.S. Public Health Service] [https://doi.org/10.4161/cc.7.6.5566]
    - Detailed mechanistic studies indicate that the difference in DNA affinity to the AuNP plays a major role in the different morphology control processes. [controlled | supports the claim | Zidong Wang et al. 2010, University of Illinois Urbana-Champaign, funder: Division of Civil, Mechanical and Manufacturing Innovation] [https://doi.org/10.1021/nl100675p]
-   - Results showed that the relative survival rate of BEAS-2B cells decreased progressively with increasing GEE concentration (decreasing dilution ratios); specifically, a significant reduction was observed from the 1:10 dilution group onwards. [controlled | significant | supports the claim | Mengjuan Pei et al. 2025, Chinese Center For Disease Control and Prevention, funder: National Natural Science Foundation of China] [https://doi.org/10.1002/jat.4891] (new this run)
+   - Results showed that the relative survival rate of BEAS-2B cells decreased progressively with increasing GEE concentration (decreasing dilution ratios); specifically, a significant reduction was observed from the 1:10 dilution group onwards. [controlled | significant | supports the claim | Mengjuan Pei et al. 2025, Chinese Center For Disease Control and Prevention, funder: National Natural Science Foundation of China] [https://doi.org/10.1002/jat.4891]
      (+28 more sentence(s) of this side in the knowledge base)
    קושיא: S4 Klaus Weißhart et al. 1998 measured the opposite [replicated]: “Two monoclonal antibodies whose epitopes map within this region specifically interfered with RPA binding to T antigen but did not affect T-antigen binding to o…”
    קושיא: S5 Louis J. Romano et al. 1981 measured the opposite [replicated]: “However, upon the addition of T7 RNA polymerase and ribonucleoside triphosphates 14% of the product molecules have replication bubbles, all of which are locate…”
@@ -214,8 +213,8 @@ S7 מימרא: David Löf et al. 2007-2020 (4 sources) [controlled | says there 
    כלל ופרט: the claim is general; what was measured is physics only
    => תיקו (open: no blank / empty control run; S4 measured the opposite; S5 measured the opposite; S12 measured the opposite)
 S8 מימרא: Sarah E. May et al. 2018 [controlled | says there is none | on health]
-   - After 24 h of Au-NP treatment, nanoparticles were taken up by cells as agglomerates; however, no influence on cell viability or inflammation was detected. [controlled | against the claim | Sarah E. May et al. 2018, University of Konstanz, funder: Competence Centre for Materials Science and Technology] [https://doi.org/10.1039/c8nr03612h] (new this run)
-   - No increase in ROS production was observed by H2-DCF assay; however, intracellular glutathione levels reduced over time, indicating oxidative stress. [controlled | against the claim | Sarah E. May et al. 2018, University of Konstanz, funder: Competence Centre for Materials Science and Technology] [https://doi.org/10.1039/c8nr03612h] (new this run)
+   - After 24 h of Au-NP treatment, nanoparticles were taken up by cells as agglomerates; however, no influence on cell viability or inflammation was detected. [controlled | against the claim | Sarah E. May et al. 2018, University of Konstanz, funder: Competence Centre for Materials Science and Technology] [https://doi.org/10.1039/c8nr03612h]
+   - No increase in ROS production was observed by H2-DCF assay; however, intracellular glutathione levels reduced over time, indicating oxidative stress. [controlled | against the claim | Sarah E. May et al. 2018, University of Konstanz, funder: Competence Centre for Materials Science and Technology] [https://doi.org/10.1039/c8nr03612h]
    קושיא: one source only: nobody else measured it
    קושיא (קל וחומר): S3 Hazal B Kose et al. 2020 measured the opposite [replicated]: “The observation that unwinding rates are reduced when CMG uncouples from the leading-strand synthesis26,27 indicates that pol ε increases replication fork rate…”
    קושיא (קל וחומר): S6 Ye Eun Rebecca Jeong et al. 2023 measured the opposite [replicated]: “Overall, this work uncovers the significant effect of bulky moiety size and linker type, as well as the lesser impact of aryl group shape, on adducted DNA stru…”
@@ -266,34 +265,9 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - The simulations allow us to characterize the structural changes and the propagation of the elastic energy but also to calculate the associated free energy change upon DNA unwinding up to DNA melting. [theory | Korbinian Liebl et al. 2020, Technical University of Munich, funder: Deutsche Forschungsgemeinschaft] [https://doi.org/10.1371/journal.pone.0232976]
   (+31 more in the knowledge base)
 
-BACKGROUND (true to the page; no experiment in the sentence):
-Verified (passed the logic checks):
-- The strongest genotoxic effect was observed for positively charged Au-NP I. Further analysis of Au-NP I by neutral comet assay, fluorimetric detection of alkaline DNA unwinding assay, and γH2AX staining, revealed that the induced DNA lesions were predominantly alkali-labile sites. [https://doi.org/10.1039/c8nr03612h]
-
-From the pages, not yet verified:
-- There are seven proteins essential for Herpes Simplex Virus Type 1 (HSV-1) DNA replication. [https://scholar.colorado.edu/concern/graduate_thesis_or_dissertations/x920fx00k]
-- The structure and properties of DNA depend on the environment, in particular the ion atmosphere. [https://doi.org/10.1093/nar/gkac445]
-- Here, we investigate how DNA twist -one of the central properties of DNA- changes with concentration and identity of the surrounding ions. [https://doi.org/10.1093/nar/gkac445]
-- DNA dynamics can only be understood by taking into account its complex mechanical behavior at different length scales. [https://doi.org/10.1017/s0033583521000068]
-- At the micrometer level, the mechanical properties of single DNA molecules have been well-characterized by polymer models and are commonly quantified by a persistence length of 50 nm (~150 bp). [https://doi.org/10.1017/s0033583521000068]
-- All three types of Au-NPs induced DNA damage, as detected by alkaline comet assay. [https://doi.org/10.1039/c8nr03612h]
-
-KNOWLEDGE BASE: 640 fact(s) from 392 source(s) kept between runs (37 new this run, 37 written to the file); 376 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 640 fact(s) from 392 source(s) kept between runs (0 new this run, 0 written to the file); 411 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. DNA and Chromosome Damage in BEAS‐2B Cells Following Air‐Liquid Interface Exposure to Whole Gasoline Engine Exhaust -- https://doi.org/10.1002/jat.4891 [paper (openalex: who cites Milda Babonaitė), depth 0, 7 claim(s), 4 verified, guard suspicious]
-2. Differences in MWCNT- and SWCNT-induced DNA methylation alterations in association with the nuclear deposition -- https://doi.org/10.1186/s12989-018-0244-6 [paper (openalex: shape dna unwinding blind), depth 0, 6 claim(s), 0 verified, guard suspicious]
-3. Influence of DNA Binding Dyes on Bare DNA Structure Studied with Atomic Force Microscopy -- https://doi.org/10.1021/ma502537g [paper (openalex: who cites Guillaume Witz), depth 0, 6 claim(s), 1 verified, guard suspicious]
-4. Interplay Between the Helicase-Primase and the Dna Polymerase-Processivity Factor During Herpes Dna Replication -- https://scholar.colorado.edu/concern/graduate_thesis_or_dissertations/x920fx00k [paper (openalex: shape dna unwinding blind), depth 0, 5 claim(s), 1 verified, guard clean]
-5. Twisting DNA by salt -- https://doi.org/10.1093/nar/gkac445 [paper (openalex: shape dna unwinding blind), depth 0, 5 claim(s), 0 verified, guard suspicious]
-6. A molecular view of DNA flexibility -- https://doi.org/10.1017/s0033583521000068 [paper (openalex: shape dna unwinding blind), depth 0, 5 claim(s), 0 verified, guard suspicious]
-7. Transient DNA damage following exposure to gold nanoparticles -- https://doi.org/10.1039/c8nr03612h [paper (openalex: shape dna unwinding blind), depth 0, 5 claim(s), 3 verified, guard suspicious]
-8. Information-driven protein-DNA docking using HADDOCK: it is a matter of flexibility -- https://doi.org/10.1093/nar/gkl412 [paper (openalex: shape dna unwinding blind), depth 0, 5 claim(s), 0 verified, guard suspicious]
-9. Ethanol and NaCl-Induced Gold Nanoparticle Aggregation Toxicity toward DNA Investigated with a DNA/GCE Biosensor -- https://doi.org/10.3390/s23073425 [paper (openalex: shape dna unwinding blind), depth 0, 5 claim(s), 2 verified, guard suspicious]
-10. Superstructure-Dependent Loading of DNA Origami Nanostructures with a Groove-Binding Drug -- https://doi.org/10.1021/acsomega.8b00934 [paper (openalex: shape dna unwinding blind), depth 0, 5 claim(s), 1 verified, guard suspicious]
+(no page was successfully read)
 
--- could not open (2) --
-- https://doi.org/10.1080/07391102.2013.786506 -- HTTP 403 (paper page (an index knows it by title only))
-- https://doi.org/10.3390/s23073425 -- HTTP 403 (paper page (the full text of a paper judged on the question))
-
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261206-003745-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261206-005828-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
