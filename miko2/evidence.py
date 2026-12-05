@@ -207,10 +207,15 @@ _AGAINST_RE = re.compile(
 _FOR_RE = re.compile(
     r"\bsignifican(?:t|tly) (?:\w+ ){0,3}?(?:increase|decrease|improve|reduc|higher|lower|faster|slower|more|less|"
     r"greater|better|enhance|inhibit|longer|shorter|differen|effect|change|delay|prolong|counteract)|"
-    r"(?<!\bto )\b(?:showed|shows|show|demonstrated?|demonstrates|revealed?|reveals|found|observed|produced?|"
+    r"(?<!\bto )\b(?:showed|shows|show|shown|demonstrated?|demonstrates|revealed?|reveals|found|observed|produced?|"
     r"resulted in|led to|exhibited?|indicate[sd]?|confirm(?:ed|s)?|clarified|verified|discovered)\s+(?:that\s+)?"
     r"(?:\w+\s+){0,5}?(?:increase|decrease|improvement|reduction|effects?|difference|enhancement|inhibition|benefit|"
     r"higher|lower|better|longer|slower|faster|existence|phenomenon|power)|"
+    # a result told in words, no number: "we have demonstrated that the incubation ... near the pyramid's apex ...
+    # influences the properties of the protein" (05.12.2026: the abstract of a Scientific Reports paper gave 0 lines)
+    r"\b(?:demonstrated|shown|showed|revealed|found|observed|established)\s+that\s+(?:[\w'’-]+,?\s+){0,30}?"
+    r"(?:influences?|affects?|alters?|changes|modifies|increases|decreases|enhances|reduces|improves|inhibits|"
+    r"accelerates|stimulates|promotes)\b|"
     r"\b(?:was|were|is|are|proved|proven|found to be)\s+(?:\w+\s+)?(?:effective|efficacious|beneficial)\b|"
     r"\bcounteract(?:s|ed)?\b|\bsuccessfully (?:\w+ )?(?:replicat|reproduc|demonstrat|preserv|sharpen|treat)|"
     r"\b(?:became|stayed|remained) (?:sharp|fresh|in good condition)|\bmuch longer than expected\b|"
@@ -642,6 +647,51 @@ def dominant_outcome(text):
         return None
     second = counts[1][0] if len(counts) > 1 else 0
     return counts[0][2] if counts[0][0] >= 3 * second else None
+
+
+# ---- the causal reading of a TITLE: is the question's subject the TREATMENT, and one of the claims' kinds the outcome?
+_TREAT_RE = (r"\b(?P<how>near|under|underneath|beneath|inside|within|below|(?:applied|exposed|exposure|subjected)\s+to|"
+             r"(?:effects?|influence|impact|action)\s+of)\s+(?P<gap>(?:[\w-]+\s+){0,3}?)(?P<head>%s\w*)(?P<after>[\s\S]{0,14})")
+_TREAT_NAME_RE = r"\b%s\w*(?:[\s-]+shaped?)?[\s-]+(?:power|effects?|energy)\b"
+_TREAT_GAP_STOP = frozenset("of on in to for with by from at and or as into onto over than that which".split())
+# after the subject's word: the end, a mark, a joining word, or a word that keeps it an object ('pyramidal
+# structure'). 'pyramidal neurons', 'pyramid schemes', 'a pyramid solar still' are other things.
+_TREAT_AFTER_RE = re.compile(r"^\s*(?:$|[,.:;)\]?!]|(?:structures?|models?|replicas?|on|and|or|for|in|of|as|with|during|"
+                             r"after|upon)\b)", re.I)
+_TREAT_KINDS_NOT = ("physics",)      # a void found 'inside the Great Pyramid' is no test of a claim
+_TREAT_NOT_OBJECTS = frozenset("power energy effect effects shape shapes geometry force field".split())
+# the claim's NAME in a title is not yet a test of it: 'Pyramid Power: A Guide To Healthy Eating' is the food
+# pyramid of the nutrition columns (it carries the name and a health word)
+_TREAT_OTHER_RE = re.compile(r"\b(?:eating|diets?|dietary|nutrition\w*|food guide|food pyramid|servings?)\b", re.I)
+
+
+def subject_is_treatment(title, heads):
+    """RULE (causal; it decides before the small model is asked). A paper's own TITLE says the question's
+    subject was the TREATMENT of a test and names the OUTCOME: something was put near / under / inside the
+    subject or exposed to it, or the title speaks of 'the effect of' it or of 'its effect' ('pyramid effect',
+    'pyramid power'), and the same title names one of the kinds of thing the claims are about (an enzyme, a
+    blade, food, seeds, patients...). Then the paper is a test of the claim, whatever a small model makes of it.
+    Measured 05.12.2026: the 1.7b judge said NO to three experiments on an enzyme kept near a pyramidal
+    structure (one in Scientific Reports) and to 'Pyramid Shape Power as a ... Food Preservation ... Technique'.
+    heads: the question's head words. Returns (the words of the title that say so, the kind) or None."""
+    t = re.sub("[\"'%s%s%s%s%s%s]" % tuple(chr(c) for c in (0x201C, 0x201D, 0x2018, 0x2019, 0xAB, 0xBB)), "",
+               title or "")
+    kinds = [k for k in outcomes_of(t) if k not in _TREAT_KINDS_NOT]
+    if not kinds or _TREAT_OTHER_RE.search(t):
+        return None
+    for h in heads or ():
+        stem = re.sub(r"(?:al|es|s)$", "", (h or "").lower())
+        if len(stem) < 4 or (h or "").lower() in _TREAT_NOT_OBJECTS:
+            continue
+        m = re.search(_TREAT_NAME_RE % re.escape(stem), t, re.I)
+        if m:
+            return " ".join(m.group(0).split()), kinds[0]
+        for m in re.finditer(_TREAT_RE % re.escape(stem), t, re.I):
+            gap = m.group("gap").lower().split()
+            if set(gap) & _TREAT_GAP_STOP or not _TREAT_AFTER_RE.match(m.group("after")):
+                continue
+            return " ".join(("%s %s%s" % (m.group("how"), m.group("gap"), m.group("head"))).split()), kinds[0]
+    return None
 
 
 def confounders(text, outcome=None):

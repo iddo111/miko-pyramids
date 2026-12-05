@@ -323,3 +323,67 @@ def test_a_list_of_hypotheses_to_test_is_a_plan():
     assert ev["grade"] == "theory" and "a plan, not run" in ev["tags"]
     assert EV.not_a_measurement(s) == "a plan, not run"
     assert EV.not_a_measurement("The 12 samples lost 5 % of their weight after 14 days.") is None
+
+
+# ---------------------------------------------------------------- the causal reading of a title
+PYR = ["pyramid", "power"]
+
+
+def test_a_title_that_says_the_subject_was_the_treatment_is_a_test_of_the_claim():
+    """05.12.2026: the small judge said NO to every one of these real titles."""
+    real = {
+        "AFM study of changes in properties of horseradish peroxidase after incubation of its solution near a "
+        "pyramidal structure": "enzyme",
+        "The Effect of Incubation Near an Inverted Pyramidal Structure on Adsorption Properties of an Enzyme": "enzyme",
+        "Atomic Force Microscopy Study of the Effect of an Electric Field, Applied to a Pyramidal Structure, on "
+        "Enzyme Biomolecules": "enzyme",
+        "Effect of housing rats within a pyramid on stress parameters": "health",
+        "Biological phenomena within a pyramid model--a preliminary study on wound healing": "health",
+        "Pyramid Shape Power as a New Halal-compliant Food Preservation and Packaging Technique": "preservation",
+        "CLS-57: Ultra-High-Rigor Protocol for the \"Pyramid Effect\" on Blade Sharpness Retention": "sharpness",
+    }
+    for title, kind in real.items():
+        got = EV.subject_is_treatment(title, PYR)
+        assert got and got[1] == kind, title
+    assert EV.subject_is_treatment("Razor blades kept under a cardboard pyramid: a blinded test", PYR)[0] == \
+        "under a cardboard pyramid"
+    assert EV.subject_is_treatment("Seeds inside Russian pyramids", ["russian", "pyramids"])[1] == "growth"
+    assert EV.subject_is_treatment("Effect of BioGeometry on hepatitis C patients", ["biogeometry", "ibrahim"])
+
+
+def test_another_thing_with_the_same_word_is_not_let_in_by_the_title_rule():
+    for title in (
+            "Effect of ketamine on pyramidal neurons in rats",                    # the subject is not the treatment
+            "Effects of pyramidal tract lesions on motor recovery in rats",       # another thing: a tract
+            "Stress in rats housed under the pyramidal neurons recording rig",
+            "Effect of pyramid-shaped solar still on water evaporation",          # a device of that shape
+            "Techno-Economics of Pyramid Shape Solar-Biomass Hybrid Drying of Nutmeg",
+            "Growth of polyoxomolybdate with a porous pyramidal structure on carbon xerogel",
+            "Living near power lines and childhood leukemia in patients",        # 'power' is no object to be near
+            "Effect of power ultrasound on enzyme activity",
+            "Muon radiography of a void inside the Great Pyramid",                # no outcome of the claims' kinds
+            "Pyramid Power: A Guide To Healthy Eating",                           # the food pyramid of the columns
+            "Pyramid Power: The Building Blocks of Healthy Eating.",
+            "Pyramid Power",                                                      # the name alone names no outcome
+            "The Fortune at the Bottom or the Middle of the Pyramid?"):
+        assert EV.subject_is_treatment(title, PYR) is None, title
+    assert EV.subject_is_treatment("Effect of DNA on enzyme activity", ["shape", "dna"]) is None
+    assert EV.subject_is_treatment("Seeds under a pyramid", []) is None
+    assert EV.subject_is_treatment("", PYR) is None and EV.subject_is_treatment(None, PYR) is None
+
+
+def test_a_result_told_in_words_without_a_number_has_a_direction():
+    """05.12.2026: the abstract of 'AFM study of changes in properties of horseradish peroxidase after incubation
+    of its solution near a pyramidal structure' (Scientific Reports) gave 0 evidence lines: both were 'background'."""
+    s1 = ("Using AFM, we have demonstrated that the incubation of the protein solution either in the vicinity of the "
+          "pyramid's apex or in the center of its base influences the physicochemical properties of the protein "
+          "macromolecules.")
+    s2 = ("Namely, the incubation of the HRP solution in the vicinity of the top of the pyramidal structure has been "
+          "shown to lead to an increase in the efficiency of the HRP adsorption onto mica.")
+    assert EV.polarity_of(s1) == "for" and EV.polarity_of(s2) == "for"
+    ev = EV.grade_claim(s1, s1 + " " + s2, "work", {})
+    assert ev["grade"] == "uncontrolled" and ev["polarity"] == "for" and ev["outcome"] == "enzyme"
+    assert EV.polarity_of("It has not been shown to increase the yield of any crop.") == "against"
+    assert EV.polarity_of("We showed that the pyramid does not affect the sharpness of razor blades.") == "against"
+    assert EV.polarity_of("The study was designed to show that pyramids increase growth.") is None
+    assert EV.polarity_of("It is often said that shape influences water.") is None

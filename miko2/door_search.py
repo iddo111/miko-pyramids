@@ -97,7 +97,8 @@ RUNS_DIR = os.path.join(HERE, "runs")
 # the statistical evidence grader, the number checks in code, the knowledge base with its rules, the finding
 # writer. All of it is switched on by MIKO_SMART=1 (run.sh); without it the door behaves exactly as before.
 # Per-organ switches (set to 0): MIKO_WORKS (papers as their own sources), MIKO_KB (memory between runs),
-# MIKO_SUGYA (the Gemara layout), MIKO_REFILL (ask for more when the frontier runs dry).
+# MIKO_SUGYA (the Gemara layout), MIKO_REFILL (ask for more when the frontier runs dry), MIKO_KNOWN and
+# MIKO_TREAT (the two rules that let a paper in before the small model is asked), MIKO_ARMS (which ask is next).
 # Rollback: unset MIKO_SMART, or restore door_search.py.bak-smart-20261205.
 try:
     import evidence as EV    # noqa: E402
@@ -2974,6 +2975,17 @@ def _words_gate(question, title, text=""):
     return hits >= min(2, len(terms)) and any(_term_in_x(t, sf) for t in terms[:2])
 
 
+def _treatment(question, title):
+    """RULE the subject is the treatment (causal, evidence.subject_is_treatment): the paper's own title says the
+    head of the question was the TREATMENT of a test and names the outcome ('... of horseradish peroxidase after
+    incubation of its solution near a pyramidal structure'). Such a paper is a test of the claim: the small model
+    is not asked, and an older NO of the small model does not hide it. Off: MIKO_TREAT=0.
+    Returns (the words that say so, the kind of outcome) or None."""
+    if not _smart("TREAT"):
+        return None
+    return EV.subject_is_treatment(title or "", _specific_terms(question)[:2])
+
+
 def _on_subject(question, sentence, title=""):
     """the sentence, or the title of its page, names the head of the question."""
     head = _specific_terms(question)[:2]
@@ -3079,7 +3091,7 @@ def _queue_works(state, run_dir, limit=WORKS_PER_REFILL):
         if not _words_gate(q, w.get("title") or "", w.get("abstract") or ""):
             skip["words"] += 1
             continue
-        if kb is not None and kb.judged_off_topic(w["url"], key):
+        if kb is not None and kb.judged_off_topic(w["url"], key) and not _treatment(q, w.get("title")):
             skip["kb_off_topic"] += 1
             continue
         item = _seed_item(w["url"], it.get("reason") or "paper", q, w.get("title") or "", True)
@@ -3144,7 +3156,9 @@ def _title_phrases(title, question):
     ('pyramidal structure', 'pyramid effects'). Classic relevance feedback: no model."""
     terms = _specific_terms(question)
     out = []
-    for part in re.split(r"[^A-Za-z\s-]+", title or ""):          # a name does not cross a comma or a colon
+    # a name does not cross a comma, a colon or a dash ('within a pyramid model--a preliminary study' gave the
+    # name 'pyramid model--a' on 05.12.2026)
+    for part in re.split(r"[^A-Za-z\s-]+|--+|\s-\s", title or ""):
         words = part.split()
         for a, b in zip(words, words[1:]):
             if len(a) < 3 or len(b) < 3 or a.lower() in _PHRASE_STOP or b.lower() in _PHRASE_STOP:
@@ -3611,6 +3625,7 @@ def _smart_finish(state, run_dir, stopped_by=""):
            "titled_phrases": [x for x in (state.get("phrases_titled") or [])
                               if x not in (state.get("phrases_asked") or [])],
            "recalled": sn.get("recalled", 0), "known_people": sn.get("known_people", 0),
+           "treatment_rule": sn.get("treatment_rule", 0),
            "evidence_sentences": sn.get("evidence", 0),
            "measured_sentences": sn.get("measured", 0), "number_checks": sn.get("number_checks", 0),
            "number_fails": sn.get("number_fails", 0), "kb_dead_skips": sn.get("kb_dead_skips", 0),
@@ -3758,7 +3773,8 @@ def door_crawl(D, page_cap=None, stop_fn=None):
         _dv = _david(run_dir)
         if work:
             # a paper from the index: its abstract is the text (no fetch, so no domain cap and no failed road)
-            if kb is not None and kb.judged_off_topic(cand["url"], qk):
+            _treat = _treatment(state["question"], work.get("title"))
+            if kb is not None and not _treat and kb.judged_off_topic(cand["url"], qk):
                 log_event(run_dir, "skip_kb_off_topic", url=cand["url"])
                 continue
             _seen = kb.read_before(cand["url"], qk) if kb is not None else None
@@ -3776,6 +3792,11 @@ def door_crawl(D, page_cap=None, stop_fn=None):
                 sn["known_people"] = sn.get("known_people", 0) + 1
                 log_event(run_dir, "kb_known_experimenter", url=res["url"], title=res["title"][:120],
                           held=_held.get("url"), held_grade=_held.get("grade"))
+            elif _treat:
+                _rel, _why_rel = True, "rule: its title says the subject was the treatment (%s -> %s)" % _treat
+                sn["treatment_rule"] = sn.get("treatment_rule", 0) + 1
+                log_event(run_dir, "rule_treatment", url=res["url"], title=res["title"][:120], words=_treat[0],
+                          outcome=_treat[1])
             else:
                 _rel, _why_rel = _work_relevant(state["question"], res["model_title"], res["model_text"],
                                                 state.get("gloss", ""))
@@ -4444,7 +4465,10 @@ def render_report_text(report):
                       + (("; asked the title lists with a name from one measured paper: %s"
                           % ", ".join(sm["titled_phrases"])) if sm.get("titled_phrases") else "")
                       + (("; %d paper(s) let in by the knowledge base, not the small model (their people "
-                          "measured this subject before)" % sm["known_people"]) if sm.get("known_people") else "")))
+                          "measured this subject before)" % sm["known_people"]) if sm.get("known_people") else "")
+                      + (("; %d paper(s) let in by a rule, not the small model (the title itself says the "
+                          "subject was the treatment of a test)" % sm["treatment_rule"])
+                         if sm.get("treatment_rule") else "")))
         paid = sorted(((a, d) for a, d in (sm.get("arms") or {}).items() if d.get("this_run", [0])[0]),
                       key=lambda x: (-x[1]["this_run"][1], x[0]))
         if paid:

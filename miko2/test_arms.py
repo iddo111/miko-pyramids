@@ -112,3 +112,38 @@ def test_nothing_is_written_when_no_ask_brought_a_paper_or_when_switched_off(mon
     monkeypatch.setenv("MIKO_ARMS", "0")
     D._arms_save({"arms_run": {"pubmed:plain": {"n": 1, "sum": 2.0}}}, str(tmp_path))
     assert not (tmp_path / D.ARMS_FILE).exists()
+
+
+# ---------------------------------------------------------------- the title rule 'the subject is the treatment'
+class _JudgedKB:
+    """a knowledge base that remembers the small judge said NO to every paper."""
+    folder = ""
+
+    def judged_off_topic(self, url, key, days=14.0):
+        return True
+
+
+Q_PYR = "pyramid power controlled experiments biosensor water food measurements"
+T_ENZYME = ("AFM study of changes in properties of horseradish peroxidase after incubation of its solution near "
+            "a pyramidal structure")
+T_NEURON = "Effect of ketamine on pyramidal neurons in rats"
+
+
+def _work(title, n):
+    return {"w": {"url": "https://doi.org/10.1/x%d" % n, "title": title, "abstract": "", "src": "epmc"},
+            "reason": "paper", "arm": "epmc:learned"}
+
+
+def test_an_old_no_of_the_small_judge_does_not_hide_a_paper_whose_title_says_it_tested_the_subject(monkeypatch, tmp_path):
+    monkeypatch.setenv("MIKO_SMART", "1")
+    monkeypatch.delenv("MIKO_TREAT", raising=False)
+    monkeypatch.delenv("MIKO_DAVID", raising=False)             # no body: nothing of hers is opened or written
+    monkeypatch.setitem(D._SM, "kb", _JudgedKB())
+    assert D._treatment(Q_PYR, T_ENZYME) == ("near a pyramidal", "enzyme") and D._treatment(Q_PYR, T_NEURON) is None
+    st = {"question": Q_PYR, "qkey": "k", "visited": set(), "seed_queue": [],
+          "works_pool": [_work(T_NEURON, 1), _work(T_ENZYME, 2)]}
+    assert D._queue_works(st, str(tmp_path)) == 1
+    assert [it["work"]["title"] for it in st["seed_queue"]] == [T_ENZYME]      # the neuron paper stays judged off
+    monkeypatch.setenv("MIKO_TREAT", "0")                                      # switched off: the old verdict rules
+    st = {"question": Q_PYR, "qkey": "k", "visited": set(), "seed_queue": [], "works_pool": [_work(T_ENZYME, 2)]}
+    assert D._treatment(Q_PYR, T_ENZYME) is None and D._queue_works(st, str(tmp_path)) == 0

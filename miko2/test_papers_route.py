@@ -65,3 +65,11 @@ def test_title_only_papers_with_a_known_name_or_more_question_words_come_first()
     assert D._bare_score(st, TAKAGI + " II") == plain                                      # nothing learned yet
     st["phrases"] = {"pyramidal structure": ["u1"]}                   # one paper with that name measured something
     assert D._bare_score(st, TAKAGI + " II") > plain
+
+
+def test_a_name_in_a_title_does_not_cross_a_dash():
+    """05.12.2026: 'within a pyramid model--a preliminary study' gave the name 'pyramid model--a'."""
+    assert D._title_phrases("Biological phenomena within a pyramid model--a preliminary study on wound healing",
+                            Q) == ["pyramid model"]
+    assert D._title_phrases("Effect of varying durations of pyramid exposure - an indication towards overexposure",
+                            Q) == ["pyramid exposure"]
