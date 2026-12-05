@@ -1,58 +1,57 @@
+[GUARD] ⚠ injection suspected in https://doi.org/10.5281/zenodo.18365900 (score 0.57: authority(+2.5)) - fenced as data
 QUESTION: Russian pyramids Golod experiments claims and evidence
-run 20261205-104018-russian-pyramids-golod-experiments-claim -- 29 page(s) read (budget 80 / 25.0 min), depth 3, 326.6s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 18.234 (verified 21, unverified 0, rejected 0, new domains 13, primary 10, contradictions resolved 0, dead ends 23, fetch fails 9, time -3.27)
-SMART: 7 paper(s) read as their own source (13 more judged off the question, 0 recalled from memory), 0 paper page(s) opened at their own address; 16 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 3 evidence sentence(s) verified of which 1 measured; 0 number check(s) recomputed (0 did not fit); 4 ask(s) to the paper indexes (+0 answered from today's cache, 10 skipped: the index was out of budget); knowledge base: 4 fact(s) from 4 source(s), 4 new this run
+run 20261205-114144-russian-pyramids-golod-experiments-claim -- 27 page(s) read (budget 80 / 25.0 min), depth 1, 385.9s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD 63.241 (verified 42, unverified 45, rejected 8, new domains 4, primary 17, contradictions resolved 0, dead ends 6, fetch fails 4, time -3.86)
+SMART: 18 paper(s) read as their own source (94 more judged off the question, 7 recalled from memory), 4 paper page(s) opened at their own address; 2 web page(s) judged off the question, 9 skipped from memory (off the question: 9, dead road: 0); 40 evidence sentence(s) verified of which 30 measured; 0 number check(s) recomputed (0 did not fit); 14 ask(s) to the paper indexes (+8 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 116 fact(s) from 40 source(s), 6 new this run; asked the title lists with a name from one measured paper: pyramid structure
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
-- measured: 1 sentence(s) from 1 source(s), 1 independent group(s): 0 for, 1 against, 0 with no direction; strongest grade: controlled
+- measured: 7 sentence(s) from 2 source(s), 2 independent group(s): 3 for, 2 against, 2 with no direction; strongest grade: controlled
 - said, not measured: 2 sentence(s)
 - BELIEF that the claimed effect is real: 0.25 (start 0.50; 0 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - replication (against): one source only (Pyramid power - Wikipedia): not replicated
 
-MEASURED (strongest source first; up to 3 sentences of each source):
-- With control protocols in place, there was no significant difference between items in pyramids and items outside. [controlled | not significant | against the claim] [https://en.wikipedia.org/wiki/Pyramid_power] (new this run)
-    confounders named: control group; not named: blinding (expectation), random assignment
-
-SAID, NOT MEASURED:
-- Golod believes that the pyramid shape channels Earth's magnetic fields and creates positive energy fields that can be harnessed and controlled for man's use. [anecdote | nobody is named] [https://en.wikipedia.org/wiki/Alexander_Golod] (new this run)
-- It then focuses on Elena Polenova’s concept of children’s book illustrations, which reflected both her enthusiasm for the British Arts and Crafts movement, and, in particular, the work of Walter Crane, and her profound knowledge of Russian crafts and folklore. [anecdote | Ekaterina Vyazova 2019, Russian State Institute for Art Studies Moscow | nobody is named] [https://doi.org/10.1163/2211730x-12341339] (new this run)
+SUGYA (every claim, who says it, what is asked against it, what stands)
+S1 מימרא: Pyramid power - Wikipedia (nobody is named) [controlled | says there is none]
+   - With control protocols in place, there was no significant difference between items in pyramids and items outside. [controlled | not significant | against the claim] [https://en.wikipedia.org/wiki/Pyramid_power]
+   קושיא: one source only: nobody else measured it
+   קושיות קלות: secondhand: the page does not name who ran the test
+   => תיקו (open: one group only)
 
 BACKGROUND (true to the page; no experiment in the sentence):
 Verified (passed the logic checks):
 - Alexander Golod is a Ukrainian former defense contractor and current scientist and alternative healer, focusing on pyramid research. [https://en.wikipedia.org/wiki/Alexander_Golod]
 - He has constructed seventeen fiberglass pyramids throughout Russia, the tallest at a height of 132 feet. [https://en.wikipedia.org/wiki/Alexander_Golod]
-- Статья раскрывает современное состояние проблемы финансовых пирамид и предпринятые меры противодействия. [https://doi.org/10.34925/eip.2021.134.9.233]
-- Несмотря на давний срок их существования в России и очевидные меры борьбы против них, население РФ сталкивается с этим финансовым недугом. [https://doi.org/10.34925/eip.2021.134.9.233]
-- Abstract This article analyzes the Neo-Russian style in children’s book illustrations in Russia and compares it to analogous artistic developments in England, revealing a similar evolutionary path to that of other national variants of Art Nouveau. [https://doi.org/10.1163/2211730x-12341339]
-- The initial aesthetic impulse for this evolution came from the promotion of crafts and medieval handicrafts by “enlightened amateurs.” [https://doi.org/10.1163/2211730x-12341339]
-- In the 1920s and 1930s, many public utilities in the United States were controlled by holding companies organized in pyramid form. [https://doi.org/10.2139/ssrn.1687307]
-- This structure can add value to subsidiaries but can also facilitate extraction of wealth from the subsidiaries’ public shareholders. [https://doi.org/10.2139/ssrn.1687307]
-- Abstract Precise spatial control of 2D materials is the key capability of engineering their optical, electronic, and mechanical properties. [https://doi.org/10.1088/1674-4926/41/8/082001]
-- However, growth of novel 2D Mo 2 C on Cu surface by chemical vapor deposition method was revealed to be seed-induced 2D growth, limiting further synthesis of complex Mo 2 C spatial structures. [https://doi.org/10.1088/1674-4926/41/8/082001]
+- To date, numerous books have been published on so-called “pyramid power” but there have been few academic papers on this subject other than our own. [https://doi.org/10.4236/ns.2023.154013]
+- Research on the so-called “pyramid power” began in the late 1930s. [https://doi.org/10.4236/ns.2022.146025]
+- However, in general, pyramid power has been regarded as having no scientific basis, so there are very few systematic papers on pyramid power other than our academic research papers. [https://doi.org/10.4236/ns.2022.146025]
+- We obtained 5% significance for spring in Figure 3(b) and autumn in Figure 3(d) for the psi index Ψ, and no statistically significant difference was detected in other cases. [https://www.scirp.org/journal/paperinformation?paperid=118145]
+- In particular, by analyzing the data from the spring equinox to the autumn equinox, the pyramid effects on the biosensors were significant, p = 6.0 × 10−3 (Welch’s t-test, two-tails, the same applies to the p values given hereafter) [14]. [https://www.scirp.org/journal/paperinformation?paperid=118145]
+- In other words, the biosensors at the PS apex, which were affected by the potential power of the PS, affected the biosensors at the calibration control point. [https://doi.org/10.4236/ns.2021.137022]
+- We also confirmed that the effects on the biosensors placed at the calibration control point were not due to the potential power of the PS. [https://doi.org/10.4236/ns.2021.137022]
 
-KNOWLEDGE BASE: 4 fact(s) from 4 source(s) kept between runs (4 new this run, 4 written to the file); 0 paper(s) were already read for this question and were recalled, not read again.
+From the pages, not yet verified:
+- This paper formally investigates and mathematically formalizes the ancient "Pyramid Power Plant" hypothesis through the lens of Resilient Thermodynamic Elastic Boundary Theory (RTEBT). [https://doi.org/10.5281/zenodo.23559841]
+- By synthesizing acoustic resonance, quartz piezoelectricity, chemical hydrogen generation, and dielectric insulation parameters, this study models the Great Pyramid of Giza not as a sepulcher, but as an advanced geodetic energy transducer. [https://doi.org/10.5281/zenodo.23559841]
+- Since 2007, to demonstrate the pyramid power, we have undertaken strictly scientific experiments using a pyramidal structure (PS) that we have carefully constructed. [https://doi.org/10.4236/ns.2023.154013]
+
+KNOWLEDGE BASE: 116 fact(s) from 40 source(s) kept between runs (6 new this run, 6 written to the file); 7 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Financial pyramids in the Russian economy -- https://doi.org/10.34925/eip.2021.134.9.233 [paper (crossref: russian pyramids golod experiment), depth 0, 5 claim(s), 5 verified, guard suspicious]
-2. English Influences, Russian Experiments -- https://doi.org/10.1163/2211730x-12341339 [paper (crossref: russian pyramids golod experiment), depth 0, 4 claim(s), 4 verified, guard suspicious]
-3. The Public Utility Pyramids -- https://doi.org/10.2139/ssrn.1687307 [paper (crossref: russian pyramids golod experiment), depth 0, 4 claim(s), 4 verified, guard suspicious]
-4. Controlled growth of Mo 2 C pyramids on liquid Cu surface -- https://doi.org/10.1088/1674-4926/41/8/082001 [paper (crossref: russian pyramids golod controlled), depth 0, 4 claim(s), 4 verified, guard suspicious]
-5. Alexander Golod - Wikipedia -- https://en.wikipedia.org/wiki/Alexander_Golod [seed: wiki-search, depth 0, 3 claim(s), 3 verified, guard suspicious]
-6. Pyramid power - Wikipedia -- https://en.wikipedia.org/wiki/Pyramid_power [seed: extra-seed, depth 0, 1 claim(s), 1 verified, guard suspicious]
-7. Great Pyramid of Giza - Wikipedia -- https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
-8. The permanent Russian famine in the 20th сentury: to the question of methodology -- https://doi.org/10.31166/voprosyistorii202302statyi50 [paper (crossref: russian pyramids golod experiment), depth 0, 0 claim(s), 0 verified, guard suspicious]
-9. Pyramids -- https://doi.org/10.2139/ssrn.339480 [paper (crossref: russian pyramids golod experiment), depth 0, 0 claim(s), 0 verified, guard suspicious]
-10. The Pyramids -- https://doi.org/10.5040/9798216003571 [paper (crossref: russian pyramids golod experiment), depth 0, 0 claim(s), 0 verified, guard suspicious]
+1. Potential Power of the Pyramidal Structure IV: Discovery of Entanglement Due to Pyramid Effects -- https://doi.org/10.4236/ns.2021.137022 [paper (openalex: seed list), depth 0, 7 claim(s), 3 verified, guard suspicious]
+2. Potential Power of the Pyramidal Structure VI: Pyramid Effects due to Potential Power and Pyramid Effects due to Bio-Entanglement -- https://www.scirp.org/journal/paperinformation?paperid=118145 [paper page (the full text of a paper judged on the question), depth 0, 6 claim(s), 6 verified, guard suspicious]
+3. Potential Power of the Pyramidal Structure IV: Discovery of Entanglement Due to Pyramid Effects -- https://www.scirp.org/journal/paperinformation?paperid=110843 [paper page (the full text of a paper judged on the question), depth 0, 6 claim(s), 6 verified, guard suspicious]
+4. Potential Power of the Pyramidal Structure III: Discovery of Pyramid Effects with and without Seasonal Variation -- https://www.scirp.org/journal/paperinformation?paperid=106330 [paper page (the full text of a paper judged on the question), depth 0, 6 claim(s), 5 verified, guard suspicious]
+5. The Influence of Pyramid Structure on Cells (BJSTR) -- https://biomedres.us/fulltexts/BJSTR.MS.ID.006537.php [paper page (the full text of a paper judged on the question), depth 0, 6 claim(s), 6 verified, guard suspicious]
+6. Potential Power of the Pyramidal Structure VIII: Exploration of Periodic Diurnal Oscillation of Pyramid Power and Bio-Entanglement -- https://doi.org/10.4236/ns.2023.154013 [paper (openalex: seed list), depth 0, 5 claim(s), 2 verified, guard suspicious]
+7. Potential Power of the Pyramidal Structure VI: Pyramid Effects due to Potential Power and Pyramid Effects due to Bio-Entanglement -- https://doi.org/10.4236/ns.2022.146025 [paper (openalex: seed list), depth 0, 5 claim(s), 3 verified, guard suspicious]
+8. Potential Power of the Pyramidal Structure III: Discovery of Pyramid Effects with and without Seasonal Variation -- https://doi.org/10.4236/ns.2020.1212066 [paper (openalex: seed list), depth 0, 5 claim(s), 1 verified, guard suspicious]
+9. MACHINE OF IMMORTALITY: AN ENGINEERING RECONSTRUCTION OF THE WAVEGUIDE ARCHITECTURE OF THE GREAT PYRAMID -- https://doi.org/10.5281/zenodo.21131628 [paper (openalex: seed list), depth 0, 5 claim(s), 0 verified, guard suspicious]
+10. CLS-57: Ultra‑High‑Rigor Protocol for the "Pyramid Effect" on Blade Sharpness Retention -- https://doi.org/10.5281/zenodo.21923731 [paper (openalex: seed list), depth 0, 5 claim(s), 1 verified, guard suspicious]
 
--- could not open (9) --
-- https://en.wikipedia.org/wiki/Golod_experiments_Russian_pyramids_claims_and_evidence -- HTTP 404 (seed: wikipedia-guess (entity: Golod experiments Russian pyramids claims and evidence))
-- https://www.linkedin.com/company/council-on-vertical-urbanism/ -- robots: disallowed by robots.txt (guided pick from https://www.skyscrapercenter.com/building/wd/19078)
-- https://mp.weixin.qq.com/s/RLOqgvTosPoD8RLugaWqxQ -- robots: disallowed by robots.txt (guided pick from https://www.skyscrapercenter.com/building/wd/19078)
-- https://www.unece.org/cefact/locode/welcome.html -- robots: robots.txt unreachable -- skipped (fail closed) (guided pick from https://www.skyscrapercenter.com/building/wd/19078)
-- https://overpass-api.de/api/interpreter?data=%5Bout%3Acustom%5D%3Brel%5Bwikidata%3DQ37200%5D%3Bif%28count%28relations%29%3D%3D0%29%7Bway%5Bwikidata%3DQ37200%5D%3Bif%28count%28ways%29%3D%3D0%29%7Bnode%5Bwikidata%3DQ37200%5D%3B%7D%3B%7D%3Bout%201%3B -- robots: disallowed by robots.txt (guided pick from https://commons.wikimedia.org/wiki/Great_Pyramid_of_Giza)
-- https://www.openstreetmap.org/way/4420397 -- robots: disallowed by robots.txt (guided pick from https://commons.wikimedia.org/wiki/Great_Pyramid_of_Giza)
+-- could not open (4) --
+- https://en.wikipedia.org/wiki/Golod_experiments_Russian_pyramids_claims_evidence -- HTTP 404 (seed: wikipedia-guess (entity: Golod experiments Russian pyramids claims evidence))
 - https://www.disneyplus.com/browse/entity-7c160b55-f261-476a-b3f7-f3a6b083cba2?cid=DTCI-Site-ABCNews-Site-Awareness-DisneyPlus-US-DisneyPlus-NA-EN-NavLink-NA-NA -- robots: disallowed by robots.txt (guided pick from https://abcnews.com/International/story?id=82097)
+- http://archive.boston.com/news/world/europe/articles/2008/08/10/russians_seek_wisdom_powers_peace_of_the_mysterious_pyramid/ -- robots: disallowed by robots.txt (guided pick from https://en.wikipedia.org/wiki/Alexander_Golod)
 - http://www.pyramids.ru/english.html -- robots: robots.txt unreachable -- skipped (fail closed) (guided pick from https://en.wikipedia.org/wiki/Alexander_Golod)
-- http://www.abo.ru/english.html -- robots: robots.txt unreachable -- skipped (fail closed) (guided pick from https://en.wikipedia.org/wiki/Alexander_Golod)
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-104018-russian-pyramids-golod-experiments-claim/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261205-114144-russian-pyramids-golod-experiments-claim/journal.jsonl
