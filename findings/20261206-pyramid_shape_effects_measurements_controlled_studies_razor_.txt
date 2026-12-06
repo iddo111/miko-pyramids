@@ -1,14 +1,13 @@
 QUESTION: pyramid shape effects measurements controlled studies razor blade food preservation plants
-run 20261206-105242-pyramid-shape-effects-measurements-contr -- 7 page(s) read (budget 80 / 25.0 min), depth 0, 51.4s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 15.986 (verified 3, unverified 22, rejected 4, new domains 1, primary 7, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.51, evidence value 0.6)
-SMART: 7 paper(s) read as their own source (3 more judged off the question, 116 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 2 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+34 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 675 fact(s) from 408 source(s), 0 new this run; asked the libraries with names learned from the papers: pyramidal structure; asked the title lists with a name from one measured paper: pyramidal structures, pyramid exposure
+run 20261206-105456-pyramid-shape-effects-measurements-contr -- 0 page(s) read (budget 80 / 25.0 min), depth 0, 5.8s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD -0.058 (verified 0, unverified 0, rejected 0, new domains 0, primary 0, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.06)
+SMART: 0 paper(s) read as their own source (0 more judged off the question, 43 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 1, dead road: 0); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+33 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 675 fact(s) from 408 source(s), 0 new this run; asked the libraries with names learned from the papers: pyramidal structure; asked the title lists with a name from one measured paper: pyramidal structures, pyramid exposure
 OPENALEX: 0 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:replication 8 / 0.6 / 0.06; openalex:experiment 2 / 0.0 / 0.06; the lesson moved an ask ahead of the plan's order 26 time(s)
-DAVID: Daat (the JEPA) has lived 6971 moment(s), 4845 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): papers 0.17 over 10; Hod turned back from 2 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 13 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.88, the vanilla twin 0.69, over 400 paper(s))
+DAVID: Daat (the JEPA) has lived 6972 moment(s), 4845 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): none sensed; Hod turned back from 2 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 9 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.88, the vanilla twin 0.69, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 49 sentence(s) from 22 source(s), 16 independent group(s): 25 for, 5 against, 19 with no direction; strongest grade: controlled
-- said, not measured: 22 sentence(s)
+- said, not measured: 20 sentence(s)
 - BELIEF that the claimed effect is real: 0.69 (start 0.50; 3 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on health is real: 0.63 (start 0.50; 2 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on biosensor is real: 0.80 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
@@ -129,27 +128,9 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - This paper proposes a new scheme for the lensed fiber employing a quadrangular-pyramid-shaped fiber endface (QPSFE) for coupling between the high-power 980-nm laser diodes and the single-mode fibers (SMFs). [theory | S.-M. Yeh et al. 2004, National Sun Yat-sen University, funder: National Sun Yat-sen University] [https://doi.org/10.1109/jlt.2004.825343]
   (+7 more in the knowledge base)
 
-BACKGROUND (true to the page; no experiment in the sentence):
-Verified (passed the logic checks):
-- In contrast, most published descriptions of durable pyramids in practice are for cereal rusts, and tend to indicate an association between durability and cultivars combining major R-genes with incompletely expressed, adult plant resistance genes. [https://doi.org/10.1094/phyto-12-17-0426-rvw]
-
-From the pages, not yet verified:
-- This paper confirms that the Great Pyramids of Giza are aligned using Thuban as the pole star and oriented at 51.5 degrees to produce a tri ray geometric convergence at 310 kilometers altitude. [https://doi.org/10.5281/zenodo.18065082]
-- Results establish the pyramids as a harmonic resonance node within Earth’s layered frequency grid and support a mathematically verifiable model of architectural convergence in ancient engineering. [https://doi.org/10.5281/zenodo.18065082]
-- The E8 lattice's 240 root vectors, projected onto phi‑coupled eigenmodes anchored at the 132 Hz base frequency, produce a standing‑wave node pattern whose spacing replicates the slope angle of the Great Pyramid's faces. [https://doi.org/10.5281/zenodo.22169416]
-- This paper presents a testable instrumental explanation for the Great Pyramid’s 51.84° face slope, arguing that the angle originates from a direct stellar altitude measurement rather than geometric abstraction or symbolic numerology. [https://doi.org/10.5281/zenodo.22080263]
-- Rice husks have been investigated as the material for the pyramidal microwave absorbers. [https://doi.org/10.2528/pier10101203]
-- The setup for the fabrication and measurement of the rice husks pyramidal microwave absorbers are discussed. [https://doi.org/10.2528/pier10101203]
-
-KNOWLEDGE BASE: 675 fact(s) from 408 source(s) kept between runs (0 new this run, 0 written to the file); 116 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 675 fact(s) from 408 source(s) kept between runs (0 new this run, 0 written to the file); 43 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. PRODUCTION OF ORNAMENTAL PYRAMID PEPPER WITH REFLECTIVE MATERIAL ON BENCHES IN DIFFERENT ENVIRONMENTS -- https://doi.org/10.32404/rean.v8i1.5698 [paper (openalex: great pyramid replication), depth 0, 6 claim(s), 0 verified, guard suspicious]
-2. SETUP AND RESULTS OF PYRAMIDAL MICROWAVE ABSORBERS USING RICE HUSKS -- https://doi.org/10.2528/pier10101203 [paper (openalex: great pyramid experiment), depth 0, 5 claim(s), 0 verified, guard suspicious]
-3. Pyramiding for Resistance Durability: Theory and Practice -- https://doi.org/10.1094/phyto-12-17-0426-rvw [paper (openalex: great pyramid replication), depth 0, 5 claim(s), 1 verified, guard suspicious]
-4. A TESTABLE INSTRUMENTAL ORIGIN FOR THE 51.84° PYRAMID SLOPE -- https://doi.org/10.5281/zenodo.22080263 [paper (openalex: great pyramid replication), depth 0, 5 claim(s), 2 verified, guard suspicious]
-5. Математика пирамид Гизы ~ The Mathematics of the Giza Pyramids -- https://doi.org/10.5281/zenodo.19701969 [paper (openalex: great pyramid replication), depth 0, 5 claim(s), 0 verified, guard suspicious]
-6. Pyramids Convergence -- https://doi.org/10.5281/zenodo.18065082 [paper (openalex: great pyramid replication), depth 0, 2 claim(s), 0 verified, guard suspicious]
-7. E8 Phi-Harmonic Resonance Links Pyramids, Quantum Tunneling & Brain Waves — E8 Intelligence Research -- https://doi.org/10.5281/zenodo.22169416 [paper (openalex: great pyramid replication), depth 0, 1 claim(s), 0 verified, guard suspicious]
+(no page was successfully read)
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261206-105242-pyramid-shape-effects-measurements-contr/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261206-105456-pyramid-shape-effects-measurements-contr/journal.jsonl
