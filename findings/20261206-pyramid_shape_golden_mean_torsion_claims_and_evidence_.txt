@@ -1,14 +1,13 @@
 QUESTION: pyramid shape golden mean torsion claims and evidence
-run 20261206-222807-pyramid-shape-golden-mean-torsion-claims -- 8 page(s) read (budget 80 / 25.0 min), depth 0, 79.4s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 38.706 (verified 13, unverified 16, rejected 0, new domains 2, primary 6, contradictions resolved 0, dead ends 1, fetch fails 0, time -0.79, evidence value 15.2)
-SMART: 7 paper(s) read as their own source (3 more judged off the question, 193 recalled from memory), 1 paper page(s) opened at their own address; 0 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 11 evidence sentence(s) verified of which 7 measured; 0 number check(s) recomputed (0 did not fit); 2 ask(s) to the paper indexes (+27 answered from today's cache, 5 skipped: the index was out of budget); knowledge base: 675 fact(s) from 408 source(s), 0 new this run; asked the libraries with names learned from the papers: pyramidal structure; asked the title lists with a name from one measured paper: pyramid exposure; 1 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
+run 20261206-224023-pyramid-shape-golden-mean-torsion-claims -- 0 page(s) read (budget 80 / 25.0 min), depth 0, 12.2s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD -0.122 (verified 0, unverified 0, rejected 0, new domains 0, primary 0, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.12)
+SMART: 0 paper(s) read as their own source (0 more judged off the question, 205 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+32 answered from today's cache, 2 skipped: the index was out of budget); knowledge base: 678 fact(s) from 411 source(s), 0 new this run; asked the libraries with names learned from the papers: pyramidal structure; asked the title lists with a name from one measured paper: pyramid exposure
 OPENALEX: 0 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): pubmed:plain 3 / 14.9 / 0.61; openalex:replication 1 / 0.3 / 0.06; openalex:blind 1 / 0.0 / 0.08; openalex:controlled 2 / 0.0 / 0.18; openalex:learned 1 / 0.0 / 0.24; openalex:measurement 1 / 0.0 / 0.10; openalex:seed-file 2 / 0.0 / 1.02; the lesson moved an ask ahead of the plan's order 24 time(s)
-DAVID: Daat (the JEPA) has lived 7152 moment(s), 4915 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.54 over 1, papers 0.14 over 10; Hod turned back from 5 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 25 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.89, the vanilla twin 0.66, over 400 paper(s))
+DAVID: Daat (the JEPA) has lived 7253 moment(s), 5013 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): none sensed; Hod turned back from 5 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 31 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.85, the vanilla twin 0.61, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
-- measured: 34 sentence(s) from 22 source(s), 17 independent group(s): 18 for, 2 against, 14 with no direction; strongest grade: controlled
-- said, not measured: 22 sentence(s)
+- measured: 30 sentence(s) from 22 source(s), 17 independent group(s): 16 for, 2 against, 12 with no direction; strongest grade: controlled
+- said, not measured: 18 sentence(s)
 - BELIEF that the claimed effect is real: 0.77 (start 0.50; 3 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on health is real: 0.72 (start 0.50; 1 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on physics is real: 0.65 (start 0.50; 2 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
@@ -25,14 +24,14 @@ EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote
 - contradiction on health: Surekha Bhat (2009) [controlled, for] against Osamu Takagi (2016) [uncontrolled, against]
 
 SUGYA (every claim, who says it, what is asked against it, what stands)
-S1 מימרא: Bhat S et al. 1997-2009 (4 sources) [controlled | says there is an effect | on health]
-   - Although these results don't confirm any adverse effects of prolonged exposure in pyramids, they indicate a possibility of such adverse effects. [controlled | n=6 | supports the claim | small sample | Bhat S et al. 2009, Melaka Manipal Medical College] [https://doi.org/10.1007/s12291-009-0077-z]
+S1 מימרא: Surekha Bhat et al. 1997-2009 (4 sources) [controlled | says there is an effect | on health]
    - Although these results don’t confirm any adverse effects of prolonged exposure in pyramids, they indicate a possibility of such adverse effects. [controlled | n=6 | supports the claim | small sample | Surekha Bhat et al. 2009, Melaka Manipal Medical College] [https://doi.org/10.1007/s12291-009-0077-z]
    - The Great pyramid of Egypt has evoked a keen interest, both for its architectural marvel and mystical significance. [controlled | n=12 | significant | supports the claim | B G Rao 1997, Kasturba Medical College] [https://pubmed.ncbi.nlm.nih.gov/10225034/]
-     (+8 more sentence(s) of this side in the knowledge base)
+   - The results showed that housing in pyramid counteracts neuroendocrine and oxidative stress caused by chronic restraint in rats. [controlled | supports the claim | M Surekha Bhat et al. 2007, Melaka Manipal Medical College and Department of Biochemistry] [https://doi.org/10.1093/ecam/nel049]
+     (+6 more sentence(s) of this side in the knowledge base)
    קושיא: one group only: 4 sources, all from the same people; nobody outside measured it
    קושיא: no placebo or sham: expectation alone may give this result
-     תירוץ: its source names one: “Rats were divided into three groups, normal controls (NC, n=6) that were maintained under standard laboratory conditions in their home cages, pyramid exposed g…”
+     תירוץ: its source names one
    קושיא: S7 Osamu Takagi et al. 2016 measured the opposite [uncontrolled]: “From the result of a new verification experiment in which the experimental conditions for the meditator and the PS were varied, it was verified that the non-co…”
    קושיות קלות: not named: blinding (expectation), random assignment, natural course / regression to the mean
    כלל ופרט: measured on health only; the question asks about physics: nothing here measures that
@@ -79,7 +78,7 @@ S7 מימרא: Osamu Takagi et al. 2016 [uncontrolled | says there is none | on 
    - From the result of a new verification experiment in which the experimental conditions for the meditator and the PS were varied, it was verified that the non-contact effect was not detected in the meditation period regardless of the existence or non-existence of the meditator and the existence or non-existence of the PS. [uncontrolled | against the claim | Osamu Takagi et al. 2016] [https://doi.org/10.18936/islis.34.2_154]
    קושיא: no control: nothing was measured beside it under the same conditions
    קושיא: one source only: nobody else measured it
-   קושיא (קל וחומר): S1 Bhat S et al. 1997-2009 (4 sources) measured the opposite [controlled]: “Although these results don't confirm any adverse effects of prolonged exposure in pyramids, they indicate a possibility of such adverse effects.”
+   קושיא (קל וחומר): S1 Surekha Bhat et al. 1997-2009 (4 sources) measured the opposite [controlled]: “Although these results don’t confirm any adverse effects of prolonged exposure in pyramids, they indicate a possibility of such adverse effects.”
    קושיא: S3 H. H. Otto 2020 measured the opposite [uncontrolled]: “Recently attention has been drawn to the frequently observed fifth power of the golden mean in many disciplines of science and technology.”
    קושיא: S8 Shen Zhuang 1999 measured the opposite [uncontrolled]: “The results show that the effect of the quadrangular frustum of a pyramid is optimum, its yield about four as much as that of the universal quadrangular frustu…”
    קושיא: S9 Ying Chun Zhou et al. 2012 measured the opposite [uncontrolled]: “The result also shows that the debt leverage effect of pyramidal structure can increase the rate of bank loan, and financing substitution effect of the interna…”
@@ -104,7 +103,7 @@ MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against)
 - Results show that Layout C, with five layers and a three step inversed concentration distribution, can realize a much more uniform white emission with an angular color variation of 55 K and an angular color uniformity of 99.17%. [uncontrolled | Zong-Yuan Liu et al. 2012, Shenzhen University] [https://doi.org/10.1109/lpt.2012.2209200]
 - In experiments involving temperature change little change in the Y shape was observed between sigma=-0.027 (-13 superhelical turns, 14.9 degrees C) and sigma=-0.021 (-10 superhelical turns, 53.4 degrees C) as evidenced by the root-mean-square radius and the particle-scattering factor P(theta). [uncontrolled | Ailsa M. Campbell et al. 1973, University of Glasgow, funder: Medical Research Council] [https://doi.org/10.1042/bj1330209]
 - Geophysical measurements detect consistent emissions in the 28–30 kHz range and unusual electromagnetic behavior, especially during lunar events. [uncontrolled | Sam Osmanagich 2025] [https://doi.org/10.37871/jbres2106]
-  (+8 more in the knowledge base)
+  (+6 more in the knowledge base)
 
 COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - To address this issue, this paper presents mathematical equations for predicting the insertion of pyramid shape dissolvable microneedles into skin by comparing the failure (buckling) force, which causes microneedle deformation, with the insertion force required for penetration. [theory | Amirhossein Abbasi et al. 2025, Laboratory of Microfluidics and Medical Microsystems] [https://doi.org/10.1016/j.ijpharm.2025.125699]
@@ -113,27 +112,9 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - By combining analytical results and simulations of various coarse-grained models, we investigate the minimal energy shape of DNA minicircles which are torsionally constrained by an imposed over or undertwist. [theory | computed, not measured | Michele Caraglio et al. 2019, KU Leuven, funder: KU Leuven] [https://doi.org/10.1063/1.5084950]
 - Eight testable hypotheses with clear falsification criteria spanning archaeology (tomb excavation), magnetospheric physics (144 Hz spectral signatures), planetary science (exoplanet statistical analysis), and experimental physics (666 Hz anti-resonance in magnetohydrodynamic apparatus). [theory | not peer reviewed | a plan, not run | Griff gurwell 2026] [https://doi.org/10.5281/zenodo.18365900]
 
-BACKGROUND (true to the page; no experiment in the sentence):
-Verified (passed the logic checks):
-- The spatial distribution of the intensity and structure of the shape field of the pyramid was determined by the method of scattering of laser radiation by studying its effect on the structural properties of water. [https://doi.org/10.6084/m9.figshare.5697496]
-- An inhomogeneous distribution of the structure of the internal shape field of a pyramid without a base was found, which is due to the presence of a variable in height degree of mutual compensation of the intensity of torsion fields of opposite faces [https://doi.org/10.6084/m9.figshare.5697496]
-
-From the pages, not yet verified:
-- Charon’s Passage is the product of nimiety1: a pyramid for the 21st century. [https://surface.syr.edu/architecture_theses/414]
-- This paper presents a unified model for Old Kingdom pyramid construction that integrates astronomical observation, ritual metrology, and practical geometry into a single system of sacred engineering. [https://doi.org/10.5281/zenodo.17566313]
-- Measured from the terminal salt (Lake Abhe) rather than from sea level — exactly as the pyramid’s interior is measured from its base datum rather than from the plateau’s absolute elevation — the lacustrine sequence maps onto the chamber sequence at a single scale of approximately 1:33, with both systems independently exhibiting the same 2:1 vertical doubling to within ~3%. [https://doi.org/10.5281/zenodo.17665900]
-- This paper presents the first full, systematic, multidisciplinary examination of the Medieval Intrusion Hypothesis concerning the Dixon Iron Plate found inside the Great Pyramid of Giza. [https://doi.org/10.5281/zenodo.17713995]
-
-KNOWLEDGE BASE: 675 fact(s) from 408 source(s) kept between runs (0 new this run, 0 written to the file); 193 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 678 fact(s) from 411 source(s) kept between runs (0 new this run, 0 written to the file); 205 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Effect of varying durations of pyramid exposure - an indication towards a possibility of overexposure -- https://doi.org/10.1007/s12291-009-0077-z [paper (pubmed: great pyramid), depth 0, 7 claim(s), 7 verified, guard suspicious]
-2. Sacred Engineering: How Astronomical Observation, Ritual Metrology, and Practical Geometry Unified Egyptian Pyramid Construction -- https://doi.org/10.5281/zenodo.17566313 [paper (openalex: great pyramid controlled), depth 0, 5 claim(s), 0 verified, guard suspicious]
-3. The Great Pyramid of Giza as a Scaled Geodetic-Celestial Model of the Awash River System (Revised Edition) -- https://doi.org/10.5281/zenodo.17665900 [paper (openalex: great pyramid blind), depth 0, 5 claim(s), 0 verified, guard suspicious]
-4. Logical Analysis of the Medieval Intrusion Hypothesis: A Systematic Examination of Alternative Dating Proposals for the Dixon Iron Plate from the Great Pyramid of Giza -- https://doi.org/10.5281/zenodo.17713995 [paper (openalex: great pyramid replication), depth 0, 4 claim(s), 1 verified, guard suspicious]
-5. Effect of varying durations of pyramid exposure — an indication towards a possibility of overexposure | Indian Journal of Clinical Biochemistry | Springer Nature Link -- https://link.springer.com/article/10.1007/s12291-009-0077-z?error=cookies_not_supported&code=9aec5ae4-2ca3-4cb7-a0c4-826922f5a60d [paper page (the full text of a paper judged on the question), depth 0, 3 claim(s), 3 verified, guard suspicious]
-6. Charon's Passage: A Pyramid for the 21st Century -- https://surface.syr.edu/architecture_theses/414 [paper (openalex: pyramid power controlled), depth 0, 3 claim(s), 0 verified, guard suspicious]
-7. INVESTIGATION OF THE SPATIAL DISTRIBUTION OF THE FORMAL FIELD OF THE PYRAMIDES -- https://doi.org/10.6084/m9.figshare.5697496 [paper (openalex: seed list), depth 0, 2 claim(s), 2 verified, guard suspicious]
-8. Sacred engineering of the great pyramid capstone paper -- https://doi.org/10.5281/zenodo.17642108 [paper (openalex: great pyramid measurement), depth 0, 0 claim(s), 0 verified, guard suspicious]
+(no page was successfully read)
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261206-222807-pyramid-shape-golden-mean-torsion-claims/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261206-224023-pyramid-shape-golden-mean-torsion-claims/journal.jsonl
