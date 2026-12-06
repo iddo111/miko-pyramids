@@ -1,26 +1,24 @@
 QUESTION: pyramid shape golden mean torsion claims and evidence
-run 20261206-101908-pyramid-shape-golden-mean-torsion-claims -- 48 page(s) read (budget 80 / 25.0 min), depth 0, 219.6s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 74.904 (verified 14, unverified 78, rejected 4, new domains 1, primary 44, contradictions resolved 0, dead ends 21, fetch fails 1, time -2.20, evidence value 7.4)
-SMART: 47 paper(s) read as their own source (7 more judged off the question, 159 recalled from memory), 1 paper page(s) opened at their own address; 0 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 12 evidence sentence(s) verified of which 4 measured; 0 number check(s) recomputed (0 did not fit); 2 ask(s) to the paper indexes (+36 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 669 fact(s) from 403 source(s), 0 new this run; asked the libraries with names learned from the papers: pyramidal structure; asked the title lists with a name from one measured paper: pyramid exposure
-OPENALEX: 2 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:measurement 19 / 2.9 / 0.09; openalex:blind 11 / 1.3 / 0.08; openalex:review 8 / 1.3 / 0.08; openalex:experiment 3 / 1.0 / 0.05; openalex:replication 14 / 0.9 / 0.06; the lesson moved an ask ahead of the plan's order 27 time(s)
-DAVID: Daat (the JEPA) has lived 6728 moment(s), 4619 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.90 over 1, papers 0.15 over 54; Hod turned back from 5 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 20 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.87, the vanilla twin 0.62, over 400 paper(s))
+run 20261206-103010-pyramid-shape-golden-mean-torsion-claims -- 0 page(s) read (budget 80 / 25.0 min), depth 0, 3.9s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD -0.039 (verified 0, unverified 0, rejected 0, new domains 0, primary 0, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.04)
+SMART: 0 paper(s) read as their own source (0 more judged off the question, 206 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+34 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 672 fact(s) from 406 source(s), 0 new this run; asked the libraries with names learned from the papers: pyramidal structure; asked the title lists with a name from one measured paper: pyramid exposure
+OPENALEX: 0 ask(s) this run, limit 20, own key yes
+DAVID: Daat (the JEPA) has lived 6814 moment(s), 4702 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): none sensed; Hod turned back from 5 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 16 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.88, the vanilla twin 0.71, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
-- measured: 32 sentence(s) from 24 source(s), 19 independent group(s): 17 for, 3 against, 12 with no direction; strongest grade: controlled
-- said, not measured: 25 sentence(s)
-- BELIEF that the claimed effect is real: 0.83 (start 0.50; 4 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
+- measured: 30 sentence(s) from 22 source(s), 17 independent group(s): 16 for, 2 against, 12 with no direction; strongest grade: controlled
+- said, not measured: 18 sentence(s)
+- BELIEF that the claimed effect is real: 0.77 (start 0.50; 3 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on health is real: 0.72 (start 0.50; 1 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
-- BELIEF that the claimed effect on physics is real: 0.60 (start 0.50; 2 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
+- BELIEF that the claimed effect on physics is real: 0.65 (start 0.50; 2 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on enzyme is real: 0.60 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on growth is real: 0.75 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
-- replication (for): 4 independent groups measured it: H. H. Otto; Ying Chun Zhou; Karrar Abed Hammoodi; Shen Zhuang
+- replication (for): 3 independent groups measured it: H. H. Otto; Ying Chun Zhou; Shen Zhuang
 - replication (for, on physics): 2 independent groups measured it: Cheng Shen; Griff gurwell
 - replication (for, on health): 4 sources but ONE group (Surekha Bhat): not replicated outside the group
 - replication (for, on enzyme): one source only (Ivanov YD): not replicated
 - replication (for, on growth): one source only (Itagi Ravi Kumar): not replicated
 - replication (against, on health): one source only (Osamu Takagi): not replicated
-- replication (against, on physics): one source only (Pierre Smolarek): not replicated
 - contradiction on health: M Surekha Bhat (2007) [controlled, for] against Osamu Takagi (2016) [uncontrolled, against]
 - contradiction on health: B G Rao (1997) [controlled, for] against Osamu Takagi (2016) [uncontrolled, against]
 - contradiction on health: Surekha Bhat (2009) [controlled, for] against Osamu Takagi (2016) [uncontrolled, against]
@@ -34,7 +32,7 @@ S1 מימרא: Surekha Bhat et al. 1997-2009 (4 sources) [controlled | says ther
    קושיא: one group only: 4 sources, all from the same people; nobody outside measured it
    קושיא: no placebo or sham: expectation alone may give this result
      תירוץ: its source names one
-   קושיא: S8 Osamu Takagi et al. 2016 measured the opposite [uncontrolled]: “From the result of a new verification experiment in which the experimental conditions for the meditator and the PS were varied, it was verified that the non-co…”
+   קושיא: S7 Osamu Takagi et al. 2016 measured the opposite [uncontrolled]: “From the result of a new verification experiment in which the experimental conditions for the meditator and the PS were varied, it was verified that the non-co…”
    קושיות קלות: not named: blinding (expectation), random assignment, natural course / regression to the mean
    כלל ופרט: measured on health only; the question asks about physics: nothing here measures that
    => תיקו (open: one group only)
@@ -49,11 +47,10 @@ S3 מימרא: H. H. Otto 2020 [uncontrolled | says there is an effect]
    - Recently attention has been drawn to the frequently observed fifth power of the golden mean in many disciplines of science and technology. [uncontrolled | supports the claim | H. H. Otto 2020, Clausthal University of Technology] [https://doi.org/10.4236/jamp.2020.810154]
    - DOI: 10.4236/jamp.2020.810154 PDF HTML XML 1,976 Downloads 23,557 Views Citations Abstract Recently attention has been drawn to the frequently observed fifth power of the golden mean in many disciplines of science and technology. [uncontrolled | supports the claim | H. H. Otto 2020, Clausthal University of Technology] [https://doi.org/10.4236/jamp.2020.810154]
    קושיא: no control: nothing was measured beside it under the same conditions
-   קושיא: S8 Osamu Takagi et al. 2016 measured the opposite [uncontrolled]: “From the result of a new verification experiment in which the experimental conditions for the meditator and the PS were varied, it was verified that the non-co…”
-   קושיא: S9 Pierre Smolarek 2026 measured the opposite [uncontrolled]: “The novelty is not the existence of chamber resonances, but a proposed source-to-load, pulse-to-modal-carrier energy-concentration model.”
+   קושיא: S7 Osamu Takagi et al. 2016 measured the opposite [uncontrolled]: “From the result of a new verification experiment in which the experimental conditions for the meditator and the PS were varied, it was verified that the non-co…”
    קושיות קלות: not named: control group, blinding (expectation), random assignment; the number of samples is not given in what was read
-   תניא נמי הכי: S7 Karrar Abed Hammoodi et al. 2023 [uncontrolled]; S10 Shen Zhuang 1999 [uncontrolled]; S11 Ying Chun Zhou et al. 2012 [uncontrolled]
-   => תיקו (open: no control; S8 measured the opposite; S9 measured the opposite)
+   תניא נמי הכי: S8 Shen Zhuang 1999 [uncontrolled]; S9 Ying Chun Zhou et al. 2012 [uncontrolled]
+   => תיקו (open: no control; S7 measured the opposite)
 S4 מימרא: Ivanov YD et al. 2021 [uncontrolled | says there is an effect | on enzyme]
    - Using AFM, we have demonstrated that the incubation of the protein solution either in the vicinity of the pyramid's apex or in the center of its base influences the physicochemical properties of the protein macromolecules. [uncontrolled | supports the claim | Ivanov YD et al. 2021, Institute of Biomedical Chemistry] [https://doi.org/10.1038/s41598-021-89377-z]
    - Namely, the incubation of the HRP solution in the vicinity of the top of the pyramidal structure has been shown to lead to an increase in the efficiency of the HRP adsorption onto mica. [anecdote | supports the claim | Ivanov YD et al. 2021, Institute of Biomedical Chemistry] [https://doi.org/10.1038/s41598-021-89377-z]
@@ -67,43 +64,36 @@ S5 מימרא: Cheng Shen et al. 2015 [uncontrolled | says there is an effect | 
    - Further parameter investigations demonstrate the significant effect of the elevation and azimuth angles of the pyramidal cores, which can be conveniently changed to tailor the acoustic performance of the sandwich panels in the whole frequency range. [uncontrolled | significant | supports the claim | Cheng Shen et al. 2015, State Key Laboratory of Mechanical Structure Strength and Vibration, funder: National Natural Science Foundation of China] [https://doi.org/10.1142/s175882511540013x]
    קושיא: no control: nothing was measured beside it under the same conditions
    קושיא: no blank run without the object: the instrument alone may show it
-   קושיא: S9 Pierre Smolarek 2026 measured the opposite [uncontrolled]: “The novelty is not the existence of chamber resonances, but a proposed source-to-load, pulse-to-modal-carrier energy-concentration model.”
    קושיות קלות: not named: instrument calibration / noise, electromagnetic interference / shielding, temperature drift, independent instrument or lab, control group, blinding (expectation); the number of samples is not given in what was read
    תניא נמי הכי: S6 Griff gurwell 2026 [uncontrolled]
-   => תיקו (open: no control; no blank / empty control run; S9 measured the opposite)
+   => תיקו (open: no control; no blank / empty control run)
 S6 מימרא: Griff gurwell 2026 [uncontrolled | says there is an effect | on physics]
    - Statistical validation: Moon-Jupiter relationship significant at p < 0.001 level (z-score = 677). [uncontrolled | p<0.001 | supports the claim | not peer reviewed | Griff gurwell 2026] [https://doi.org/10.5281/zenodo.18365900]
    קושיא: no control: nothing was measured beside it under the same conditions
    קושיא: no blank run without the object: the instrument alone may show it
-   קושיא: S9 Pierre Smolarek 2026 measured the opposite [uncontrolled]: “The novelty is not the existence of chamber resonances, but a proposed source-to-load, pulse-to-modal-carrier energy-concentration model.”
    קושיות קלות: not named: instrument calibration / noise, temperature drift, independent instrument or lab, control group, blinding (expectation), random assignment; the number of samples is not given in what was read; not peer reviewed
    תניא נמי הכי: S5 Cheng Shen et al. 2015 [uncontrolled]
-   => תיקו (open: no control; no blank / empty control run; S9 measured the opposite)
-S7 מימרא: Karrar Abed Hammoodi et al. 2023 [uncontrolled | says there is an effect]
-   - Various results have demonstrated the significance of modifications or improvements to pyramid SSs, such as utilizing storage materials, which can significantly increase productivity by approximately 35%. [uncontrolled | significant | supports the claim | Karrar Abed Hammoodi et al. 2023, University of Warith Al-Anbiyaa] [https://doi.org/10.1016/j.rineng.2023.101157]
-   קושיא: no control: nothing was measured beside it under the same conditions
-   קושיא: S8 Osamu Takagi et al. 2016 measured the opposite [uncontrolled]: “From the result of a new verification experiment in which the experimental conditions for the meditator and the PS were varied, it was verified that the non-co…”
-   קושיא: S9 Pierre Smolarek 2026 measured the opposite [uncontrolled]: “The novelty is not the existence of chamber resonances, but a proposed source-to-load, pulse-to-modal-carrier energy-concentration model.”
-   קושיות קלות: not named: blinding (expectation), random assignment, natural course / regression to the mean, objective outcome measure, control group; the number of samples is not given in what was read
-   תניא נמי הכי: S3 H. H. Otto 2020 [uncontrolled]; S10 Shen Zhuang 1999 [uncontrolled]; S11 Ying Chun Zhou et al. 2012 [uncontrolled]
-   => תיקו (open: no control; S8 measured the opposite; S9 measured the opposite)
-S8 מימרא: Osamu Takagi et al. 2016 [uncontrolled | says there is none | on health]
+   => תיקו (open: no control; no blank / empty control run)
+S7 מימרא: Osamu Takagi et al. 2016 [uncontrolled | says there is none | on health]
    - From the result of a new verification experiment in which the experimental conditions for the meditator and the PS were varied, it was verified that the non-contact effect was not detected in the meditation period regardless of the existence or non-existence of the meditator and the existence or non-existence of the PS. [uncontrolled | against the claim | Osamu Takagi et al. 2016] [https://doi.org/10.18936/islis.34.2_154]
    קושיא: no control: nothing was measured beside it under the same conditions
    קושיא: one source only: nobody else measured it
    קושיא (קל וחומר): S1 Surekha Bhat et al. 1997-2009 (4 sources) measured the opposite [controlled]: “Although these results don’t confirm any adverse effects of prolonged exposure in pyramids, they indicate a possibility of such adverse effects.”
    קושיא: S3 H. H. Otto 2020 measured the opposite [uncontrolled]: “Recently attention has been drawn to the frequently observed fifth power of the golden mean in many disciplines of science and technology.”
-   קושיא: S7 Karrar Abed Hammoodi et al. 2023 measured the opposite [uncontrolled]: “Various results have demonstrated the significance of modifications or improvements to pyramid SSs, such as utilizing storage materials, which can significantl…”
-   קושיא: S10 Shen Zhuang 1999 measured the opposite [uncontrolled]: “The results show that the effect of the quadrangular frustum of a pyramid is optimum, its yield about four as much as that of the universal quadrangular frustu…”
-   קושיא: S11 Ying Chun Zhou et al. 2012 measured the opposite [uncontrolled]: “The result also shows that the debt leverage effect of pyramidal structure can increase the rate of bank loan, and financing substitution effect of the interna…”
+   קושיא: S8 Shen Zhuang 1999 measured the opposite [uncontrolled]: “The results show that the effect of the quadrangular frustum of a pyramid is optimum, its yield about four as much as that of the universal quadrangular frustu…”
+   קושיא: S9 Ying Chun Zhou et al. 2012 measured the opposite [uncontrolled]: “The result also shows that the debt leverage effect of pyramidal structure can increase the rate of bank loan, and financing substitution effect of the interna…”
    => תיובתא (a named party measured the opposite with a control (S1))
-מחלוקת: S3 H. H. Otto 2020 [uncontrolled] says there is an effect; S9 Pierre Smolarek 2026 [uncontrolled] says there is none. Not settled.
-מחלוקת: S5 Cheng Shen et al. 2015 [uncontrolled] says there is an effect; S9 Pierre Smolarek 2026 [uncontrolled] says there is none. Not settled.
-מחלוקת: S6 Griff gurwell 2026 [uncontrolled] says there is an effect; S9 Pierre Smolarek 2026 [uncontrolled] says there is none. Not settled.
-לא קשיא: S1 measured health, S9 measured physics: they do not meet
-לא קשיא: S2 measured growth, S8 measured health: they do not meet
-לא קשיא: S2 measured growth, S9 measured physics: they do not meet
-(+5 more claim(s) in the knowledge base)
+S8 מימרא: Shen Zhuang 1999 [uncontrolled | says there is an effect]
+   - The results show that the effect of the quadrangular frustum of a pyramid is optimum, its yield about four as much as that of the universal quadrangular frustum of a pyramid (like funnel shape vessel). [uncontrolled | supports the claim | Shen Zhuang 1999] [https://oversea.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=SXSZ199904008]
+   קושיא: no control: nothing was measured beside it under the same conditions
+   קושיא: S7 Osamu Takagi et al. 2016 measured the opposite [uncontrolled]: “From the result of a new verification experiment in which the experimental conditions for the meditator and the PS were varied, it was verified that the non-co…”
+   קושיות קלות: not named: water, temperature, soil / substrate, position / orientation, random assignment, control group; the number of samples is not given in what was read
+   תניא נמי הכי: S3 H. H. Otto 2020 [uncontrolled]; S9 Ying Chun Zhou et al. 2012 [uncontrolled]
+   => תיקו (open: no control; S7 measured the opposite)
+לא קשיא: S2 measured growth, S7 measured health: they do not meet
+לא קשיא: S4 measured enzyme, S7 measured health: they do not meet
+לא קשיא: S5 measured physics, S7 measured health: they do not meet
+(+3 more claim(s) in the knowledge base)
 המוציא מחברו עליו הראיה: no claim of an effect stands here yet; what is missing: the same result from an independent group; a same-volume control of another shape; a control measured beside it; a blank / empty control run
 
 MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against):
@@ -122,33 +112,9 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - By combining analytical results and simulations of various coarse-grained models, we investigate the minimal energy shape of DNA minicircles which are torsionally constrained by an imposed over or undertwist. [theory | computed, not measured | Michele Caraglio et al. 2019, KU Leuven, funder: KU Leuven] [https://doi.org/10.1063/1.5084950]
 - Eight testable hypotheses with clear falsification criteria spanning archaeology (tomb excavation), magnetospheric physics (144 Hz spectral signatures), planetary science (exoplanet statistical analysis), and experimental physics (666 Hz anti-resonance in magnetohydrodynamic apparatus). [theory | not peer reviewed | a plan, not run | Griff gurwell 2026] [https://doi.org/10.5281/zenodo.18365900]
 
-BACKGROUND (true to the page; no experiment in the sentence):
-Verified (passed the logic checks):
-- This paper proposes a new scheme for the lensed fiber employing a quadrangular-pyramid-shaped fiber endface (QPSFE) for coupling between the high-power 980-nm laser diodes and the single-mode fibers (SMFs). [https://doi.org/10.1109/jlt.2004.825343]
-
-From the pages, not yet verified:
-- In this article I, along with my Egyptian and American colleagues, describe two skeletons of dwarfs that date to 2700-2184 BCE and were unearthed from a funerary complex near the Great Pyramids in Giza. [https://doi.org/10.1002/ajmg.a.34038]
-- Existing evidence strongly supports quarried limestone and granite blocks for the lower courses, consistent with tool marks found at Aswan and Tura quarry sites. [https://doi.org/10.5281/zenodo.19951008]
-- The interior of the Great Pyramid is read here as a single figure: the body of a serpent, seen in section, entered by the north face and closed on itself by the well shaft. [https://doi.org/10.5281/zenodo.23012799]
-- This working paper evaluates whether published dimensions of the Great Pyramid's internal architecture support a coupled acoustic-network energy-concentration hypothesis. [https://doi.org/10.5281/zenodo.20172528]
-- This paper proposes a hybrid model for the construction of the Great Pyramid of Giza. [https://doi.org/10.5281/zenodo.19951008]
-- Swedish families exploit the strong separation between ownership and control in pyramiding to establish control over several firms' internal cash flows via a very small capital investment. [https://doi.org/10.1111/j.1468-2443.2009.01088.x]
-
-KNOWLEDGE BASE: 669 fact(s) from 403 source(s) kept between runs (0 new this run, 0 written to the file); 159 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 672 fact(s) from 406 source(s) kept between runs (0 new this run, 0 written to the file); 206 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. The Great Pyramid Interior as a Coupled Acoustic Network: A Pulse-to-Carrier Energy-Concentration Hypothesis from Published Geometry -- https://doi.org/10.5281/zenodo.20172528 [paper (openalex: great pyramid blind), depth 0, 5 claim(s), 1 verified, guard suspicious]
-2. Pyramidical Model of Schizophrenia -- https://doi.org/10.1093/schbul/16.3.537 [paper (openalex: great pyramid blind), depth 0, 5 claim(s), 0 verified, guard suspicious]
-3. Geometric Analysis of the Great Pyramid: Jelitto's Model Revisited -- https://doi.org/10.6084/m9.figshare.30973153 [paper (openalex: great pyramid measurement), depth 0, 5 claim(s), 1 verified, guard suspicious]
-4. FROM NUN TO THE STARS HYPOTHESIS: The Ladder to the Sky Inside the Great Pyramid — Pyramid Texts, Utterance 572 -- https://doi.org/10.17613/jtbg8-k7r35 [paper (openalex: great pyramid replication), depth 0, 5 claim(s), 0 verified, guard suspicious]
-5. Pyramiding for Resistance Durability: Theory and Practice -- https://doi.org/10.1094/phyto-12-17-0426-rvw [paper (openalex: great pyramid replication), depth 0, 5 claim(s), 0 verified, guard suspicious]
-6. A TESTABLE INSTRUMENTAL ORIGIN FOR THE 51.84° PYRAMID SLOPE -- https://doi.org/10.5281/zenodo.22080263 [paper (openalex: great pyramid replication), depth 0, 5 claim(s), 2 verified, guard suspicious]
-7. Математика пирамид Гизы ~ The Mathematics of the Giza Pyramids -- https://doi.org/10.5281/zenodo.19701969 [paper (openalex: great pyramid replication), depth 0, 5 claim(s), 0 verified, guard suspicious]
-8. The Block Pipeline Problem: Internal Contradictions in Orthodox Workforce Estimates for the Great Pyramid -- https://doi.org/10.5281/zenodo.19050603 [paper (openalex: great pyramid replication), depth 0, 5 claim(s), 0 verified, guard suspicious]
-9. THE CROSS IN THE PYRAMID -- https://doi.org/10.5281/zenodo.22344046 [paper (openalex: great pyramid replication), depth 0, 5 claim(s), 1 verified, guard suspicious]
-10. The ancient Egyptian dwarfs of the pyramids: The high official and the female worker -- https://doi.org/10.1002/ajmg.a.34038 [paper (openalex: great pyramid blind), depth 0, 4 claim(s), 0 verified, guard suspicious]
+(no page was successfully read)
 
--- could not open (1) --
-- https://doi.org/10.5281/zenodo.20172528 -- The read operation timed out (paper page (the full text of a paper judged on the question))
-
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261206-101908-pyramid-shape-golden-mean-torsion-claims/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261206-103010-pyramid-shape-golden-mean-torsion-claims/journal.jsonl
