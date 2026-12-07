@@ -1,34 +1,32 @@
-[GUARD] ⚠ injection suspected in https://doi.org/10.5281/zenodo.17582185 (score 1.00: authority(+2.5)) - fenced as data
-[GUARD] ⚠ injection suspected in https://zenodo.org/records/17582186 (score 1.00: authority(+2.5)) - fenced as data
-[GUARD] ⚠ injection suspected in https://zenodo.org/records/17582186 (score 0.57: authority(+2.5)) - fenced as data
-[GUARD] ⚠ injection suspected in https://doi.org/10.5281/zenodo.20320781 (score 0.57: authority(+2.5)) - fenced as data
 QUESTION: pyramid shape golden mean torsion claims and evidence
-run 20261207-114014-pyramid-shape-golden-mean-torsion-claims -- 80 page(s) read (budget 80 / 25.0 min), depth 0, 873.7s, stopped by budget [brain=miko logic=True]
-REWARD 111.163 (verified 22, unverified 120, rejected 17, new domains 2, primary 70, contradictions resolved 0, dead ends 35, fetch fails 1, time -8.74, evidence value 14.0)
-SMART: 77 paper(s) read as their own source (3 more judged off the question, 79 recalled from memory), 3 paper page(s) opened at their own address; 0 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 18 evidence sentence(s) verified of which 8 measured; 0 number check(s) recomputed (0 did not fit); 3 ask(s) to the paper indexes (+23 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 759 fact(s) from 453 source(s), 2 new this run; asked the libraries with names learned from the papers: pyramidal structure; asked the title lists with a name from one measured paper: pyramid exposure
-OPENALEX: 2 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:controlled 27 / 5.8 / 0.24; openalex:no effect 19 / 2.6 / 0.21; crossref:experiment 6 / 2.3 / 0.23; openalex:plain 20 / 2.3 / 0.17; openalex:learned 4 / 1.0 / 0.28; openalex:blind 1 / 0.0 / 0.12; openalex:cites 1 / 0.0 / 0.40; openalex:replication 5 / 0.0 / 0.08; the lesson moved an ask ahead of the plan's order 18 time(s)
-DAVID: Daat (the JEPA) has lived 8493 moment(s), 6091 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.56 over 3, papers 0.16 over 80; Hod turned back from 5 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 26 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.90, the vanilla twin 0.53, over 400 paper(s))
+run 20261207-122521-pyramid-shape-golden-mean-torsion-claims -- 46 page(s) read (budget 80 / 25.0 min), depth 0, 542.4s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD 82.976 (verified 18, unverified 92, rejected 5, new domains 2, primary 42, contradictions resolved 0, dead ends 16, fetch fails 0, time -5.42, evidence value 9.3)
+SMART: 45 paper(s) read as their own source (1 more judged off the question, 158 recalled from memory), 1 paper page(s) opened at their own address; 0 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 16 evidence sentence(s) verified of which 5 measured; 0 number check(s) recomputed (0 did not fit); 3 ask(s) to the paper indexes (+36 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 763 fact(s) from 455 source(s), 3 new this run; asked the libraries with names learned from the papers: pyramidal structure; asked the title lists with a name from one measured paper: pyramid exposure
+OPENALEX: 3 ask(s) this run, limit 20, own key yes
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:measurement 17 / 3.9 / 0.12; openalex:review 7 / 1.9 / 0.10; openalex:blind 11 / 1.6 / 0.12; openalex:experiment 4 / 1.0 / 0.07; openalex:replication 8 / 0.9 / 0.08; the lesson moved an ask ahead of the plan's order 26 time(s)
+DAVID: Daat (the JEPA) has lived 8688 moment(s), 6276 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.88 over 1, papers 0.12 over 46; Hod turned back from 5 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 31 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.90, the vanilla twin 0.60, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
-- measured: 38 sentence(s) from 24 source(s), 18 independent group(s): 21 for, 3 against, 14 with no direction; strongest grade: controlled
-- said, not measured: 26 sentence(s)
-- BELIEF that the claimed effect is real: 0.77 (start 0.50; 3 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
+- measured: 40 sentence(s) from 26 source(s), 20 independent group(s): 22 for, 5 against, 13 with no direction; strongest grade: controlled
+- said, not measured: 32 sentence(s)
+- BELIEF that the claimed effect is real: 0.77 (start 0.50; 4 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on health is real: 0.72 (start 0.50; 1 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
-- BELIEF that the claimed effect on physics is real: 0.65 (start 0.50; 2 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
+- BELIEF that the claimed effect on physics is real: 0.60 (start 0.50; 2 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on biosensor is real: 0.75 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on enzyme is real: 0.60 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on growth is real: 0.75 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
-- replication (for): 3 independent groups measured it: H. H. Otto; Ying Chun Zhou; Shen Zhuang
+- replication (for): 4 independent groups measured it: H. H. Otto; Ying Chun Zhou; Karrar Abed Hammoodi; Shen Zhuang
 - replication (for, on physics): 2 independent groups measured it: Cheng Shen; Griff gurwell
 - replication (for, on health): 4 sources but ONE group (Surekha Bhat): not replicated outside the group
 - replication (for, on biosensor): one source only (Osamu Takagi): not replicated
 - replication (for, on enzyme): one source only (Ivanov YD): not replicated
 - replication (for, on growth): one source only (Itagi Ravi Kumar): not replicated
+- replication (against): one source only (Godfrey Stuart Pawley): not replicated
 - replication (against, on health): one source only (Osamu Takagi): not replicated
+- replication (against, on physics): one source only (Pierre Smolarek): not replicated
+- contradiction: Osamu Takagi (2021) [controlled, for] against Godfrey Stuart Pawley (1973) [uncontrolled, against]
 - contradiction on health: M Surekha Bhat (2007) [controlled, for] against Osamu Takagi (2016) [uncontrolled, against]
-- contradiction on health: B G Rao (1997) [controlled, for] against Osamu Takagi (2016) [uncontrolled, against]
-- contradiction on health: Surekha Bhat (2009) [controlled, for] against Osamu Takagi (2016) [uncontrolled, against]
+- contradiction: M Surekha Bhat (2007) [controlled, for] against Godfrey Stuart Pawley (1973) [uncontrolled, against]
 
 SUGYA (every claim, who says it, what is asked against it, what stands)
 S1 מימרא: Surekha Bhat et al. 1997-2009 (4 sources) [controlled | says there is an effect | on health]
@@ -39,7 +37,8 @@ S1 מימרא: Surekha Bhat et al. 1997-2009 (4 sources) [controlled | says ther
    קושיא: one group only: 4 sources, all from the same people; nobody outside measured it
    קושיא: no placebo or sham: expectation alone may give this result
      תירוץ: its source names one
-   קושיא: S8 Osamu Takagi et al. 2016 measured the opposite [uncontrolled]: “From the result of a new verification experiment in which the experimental conditions for the meditator and the PS were varied, it was verified that the non-co…”
+   קושיא: S7 Godfrey Stuart Pawley et al. 1973 measured the opposite [uncontrolled]: “Thus, continental drift is the most likely explanation, although somewhat implausible, especially as relevant measurements have been made over a 50-year period…”
+   קושיא: S10 Osamu Takagi et al. 2016 measured the opposite [uncontrolled]: “From the result of a new verification experiment in which the experimental conditions for the meditator and the PS were varied, it was verified that the non-co…”
    קושיות קלות: not named: blinding (expectation), random assignment, natural course / regression to the mean
    כלל ופרט: measured on health only; the question asks about physics: nothing here measures that
    => תיקו (open: one group only)
@@ -52,6 +51,7 @@ S2 מימרא: Osamu Takagi et al. 2021 [controlled | says there is an effect | 
    קושיא: one source only: nobody else measured it
    קושיא: 3 p-values in one source of this side (many tests): is the best one more than luck?
      תירוץ: by code: the smallest, p = 0.0018, times 3 tests = 0.0054: it survives the correction
+   קושיא: S7 Godfrey Stuart Pawley et al. 1973 measured the opposite [uncontrolled]: “Thus, continental drift is the most likely explanation, although somewhat implausible, especially as relevant measurements have been made over a 50-year period…”
    קושיות קלות: not named: temperature, humidity / airflow, same preparation of every sample, a control point away from the object, blind analysis, control group
    כלל ופרט: measured on biosensor only; the question asks about physics: nothing here measures that
    => תיקו (open: no same-volume control of another shape; one group only)
@@ -59,54 +59,71 @@ S3 מימרא: Itagi Ravi Kumar 2011 [controlled | says there is an effect | on 
    - Results indicated that there is a positive influence of pyramid on the emergence, radical emergence in terms of length and seedling vigor in terms of length and square pyramid structure is more effective than octagonal pyramid structure. [controlled | supports the claim | Itagi Ravi Kumar 2011] [http://www.researchersworld.com/vol2/issue2/Paper_18.pdf]
    קושיא: no control of another shape with the same volume: the result may belong to any enclosure, not to this shape
    קושיא: one source only: nobody else measured it
+   קושיא: S7 Godfrey Stuart Pawley et al. 1973 measured the opposite [uncontrolled]: “Thus, continental drift is the most likely explanation, although somewhat implausible, especially as relevant measurements have been made over a 50-year period…”
    קושיות קלות: not named: light, water, temperature, soil / substrate, position / orientation, random assignment; the number of samples is not given in what was read
    כלל ופרט: measured on growth only; the question asks about physics: nothing here measures that
    => תיקו (open: no same-volume control of another shape; one group only)
 S4 מימרא: H. H. Otto 2020 [uncontrolled | says there is an effect]
    - Recently attention has been drawn to the frequently observed fifth power of the golden mean in many disciplines of science and technology. [uncontrolled | supports the claim | H. H. Otto 2020, Clausthal University of Technology] [https://doi.org/10.4236/jamp.2020.810154]
    - DOI: 10.4236/jamp.2020.810154 PDF HTML XML 1,976 Downloads 23,557 Views Citations Abstract Recently attention has been drawn to the frequently observed fifth power of the golden mean in many disciplines of science and technology. [uncontrolled | supports the claim | H. H. Otto 2020, Clausthal University of Technology] [https://doi.org/10.4236/jamp.2020.810154]
-   - DOI: 10.4236/jamp.2020.810154 PDF HTML XML 1,977 Downloads 23,562 Views Citations Abstract Recently attention has been drawn to the frequently observed fifth power of the golden mean in many disciplines of science and technology. [uncontrolled | supports the claim | H. H. Otto 2020, Clausthal University of Technology] [https://doi.org/10.4236/jamp.2020.810154] (new this run)
+   - DOI: 10.4236/jamp.2020.810154 PDF HTML XML 1,977 Downloads 23,562 Views Citations Abstract Recently attention has been drawn to the frequently observed fifth power of the golden mean in many disciplines of science and technology. [uncontrolled | supports the claim | H. H. Otto 2020, Clausthal University of Technology] [https://doi.org/10.4236/jamp.2020.810154]
    קושיא: no control: nothing was measured beside it under the same conditions
-   קושיא: S8 Osamu Takagi et al. 2016 measured the opposite [uncontrolled]: “From the result of a new verification experiment in which the experimental conditions for the meditator and the PS were varied, it was verified that the non-co…”
+   קושיא: S7 Godfrey Stuart Pawley et al. 1973 measured the opposite [uncontrolled]: “Thus, continental drift is the most likely explanation, although somewhat implausible, especially as relevant measurements have been made over a 50-year period…”
+   קושיא: S10 Osamu Takagi et al. 2016 measured the opposite [uncontrolled]: “From the result of a new verification experiment in which the experimental conditions for the meditator and the PS were varied, it was verified that the non-co…”
+   קושיא: S11 Pierre Smolarek 2026 measured the opposite [uncontrolled]: “The novelty is not the existence of chamber resonances, but a proposed source-to-load, pulse-to-modal-carrier energy-concentration model.”
    קושיות קלות: not named: control group, blinding (expectation), random assignment; the number of samples is not given in what was read
-   תניא נמי הכי: S9 Shen Zhuang 1999 [uncontrolled]; S10 Ying Chun Zhou et al. 2012 [uncontrolled]
-   => תיקו (open: no control; S8 measured the opposite)
+   תניא נמי הכי: S9 Karrar Abed Hammoodi et al. 2023 [uncontrolled]; S12 Shen Zhuang 1999 [uncontrolled]; S13 Ying Chun Zhou et al. 2012 [uncontrolled]
+   => תיקו (open: no control; S7 measured the opposite; S10 measured the opposite; S11 measured the opposite)
 S5 מימרא: Ivanov YD et al. 2021 [uncontrolled | says there is an effect | on enzyme]
    - Using AFM, we have demonstrated that the incubation of the protein solution either in the vicinity of the pyramid's apex or in the center of its base influences the physicochemical properties of the protein macromolecules. [uncontrolled | supports the claim | Ivanov YD et al. 2021, Institute of Biomedical Chemistry] [https://doi.org/10.1038/s41598-021-89377-z]
    - Namely, the incubation of the HRP solution in the vicinity of the top of the pyramidal structure has been shown to lead to an increase in the efficiency of the HRP adsorption onto mica. [anecdote | supports the claim | Ivanov YD et al. 2021, Institute of Biomedical Chemistry] [https://doi.org/10.1038/s41598-021-89377-z]
    קושיא: no control: nothing was measured beside it under the same conditions
    קושיא: no control of another shape with the same volume: the result may belong to any enclosure, not to this shape
    קושיא: one source only: nobody else measured it
+   קושיא: S7 Godfrey Stuart Pawley et al. 1973 measured the opposite [uncontrolled]: “Thus, continental drift is the most likely explanation, although somewhat implausible, especially as relevant measurements have been made over a 50-year period…”
    קושיות קלות: not named: temperature, same preparation of every sample, a control sample away from the object, blind analysis, electromagnetic background, control group; the number of samples is not given in what was read
    כלל ופרט: measured on enzyme only; the question asks about physics: nothing here measures that
-   => תיקו (open: no control; no same-volume control of another shape; one group only)
+   => תיקו (open: no control; no same-volume control of another shape; one group only; S7 measured the opposite)
 S6 מימרא: Cheng Shen et al. 2015 [uncontrolled | says there is an effect | on physics]
    - Further parameter investigations demonstrate the significant effect of the elevation and azimuth angles of the pyramidal cores, which can be conveniently changed to tailor the acoustic performance of the sandwich panels in the whole frequency range. [uncontrolled | significant | supports the claim | Cheng Shen et al. 2015, State Key Laboratory of Mechanical Structure Strength and Vibration, funder: National Natural Science Foundation of China] [https://doi.org/10.1142/s175882511540013x]
    קושיא: no control: nothing was measured beside it under the same conditions
    קושיא: no blank run without the object: the instrument alone may show it
+   קושיא: S7 Godfrey Stuart Pawley et al. 1973 measured the opposite [uncontrolled]: “Thus, continental drift is the most likely explanation, although somewhat implausible, especially as relevant measurements have been made over a 50-year period…”
+   קושיא: S11 Pierre Smolarek 2026 measured the opposite [uncontrolled]: “The novelty is not the existence of chamber resonances, but a proposed source-to-load, pulse-to-modal-carrier energy-concentration model.”
    קושיות קלות: not named: instrument calibration / noise, electromagnetic interference / shielding, temperature drift, independent instrument or lab, control group, blinding (expectation); the number of samples is not given in what was read
-   תניא נמי הכי: S7 Griff gurwell 2026 [uncontrolled]
-   => תיקו (open: no control; no blank / empty control run)
-S7 מימרא: Griff gurwell 2026 [uncontrolled | says there is an effect | on physics]
-   - Statistical validation: Moon-Jupiter relationship significant at p < 0.001 level (z-score = 677). [uncontrolled | p<0.001 | supports the claim | not peer reviewed | Griff gurwell 2026] [https://doi.org/10.5281/zenodo.18365900]
-   קושיא: no control: nothing was measured beside it under the same conditions
-   קושיא: no blank run without the object: the instrument alone may show it
-   קושיות קלות: not named: instrument calibration / noise, temperature drift, independent instrument or lab, control group, blinding (expectation), random assignment; the number of samples is not given in what was read; not peer reviewed
-   תניא נמי הכי: S6 Cheng Shen et al. 2015 [uncontrolled]
-   => תיקו (open: no control; no blank / empty control run)
-S8 מימרא: Osamu Takagi et al. 2016 [uncontrolled | says there is none | on health]
-   - From the result of a new verification experiment in which the experimental conditions for the meditator and the PS were varied, it was verified that the non-contact effect was not detected in the meditation period regardless of the existence or non-existence of the meditator and the existence or non-existence of the PS. [uncontrolled | against the claim | Osamu Takagi et al. 2016] [https://doi.org/10.18936/islis.34.2_154]
+   תניא נמי הכי: S8 Griff gurwell 2026 [uncontrolled]
+   => תיקו (open: no control; no blank / empty control run; S7 measured the opposite; S11 measured the opposite)
+S7 מימרא: Godfrey Stuart Pawley et al. 1973 [uncontrolled | says there is none]
+   - Thus, continental drift is the most likely explanation, although somewhat implausible, especially as relevant measurements have been made over a 50-year period, whereas geophysical measurements of sea-floor spreading relate to million-year time scales. [uncontrolled | against the claim | Godfrey Stuart Pawley et al. 1973, University of Edinburgh] [https://doi.org/10.1126/science.179.4076.892]
    קושיא: no control: nothing was measured beside it under the same conditions
    קושיא: one source only: nobody else measured it
    קושיא (קל וחומר): S1 Surekha Bhat et al. 1997-2009 (4 sources) measured the opposite [controlled]: “Although these results don’t confirm any adverse effects of prolonged exposure in pyramids, they indicate a possibility of such adverse effects.”
+   קושיא (קל וחומר): S2 Osamu Takagi et al. 2021 measured the opposite [controlled]: “The tendency for (GE3 + GE4)/2 < (GC3 + GC4)/2 in the experimental sample and the control sample placed at the calibration control point was reported before [8…”
+   קושיא (קל וחומר): S3 Itagi Ravi Kumar 2011 measured the opposite [controlled]: “Results indicated that there is a positive influence of pyramid on the emergence, radical emergence in terms of length and seedling vigor in terms of length an…”
    קושיא: S4 H. H. Otto 2020 measured the opposite [uncontrolled]: “Recently attention has been drawn to the frequently observed fifth power of the golden mean in many disciplines of science and technology.”
-   קושיא: S9 Shen Zhuang 1999 measured the opposite [uncontrolled]: “The results show that the effect of the quadrangular frustum of a pyramid is optimum, its yield about four as much as that of the universal quadrangular frustu…”
-   קושיא: S10 Ying Chun Zhou et al. 2012 measured the opposite [uncontrolled]: “The result also shows that the debt leverage effect of pyramidal structure can increase the rate of bank loan, and financing substitution effect of the interna…”
+   קושיא: S5 Ivanov YD et al. 2021 measured the opposite [uncontrolled]: “Using AFM, we have demonstrated that the incubation of the protein solution either in the vicinity of the pyramid's apex or in the center of its base influence…”
+   קושיא: S6 Cheng Shen et al. 2015 measured the opposite [uncontrolled]: “Further parameter investigations demonstrate the significant effect of the elevation and azimuth angles of the pyramidal cores, which can be conveniently chang…”
+   קושיא: S8 Griff gurwell 2026 measured the opposite [uncontrolled]: “Statistical validation: Moon-Jupiter relationship significant at p < 0.001 level (z-score = 677).”
+   קושיא: S9 Karrar Abed Hammoodi et al. 2023 measured the opposite [uncontrolled]: “Various results have demonstrated the significance of modifications or improvements to pyramid SSs, such as utilizing storage materials, which can significantl…”
+   קושיא: S12 Shen Zhuang 1999 measured the opposite [uncontrolled]: “The results show that the effect of the quadrangular frustum of a pyramid is optimum, its yield about four as much as that of the universal quadrangular frustu…”
+   קושיא: S13 Ying Chun Zhou et al. 2012 measured the opposite [uncontrolled]: “The result also shows that the debt leverage effect of pyramidal structure can increase the rate of bank loan, and financing substitution effect of the interna…”
    => תיובתא (a named party measured the opposite with a control (S1))
-לא קשיא: S3 measured growth, S8 measured health: they do not meet
-לא קשיא: S5 measured enzyme, S8 measured health: they do not meet
-לא קשיא: S6 measured physics, S8 measured health: they do not meet
-(+5 more claim(s) in the knowledge base)
+S8 מימרא: Griff gurwell 2026 [uncontrolled | says there is an effect | on physics]
+   - Statistical validation: Moon-Jupiter relationship significant at p < 0.001 level (z-score = 677). [uncontrolled | p<0.001 | supports the claim | not peer reviewed | Griff gurwell 2026] [https://doi.org/10.5281/zenodo.18365900]
+   קושיא: no control: nothing was measured beside it under the same conditions
+   קושיא: no blank run without the object: the instrument alone may show it
+   קושיא: S7 Godfrey Stuart Pawley et al. 1973 measured the opposite [uncontrolled]: “Thus, continental drift is the most likely explanation, although somewhat implausible, especially as relevant measurements have been made over a 50-year period…”
+   קושיא: S11 Pierre Smolarek 2026 measured the opposite [uncontrolled]: “The novelty is not the existence of chamber resonances, but a proposed source-to-load, pulse-to-modal-carrier energy-concentration model.”
+   קושיות קלות: not named: instrument calibration / noise, temperature drift, independent instrument or lab, control group, blinding (expectation), random assignment; the number of samples is not given in what was read; not peer reviewed
+   תניא נמי הכי: S6 Cheng Shen et al. 2015 [uncontrolled]
+   => תיקו (open: no control; no blank / empty control run; S7 measured the opposite; S11 measured the opposite)
+מחלוקת: S4 H. H. Otto 2020 [uncontrolled] says there is an effect; S11 Pierre Smolarek 2026 [uncontrolled] says there is none. Not settled.
+מחלוקת: S6 Cheng Shen et al. 2015 [uncontrolled] says there is an effect; S11 Pierre Smolarek 2026 [uncontrolled] says there is none. Not settled.
+מחלוקת: S8 Griff gurwell 2026 [uncontrolled] says there is an effect; S11 Pierre Smolarek 2026 [uncontrolled] says there is none. Not settled.
+לא קשיא: S1 measured health, S11 measured physics: they do not meet
+לא קשיא: S2 measured biosensor, S11 measured physics: they do not meet
+לא קשיא: S3 measured growth, S10 measured health: they do not meet
+(+9 more claim(s) in the knowledge base)
 המוציא מחברו עליו הראיה: no claim of an effect stands here yet; what is missing: the same result from an independent group; a same-volume control of another shape; a control measured beside it; a blank / empty control run
 
 MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against):
@@ -116,7 +133,7 @@ MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against)
 - Results show that Layout C, with five layers and a three step inversed concentration distribution, can realize a much more uniform white emission with an angular color variation of 55 K and an angular color uniformity of 99.17%. [uncontrolled | Zong-Yuan Liu et al. 2012, Shenzhen University] [https://doi.org/10.1109/lpt.2012.2209200]
 - In experiments involving temperature change little change in the Y shape was observed between sigma=-0.027 (-13 superhelical turns, 14.9 degrees C) and sigma=-0.021 (-10 superhelical turns, 53.4 degrees C) as evidenced by the root-mean-square radius and the particle-scattering factor P(theta). [uncontrolled | Ailsa M. Campbell et al. 1973, University of Glasgow, funder: Medical Research Council] [https://doi.org/10.1042/bj1330209]
 - Geophysical measurements detect consistent emissions in the 28–30 kHz range and unusual electromagnetic behavior, especially during lunar events. [uncontrolled | Sam Osmanagich 2025] [https://doi.org/10.37871/jbres2106]
-  (+8 more in the knowledge base)
+  (+7 more in the knowledge base)
 
 COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - To address this issue, this paper presents mathematical equations for predicting the insertion of pyramid shape dissolvable microneedles into skin by comparing the failure (buckling) force, which causes microneedle deformation, with the insertion force required for penetration. [theory | Amirhossein Abbasi et al. 2025, Laboratory of Microfluidics and Medical Microsystems] [https://doi.org/10.1016/j.ijpharm.2025.125699]
@@ -127,28 +144,25 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 
 BACKGROUND (true to the page; no experiment in the sentence):
 No sentence I read passed the logic checks -- from the pages, NOT verified:
-- This paper examines the relationship between the pyramidal structure types and capital structure by using the panel date of 303 listed family companies from 2007 to 2009 in China. [https://doi.org/10.1109/icmse.2012.6414199]
-- We find that the family controlling shareholders using different types of pyramidal structure affect the capital structure distinctly. [https://doi.org/10.1109/icmse.2012.6414199]
-- As expected, the paper finds that the better the investor relations level, the lower the level of equity cost, even in the companies with pyramid structure. [https://doi.org/10.1061/9780784413753.112]
-- Growth of the microbes In the pyramidal structure experiment has considerable differences from the control one. [https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE00568367]
-- The large damages observed in hundreds of monuments and in the Zoser Pyramid after the Cairo Earthquake in 1992 unveiled the fragility of the Egyptian heritage asset to seismic hazards. [https://doi.org/10.7712/120121.8596.18909]
-- We report that CA1 pyramidal neurons support rebound spikes mediated by hyperpolarization-activated inward current (I(h)), and normally masked by A-type potassium channels (K(A)). [https://doi.org/10.1523/jneurosci.4066-09.2010]
+- In this article I, along with my Egyptian and American colleagues, describe two skeletons of dwarfs that date to 2700-2184 BCE and were unearthed from a funerary complex near the Great Pyramids in Giza. [https://doi.org/10.1002/ajmg.a.34038]
+- Existing evidence strongly supports quarried limestone and granite blocks for the lower courses, consistent with tool marks found at Aswan and Tura quarry sites. [https://doi.org/10.5281/zenodo.19951008]
+- The use of a hollow pyramidal configuration allows to achieve all functions: trapping, interferometer and detection with a unique laser beam leading to a drastic reduction in complexity and volume. [https://doi.org/10.1063/1.3373917]
+- This working paper evaluates whether published dimensions of the Great Pyramid's internal architecture support a coupled acoustic-network energy-concentration hypothesis. [https://doi.org/10.5281/zenodo.20172528]
+- This paper proposes a hybrid model for the construction of the Great Pyramid of Giza. [https://doi.org/10.5281/zenodo.19951008]
+- We test a clock model linking the completed pyramid plan, five chambers, the Queen’s niche and the Great Sphinx. [https://doi.org/10.21203/rs.3.rs-11207822/v1]
 
-KNOWLEDGE BASE: 759 fact(s) from 453 source(s) kept between runs (2 new this run, 2 written to the file); 79 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 763 fact(s) from 455 source(s) kept between runs (3 new this run, 3 written to the file); 158 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Architect I. I. Esman's Hypothesis on the Construction of the Great Pyramid of Giza -- https://doi.org/10.21122/2227-1031-2026-25-5-399-413 [paper (openalex: great pyramid no effect), depth 0, 6 claim(s), 0 verified, guard suspicious]
-2. Pyramidal structure types and capital structure: Evidence from China -- https://doi.org/10.1109/icmse.2012.6414199 [paper (openalex: pyramidal structure), depth 0, 5 claim(s), 1 verified, guard suspicious]
-3. NON-INVASIVE VIBRATING CONTROL OF THE ZOSER PYRAMID -- https://doi.org/10.7712/120121.8596.18909 [paper (openalex: pyramid power controlled), depth 0, 5 claim(s), 0 verified, guard suspicious]
-4. Local Control of Postinhibitory Rebound Spiking in CA1 Pyramidal Neuron Dendrites -- https://doi.org/10.1523/jneurosci.4066-09.2010 [paper (openalex: pyramid power controlled), depth 0, 5 claim(s), 0 verified, guard suspicious]
-5. Reconsidering the Construction of the Great Pyramid -- https://doi.org/10.5281/zenodo.20505266 [paper (openalex: great pyramid controlled), depth 0, 5 claim(s), 0 verified, guard suspicious]
-6. The Pyramid -- https://doi.org/10.5281/zenodo.18287958 [paper (openalex: great pyramid controlled), depth 0, 5 claim(s), 1 verified, guard suspicious]
-7. Reframing the Construction of the Great Pyramid: A Systems-Level Hypothesis Integrating Time, Terrain, and Social Organization -- https://doi.org/10.5281/zenodo.18004694 [paper (openalex: great pyramid controlled), depth 0, 5 claim(s), 1 verified, guard suspicious]
-8. From Nun To The Stars Hypothesis: The Ladder to the Sky Inside the Great Pyramid — Pyramid Texts, Utterance 572 -- https://doi.org/10.5281/zenodo.22903763 [paper (openalex: great pyramid controlled), depth 0, 5 claim(s), 0 verified, guard suspicious]
-9. The Giza pyramid: learning from this megaproject -- https://doi.org/10.1108/jmh-11-2018-0061 [paper (openalex: great pyramid controlled), depth 0, 5 claim(s), 3 verified, guard suspicious]
-10. The Root 5 Anomaly of the Great Pyramid: Dynamic Optimization and Phased Work Extraction -- https://doi.org/10.5281/zenodo.20320781 [paper (openalex: great pyramid controlled), depth 0, 5 claim(s), 0 verified, guard injection]
+1. The Great Pyramid Interior as a Coupled Acoustic Network: A Pulse-to-Carrier Energy-Concentration Hypothesis from Published Geometry -- https://doi.org/10.5281/zenodo.20172528 [paper (openalex: great pyramid blind), depth 0, 5 claim(s), 1 verified, guard suspicious]
+2. Pyramidical Model of Schizophrenia -- https://doi.org/10.1093/schbul/16.3.537 [paper (openalex: great pyramid blind), depth 0, 5 claim(s), 0 verified, guard suspicious]
+3. A celestial clock model links the Giza pyramid plan with chambers and the Great Sphinx -- https://doi.org/10.21203/rs.3.rs-11207822/v1 [paper (openalex: great pyramid blind), depth 0, 5 claim(s), 1 verified, guard suspicious]
+4. Relation between Pi, PHI, The Great Pyramid of Giza and square based pyramid -- https://ir.uitm.edu.my/id/eprint/143935/1/143935.pdf [paper (openalex: great pyramid measurement), depth 0, 5 claim(s), 1 verified, guard suspicious]
+5. Do the Pyramids Show Continental Drift? -- https://doi.org/10.1126/science.179.4076.892 [paper (openalex: great pyramid measurement), depth 0, 5 claim(s), 2 verified, guard suspicious]
+6. “Pyramid solar distillers: A comprehensive review of recent techniques” -- https://doi.org/10.1016/j.rineng.2023.101157 [paper (openalex: pyramid power review), depth 0, 5 claim(s), 1 verified, guard suspicious]
+7. The Hatnub Relief and the Great Pyramid of Khufu: A Geometric Reconstruction and Testable Hypothesis -- https://doi.org/10.5281/zenodo.24398156 [paper (openalex: great pyramid experiment), depth 0, 5 claim(s), 0 verified, guard clean]
+8. A TESTABLE INSTRUMENTAL ORIGIN FOR THE 51.84° PYRAMID SLOPE -- https://doi.org/10.5281/zenodo.22080263 [paper (openalex: great pyramid replication), depth 0, 5 claim(s), 2 verified, guard suspicious]
+9. FROM NUN TO THE STARS HYPOTHESIS: The Ladder to the Sky Inside the Great Pyramid — Pyramid Texts, Utterance 572 -- https://doi.org/10.17613/jtbg8-k7r35 [paper (openalex: great pyramid replication), depth 0, 5 claim(s), 0 verified, guard suspicious]
+10. Pyramiding for Resistance Durability: Theory and Practice -- https://doi.org/10.1094/phyto-12-17-0426-rvw [paper (openalex: great pyramid replication), depth 0, 5 claim(s), 0 verified, guard suspicious]
 
--- could not open (1) --
-- https://doi.org/10.2139/ssrn.7340278 -- HTTP 403 (paper page (the full text of a paper judged on the question))
-
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261207-114014-pyramid-shape-golden-mean-torsion-claims/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261207-122521-pyramid-shape-golden-mean-torsion-claims/journal.jsonl
