@@ -1,13 +1,13 @@
 {
  "lib": "almasave 1.0 (2026-10-31, claude-cli-DAVIDINFRA)",
  "name": "mind",
- "round": 4320,
- "sha256": "4c5dace87a8430309ea20af830e4501b28361e5eb270c6c4033b7f9c8fa847b4",
- "bytes": 4432186,
- "at": "2026-12-07T13:49:03",
+ "round": 4321,
+ "sha256": "c7c670dd974ceab245513b8331701e61a129623925dc6452f88ce0a88a9a0177",
+ "bytes": 4432185,
+ "at": "2026-12-07T13:49:09",
  "host": "runnervm5g69j",
- "pid": 48561,
+ "pid": 48617,
  "file": "mind.ckpt",
- "why": "run 20261207-134855-russian-pyramids-golod-experiments-claim",
+ "why": "run 20261207-134905-pyramid-energy-practical-use-building-a",
  "saves": 1
 }
