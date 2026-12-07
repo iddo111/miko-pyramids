@@ -1,10 +1,9 @@
 QUESTION: shape effects on DNA unwinding and the Kolisko effect claims
-run 20261207-125127-shape-effects-on-dna-unwinding-and-the-k -- 18 page(s) read (budget 80 / 25.0 min), depth 0, 244.8s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 36.852 (verified 12, unverified 35, rejected 5, new domains 2, primary 17, contradictions resolved 0, dead ends 4, fetch fails 0, time -2.45, evidence value 2.3)
-SMART: 17 paper(s) read as their own source (5 more judged off the question, 362 recalled from memory), 1 paper page(s) opened at their own address; 0 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 3 evidence sentence(s) verified of which 2 measured; 0 number check(s) recomputed (0 did not fit); 18 ask(s) to the paper indexes (+20 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 763 fact(s) from 455 source(s), 0 new this run; asked the libraries with names learned from the papers: dna origami, dna polymerase; asked the title lists with a name from one measured paper: dna induced
-OPENALEX: 13 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:measurement 7 / 2.0 / 0.12; openalex:plain 5 / 0.3 / 0.21; openalex:blind 4 / 0.0 / 0.12; openalex:experiment 2 / 0.0 / 0.07; openalex:replication 1 / 0.0 / 0.08; openalex:review 4 / 0.0 / 0.10; the lesson moved an ask ahead of the plan's order 27 time(s)
-DAVID: Daat (the JEPA) has lived 8794 moment(s), 6378 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.61 over 1, papers 0.51 over 22; Hod turned back from 1 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 71 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.90, the vanilla twin 0.69, over 400 paper(s))
+run 20261207-125720-shape-effects-on-dna-unwinding-and-the-k -- 0 page(s) read (budget 80 / 25.0 min), depth 0, 4.3s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD -0.043 (verified 0, unverified 0, rejected 0, new domains 0, primary 0, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.04)
+SMART: 0 paper(s) read as their own source (0 more judged off the question, 379 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+37 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 763 fact(s) from 455 source(s), 0 new this run; asked the libraries with names learned from the papers: dna origami, dna polymerase; asked the title lists with a name from one measured paper: dna induced
+OPENALEX: 0 ask(s) this run, limit 20, own key yes
+DAVID: Daat (the JEPA) has lived 8795 moment(s), 6378 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): none sensed; Hod turned back from 1 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 55 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.90, the vanilla twin 0.69, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 288 sentence(s) from 208 source(s), 56 independent group(s): 85 for, 30 against, 173 with no direction; strongest grade: replicated
@@ -286,32 +285,9 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - We propose that interactions between hexamers, mediated through the DNA binding domain and the N-terminal phosphorylated region of T antigen, play a role in double-hexamer assembly and origin DNA unwinding. [theory | Klaus Weißhart et al. 1999, Vanderbilt University, funder: National Science Foundation] [https://doi.org/10.1128/jvi.73.3.2201-2211.1999]
   (+33 more in the knowledge base)
 
-BACKGROUND (true to the page; no experiment in the sentence):
-Verified (passed the logic checks):
-- Shaping up: DNA polymerase I can distinguish easily and with high sensitivity between nucleobases that have the same size but differ in shape. [https://doi.org/10.1002/anie.200504296]
-- This is exemplified by our use of the 3455-basepair circular plasmid DNA molecule pUCLeu4 which, when anchored to a suitably derivatized substrate, yields an array of semiconductor nanoparticles matching the shape of the biopolymer stabilizer. [https://doi.org/10.1063/1.117126]
-- Our earlier crystal structure of the hexameric helicase from Geobacillus kaustophilus HTA426 (GkDnaC) in complex with single-stranded DNA (ssDNA) suggested several key residues responsible for DNA binding that likely play a role in DNA translocation during the unwinding process. [https://doi.org/10.1371/annotation/24720869-8a5d-44c1-bcaa-2f2138e8c8b7]
-
-From the pages, not yet verified:
-- The residual duplex units provide, however, a memory code in the quasi-liquid allowing the regeneration of the hydrogel shape at pH 5.0. [https://doi.org/10.1002/adma.201403702]
-- We have developed a method of semiconductor nanostructure fabrication relying on the size and shape of a polynucleotide to dictate the overall structure of an assembly of individual nanoparticles. [https://doi.org/10.1063/1.117126]
-- We present a statistical-mechanical model for stretched twisted double-helix DNA, where thermal fluctuations are treated explicitly from a Hamiltonian without using any scaling hypotheses. [https://doi.org/10.1103/physreve.97.022416]
-- Our model applied to defect-free supercoiled DNA describes the coexistence of multiple plectoneme domains in long DNA molecules at physiological salt concentrations (≈0.1M Na^{+}) and stretching forces (≈1pN). [https://doi.org/10.1103/physreve.97.022416]
-- MOTIVATION: Mutations that alter protein-DNA interactions may be pathogenic and cause diseases. [https://doi.org/10.1093/bioinformatics/btab567]
-- Therefore, it is extremely important to quantify the effect of mutations on protein-DNA binding free energy to reveal the molecular origin of diseases and to assist the development of treatments. [https://doi.org/10.1093/bioinformatics/btab567]
-
-KNOWLEDGE BASE: 763 fact(s) from 455 source(s) kept between runs (0 new this run, 0 written to the file); 362 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 763 fact(s) from 455 source(s) kept between runs (0 new this run, 0 written to the file); 379 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Defect-facilitated buckling in supercoiled double-helix DNA -- https://doi.org/10.1103/physreve.97.022416 [paper (openalex: shape dna unwinding blind), depth 0, 5 claim(s), 0 verified, guard suspicious]
-2. SAMPDI-3D: predicting the effects of protein and DNA mutations on protein–DNA interactions -- https://doi.org/10.1093/bioinformatics/btab567 [paper (openalex: shape dna blind), depth 0, 5 claim(s), 0 verified, guard suspicious]
-3. Correction: Mutations Altering the Interplay between GkDnaC Helicase and DNA Reveal an Insight into Helicase Unwinding -- https://doi.org/10.1371/annotation/24720869-8a5d-44c1-bcaa-2f2138e8c8b7 [paper (openalex: shape dna unwinding measurement), depth 0, 5 claim(s), 3 verified, guard suspicious]
-4. DNA-guided transcription factor cooperativity shapes face and limb mesenchyme -- https://doi.org/10.1016/j.cell.2023.12.032 [paper (openalex: shape dna measurement), depth 0, 5 claim(s), 0 verified, guard suspicious]
-5. Helicase Attachment to Carbon Nanotubes for DNA Sensor -- https://doi.org/10.20381/ruor-21661 [paper (openalex: shape dna unwinding review), depth 0, 5 claim(s), 2 verified, guard suspicious]
-6. DNA glycosylases: in DNA repair and beyond -- https://doi.org/10.1007/s00412-011-0347-4 [paper (openalex: shape dna review), depth 0, 4 claim(s), 0 verified, guard suspicious]
-7. Moving one DNA double helix through another by a type II DNA topoisomerase: the story of a simple molecular machine -- https://doi.org/10.1017/s0033583598003424 [paper (openalex: shape dna experiment), depth 0, 4 claim(s), 0 verified, guard clean]
-8. pH‐Stimulated DNA Hydrogels Exhibiting Shape‐Memory Properties -- https://doi.org/10.1002/adma.201403702 [paper (openalex: shape dna), depth 0, 3 claim(s), 0 verified, guard suspicious]
-9. Dictation of the shape of mesoscale semiconductor nanoparticle assemblies by plasmid DNA -- https://doi.org/10.1063/1.117126 [paper (openalex: shape dna), depth 0, 3 claim(s), 1 verified, guard suspicious]
-10. Effects of physiological self-crowding of DNA on shape and biological properties of DNA molecules with various levels of supercoiling -- https://doi.org/10.1093/nar/gkv055 [paper (openalex: shape dna measurement), depth 0, 3 claim(s), 1 verified, guard suspicious]
+(no page was successfully read)
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261207-125127-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261207-125720-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
