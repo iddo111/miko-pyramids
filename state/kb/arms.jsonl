@@ -984,3 +984,7 @@
 {"arm": "openalex:replication", "n": 10, "qkey": "energy power pyramid", "sum": 0.0, "t": "2026-12-08 07:40:56"}
 {"arm": "pubmed:plain", "n": 1, "qkey": "blade food plants preservation pyramid razor shape", "sum": 0.0, "t": "2026-12-08 07:41:16"}
 {"arm": "pubmed:plain", "n": 1, "qkey": "energy pyramid", "sum": 0.0, "t": "2026-12-08 07:42:12"}
+{"arm": "crossref:experiment", "n": 6, "qkey": "golden mean pyramid shape torsion", "sum": 2.3, "t": "2026-12-08 07:48:51"}
+{"arm": "openalex:controlled", "n": 25, "qkey": "golden mean pyramid shape torsion", "sum": 4.6, "t": "2026-12-08 07:48:51"}
+{"arm": "openalex:learned", "n": 3, "qkey": "golden mean pyramid shape torsion", "sum": 1.0, "t": "2026-12-08 07:48:51"}
+{"arm": "openalex:plain", "n": 10, "qkey": "golden mean pyramid shape torsion", "sum": 0.3, "t": "2026-12-08 07:48:51"}

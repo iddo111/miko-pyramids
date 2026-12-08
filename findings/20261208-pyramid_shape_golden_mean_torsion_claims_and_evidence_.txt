@@ -1,13 +1,18 @@
+[GUARD] ⚠ injection suspected in https://doi.org/10.5281/zenodo.17582185 (score 1.00: authority(+2.5)) - fenced as data
+[GUARD] ⚠ injection suspected in https://zenodo.org/records/17582186 (score 1.00: authority(+2.5)) - fenced as data
+[GUARD] ⚠ injection suspected in https://zenodo.org/records/17582186 (score 0.57: authority(+2.5)) - fenced as data
+[GUARD] ⚠ injection suspected in https://doi.org/10.5281/zenodo.20320781 (score 0.57: authority(+2.5)) - fenced as data
 QUESTION: pyramid shape golden mean torsion claims and evidence
-run 20261208-073414-pyramid-shape-golden-mean-torsion-claims -- 0 page(s) read (budget 80 / 25.0 min), depth 0, 7.1s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD -0.071 (verified 0, unverified 0, rejected 0, new domains 0, primary 0, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.07)
-SMART: 0 paper(s) read as their own source (0 more judged off the question, 204 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+34 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 897 fact(s) from 537 source(s), 0 new this run; asked the libraries with names learned from the papers: pyramidal structure; asked the title lists with a name from one measured paper: pyramid exposure
-OPENALEX: 0 ask(s) this run, limit 20, own key yes
-DAVID: Daat (the JEPA) has lived 10191 moment(s), 7654 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): none sensed; Hod turned back from 5 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 46 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.91, the vanilla twin 0.58, over 400 paper(s))
+run 20261208-074232-pyramid-shape-golden-mean-torsion-claims -- 44 page(s) read (budget 80 / 25.0 min), depth 0, 378.6s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD 56.814 (verified 8, unverified 51, rejected 8, new domains 2, primary 41, contradictions resolved 0, dead ends 21, fetch fails 0, time -3.79, evidence value 8.2)
+SMART: 43 paper(s) read as their own source (0 more judged off the question, 161 recalled from memory), 1 paper page(s) opened at their own address; 0 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 8 evidence sentence(s) verified of which 4 measured; 0 number check(s) recomputed (0 did not fit); 1 ask(s) to the paper indexes (+35 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 897 fact(s) from 537 source(s), 0 new this run; asked the libraries with names learned from the papers: pyramidal structure; asked the title lists with a name from one measured paper: pyramid exposure
+OPENALEX: 1 ask(s) this run, limit 20, own key yes
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:controlled 25 / 4.6 / 0.28; crossref:experiment 6 / 2.3 / 0.26; openalex:learned 3 / 1.0 / 0.35; openalex:plain 10 / 0.3 / 0.20; the lesson moved an ask ahead of the plan's order 27 time(s)
+DAVID: Daat (the JEPA) has lived 10284 moment(s), 7744 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.61 over 1, papers 0.15 over 43; Hod turned back from 5 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 44 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.92, the vanilla twin 0.58, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
-- measured: 38 sentence(s) from 24 source(s), 18 independent group(s): 21 for, 4 against, 13 with no direction; strongest grade: controlled
-- said, not measured: 26 sentence(s)
+- measured: 39 sentence(s) from 25 source(s), 19 independent group(s): 21 for, 4 against, 14 with no direction; strongest grade: controlled
+- said, not measured: 28 sentence(s)
 - BELIEF that the claimed effect is real: 0.69 (start 0.50; 3 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on health is real: 0.72 (start 0.50; 1 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on physics is real: 0.65 (start 0.50; 2 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
@@ -124,7 +129,7 @@ MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against)
 - Results show that Layout C, with five layers and a three step inversed concentration distribution, can realize a much more uniform white emission with an angular color variation of 55 K and an angular color uniformity of 99.17%. [uncontrolled | Zong-Yuan Liu et al. 2012, Shenzhen University] [https://doi.org/10.1109/lpt.2012.2209200]
 - In experiments involving temperature change little change in the Y shape was observed between sigma=-0.027 (-13 superhelical turns, 14.9 degrees C) and sigma=-0.021 (-10 superhelical turns, 53.4 degrees C) as evidenced by the root-mean-square radius and the particle-scattering factor P(theta). [uncontrolled | Ailsa M. Campbell et al. 1973, University of Glasgow, funder: Medical Research Council] [https://doi.org/10.1042/bj1330209]
 - Geophysical measurements detect consistent emissions in the 28–30 kHz range and unusual electromagnetic behavior, especially during lunar events. [uncontrolled | Sam Osmanagich 2025] [https://doi.org/10.37871/jbres2106]
-  (+7 more in the knowledge base)
+  (+8 more in the knowledge base)
 
 COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - To address this issue, this paper presents mathematical equations for predicting the insertion of pyramid shape dissolvable microneedles into skin by comparing the failure (buckling) force, which causes microneedle deformation, with the insertion force required for penetration. [theory | Amirhossein Abbasi et al. 2025, Laboratory of Microfluidics and Medical Microsystems] [https://doi.org/10.1016/j.ijpharm.2025.125699]
@@ -133,9 +138,27 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - By combining analytical results and simulations of various coarse-grained models, we investigate the minimal energy shape of DNA minicircles which are torsionally constrained by an imposed over or undertwist. [theory | computed, not measured | Michele Caraglio et al. 2019, KU Leuven, funder: KU Leuven] [https://doi.org/10.1063/1.5084950]
 - Eight testable hypotheses with clear falsification criteria spanning archaeology (tomb excavation), magnetospheric physics (144 Hz spectral signatures), planetary science (exoplanet statistical analysis), and experimental physics (666 Hz anti-resonance in magnetohydrodynamic apparatus). [theory | not peer reviewed | a plan, not run | Griff gurwell 2026] [https://doi.org/10.5281/zenodo.18365900]
 
-KNOWLEDGE BASE: 897 fact(s) from 537 source(s) kept between runs (0 new this run, 0 written to the file); 204 paper(s) were already read for this question and were recalled, not read again.
+BACKGROUND (true to the page; no experiment in the sentence):
+No sentence I read passed the logic checks -- from the pages, NOT verified:
+- This paper examines the relationship between the pyramidal structure types and capital structure by using the panel date of 303 listed family companies from 2007 to 2009 in China. [https://doi.org/10.1109/icmse.2012.6414199]
+- Key evidence includes the use of industrial-scale lever systems (shadufs) driven by oxen, the optimization of block weight standardized for animal traction, and the comparison of subterranean labyrinthine storage capacities between the Levant and Egypt.1. [https://doi.org/10.5281/zenodo.18287958]
+- We find that the family controlling shareholders using different types of pyramidal structure affect the capital structure distinctly. [https://doi.org/10.1109/icmse.2012.6414199]
+- Growth of the microbes In the pyramidal structure experiment has considerable differences from the control one. [https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE00568367]
+- As expected, the paper finds that the better the investor relations level, the lower the level of equity cost, even in the companies with pyramid structure. [https://doi.org/10.1061/9780784413753.112]
+- This paper aims to investigate the use of the innovative non-invasive vibration control device, the vibrating barrier (ViBa) as a potential strategy to mitigate the effects of the seismic action on the Zoser Pyramid. [https://doi.org/10.7712/120121.8596.18909]
+
+KNOWLEDGE BASE: 897 fact(s) from 537 source(s) kept between runs (0 new this run, 0 written to the file); 161 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-(no page was successfully read)
+1. Pyramidal structure types and capital structure: Evidence from China -- https://doi.org/10.1109/icmse.2012.6414199 [paper (openalex: pyramidal structure), depth 0, 5 claim(s), 1 verified, guard suspicious]
+2. Local Control of Postinhibitory Rebound Spiking in CA1 Pyramidal Neuron Dendrites -- https://doi.org/10.1523/jneurosci.4066-09.2010 [paper (openalex: pyramid power controlled), depth 0, 5 claim(s), 0 verified, guard suspicious]
+3. The Pyramid -- https://doi.org/10.5281/zenodo.18287958 [paper (openalex: great pyramid controlled), depth 0, 5 claim(s), 1 verified, guard suspicious]
+4. From Nun To The Stars Hypothesis: The Ladder to the Sky Inside the Great Pyramid — Pyramid Texts, Utterance 572 -- https://doi.org/10.5281/zenodo.22903763 [paper (openalex: great pyramid controlled), depth 0, 5 claim(s), 0 verified, guard suspicious]
+5. A PHYSICS-ONLY COMPARATIVE CLASSIFICATION OF THE GREAT PYRAMID OF GIZA AND MACROTERMES TERMITE MOUNDS -- https://doi.org/10.5281/zenodo.18160906 [paper (openalex: great pyramid controlled), depth 0, 5 claim(s), 0 verified, guard suspicious]
+6. The Root 5 Anomaly of the Great Pyramid: Dynamic Optimization and Phased Work Extraction -- https://doi.org/10.5281/zenodo.20320781 [paper (openalex: great pyramid controlled), depth 0, 5 claim(s), 0 verified, guard injection]
+7. Great Pyramids -- https://doi.org/10.5281/zenodo.18265818 [paper (openalex: great pyramid), depth 0, 5 claim(s), 1 verified, guard clean]
+8. NON-INVASIVE VIBRATING CONTROL OF THE ZOSER PYRAMID -- https://doi.org/10.7712/120121.8596.18909 [paper (openalex: pyramid power controlled), depth 0, 4 claim(s), 0 verified, guard suspicious]
+9. THE OSIRIAN MODULE: A SYNTHESIS OF MYTH, METROLOGY, AND MECHANICS IN THE GREAT PYRAMID'S CONSTRUCTION -- https://doi.org/10.5281/zenodo.17582365 [paper (openalex: great pyramid controlled), depth 0, 4 claim(s), 0 verified, guard suspicious]
+10. The Concavity of the Great Pyramid Can Be Derived from Inward Sloping Courses Needed for the Stability -- https://doi.org/10.4236/ad.2023.112004 [paper (openalex: great pyramid controlled), depth 0, 4 claim(s), 0 verified, guard suspicious]
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261208-073414-pyramid-shape-golden-mean-torsion-claims/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261208-074232-pyramid-shape-golden-mean-torsion-claims/journal.jsonl
