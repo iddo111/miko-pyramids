@@ -1,10 +1,10 @@
 QUESTION: shape effects on DNA unwinding and the Kolisko effect claims
-run 20261208-203958-shape-effects-on-dna-unwinding-and-the-k -- 50 page(s) read (budget 80 / 25.0 min), depth 0, 491.5s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 146.885 (verified 52, unverified 106, rejected 16, new domains 2, primary 46, contradictions resolved 0, dead ends 7, fetch fails 0, time -4.92, evidence value 29.3)
-SMART: 46 paper(s) read as their own source (22 more judged off the question, 352 recalled from memory), 4 paper page(s) opened at their own address; 0 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 29 evidence sentence(s) verified of which 18 measured; 0 number check(s) recomputed (0 did not fit); 30 ask(s) to the paper indexes (+14 answered from today's cache, 1 skipped: the index was out of budget); knowledge base: 938 fact(s) from 563 source(s), 7 new this run; asked the libraries with names learned from the papers: dna folding, dna origami; 2 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
-OPENALEX: 13 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): pubmed:cites 21 / 11.8 / 0.37; openalex:blind 6 / 11.0 / 0.17; pubmed:plain 16 / 3.9 / 0.63; openalex:measurement 7 / 2.3 / 0.14; openalex:plain 4 / 0.3 / 0.23; openalex:cites 11 / 0.0 / 0.45; openalex:experiment 3 / 0.0 / 0.08; openalex:no effect 2 / 0.0 / 0.23; the lesson moved an ask ahead of the plan's order 27 time(s)
-DAVID: Daat (the JEPA) has lived 10847 moment(s), 8281 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.83 over 4, papers 0.46 over 68; Hod turned back from 1 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 101 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.85, the vanilla twin 0.62, over 400 paper(s))
+run 20261208-205108-shape-effects-on-dna-unwinding-and-the-k -- 2 page(s) read (budget 80 / 25.0 min), depth 0, 20.1s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD 5.699 (verified 2, unverified 3, rejected 0, new domains 1, primary 2, contradictions resolved 0, dead ends 1, fetch fails 0, time -0.20, evidence value 1.0)
+SMART: 2 paper(s) read as their own source (0 more judged off the question, 376 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 1 evidence sentence(s) verified of which 1 measured; 0 number check(s) recomputed (0 did not fit); 6 ask(s) to the paper indexes (+33 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 938 fact(s) from 563 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna origami
+OPENALEX: 1 ask(s) this run, limit 20, own key yes
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): pubmed:plain 1 / 1.0 / 0.63; openalex:replication 1 / 0.0 / 0.09; the lesson moved an ask ahead of the plan's order 30 time(s)
+DAVID: Daat (the JEPA) has lived 10850 moment(s), 8283 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): papers 0.45 over 2; Hod turned back from 1 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 109 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.85, the vanilla twin 0.62, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 347 sentence(s) from 249 source(s), 48 independent group(s): 113 for, 32 against, 202 with no direction; strongest grade: replicated
@@ -288,29 +288,15 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 
 BACKGROUND (true to the page; no experiment in the sentence):
 Verified (passed the logic checks):
-- Shaping up: DNA polymerase I can distinguish easily and with high sensitivity between nucleobases that have the same size but differ in shape. [https://doi.org/10.1002/anie.200504296]
-- This is exemplified by our use of the 3455-basepair circular plasmid DNA molecule pUCLeu4 which, when anchored to a suitably derivatized substrate, yields an array of semiconductor nanoparticles matching the shape of the biopolymer stabilizer. [https://doi.org/10.1063/1.117126]
+- Two requisites for trapping are revealed by the dynamics of single trapped DNA, fully-stretched U/J shapes and hernia formation. [https://doi.org/10.1039/c4an01364f]
 
 From the pages, not yet verified:
-- The residual duplex units provide, however, a memory code in the quasi-liquid allowing the regeneration of the hydrogel shape at pH 5.0. [https://doi.org/10.1002/adma.201403702]
-- We have developed a method of semiconductor nanostructure fabrication relying on the size and shape of a polynucleotide to dictate the overall structure of an assembly of individual nanoparticles. [https://doi.org/10.1063/1.117126]
-- We present a statistical-mechanical model for stretched twisted double-helix DNA, where thermal fluctuations are treated explicitly from a Hamiltonian without using any scaling hypotheses. [https://doi.org/10.1103/physreve.97.022416]
-- Our model applied to defect-free supercoiled DNA describes the coexistence of multiple plectoneme domains in long DNA molecules at physiological salt concentrations (≈0.1M Na^{+}) and stretching forces (≈1pN). [https://doi.org/10.1103/physreve.97.022416]
-- Here we present a DNA nanomachine (70 nm × 70 nm × 12 nm) driven by the chemical energy of DNA-templated RNA-transcription-consuming nucleoside triphosphates as fuel to generate a rhythmic pulsating motion of two rigid DNA-origami arms. [https://doi.org/10.1038/s41565-023-01516-x]
-- Here, we report self-assembled quantum dot DNA hydrogels that exhibit both size and spectral tunability. [https://doi.org/10.1038/s41467-017-00298-w]
+- We investigate the trapping mechanism of individual DNA molecules in ordered nanoporous structures generated by crystalline particle arrays. [https://doi.org/10.1039/c4an01364f]
 
-KNOWLEDGE BASE: 938 fact(s) from 563 source(s) kept between runs (7 new this run, 7 written to the file); 352 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 938 fact(s) from 563 source(s) kept between runs (0 new this run, 0 written to the file); 376 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Multifunctional quantum dot DNA hydrogels | Nature CommunicationsClose bannerClose banner -- https://www.nature.com/articles/s41467-017-00298-w?error=cookies_not_supported&code=c10a3667-35ef-4403-98a9-820b773081a5 [paper page (the full text of a paper judged on the question), depth 0, 6 claim(s), 6 verified, guard suspicious]
-2. Defect-facilitated buckling in supercoiled double-helix DNA -- https://doi.org/10.1103/physreve.97.022416 [paper (openalex: shape dna unwinding blind), depth 0, 5 claim(s), 0 verified, guard suspicious]
-3. Multifunctional quantum dot DNA hydrogels -- https://doi.org/10.1038/s41467-017-00298-w [paper (openalex: shape dna blind), depth 0, 5 claim(s), 1 verified, guard suspicious]
-4. Acid-Resistant and Physiological pH-Responsive DNA Hydrogel Composed of A-Motif and i-Motif toward Oral Insulin Delivery -- https://doi.org/10.1021/jacs.1c13426 [paper (openalex: who cites Libing Zhang), depth 0, 5 claim(s), 0 verified, guard suspicious]
-5. Correction: Mutations Altering the Interplay between GkDnaC Helicase and DNA Reveal an Insight into Helicase Unwinding -- https://doi.org/10.1371/annotation/24720869-8a5d-44c1-bcaa-2f2138e8c8b7 [paper (openalex: shape dna unwinding measurement), depth 0, 5 claim(s), 3 verified, guard suspicious]
-6. DNA-guided transcription factor cooperativity shapes face and limb mesenchyme -- https://doi.org/10.1016/j.cell.2023.12.032 [paper (openalex: shape dna measurement), depth 0, 5 claim(s), 0 verified, guard suspicious]
-7. Uncovering the forces between nucleosomes using DNA origami -- https://doi.org/10.1126/sciadv.1600974 [paper (openalex: shape dna measurement), depth 0, 5 claim(s), 1 verified, guard suspicious]
-8. ATP-induced helicase slippage reveals highly coordinated subunits -- https://doi.org/10.1038/nature10409 [paper (pubmed: shape dna unwinding), depth 0, 5 claim(s), 1 verified, guard suspicious]
-9. Strand displacement DNA synthesis by DNA polymerase gp90 exo- of Pseudomonas aeruginosa phage 1 -- https://doi.org/10.1016/j.biochi.2019.12.013 [paper (pubmed: shape dna unwinding), depth 0, 5 claim(s), 2 verified, guard suspicious]
-10. Structure of the Cpf1 endonuclease R-loop complex after target DNA cleavage -- https://doi.org/10.1038/nature22398 [paper (pubmed: shape dna unwinding), depth 0, 5 claim(s), 1 verified, guard suspicious]
+1. Mechanism of DNA trapping in nanoporous structures during asymmetric pulsed-field electrophoresis -- https://doi.org/10.1039/c4an01364f [paper (pubmed: shape dna), depth 0, 5 claim(s), 2 verified, guard suspicious]
+2. Dynamics of DNA Replication in Yeast -- https://doi.org/10.1103/physrevlett.107.068103 [paper (openalex: shape dna replication), depth 0, 0 claim(s), 0 verified, guard suspicious]
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261208-203958-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261208-205108-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
