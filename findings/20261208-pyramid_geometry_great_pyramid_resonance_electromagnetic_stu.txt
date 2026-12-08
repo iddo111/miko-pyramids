@@ -1,14 +1,13 @@
 QUESTION: pyramid geometry great pyramid resonance electromagnetic studies Balezin 2018 Physical Review
-run 20261208-203532-pyramid-geometry-great-pyramid-resonance -- 1 page(s) read (budget 80 / 25.0 min), depth 0, 16.8s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 3.232 (verified 1, unverified 3, rejected 1, new domains 1, primary 1, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.17, evidence value 0.3)
-SMART: 1 paper(s) read as their own source (0 more judged off the question, 63 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 2 skipped from memory (off the question: 2, dead road: 0); 1 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+30 answered from today's cache, 2 skipped: the index was out of budget); knowledge base: 933 fact(s) from 563 source(s), 0 new this run; asked the title lists with a name from one measured paper: pyramid interior, published geometry
+run 20261208-205001-pyramid-geometry-great-pyramid-resonance -- 0 page(s) read (budget 80 / 25.0 min), depth 0, 5.4s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD -0.054 (verified 0, unverified 0, rejected 0, new domains 0, primary 0, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.05)
+SMART: 0 paper(s) read as their own source (0 more judged off the question, 64 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 2 skipped from memory (off the question: 2, dead road: 0); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 2 ask(s) to the paper indexes (+30 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 938 fact(s) from 563 source(s), 0 new this run; asked the title lists with a name from one measured paper: pyramid interior, published geometry
 OPENALEX: 0 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): pubmed:plain 1 / 0.3 / 0.64; the lesson moved an ask ahead of the plan's order 20 time(s)
-DAVID: Daat (the JEPA) has lived 10775 moment(s), 8213 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): papers 0.07 over 1; Hod turned back from 2 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 33 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.83, the vanilla twin 0.65, over 400 paper(s))
+DAVID: Daat (the JEPA) has lived 10848 moment(s), 8281 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): none sensed; Hod turned back from 2 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 36 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.85, the vanilla twin 0.62, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 33 sentence(s) from 21 source(s), 21 independent group(s): 14 for, 2 against, 17 with no direction; strongest grade: controlled
-- said, not measured: 33 sentence(s)
+- said, not measured: 32 sentence(s)
 - BELIEF that the claimed effect is real: 0.87 (start 0.50; 4 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on physics is real: 0.75 (start 0.50; 2 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on health is real: 0.80 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
@@ -119,13 +118,9 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - – Have the courage to use your own reason") — Immanuel Kant, 1784 Pauca sed matura, („Few, but ripe“), Carl Friedrich Gauß, 1796 🇬🇧 Call for Collaboration & Validation This framework combines thermodynamics and frequency technology to physically explain the function of the Great Pyramid and the Nile Paradox of mummification. [theory | Joerg Seidl 2026] [https://doi.org/10.5281/zenodo.22040624]
   (+21 more in the knowledge base)
 
-BACKGROUND (true to the page; no experiment in the sentence):
-No sentence I read passed the logic checks -- from the pages, NOT verified:
-- The method of fabricating SERS substrates is of great importance for improving the detection resolution. [https://doi.org/10.1021/acs.langmuir.2c00187]
-
-KNOWLEDGE BASE: 933 fact(s) from 563 source(s) kept between runs (0 new this run, 0 written to the file); 63 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 938 fact(s) from 563 source(s) kept between runs (0 new this run, 0 written to the file); 64 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Study of the Fabrication of Gold Nanoparticle-Graphene-Arrayed Micro/Nanocavities as SERS Substrates Compared to Two Different Angles of Triangular Pyramid Tips -- https://doi.org/10.1021/acs.langmuir.2c00187 [paper (pubmed: great pyramid), depth 0, 5 claim(s), 1 verified, guard suspicious]
+(no page was successfully read)
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261208-203532-pyramid-geometry-great-pyramid-resonance/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261208-205001-pyramid-geometry-great-pyramid-resonance/journal.jsonl
