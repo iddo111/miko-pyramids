@@ -1,9 +1,10 @@
 QUESTION: shape effects on DNA unwinding and the Kolisko effect claims
-run 20261209-004109-shape-effects-on-dna-unwinding-and-the-k -- 0 page(s) read (budget 80 / 25.0 min), depth 0, 4.1s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD -0.041 (verified 0, unverified 0, rejected 0, new domains 0, primary 0, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.04)
-SMART: 0 paper(s) read as their own source (0 more judged off the question, 378 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+37 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 958 fact(s) from 573 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna origami
-OPENALEX: 0 ask(s) this run, limit 20, own key yes
-DAVID: Daat (the JEPA) has lived 11143 moment(s), 8456 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): none sensed; Hod turned back from 1 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 73 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.81, the vanilla twin 0.58, over 400 paper(s))
+run 20261209-005211-shape-effects-on-dna-unwinding-and-the-k -- 80 page(s) read (budget 80 / 25.0 min), depth 0, 521.5s, stopped by budget [brain=miko logic=True]
+REWARD 161.385 (verified 43, unverified 154, rejected 23, new domains 2, primary 76, contradictions resolved 0, dead ends 28, fetch fails 0, time -5.21, evidence value 21.3)
+SMART: 77 paper(s) read as their own source (0 more judged off the question, 139 recalled from memory), 3 paper page(s) opened at their own address; 0 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 26 evidence sentence(s) verified of which 15 measured; 0 number check(s) recomputed (0 did not fit); 4 ask(s) to the paper indexes (+15 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 958 fact(s) from 573 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna origami; 1 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
+OPENALEX: 4 ask(s) this run, limit 20, own key yes
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:controlled 35 / 19.7 / 0.29; openalex:cites 17 / 1.0 / 0.45; epmc:learned 10 / 0.3 / 0.87; openalex:learned 18 / 0.3 / 0.38; the lesson moved an ask ahead of the plan's order 11 time(s)
+DAVID: Daat (the JEPA) has lived 11309 moment(s), 8614 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.78 over 3, papers 0.33 over 77; Hod turned back from 1 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 49 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.83, the vanilla twin 0.51, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 347 sentence(s) from 249 source(s), 48 independent group(s): 113 for, 32 against, 202 with no direction; strongest grade: replicated
@@ -285,9 +286,27 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - We propose that interactions between hexamers, mediated through the DNA binding domain and the N-terminal phosphorylated region of T antigen, play a role in double-hexamer assembly and origin DNA unwinding. [theory | Klaus Weißhart et al. 1999, Vanderbilt University, funder: National Science Foundation] [https://doi.org/10.1128/jvi.73.3.2201-2211.1999]
   (+33 more in the knowledge base)
 
-KNOWLEDGE BASE: 958 fact(s) from 573 source(s) kept between runs (0 new this run, 0 written to the file); 378 paper(s) were already read for this question and were recalled, not read again.
+BACKGROUND (true to the page; no experiment in the sentence):
+No sentence I read passed the logic checks -- from the pages, NOT verified:
+- DNA nanotechnology enables precise nanoscale assembly, yet most DNA-assembled optical systems lack active, reversible control post-fabrication. [https://doi.org/10.64898/2026.12.03.770992]
+- We developed an NPC-mimicking DNA origami nanostructure that self-assembles into a tetrameric, octagonal nanopore with an inner diameter that, through addition of DNA oligonucleotides, can be tuned in a user-defined fashion from 57 to 66 nm - mimicking the contracted and dilated states of NPCs. [https://doi.org/10.64898/2026.09.03.749129]
+- Self-assembled DNA nanostructures show great promise as functional devices, highly configurable materials, and in nanorobotics. [https://doi.org/10.1002/adma.74245]
+- DNA origami is a versatile method for constructing molecular machinery, yet many designs rely on responsive motifs or added components to achieve dynamic behavior. [https://doi.org/10.1002/anie.7118770]
+- Here, we show that unmodified DNA origami rectangles-one of the most widely used DNA origami structures-exhibit a reversible transition between planar and tubular states upon pH modulation. [https://doi.org/10.1002/anie.7118770]
+- Dynamic DNA origami systems have enabled programmable nanoscale motion and target-responsive structural transformations for applications in molecular capture, sensing, and nanorobotics. [https://doi.org/10.1002/smll.75370]
+
+KNOWLEDGE BASE: 958 fact(s) from 573 source(s) kept between runs (0 new this run, 0 written to the file); 139 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-(no page was successfully read)
+1. Mutations Altering the Interplay between GkDnaC Helicase and DNA Reveal an Insight into Helicase Unwinding | PLOS One -- https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0029016 [paper page (the full text of a paper judged on the question), depth 0, 7 claim(s), 6 verified, guard suspicious]
+2. RecQ helicase translocates along single-stranded DNA with a moderate processivity and tight mechanochemical coupling -- https://doi.org/10.1073/pnas.1114468109 [paper (openalex: who cites Na Li), depth 0, 6 claim(s), 0 verified, guard suspicious]
+3. Dilatable DNA origami nanopores as nuclear pore mimics -- https://doi.org/10.64898/2026.09.03.749129 [paper (epmc: dna origami), depth 0, 5 claim(s), 0 verified, guard suspicious]
+4. Spatially defined Patterning of Diverse Polymers on Triangular DNA Origami -- https://doi.org/10.1021/acs.biomac.6c01064 [paper (epmc: dna origami), depth 0, 5 claim(s), 0 verified, guard suspicious]
+5. Magnetic DNA Origami Nanorotors -- https://doi.org/10.1002/adma.74245 [paper (epmc: dna origami), depth 0, 5 claim(s), 0 verified, guard suspicious]
+6. pH-Driven Actuation of Unmodified DNA Origami Rectangles -- https://doi.org/10.1002/anie.7118770 [paper (epmc: dna origami), depth 0, 5 claim(s), 0 verified, guard suspicious]
+7. Hoberman-Inspired Reconfigurable DNA Origami Ring for Nanoscale Capture -- https://doi.org/10.1002/smll.75370 [paper (epmc: dna origami), depth 0, 5 claim(s), 0 verified, guard suspicious]
+8. Magnetic DNA Origami Nanorotors -- https://doi.org/10.64898/2026.03.09.710437 [paper (epmc: dna origami), depth 0, 5 claim(s), 0 verified, guard suspicious]
+9. From DNA Helicity to Structural Twist: An Undergraduate Laboratory Module for DNA Origami Design -- https://doi.org/10.64898/2026.11.18.767739 [paper (epmc: dna origami), depth 0, 5 claim(s), 0 verified, guard suspicious]
+10. On the Stability of DNA Origami Nanostructures in Low‐Magnesium Buffers -- https://doi.org/10.1002/anie.201802890 [paper (openalex: dna origami), depth 0, 5 claim(s), 1 verified, guard suspicious]
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261209-004109-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261209-005211-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
