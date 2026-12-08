@@ -1,10 +1,9 @@
 QUESTION: shape effects on DNA unwinding and the Kolisko effect claims
-run 20261208-061614-shape-effects-on-dna-unwinding-and-the-k -- 64 page(s) read (budget 80 / 25.0 min), depth 0, 560.6s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 125.494 (verified 45, unverified 101, rejected 30, new domains 3, primary 60, contradictions resolved 0, dead ends 20, fetch fails 1, time -5.61, evidence value 13.8)
-SMART: 61 paper(s) read as their own source (1 more judged off the question, 328 recalled from memory), 3 paper page(s) opened at their own address; 0 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 13 evidence sentence(s) verified of which 7 measured; 0 number check(s) recomputed (0 did not fit); 13 ask(s) to the paper indexes (+31 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 889 fact(s) from 530 source(s), 1 new this run; asked the libraries with names learned from the papers: dna folding, dna origami; 2 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
-OPENALEX: 12 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:replication 18 / 6.0 / 0.09; openalex:review 21 / 4.3 / 0.11; openalex:experiment 16 / 2.6 / 0.07; openalex:cites 10 / 0.9 / 0.43; the lesson moved an ask ahead of the plan's order 27 time(s)
-DAVID: Daat (the JEPA) has lived 9810 moment(s), 7302 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.88 over 3, papers 0.42 over 62; Hod turned back from 2 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 208 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.85, the vanilla twin 0.57, over 400 paper(s))
+run 20261208-070450-shape-effects-on-dna-unwinding-and-the-k -- 0 page(s) read (budget 80 / 25.0 min), depth 0, 5.7s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD -0.057 (verified 0, unverified 0, rejected 0, new domains 0, primary 0, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.06)
+SMART: 0 paper(s) read as their own source (0 more judged off the question, 378 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+37 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 890 fact(s) from 530 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna origami
+OPENALEX: 0 ask(s) this run, limit 20, own key yes
+DAVID: Daat (the JEPA) has lived 10053 moment(s), 7529 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): none sensed; Hod turned back from 2 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 96 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.93, the vanilla twin 0.54, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 319 sentence(s) from 230 source(s), 57 independent group(s): 99 for, 31 against, 189 with no direction; strongest grade: replicated
@@ -290,33 +289,9 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - We propose that interactions between hexamers, mediated through the DNA binding domain and the N-terminal phosphorylated region of T antigen, play a role in double-hexamer assembly and origin DNA unwinding. [theory | Klaus Weißhart et al. 1999, Vanderbilt University, funder: National Science Foundation] [https://doi.org/10.1128/jvi.73.3.2201-2211.1999]
   (+34 more in the knowledge base)
 
-BACKGROUND (true to the page; no experiment in the sentence):
-Verified (passed the logic checks):
-- In previous work (Slattery et al., 2011; Joshi et al., 2007), we described the importance of the 3-D structure of the DNA double helix – DNA shape – in the recognition of DNA binding sites by the Hox family of transcription factors. [https://doi.org/10.1080/07391102.2013.786502]
-
-From the pages, not yet verified:
-- Typically a helicase translocates along one of the NA single strands while unwinding and uses adenosine triphosphate (ATP) hydrolysis as an energy source. [https://doi.org/10.1103/physreve.77.061910]
-- To date, biochemical analyses of Pura have indicated that this protein might be involved in diverse cellular functions, including DNA replication, transcription, translation and cell growth control (Gallia et al., 2000). [https://doi.org/10.5282/edoc.216]
-- Pura is a ubiquitous DNA- and RNA-binding protein that is highly conserved in eukaryotic organisms. [https://doi.org/10.5282/edoc.216]
-- Utilizing single-molecule FRET, we discovered that MERS-CoV nsp13 unwinds DNA in distinct steps of about 9 bp when ATP is employed. [https://doi.org/10.1021/cbmi.4c00077]
-- Here we demonstrate that although Escherichia coli DNA helicase II (UvrD) is capable of dimerization as evidenced by a positive interaction in the yeast two-hybrid system, gel filtration chromatography, and equilibrium sedimentation ultracentrifugation (Kd = 3.4 microM), the protein is active in vivo and in vitro as a monomer. [https://doi.org/10.1074/jbc.274.18.12488]
-- Long non-coding RNAs (lncRNAs) regulate gene expression through various mechanisms, including the specific formation of RNA:DNA:DNA triple helices (triplexes) via Hoogsteen hydrogen bonding in the DNA major groove. [https://doi.org/10.1016/j.csbj.2026.01.007]
-
-KNOWLEDGE BASE: 889 fact(s) from 530 source(s) kept between runs (1 new this run, 1 written to the file); 328 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 890 fact(s) from 530 source(s) kept between runs (0 new this run, 0 written to the file); 378 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Shape readout of AT‐rich DNA by carbohydrates -- https://doi.org/10.1002/bip.22448 [paper (openalex: shape dna experiment), depth 0, 7 claim(s), 3 verified, guard suspicious]
-2. Functional characterization of Pura in vivo and in vitro - Pura knock-out mice and Pura DNA unwinding activity -- https://doi.org/10.5282/edoc.216 [paper (openalex: shape dna unwinding review), depth 0, 6 claim(s), 1 verified, guard suspicious]
-3. Two-state model for helicase translocation and unwinding of nucleic acids -- https://doi.org/10.1103/physreve.77.061910 [paper (openalex: shape dna unwinding review), depth 0, 5 claim(s), 1 verified, guard suspicious]
-4. Duplex Unwinding Mechanism of Coronavirus MERS-CoV nsp13 Helicase -- https://doi.org/10.1021/cbmi.4c00077 [paper (openalex: shape dna unwinding review), depth 0, 5 claim(s), 0 verified, guard suspicious]
-5. Deconvoluting the recognition of DNA shape from DNA sequence -- https://doi.org/10.1080/07391102.2013.786502 [paper (openalex: shape dna review), depth 0, 5 claim(s), 2 verified, guard suspicious]
-6. Origins of Specificity in Protein-DNA Recognition -- https://doi.org/10.1146/annurev-biochem-060408-091030 [paper (openalex: shape dna review), depth 0, 5 claim(s), 2 verified, guard suspicious]
-7. Effects of DNA supercoiling on chromatin architecture -- https://doi.org/10.1007/s12551-016-0210-1 [paper (openalex: who cites Philip Nelson), depth 0, 5 claim(s), 0 verified, guard suspicious]
-8. Abrupt Buckling Transition Observed during the Plectoneme Formation of Individual DNA Molecules -- https://doi.org/10.1103/physrevlett.100.148301 [paper (openalex: who cites Philip Nelson), depth 0, 5 claim(s), 0 verified, guard suspicious]
-9. A Triplex-forming Sequence from the Human c-MYC Promoter Interferes with DNA Transcription -- https://doi.org/10.1074/jbc.m704618200 [paper (openalex: who cites Philip Nelson), depth 0, 5 claim(s), 0 verified, guard suspicious]
-10. Protein coding regions prediction by fusing DNA shape features -- https://doi.org/10.1016/j.nbt.2023.12.006 [paper (openalex: shape dna experiment), depth 0, 5 claim(s), 4 verified, guard suspicious]
+(no page was successfully read)
 
--- could not open (1) --
-- https://doi.org/10.1128/jb.00957-12 -- HTTP 403 (paper page (the full text of a paper judged on the question))
-
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261208-061614-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261208-070450-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
