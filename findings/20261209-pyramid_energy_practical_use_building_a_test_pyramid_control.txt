@@ -1,11 +1,10 @@
-[GUARD] ⚠ injection suspected in https://ijred.cbiore.id/index.php/ijred/article/view/57327 (score 0.73: authority(+2.5),register shift 2.6 bits/char above the text's own average) - fenced as data
 QUESTION: pyramid energy practical use building a test pyramid controlled blinded measurement
-run 20261209-000806-pyramid-energy-practical-use-building-a -- 45 page(s) read (budget 80 / 25.0 min), depth 0, 360.8s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 166.392 (verified 57, unverified 101, rejected 30, new domains 2, primary 39, contradictions resolved 0, dead ends 5, fetch fails 0, time -3.61, evidence value 54.2)
-SMART: 41 paper(s) read as their own source (17 more judged off the question, 98 recalled from memory), 4 paper page(s) opened at their own address; 0 web page(s) judged off the question, 3 skipped from memory (off the question: 3, dead road: 0); 49 evidence sentence(s) verified of which 45 measured; 0 number check(s) recomputed (0 did not fit); 20 ask(s) to the paper indexes (+38 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 958 fact(s) from 573 source(s), 16 new this run; asked the libraries with names learned from the papers: pyramid solar, triangular pyramid; asked the title lists with a name from one measured paper: pyramid textured; 7 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
-OPENALEX: 20 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:learned 26 / 28.6 / 0.39; openalex:cites 36 / 25.6 / 0.46; the lesson moved an ask ahead of the plan's order 31 time(s)
-DAVID: Daat (the JEPA) has lived 11051 moment(s), 8377 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.91 over 4, papers 0.52 over 58; Hod turned back from 4 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 53 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.80, the vanilla twin 0.60, over 400 paper(s))
+run 20261209-001603-pyramid-energy-practical-use-building-a -- 1 page(s) read (budget 80 / 25.0 min), depth 0, 10.5s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD 0.795 (verified 0, unverified 1, rejected 3, new domains 1, primary 1, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.10)
+SMART: 1 paper(s) read as their own source (0 more judged off the question, 115 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 3 skipped from memory (off the question: 3, dead road: 0); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+38 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 958 fact(s) from 573 source(s), 0 new this run; asked the libraries with names learned from the papers: pyramid solar, triangular pyramid; asked the title lists with a name from one measured paper: pyramid textured
+OPENALEX: 0 ask(s) this run, limit 20, own key yes
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:learned 1 / 0.0 / 0.39; the lesson moved an ask ahead of the plan's order 31 time(s)
+DAVID: Daat (the JEPA) has lived 11053 moment(s), 8378 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): papers 0.39 over 1; Hod turned back from 4 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 51 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.80, the vanilla twin 0.60, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 104 sentence(s) from 61 source(s), 28 independent group(s): 33 for, 5 against, 66 with no direction; strongest grade: controlled
@@ -78,9 +77,9 @@ S4 מימרא: Maria Aluchna et al. 2018 [controlled | says there is none]
    קושיא: S16 Shen Zhuang 1999 measured the opposite [uncontrolled]: “The results show that the effect of the quadrangular frustum of a pyramid is optimum, its yield about four as much as that of the universal quadrangular frustu…”
    => תיקו (open: one group only; S1 measured the opposite; S2 measured the opposite; S3 measured the opposite)
 S5 מימרא: Mayilsamy Yuvaperiyasamy et al. 2023-2024 (2 sources) [uncontrolled | says there is an effect]
-   - The highest significant difference, 38%, was recorded by changing the water level in the basin from 2 to 6 cm. [uncontrolled | significant | supports the claim | Mayilsamy Yuvaperiyasamy et al. 2023, Saveetha University] [https://doi.org/10.14710/ijred.2023.57327] (new this run)
-   - Results: Based on the findings, a water depth of 4 cm significantly increased productivity compared to depths of 5, 6, 7, and 8 cm, showing respective increases of 15%, 24.2%, 32.4%, and 40%. [uncontrolled | significant | supports the claim | Mayilsamy Yuvaperiyasamy et al. 2024, Saveetha University] [https://doi.org/10.2174/0122127976288061240228045000] (new this run)
-   - The experimental results demonstrated that using paraffin wax increased productivity by 10%, 21.1%, and 34.3% compared to using blue metal stone, basalt stone, and kanche marbles, respectively. [uncontrolled | effect: by 10% | supports the claim | Mayilsamy Yuvaperiyasamy et al. 2024, Saveetha University] [https://doi.org/10.2174/0122127976288061240228045000] (new this run)
+   - The highest significant difference, 38%, was recorded by changing the water level in the basin from 2 to 6 cm. [uncontrolled | significant | supports the claim | Mayilsamy Yuvaperiyasamy et al. 2023, Saveetha University] [https://doi.org/10.14710/ijred.2023.57327]
+   - Results: Based on the findings, a water depth of 4 cm significantly increased productivity compared to depths of 5, 6, 7, and 8 cm, showing respective increases of 15%, 24.2%, 32.4%, and 40%. [uncontrolled | significant | supports the claim | Mayilsamy Yuvaperiyasamy et al. 2024, Saveetha University] [https://doi.org/10.2174/0122127976288061240228045000]
+   - The experimental results demonstrated that using paraffin wax increased productivity by 10%, 21.1%, and 34.3% compared to using blue metal stone, basalt stone, and kanche marbles, respectively. [uncontrolled | effect: by 10% | supports the claim | Mayilsamy Yuvaperiyasamy et al. 2024, Saveetha University] [https://doi.org/10.2174/0122127976288061240228045000]
    קושיא: no control: nothing was measured beside it under the same conditions
    קושיא (קל וחומר): S4 Maria Aluchna et al. 2018 measured the opposite [controlled]: “This confirmed the venture and governance rationales, whereas we did not find evidence for the control leverage hypothesis.”
    קושיא: S10 K. Imaeda et al. 2014 measured the opposite [uncontrolled]: “It has the advantage that it can always become sharp because the vertex of a triangular pyramid becomes a point and is not affected by fabrication errors.”
@@ -111,7 +110,7 @@ S7 מימרא: Ali Alshamrani 2024 [uncontrolled | says there is an effect | on 
    כלל ופרט: the claim is general; what was measured is physics only
    => תיובתא (a named party measured the opposite with a control (S4))
 S8 מימרא: D. Godwin Immanuel et al. 2024 [uncontrolled | says there is an effect | on physics]
-   - Key parameters solar intensity, inclination angle, and water depth were optimized, resulting in a significant improvement in both thermal efficiency and water yield. [uncontrolled | significant | supports the claim | D. Godwin Immanuel et al. 2024, Sathyabama Institute of Science and Technology] [https://doi.org/10.21608/jesj.2024.296455.1079] (new this run)
+   - Key parameters solar intensity, inclination angle, and water depth were optimized, resulting in a significant improvement in both thermal efficiency and water yield. [uncontrolled | significant | supports the claim | D. Godwin Immanuel et al. 2024, Sathyabama Institute of Science and Technology] [https://doi.org/10.21608/jesj.2024.296455.1079]
    קושיא: no control: nothing was measured beside it under the same conditions
    קושיא: no blank run without the object: the instrument alone may show it
    קושיא (קל וחומר): S4 Maria Aluchna et al. 2018 measured the opposite [controlled]: “This confirmed the venture and governance rationales, whereas we did not find evidence for the control leverage hypothesis.”
@@ -149,26 +148,12 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
   (+9 more in the knowledge base)
 
 BACKGROUND (true to the page; no experiment in the sentence):
-Verified (passed the logic checks):
-- In the current study, the impact of energy storage material on triangular pyramid solar still operating under constant water depth is investigated in an experimental setting. [https://doi.org/10.1016/j.egyr.2022.10.203]
-- This paper presents the method of improvement of enhancing the performance of triangular pyramid solar still with and without latent heat energy storage. [https://doi.org/10.5098/hmt.5.3]
-- In this paper the effect of water mass on the performance of triangular pyramid solar still with and without latent heat energy storage was experimentally investigated. [https://doi.org/10.1016/j.egypro.2014.12.114]
+No sentence I read passed the logic checks -- from the pages, NOT verified:
+- In the study work effect of PCM on the triangular pyramid solar still was experimentally investigated for the climatic condition of Chennai. [https://doi.org/10.4028/www.scientific.net/jera.20.51]
 
-From the pages, not yet verified:
-- In the present study a triangular pyramid solar still is theoretically analysed by flowing air over the entire surface of the glass from the top to analyse the improvement in yield of fresh water. [https://doi.org/10.1080/01430750.2016.1159609]
-
-KNOWLEDGE BASE: 958 fact(s) from 573 source(s) kept between runs (16 new this run, 16 written to the file); 98 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 958 fact(s) from 573 source(s) kept between runs (0 new this run, 0 written to the file); 115 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Experimental investigation on the performance of a pyramid solar still for varying water depth, contaminated water temperature, and addition of circular fins -- https://doi.org/10.14710/ijred.2023.57327 [paper (openalex: who cites Ravishankar Sathyamurthy), depth 0, 6 claim(s), 2 verified, guard suspicious]
-2. Enhancing Pyramid Solar Still Performance through Varied Heat Storage Materials and Water Depths: A Comprehensive Experimental Study -- https://doi.org/10.2174/0122127976288061240228045000 [paper (openalex: who cites Mayilsamy Yuvaperiyasamy), depth 0, 6 claim(s), 3 verified, guard suspicious]
-3. Performance of pyramid solar stills coated with a silicon carbide-based photothermal material -- https://doi.org/10.1016/j.applthermaleng.2026.134056 [paper (openalex: who cites Mayilsamy Yuvaperiyasamy), depth 0, 6 claim(s), 2 verified, guard suspicious]
-4. Experimental Study on Improving Performance and Productivity of Pyramid Solar Still Using Rotation Technique -- https://doi.org/10.32604/fhmt.2024.051532 [paper (openalex: who cites Ravishankar Sathyamurthy), depth 0, 6 claim(s), 3 verified, guard suspicious]
-5. Multifunctional passive enhancement of solar desalination using natural materials in an inverted Pyramid Basin: Thermal and 4E performance analysis -- https://doi.org/10.1016/j.applthermaleng.2025.129649 [paper (openalex: who cites S. Senthil Kumar), depth 0, 6 claim(s), 5 verified, guard suspicious]
-6. Performance enhancement and economic analysis of pyramid solar still with corrugated absorber plate and conventional solar still: A case study -- https://doi.org/10.1016/j.csite.2022.101966 [paper (openalex: pyramid solar), depth 0, 6 claim(s), 3 verified, guard suspicious]
-7. Enhancement of Pyramid Solar Still Productivity Through Wick Material and Reflective Applications in Iraqi Conditions -- https://doi.org/10.18280/mmep.100506 [paper (openalex: pyramid solar), depth 0, 6 claim(s), 3 verified, guard suspicious]
-8. DEVELOPMENT AND THERMAL PERFORMANCE ANALYSIS EVALUATION OF A TRUNCATED PYRAMID SOLAR COOKER -- https://doi.org/10.21608/ajs.2018.34155 [paper (openalex: pyramid solar), depth 0, 6 claim(s), 1 verified, guard suspicious]
-9. ENHANCING THE HEAT TRANSFER OF TRIANGULAR PYRAMID SOLAR STILL USING PHASE CHANGE MATERIAL AS STORAGE MATERIAL -- https://doi.org/10.5098/hmt.5.3 [paper (openalex: triangular pyramid), depth 0, 5 claim(s), 2 verified, guard suspicious]
-10. Effect of Water Mass on Triangular Pyramid Solar Still Using Phase Change Material as Storage Medium -- https://doi.org/10.1016/j.egypro.2014.12.114 [paper (openalex: triangular pyramid), depth 0, 5 claim(s), 2 verified, guard suspicious]
+1. Experimental Validation of Fresh Water Production Using Triangular Pyramid Solar Still with PCM Storage -- https://doi.org/10.4028/www.scientific.net/jera.20.51 [paper (openalex: triangular pyramid), depth 0, 4 claim(s), 0 verified, guard suspicious]
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261209-000806-pyramid-energy-practical-use-building-a/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261209-001603-pyramid-energy-practical-use-building-a/journal.jsonl
