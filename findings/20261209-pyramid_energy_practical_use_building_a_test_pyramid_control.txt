@@ -1,24 +1,27 @@
+[GUARD] ⚠ injection suspected in https://ijred.cbiore.id/index.php/ijred/article/view/57327 (score 0.73: authority(+2.5),register shift 2.6 bits/char above the text's own average) - fenced as data
 QUESTION: pyramid energy practical use building a test pyramid controlled blinded measurement
-run 20261209-000505-pyramid-energy-practical-use-building-a -- 12 page(s) read (budget 80 / 25.0 min), depth 0, 82.6s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 30.174 (verified 10, unverified 25, rejected 10, new domains 3, primary 8, contradictions resolved 0, dead ends 3, fetch fails 1, time -0.83, evidence value 9.0)
-SMART: 9 paper(s) read as their own source (6 more judged off the question, 114 recalled from memory), 3 paper page(s) opened at their own address; 0 web page(s) judged off the question, 3 skipped from memory (off the question: 3, dead road: 0); 9 evidence sentence(s) verified of which 9 measured; 0 number check(s) recomputed (0 did not fit); 6 ask(s) to the paper indexes (+38 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 942 fact(s) from 564 source(s), 3 new this run; asked the libraries with names learned from the papers: pyramid solar, triangular pyramid; asked the title lists with a name from one measured paper: pyramid textured; 3 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
-OPENALEX: 6 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:learned 10 / 5.0 / 0.35; openalex:cites 7 / 3.0 / 0.45; epmc:learned 1 / 1.0 / 0.94; the lesson moved an ask ahead of the plan's order 31 time(s)
-DAVID: Daat (the JEPA) has lived 10988 moment(s), 8319 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.94 over 3, papers 0.54 over 15; Hod turned back from 4 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 33 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.84, the vanilla twin 0.61, over 400 paper(s))
+run 20261209-000806-pyramid-energy-practical-use-building-a -- 45 page(s) read (budget 80 / 25.0 min), depth 0, 360.8s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD 166.392 (verified 57, unverified 101, rejected 30, new domains 2, primary 39, contradictions resolved 0, dead ends 5, fetch fails 0, time -3.61, evidence value 54.2)
+SMART: 41 paper(s) read as their own source (17 more judged off the question, 98 recalled from memory), 4 paper page(s) opened at their own address; 0 web page(s) judged off the question, 3 skipped from memory (off the question: 3, dead road: 0); 49 evidence sentence(s) verified of which 45 measured; 0 number check(s) recomputed (0 did not fit); 20 ask(s) to the paper indexes (+38 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 958 fact(s) from 573 source(s), 16 new this run; asked the libraries with names learned from the papers: pyramid solar, triangular pyramid; asked the title lists with a name from one measured paper: pyramid textured; 7 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
+OPENALEX: 20 ask(s) this run, limit 20, own key yes
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:learned 26 / 28.6 / 0.39; openalex:cites 36 / 25.6 / 0.46; the lesson moved an ask ahead of the plan's order 31 time(s)
+DAVID: Daat (the JEPA) has lived 11051 moment(s), 8377 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.91 over 4, papers 0.52 over 58; Hod turned back from 4 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 53 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.80, the vanilla twin 0.60, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
-- measured: 90 sentence(s) from 52 source(s), 26 independent group(s): 28 for, 5 against, 57 with no direction; strongest grade: controlled
-- said, not measured: 24 sentence(s)
-- BELIEF that the claimed effect is real: 0.92 (start 0.50; 6 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
-- BELIEF that the claimed effect on physics is real: 0.65 (start 0.50; 2 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
+- measured: 104 sentence(s) from 61 source(s), 28 independent group(s): 33 for, 5 against, 66 with no direction; strongest grade: controlled
+- said, not measured: 25 sentence(s)
+- BELIEF that the claimed effect is real: 0.95 (start 0.50; 7 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
+- BELIEF that the claimed effect on physics is real: 0.73 (start 0.50; 3 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on biosensor is real: 0.80 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on growth is real: 0.75 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
+- BELIEF that the claimed effect on health is real: 0.60 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on sharpness is real: 0.40 (start 0.50; 0 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
-- replication (for): 6 independent groups measured it: Kalpesh V Modi; Jinhyuck Ahn; Sachidananda HK; Feng Yuan
-- replication (for, on physics): 3 independent groups measured it: Fadl Abdelmonem Essa; Ali Alshamrani; Mingyan Xue
+- replication (for): 7 independent groups measured it: Mayilsamy Yuvaperiyasamy; Kalpesh V Modi; Jinhyuck Ahn; Sachidananda HK
+- replication (for, on physics): 4 independent groups measured it: D. Godwin Immanuel; Fadl Abdelmonem Essa; Ali Alshamrani; Mingyan Xue
 - replication (for, on water): 2 independent groups measured it: Emad Ismat Ghandourah; Fadl Abdelmonem Essa
 - replication (for, on biosensor): 2 sources but ONE group (Osamu Takagi): not replicated outside the group
 - replication (for, on growth): one source only (Beverly Rubik): not replicated
+- replication (for, on health): one source only (Mayra Correia Martins Dantas): not replicated
 - replication (against): one source only (Maria Aluchna): not replicated
 - replication (against, on physics): one source only (Pierre Smolarek): not replicated
 - replication (against, on sharpness): one source only (K. Imaeda): not replicated
@@ -63,62 +66,69 @@ S4 מימרא: Maria Aluchna et al. 2018 [controlled | says there is none]
    קושיא: S1 Fadl Abdelmonem Essa et al. 2012-2025 (11 sources) measured the opposite [controlled]: “The findings demonstrate that the modified pyramid still configuration with both vertically positioned wick still achieved the most significant improve-ments i…”
    קושיא: S2 Osamu Takagi et al. 2019-2022 (2 sources) measured the opposite [controlled]: “1) The PS converted the unconsciousness of a human (the test subject) more than 6 km away to energy detectable by the biosensors (1% significance).”
    קושיא: S3 Beverly Rubik 2016 measured the opposite [controlled]: “In a controlled study on seed germination and growth, we observed an interaction of consciousness, whereby distant intent to facilitate faster plant growth tog…”
-   קושיא: S5 Jinhyuck Ahn et al. 2020-2022 (2 sources) measured the opposite [uncontrolled]: “In this work, we demonstrated an effective strategy to produce a highly active three-dimensional (3D)-printed NiFe-layered double hydroxide (LDH) pyramid elect…”
-   קושיא: S6 Ali Alshamrani 2024 measured the opposite [uncontrolled]: “The results indicated that the MPDSS with suspended steps achieved a significant improvement, with a 40 % increase in distillate yield over PDSS.”
-   קושיא: S7 Feng Yuan et al. 2020 measured the opposite [uncontrolled]: “Experimental results on three famous IQA datasets show that the proposed method has better performance than the previous traditional algorithms for quality pre…”
-   קושיא: S9 Kalpesh V Modi et al. 2022 measured the opposite [uncontrolled]: “For the case of partially submerged fins, the productivity was observed higher for the still with wick-fins during morning hours (9:00 h to 13:00 h), whereas f…”
-   קושיא: S10 Mingyan Xue et al. 2023 measured the opposite [uncontrolled]: “In addition, in order to increase the current collection efficiency, a thin film Al layer was deposited as the back electrode on the basis of the device, and t…”
-   קושיא: S12 Sachidananda HK et al. 2025 measured the opposite [uncontrolled]: “At peak heating around 3:00 PM, the ultrasonic humidifier-based system recorded significantly higher partial vapor pressures-38.04% at the basin surface and 23…”
-   קושיא: S13 Shen Zhuang 1999 measured the opposite [uncontrolled]: “The results show that the effect of the quadrangular frustum of a pyramid is optimum, its yield about four as much as that of the universal quadrangular frustu…”
+   קושיא: S5 Mayilsamy Yuvaperiyasamy et al. 2023-2024 (2 sources) measured the opposite [uncontrolled]: “The highest significant difference, 38%, was recorded by changing the water level in the basin from 2 to 6 cm.”
+   קושיא: S6 Jinhyuck Ahn et al. 2020-2022 (2 sources) measured the opposite [uncontrolled]: “In this work, we demonstrated an effective strategy to produce a highly active three-dimensional (3D)-printed NiFe-layered double hydroxide (LDH) pyramid elect…”
+   קושיא: S7 Ali Alshamrani 2024 measured the opposite [uncontrolled]: “The results indicated that the MPDSS with suspended steps achieved a significant improvement, with a 40 % increase in distillate yield over PDSS.”
+   קושיא: S8 D. Godwin Immanuel et al. 2024 measured the opposite [uncontrolled]: “Key parameters solar intensity, inclination angle, and water depth were optimized, resulting in a significant improvement in both thermal efficiency and water…”
+   קושיא: S9 Feng Yuan et al. 2020 measured the opposite [uncontrolled]: “Experimental results on three famous IQA datasets show that the proposed method has better performance than the previous traditional algorithms for quality pre…”
+   קושיא: S11 Kalpesh V Modi et al. 2022 measured the opposite [uncontrolled]: “For the case of partially submerged fins, the productivity was observed higher for the still with wick-fins during morning hours (9:00 h to 13:00 h), whereas f…”
+   קושיא: S12 Mayra Correia Martins Dantas et al. 2026 measured the opposite [uncontrolled]: “The results showed that the incorporation of SiC increased distillate productivity by 14.26%, 31.63%, and 11.30% at water depths of 1, 2, and 3 cm, respectivel…”
+   קושיא: S13 Mingyan Xue et al. 2023 measured the opposite [uncontrolled]: “In addition, in order to increase the current collection efficiency, a thin film Al layer was deposited as the back electrode on the basis of the device, and t…”
+   קושיא: S15 Sachidananda HK et al. 2025 measured the opposite [uncontrolled]: “At peak heating around 3:00 PM, the ultrasonic humidifier-based system recorded significantly higher partial vapor pressures-38.04% at the basin surface and 23…”
+   קושיא: S16 Shen Zhuang 1999 measured the opposite [uncontrolled]: “The results show that the effect of the quadrangular frustum of a pyramid is optimum, its yield about four as much as that of the universal quadrangular frustu…”
    => תיקו (open: one group only; S1 measured the opposite; S2 measured the opposite; S3 measured the opposite)
-S5 מימרא: Jinhyuck Ahn et al. 2020-2022 (2 sources) [uncontrolled | says there is an effect]
+S5 מימרא: Mayilsamy Yuvaperiyasamy et al. 2023-2024 (2 sources) [uncontrolled | says there is an effect]
+   - The highest significant difference, 38%, was recorded by changing the water level in the basin from 2 to 6 cm. [uncontrolled | significant | supports the claim | Mayilsamy Yuvaperiyasamy et al. 2023, Saveetha University] [https://doi.org/10.14710/ijred.2023.57327] (new this run)
+   - Results: Based on the findings, a water depth of 4 cm significantly increased productivity compared to depths of 5, 6, 7, and 8 cm, showing respective increases of 15%, 24.2%, 32.4%, and 40%. [uncontrolled | significant | supports the claim | Mayilsamy Yuvaperiyasamy et al. 2024, Saveetha University] [https://doi.org/10.2174/0122127976288061240228045000] (new this run)
+   - The experimental results demonstrated that using paraffin wax increased productivity by 10%, 21.1%, and 34.3% compared to using blue metal stone, basalt stone, and kanche marbles, respectively. [uncontrolled | effect: by 10% | supports the claim | Mayilsamy Yuvaperiyasamy et al. 2024, Saveetha University] [https://doi.org/10.2174/0122127976288061240228045000] (new this run)
+   קושיא: no control: nothing was measured beside it under the same conditions
+   קושיא (קל וחומר): S4 Maria Aluchna et al. 2018 measured the opposite [controlled]: “This confirmed the venture and governance rationales, whereas we did not find evidence for the control leverage hypothesis.”
+   קושיא: S10 K. Imaeda et al. 2014 measured the opposite [uncontrolled]: “It has the advantage that it can always become sharp because the vertex of a triangular pyramid becomes a point and is not affected by fabrication errors.”
+   קושיא: S14 Pierre Smolarek 2026 measured the opposite [uncontrolled]: “The novelty is not the existence of chamber resonances, but a proposed source-to-load, pulse-to-modal-carrier energy-concentration model.”
+   קושיות קלות: not named: control group, blinding (expectation), random assignment; the number of samples is not given in what was read
+   תניא נמי הכי: S6 Jinhyuck Ahn et al. 2020-2022 (2 sources) [uncontrolled]; S9 Feng Yuan et al. 2020 [uncontrolled]; S11 Kalpesh V Modi et al. 2022 [uncontrolled]
+   => תיובתא (a named party measured the opposite with a control (S4))
+S6 מימרא: Jinhyuck Ahn et al. 2020-2022 (2 sources) [uncontrolled | says there is an effect]
    - In this work, we demonstrated an effective strategy to produce a highly active three-dimensional (3D)-printed NiFe-layered double hydroxide (LDH) pyramid electrode for OER using a three-step method, which involves direct-ink-writing of a graphene pyramid array and electrodeposition of a copper conducive layer and NiFe-LDH electrocatalyst layer on printed pyramids. [uncontrolled | supports the claim | Jinhyuck Ahn et al. 2022, Korea Electrotechnology Research Institute (KERI)] [https://doi.org/10.1038/s41598-021-04347-9]
    - The performance test shows that the total solar energy generation increases 12.5% in average. [uncontrolled | supports the claim | Bin‐Juine Huang et al. 2020, National Taiwan University, funder: Ministry of Science and Technology, Taiwan] [https://doi.org/10.1016/j.egyr.2020.10.064]
    קושיא: no control: nothing was measured beside it under the same conditions
    קושיא (קל וחומר): S4 Maria Aluchna et al. 2018 measured the opposite [controlled]: “This confirmed the venture and governance rationales, whereas we did not find evidence for the control leverage hypothesis.”
-   קושיא: S8 K. Imaeda et al. 2014 measured the opposite [uncontrolled]: “It has the advantage that it can always become sharp because the vertex of a triangular pyramid becomes a point and is not affected by fabrication errors.”
-   קושיא: S11 Pierre Smolarek 2026 measured the opposite [uncontrolled]: “The novelty is not the existence of chamber resonances, but a proposed source-to-load, pulse-to-modal-carrier energy-concentration model.”
+   קושיא: S10 K. Imaeda et al. 2014 measured the opposite [uncontrolled]: “It has the advantage that it can always become sharp because the vertex of a triangular pyramid becomes a point and is not affected by fabrication errors.”
+   קושיא: S14 Pierre Smolarek 2026 measured the opposite [uncontrolled]: “The novelty is not the existence of chamber resonances, but a proposed source-to-load, pulse-to-modal-carrier energy-concentration model.”
    קושיות קלות: not named: temperature, humidity, airflow, blind assessment, control group, blinding (expectation); the number of samples is not given in what was read
-   תניא נמי הכי: S7 Feng Yuan et al. 2020 [uncontrolled]; S9 Kalpesh V Modi et al. 2022 [uncontrolled]; S12 Sachidananda HK et al. 2025 [uncontrolled]
+   תניא נמי הכי: S5 Mayilsamy Yuvaperiyasamy et al. 2023-2024 (2 sources) [uncontrolled]; S9 Feng Yuan et al. 2020 [uncontrolled]; S11 Kalpesh V Modi et al. 2022 [uncontrolled]
    => תיובתא (a named party measured the opposite with a control (S4))
-S6 מימרא: Ali Alshamrani 2024 [uncontrolled | says there is an effect | on physics]
+S7 מימרא: Ali Alshamrani 2024 [uncontrolled | says there is an effect | on physics]
    - The results indicated that the MPDSS with suspended steps achieved a significant improvement, with a 40 % increase in distillate yield over PDSS. [uncontrolled | significant | effect: 40 % increase | supports the claim | Ali Alshamrani 2024, Taif University, funder: Taif University] [https://doi.org/10.1016/j.csite.2024.105109]
    קושיא: no control: nothing was measured beside it under the same conditions
    קושיא: no blank run without the object: the instrument alone may show it
    קושיא (קל וחומר): S4 Maria Aluchna et al. 2018 measured the opposite [controlled]: “This confirmed the venture and governance rationales, whereas we did not find evidence for the control leverage hypothesis.”
-   קושיא: S11 Pierre Smolarek 2026 measured the opposite [uncontrolled]: “The novelty is not the existence of chamber resonances, but a proposed source-to-load, pulse-to-modal-carrier energy-concentration model.”
+   קושיא: S14 Pierre Smolarek 2026 measured the opposite [uncontrolled]: “The novelty is not the existence of chamber resonances, but a proposed source-to-load, pulse-to-modal-carrier energy-concentration model.”
    קושיא (בנין אב): a source gives an ordinary cause for this kind of result (temperature): “The experimental results revealed that the yield of PSSCAP is found higher than that of a CSS due to the corrugated absorber due to increment of water temperat…”
      תירוץ: its source names temperature drift
    קושיות קלות: not named: instrument calibration / noise, electromagnetic interference / shielding, control group, blinding (expectation), random assignment; the number of samples is not given in what was read
-   תניא נמי הכי: S10 Mingyan Xue et al. 2023 [uncontrolled]
+   תניא נמי הכי: S8 D. Godwin Immanuel et al. 2024 [uncontrolled]; S13 Mingyan Xue et al. 2023 [uncontrolled]
    כלל ופרט: the claim is general; what was measured is physics only
    => תיובתא (a named party measured the opposite with a control (S4))
-S7 מימרא: Feng Yuan et al. 2020 [uncontrolled | says there is an effect]
-   - Experimental results on three famous IQA datasets show that the proposed method has better performance than the previous traditional algorithms for quality prediction and distortion recognition. [uncontrolled | supports the claim | Feng Yuan et al. 2020, Nanjing University of Information Science and Technology] [https://doi.org/10.32604/jbd.2020.015357]
+S8 מימרא: D. Godwin Immanuel et al. 2024 [uncontrolled | says there is an effect | on physics]
+   - Key parameters solar intensity, inclination angle, and water depth were optimized, resulting in a significant improvement in both thermal efficiency and water yield. [uncontrolled | significant | supports the claim | D. Godwin Immanuel et al. 2024, Sathyabama Institute of Science and Technology] [https://doi.org/10.21608/jesj.2024.296455.1079] (new this run)
    קושיא: no control: nothing was measured beside it under the same conditions
+   קושיא: no blank run without the object: the instrument alone may show it
    קושיא (קל וחומר): S4 Maria Aluchna et al. 2018 measured the opposite [controlled]: “This confirmed the venture and governance rationales, whereas we did not find evidence for the control leverage hypothesis.”
-   קושיא: S8 K. Imaeda et al. 2014 measured the opposite [uncontrolled]: “It has the advantage that it can always become sharp because the vertex of a triangular pyramid becomes a point and is not affected by fabrication errors.”
-   קושיא: S11 Pierre Smolarek 2026 measured the opposite [uncontrolled]: “The novelty is not the existence of chamber resonances, but a proposed source-to-load, pulse-to-modal-carrier energy-concentration model.”
-   קושיות קלות: not named: control group, blinding (expectation), random assignment; the number of samples is not given in what was read
-   תניא נמי הכי: S5 Jinhyuck Ahn et al. 2020-2022 (2 sources) [uncontrolled]; S9 Kalpesh V Modi et al. 2022 [uncontrolled]; S12 Sachidananda HK et al. 2025 [uncontrolled]
+   קושיא: S14 Pierre Smolarek 2026 measured the opposite [uncontrolled]: “The novelty is not the existence of chamber resonances, but a proposed source-to-load, pulse-to-modal-carrier energy-concentration model.”
+   קושיא (בנין אב): a source gives an ordinary cause for this kind of result (temperature): “The experimental results revealed that the yield of PSSCAP is found higher than that of a CSS due to the corrugated absorber due to increment of water temperat…”
+     תירוץ: its source names temperature drift
+   קושיות קלות: not named: instrument calibration / noise, electromagnetic interference / shielding, independent instrument or lab, control group, blinding (expectation), random assignment; the number of samples is not given in what was read
+   תניא נמי הכי: S7 Ali Alshamrani 2024 [uncontrolled]; S13 Mingyan Xue et al. 2023 [uncontrolled]
+   כלל ופרט: the claim is general; what was measured is physics only
    => תיובתא (a named party measured the opposite with a control (S4))
-S8 מימרא: K. Imaeda et al. 2014 [uncontrolled | says there is none | on sharpness]
-   - It has the advantage that it can always become sharp because the vertex of a triangular pyramid becomes a point and is not affected by fabrication errors. [uncontrolled | against the claim | K. Imaeda et al. 2014, Nagoya University] [https://doi.org/10.1299/jsmemnm.2014.6._22am2-a5-]
-   קושיא: no control: nothing was measured beside it under the same conditions
-   קושיא: one source only: nobody else measured it
-   קושיא: S5 Jinhyuck Ahn et al. 2020-2022 (2 sources) measured the opposite [uncontrolled]: “In this work, we demonstrated an effective strategy to produce a highly active three-dimensional (3D)-printed NiFe-layered double hydroxide (LDH) pyramid elect…”
-   קושיא: S7 Feng Yuan et al. 2020 measured the opposite [uncontrolled]: “Experimental results on three famous IQA datasets show that the proposed method has better performance than the previous traditional algorithms for quality pre…”
-   קושיא: S9 Kalpesh V Modi et al. 2022 measured the opposite [uncontrolled]: “For the case of partially submerged fins, the productivity was observed higher for the still with wick-fins during morning hours (9:00 h to 13:00 h), whereas f…”
-   קושיא: S12 Sachidananda HK et al. 2025 measured the opposite [uncontrolled]: “At peak heating around 3:00 PM, the ultrasonic humidifier-based system recorded significantly higher partial vapor pressures-38.04% at the basin surface and 23…”
-   קושיא: S13 Shen Zhuang 1999 measured the opposite [uncontrolled]: “The results show that the effect of the quadrangular frustum of a pyramid is optimum, its yield about four as much as that of the universal quadrangular frustu…”
-   => תיקו (open: no control; one group only; S5 measured the opposite; S7 measured the opposite; S9 measured the opposite)
 מחלוקת: S1 Fadl Abdelmonem Essa et al. 2012-2025 (11 sources) [controlled] says there is an effect; S4 Maria Aluchna et al. 2018 [controlled] says there is none. Not settled.
 מחלוקת: S2 Osamu Takagi et al. 2019-2022 (2 sources) [controlled] says there is an effect; S4 Maria Aluchna et al. 2018 [controlled] says there is none. Not settled.
 מחלוקת: S3 Beverly Rubik 2016 [controlled] says there is an effect; S4 Maria Aluchna et al. 2018 [controlled] says there is none. Not settled.
-לא קשיא: S1 measured water, S8 measured sharpness: they do not meet
-לא קשיא: S1 measured water, S11 measured physics: they do not meet
-לא קשיא: S2 measured biosensor, S8 measured sharpness: they do not meet
-(+6 more claim(s) in the knowledge base)
+לא קשיא: S1 measured water, S10 measured sharpness: they do not meet
+לא קשיא: S1 measured water, S14 measured physics: they do not meet
+לא קשיא: S2 measured biosensor, S10 measured sharpness: they do not meet
+(+9 more claim(s) in the knowledge base)
 המוציא מחברו עליו הראיה: no claim of an effect stands here yet; what is missing: the same result from an independent group; a same-volume control of another shape; ruling out the ordinary cause (temperature); a control measured beside it; a blank / empty control run
 
 MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against):
@@ -128,7 +138,7 @@ MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against)
 - As a result of using 1 1/4” red bricks within the basin rather than a typical solar still, the results indicate that the utilization of thermal energy storage inside the basin increased the output of fresh water by 30 %. [uncontrolled | effect: by 30 % | S. Senthil Kumar et al. 2022, Saveetha University] [https://doi.org/10.1016/j.egyr.2022.10.203]
 - The experimental results, analyzed using a validated energy balance model, determined that the south-facing orientation achieved the highest daily freshwater production of 3.6 to 3.7 L/m²·day −1 and a thermal efficiency of 38 to 40%. [uncontrolled | Kapil T. Patil et al. 2026, Government of Maharashtra] [https://doi.org/10.1016/j.seja.2026.100131]
 - The results showed that the glass system outperformed the metal system in terms of production, reaching 150 ml compared to 10 ml for the metal system. [uncontrolled | Hussien Mohammad Gumar et al. 2026, Mustansiriyah University] [https://doi.org/10.1117/12.3108003]
-  (+51 more in the knowledge base)
+  (+60 more in the knowledge base)
 
 COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - This article introduces the ESS Pyramid, a hierarchical framework combining conceptual insights with quantitative metrics to assess supply security. [theory | Matthias Sulzer et al. 2025, Empa - Swiss Federal Laboratories for Materials Science and Technology] [https://doi.org/10.1016/j.isci.2025.112407]
@@ -136,32 +146,29 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - Resonant response of the Great Pyramid interacting with external electromagnetic waves of the radio frequency range (the wavelength range is 200–600 m) is theoretically investigated. [theory | computed, not measured | Mikhail Balezin et al. 2018, ITMO University, funder: Deutsche Forschungsgemeinschaft] [https://doi.org/10.1063/1.5026556]
 - With the help of numerical simulations and multipole decomposition, it is found that spectra of the extinction and scattering cross sections include resonant features associated with excitation of the Pyramid's electromagnetic dipole and quadrupole moments. [theory | Mikhail Balezin et al. 2018, ITMO University, funder: Deutsche Forschungsgemeinschaft] [https://doi.org/10.1063/1.5026556]
 - I am an independent researcher and this is my proposal for an experiment based on my theory that the Great Pyramid was constructed to function as an energy harvesting system during the Laschamp Geomagnetic Excursion approximately 42,000 years ago. [theory | a plan, not run | Andrea Brooks 2025] [https://doi.org/10.5281/zenodo.20019615]
-  (+8 more in the knowledge base)
+  (+9 more in the knowledge base)
 
 BACKGROUND (true to the page; no experiment in the sentence):
-No sentence I read passed the logic checks -- from the pages, NOT verified:
-- This study investigates the performance enhancement of a pyramidal solar still by integrating two active techniques: a low-power fan and an ultrasonic humidifier. [https://doi.org/10.1038/s41598-025-21863-0]
-- The test results of a 2+2 pyramid solar micro-grid consisting of 4 individual solar PV systems for self-consumption are reported. [https://doi.org/10.1088/1755-1315/136/1/012002]
-- This paper reports on an experimental investigation into the performance of pyramid solar cookers. [https://ph01.tci-thaijo.org/index.php/easr/article/view/6241]
-- To this end, two pyramid solar cookers of 0.52 m2 aperture area were built using two different reflective materials. [https://ph01.tci-thaijo.org/index.php/easr/article/view/6241]
-- The present work introduces a different arrangement of modifying the pyramid solar still (PSS). [https://doi.org/10.1016/j.csite.2022.102515]
-- In this paper, the performance of the pyramid solar still was investigated when using various types of wick materials to increase its productivity. [https://doi.org/10.5004/dwt.2023.29226]
+Verified (passed the logic checks):
+- In the current study, the impact of energy storage material on triangular pyramid solar still operating under constant water depth is investigated in an experimental setting. [https://doi.org/10.1016/j.egyr.2022.10.203]
+- This paper presents the method of improvement of enhancing the performance of triangular pyramid solar still with and without latent heat energy storage. [https://doi.org/10.5098/hmt.5.3]
+- In this paper the effect of water mass on the performance of triangular pyramid solar still with and without latent heat energy storage was experimentally investigated. [https://doi.org/10.1016/j.egypro.2014.12.114]
 
-KNOWLEDGE BASE: 942 fact(s) from 564 source(s) kept between runs (3 new this run, 3 written to the file); 114 paper(s) were already read for this question and were recalled, not read again.
+From the pages, not yet verified:
+- In the present study a triangular pyramid solar still is theoretically analysed by flowing air over the entire surface of the glass from the top to analyse the improvement in yield of fresh water. [https://doi.org/10.1080/01430750.2016.1159609]
+
+KNOWLEDGE BASE: 958 fact(s) from 573 source(s) kept between runs (16 new this run, 16 written to the file); 98 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Improving the performance of a pyramid solar still using different wick materials and reflectors in Iraq -- https://doi.org/10.5004/dwt.2023.29226 [paper (openalex: pyramid solar), depth 0, 6 claim(s), 1 verified, guard suspicious]
-2. Exergy, energy, and economic analyses of pyramid solar still integrated with solar water heater -- https://doi.org/10.1080/15567036.2023.2205358 [paper (openalex: pyramid solar), depth 0, 6 claim(s), 1 verified, guard suspicious]
-3. Impact of rotating fan and ultrasonic humidifier on the thermal performance of pyramidal solar still -- https://doi.org/10.1038/s41598-025-21863-0 [paper (epmc: pyramid solar), depth 0, 5 claim(s), 1 verified, guard suspicious]
-4. Experimental study of pyramid solar cooker -- https://ph01.tci-thaijo.org/index.php/easr/article/view/6241 [paper (openalex: pyramid solar), depth 0, 5 claim(s), 0 verified, guard suspicious]
-5. Improving the pyramid solar distiller performance by using pyramidal absorber, mirrors, condenser, and thermal storing material -- https://doi.org/10.1016/j.csite.2022.102515 [paper (openalex: pyramid solar), depth 0, 5 claim(s), 2 verified, guard suspicious]
-6. A comparative experimental testing in enhancement of the efficiency of pyramid solar still and hemispherical solar still -- https://doi.org/10.14456/iire.2012.7 [paper (openalex: pyramid solar), depth 0, 5 claim(s), 1 verified, guard suspicious]
-7. Experimental Analysis of Pyramidal Solar Still with Sponge as Absorber -- https://doi.org/10.31142/ijtsrd7073 [paper (openalex: pyramid solar), depth 0, 5 claim(s), 1 verified, guard suspicious]
-8. Enhancing freshwater production of pyramid distiller with sun tracking, triangle additional absorber, reflectors, and Nano-enhanced PCM -- https://doi.org/10.1016/j.rineng.2025.104933 [paper (openalex: who cites Karrar Abed Hammoodi), depth 0, 5 claim(s), 3 verified, guard suspicious]
-9. Pyramid solar micro-grid -- https://doi.org/10.1088/1755-1315/136/1/012002 [paper (openalex: pyramid solar), depth 0, 3 claim(s), 0 verified, guard suspicious]
-10. Redirecting -- https://linkinghub.elsevier.com/retrieve/pii/S2214157X22007523 [paper page (the full text of a paper judged on the question), depth 0, 0 claim(s), 0 verified, guard suspicious]
+1. Experimental investigation on the performance of a pyramid solar still for varying water depth, contaminated water temperature, and addition of circular fins -- https://doi.org/10.14710/ijred.2023.57327 [paper (openalex: who cites Ravishankar Sathyamurthy), depth 0, 6 claim(s), 2 verified, guard suspicious]
+2. Enhancing Pyramid Solar Still Performance through Varied Heat Storage Materials and Water Depths: A Comprehensive Experimental Study -- https://doi.org/10.2174/0122127976288061240228045000 [paper (openalex: who cites Mayilsamy Yuvaperiyasamy), depth 0, 6 claim(s), 3 verified, guard suspicious]
+3. Performance of pyramid solar stills coated with a silicon carbide-based photothermal material -- https://doi.org/10.1016/j.applthermaleng.2026.134056 [paper (openalex: who cites Mayilsamy Yuvaperiyasamy), depth 0, 6 claim(s), 2 verified, guard suspicious]
+4. Experimental Study on Improving Performance and Productivity of Pyramid Solar Still Using Rotation Technique -- https://doi.org/10.32604/fhmt.2024.051532 [paper (openalex: who cites Ravishankar Sathyamurthy), depth 0, 6 claim(s), 3 verified, guard suspicious]
+5. Multifunctional passive enhancement of solar desalination using natural materials in an inverted Pyramid Basin: Thermal and 4E performance analysis -- https://doi.org/10.1016/j.applthermaleng.2025.129649 [paper (openalex: who cites S. Senthil Kumar), depth 0, 6 claim(s), 5 verified, guard suspicious]
+6. Performance enhancement and economic analysis of pyramid solar still with corrugated absorber plate and conventional solar still: A case study -- https://doi.org/10.1016/j.csite.2022.101966 [paper (openalex: pyramid solar), depth 0, 6 claim(s), 3 verified, guard suspicious]
+7. Enhancement of Pyramid Solar Still Productivity Through Wick Material and Reflective Applications in Iraqi Conditions -- https://doi.org/10.18280/mmep.100506 [paper (openalex: pyramid solar), depth 0, 6 claim(s), 3 verified, guard suspicious]
+8. DEVELOPMENT AND THERMAL PERFORMANCE ANALYSIS EVALUATION OF A TRUNCATED PYRAMID SOLAR COOKER -- https://doi.org/10.21608/ajs.2018.34155 [paper (openalex: pyramid solar), depth 0, 6 claim(s), 1 verified, guard suspicious]
+9. ENHANCING THE HEAT TRANSFER OF TRIANGULAR PYRAMID SOLAR STILL USING PHASE CHANGE MATERIAL AS STORAGE MATERIAL -- https://doi.org/10.5098/hmt.5.3 [paper (openalex: triangular pyramid), depth 0, 5 claim(s), 2 verified, guard suspicious]
+10. Effect of Water Mass on Triangular Pyramid Solar Still Using Phase Change Material as Storage Medium -- https://doi.org/10.1016/j.egypro.2014.12.114 [paper (openalex: triangular pyramid), depth 0, 5 claim(s), 2 verified, guard suspicious]
 
--- could not open (1) --
-- https://europepmc.org/articles/PMC12575837 -- HTTP 403 (paper page (the full text of a paper judged on the question))
-
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261209-000505-pyramid-energy-practical-use-building-a/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261209-000806-pyramid-energy-practical-use-building-a/journal.jsonl
