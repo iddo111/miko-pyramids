@@ -1250,3 +1250,5 @@
 {"arm": "openalex:review", "n": 1, "qkey": "energy pyramid", "sum": 0.0, "t": "2026-12-09 14:07:45"}
 {"arm": "openalex:seed-file", "n": 23, "qkey": "energy pyramid", "sum": 41.8, "t": "2026-12-09 14:07:45"}
 {"arm": "pubmed:plain", "n": 4, "qkey": "energy pyramid", "sum": 8.6, "t": "2026-12-09 14:07:45"}
+{"arm": "crossref:experiment", "n": 1, "qkey": "biogeometry energy ibrahim karim shape", "sum": 0.0, "t": "2026-12-09 14:11:28"}
+{"arm": "openalex:plain", "n": 4, "qkey": "biogeometry energy ibrahim karim shape", "sum": 1.3, "t": "2026-12-09 14:11:28"}
