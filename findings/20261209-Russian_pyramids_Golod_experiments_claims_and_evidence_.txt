@@ -1,111 +1,52 @@
 QUESTION: Russian pyramids Golod experiments claims and evidence
-run 20261209-134756-russian-pyramids-golod-experiments-claim -- 27 page(s) read (budget 80 / 25.0 min), depth 0, 385.9s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 93.141 (verified 28, unverified 63, rejected 11, new domains 2, primary 23, contradictions resolved 0, dead ends 4, fetch fails 0, time -3.86, evidence value 31.4)
-SMART: 25 paper(s) read as their own source (0 more judged off the question, 0 recalled from memory), 2 paper page(s) opened at their own address; 0 web page(s) judged off the question, 2 skipped from memory (off the question: 2, dead road: 0); 28 evidence sentence(s) verified of which 20 measured; 0 number check(s) recomputed (0 did not fit); 16 ask(s) to the paper indexes (+8 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 959 fact(s) from 573 source(s), 0 new this run; asked the title lists with a name from one measured paper: pyramid structure, caestia pyramid; 5 paper(s) let in by the knowledge base, not the small model (their people measured this subject before); 3 paper(s) let in by a rule, not the small model (the title itself says the subject was the treatment of a test)
-OPENALEX: 8 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:seed-file 19 / 31.4 / 1.18; crossref:experiment 6 / 0.0 / 0.27; openalex:controlled 1 / 0.0 / 0.29; openalex:no effect 1 / 0.0 / 0.22; the lesson moved an ask ahead of the plan's order 13 time(s)
-DAVID: Daat (the JEPA) has lived 11526 moment(s), 8821 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.28 over 2, papers 0.16 over 25; Hod turned back from 3 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 55 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.94, the vanilla twin 0.56, over 400 paper(s))
+run 20261209-150134-russian-pyramids-golod-experiments-claim -- 0 page(s) read (budget 80 / 25.0 min), depth 0, 6.4s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD -0.064 (verified 0, unverified 0, rejected 0, new domains 0, primary 0, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.06)
+SMART: 0 paper(s) read as their own source (0 more judged off the question, 25 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 1, dead road: 0); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+18 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 962 fact(s) from 574 source(s), 0 new this run; asked the title lists with a name from one measured paper: pyramid structure, caestia pyramid
+OPENALEX: 0 ask(s) this run, limit 20, own key yes
+DAVID: Daat (the JEPA) has lived 11828 moment(s), 9110 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): none sensed; Hod turned back from 3 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 18 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.94, the vanilla twin 0.59, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
-- measured: 29 sentence(s) from 9 source(s), 6 independent group(s): 18 for, 6 against, 5 with no direction; strongest grade: controlled
-- said, not measured: 16 sentence(s)
+- measured: 10 sentence(s) from 5 source(s), 5 independent group(s): 3 for, 3 against, 4 with no direction; strongest grade: controlled
+- said, not measured: 10 sentence(s)
 - BELIEF that the claimed effect is real: 0.10 (start 0.50; 0 independent group(s) for, 2 against; hand-set weights, a rule of thumb, not a meta-analysis)
-- BELIEF that the claimed effect on biosensor is real: 0.80 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
-- BELIEF that the claimed effect on growth is real: 0.75 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
-- replication (for, on biosensor): 3 sources but ONE group (Osamu Takagi): not replicated outside the group
-- replication (for, on growth): one source only (Itagi Ravi Kumar): not replicated
 - replication (against): 2 independent groups measured it: Giulia Caneva; Pyramid power - Wikipedia
-- contradiction: Itagi Ravi Kumar (2011) [controlled, for] against Giulia Caneva (2020) [controlled, against]
-- contradiction: Itagi Ravi Kumar (2011) [controlled, for] against Pyramid power - Wikipedia [controlled, against]
-- contradiction: Osamu Takagi (2021) [controlled, for] against Giulia Caneva (2020) [controlled, against]
 
 SUGYA (every claim, who says it, what is asked against it, what stands)
-S1 מימרא: Osamu Takagi et al. 2020-2023 (3 sources) [controlled | says there is an effect | on biosensor]
-   - As a result of comparing winter and summer with respect to the pyramid effects that changed with the seasons, p = 1.8 × 10−3 was obtained, which was a statistically significant difference [9]. [controlled | p<0.0018 | supports the claim | Osamu Takagi et al. 2021] [https://doi.org/10.4236/ns.2021.137022]
-   - There was a significant difference between the lower and upper pyramid effects, p = 4.0 × 10−7 [8]. [controlled | p<4e-07 | supports the claim | Osamu Takagi et al. 2021] [https://doi.org/10.4236/ns.2021.137022]
-   - We discovered a phenomenon considered to be entanglement between the biosensor pairs detecting the pyramid effects. [controlled | supports the claim | Osamu Takagi et al. 2021] [https://doi.org/10.4236/ns.2021.137022]
-     (+11 more sentence(s) of this side in the knowledge base)
-   קושיא: no control of another shape with the same volume: the result may belong to any enclosure, not to this shape
-   קושיא: one group only: 3 sources, all from the same people; nobody outside measured it
-   קושיא: S2 Giulia Caneva et al. 2020 measured the opposite [controlled]: “The colonisation of stone by different organisms often leaves biodeterioration patterns (BPs) on the surfaces even if their presence is no longer detectable.”
-   קושיא: S4 Pyramid power - Wikipedia (nobody is named) measured the opposite [controlled]: “With control protocols in place, there was no significant difference between items in pyramids and items outside.”
-   קושיא: 7 p-values in one source of this side (many tests): is the best one more than luck?
-     תירוץ: by code: the smallest, p = 4e-07, times 7 tests = 2.8e-06: it survives the correction
-   קושיות קלות: not named: temperature, humidity / airflow, same preparation of every sample, blind analysis, blinding (expectation), random assignment; the number of samples is not given in what was read
-   כלל ופרט: the claim is general; what was measured is biosensor only
-   => תיקו (open: no same-volume control of another shape; one group only; S2 measured the opposite; S4 measured the opposite)
-S2 מימרא: Giulia Caneva et al. 2020 [controlled | says there is none]
+S1 מימרא: Giulia Caneva et al. 2020 [controlled | says there is none]
    - The colonisation of stone by different organisms often leaves biodeterioration patterns (BPs) on the surfaces even if their presence is no longer detectable. [controlled | against the claim | Giulia Caneva et al. 2020, Roma Tre University, funder: Università degli Studi Roma Tre] [https://doi.org/10.3390/su12031132]
-   קושיא: S1 Osamu Takagi et al. 2020-2023 (3 sources) measured the opposite [controlled]: “As a result of comparing winter and summer with respect to the pyramid effects that changed with the seasons, p = 1.8 × 10−3 was obtained, which was a statisti…”
-   קושיא: S3 Itagi Ravi Kumar 2011 measured the opposite [controlled]: “Results indicated that there is a positive influence of pyramid on the emergence, radical emergence in terms of length and seedling vigor in terms of length an…”
-   תניא נמי הכי: S4 Pyramid power - Wikipedia (nobody is named) [controlled]
-   => תיקו (open: S1 measured the opposite; S3 measured the opposite)
-S3 מימרא: Itagi Ravi Kumar 2011 [controlled | says there is an effect | on growth]
-   - Results indicated that there is a positive influence of pyramid on the emergence, radical emergence in terms of length and seedling vigor in terms of length and square pyramid structure is more effective than octagonal pyramid structure. [controlled | supports the claim | Itagi Ravi Kumar 2011] [http://www.researchersworld.com/vol2/issue2/Paper_18.pdf]
-   קושיא: no control of another shape with the same volume: the result may belong to any enclosure, not to this shape
-   קושיא: one source only: nobody else measured it
-   קושיא: S2 Giulia Caneva et al. 2020 measured the opposite [controlled]: “The colonisation of stone by different organisms often leaves biodeterioration patterns (BPs) on the surfaces even if their presence is no longer detectable.”
-   קושיא: S4 Pyramid power - Wikipedia (nobody is named) measured the opposite [controlled]: “With control protocols in place, there was no significant difference between items in pyramids and items outside.”
-   קושיות קלות: not named: light, water, temperature, soil / substrate, position / orientation, random assignment; the number of samples is not given in what was read
-   כלל ופרט: the claim is general; what was measured is growth only
-   => תיקו (open: no same-volume control of another shape; one group only; S2 measured the opposite; S4 measured the opposite)
-S4 מימרא: Pyramid power - Wikipedia (nobody is named) [controlled | says there is none]
+   תניא נמי הכי: S2 Pyramid power - Wikipedia (nobody is named) [controlled]
+   => מסקנא (no effect stands)
+S2 מימרא: Pyramid power - Wikipedia (nobody is named) [controlled | says there is none]
    - With control protocols in place, there was no significant difference between items in pyramids and items outside. [controlled | not significant | against the claim] [https://en.wikipedia.org/wiki/Pyramid_power]
-   קושיא: S1 Osamu Takagi et al. 2020-2023 (3 sources) measured the opposite [controlled]: “As a result of comparing winter and summer with respect to the pyramid effects that changed with the seasons, p = 1.8 × 10−3 was obtained, which was a statisti…”
-   קושיא: S3 Itagi Ravi Kumar 2011 measured the opposite [controlled]: “Results indicated that there is a positive influence of pyramid on the emergence, radical emergence in terms of length and seedling vigor in terms of length an…”
    קושיות קלות: secondhand: the page does not name who ran the test
-   תניא נמי הכי: S2 Giulia Caneva et al. 2020 [controlled]
-   => תיקו (open: S1 measured the opposite; S3 measured the opposite)
-S5 מימרא: A.V. Ashikhmin 2021 [anecdote | says there is an effect]
+   תניא נמי הכי: S1 Giulia Caneva et al. 2020 [controlled]
+   => מסקנא (no effect stands)
+S3 מימרא: A.V. Ashikhmin 2021 [anecdote | says there is an effect]
    - Since the documentary basis, related to the activities of the prince, is stored in various Russian scientific and archival institutions, the article attempts to give a general description of some documents from the founds of the Russian State Historical Archive, revealing the significance of A.N. Golitsyn outside his activities as the chief of the postal department, Chief Prosecutor of the Holy Synod and Minister of Public Education. [anecdote | supports the claim | A.V. Ashikhmin 2021] [https://doi.org/10.22281/2413-9912-2021-05-03-07-15]
    קושיא: said, not measured: no test and no number in the sentence
-   קושיא (קל וחומר): S2 Giulia Caneva et al. 2020 measured the opposite [controlled]: “The colonisation of stone by different organisms often leaves biodeterioration patterns (BPs) on the surfaces even if their presence is no longer detectable.”
-   קושיא (קל וחומר): S4 Pyramid power - Wikipedia (nobody is named) measured the opposite [controlled]: “With control protocols in place, there was no significant difference between items in pyramids and items outside.”
-   קושיא: S6 Edward H. Adelson et al. 1987 says the opposite
-   => תיובתא (a named party measured the opposite with a control (S2))
-S6 מימרא: Edward H. Adelson et al. 1987 [anecdote | says there is none]
+   קושיא (קל וחומר): S1 Giulia Caneva et al. 2020 measured the opposite [controlled]: “The colonisation of stone by different organisms often leaves biodeterioration patterns (BPs) on the surfaces even if their presence is no longer detectable.”
+   קושיא (קל וחומר): S2 Pyramid power - Wikipedia (nobody is named) measured the opposite [controlled]: “With control protocols in place, there was no significant difference between items in pyramids and items outside.”
+   קושיא: S4 Edward H. Adelson et al. 1987 says the opposite
+   => תיובתא (a named party measured the opposite with a control (S1))
+S4 מימרא: Edward H. Adelson et al. 1987 [anecdote | says there is none]
    - Unlike ordinary pyramids, there is no increase in the number of samples needed to represent an image, and the sampling functions are identical to the basis functions. [anecdote | against the claim | Edward H. Adelson et al. 1987] [https://doi.org/10.1364/oam.1987.wl6]
    קושיא: said, not measured: no test and no number in the sentence
-   קושיא (קל וחומר): S1 Osamu Takagi et al. 2020-2023 (3 sources) measured the opposite [controlled]: “As a result of comparing winter and summer with respect to the pyramid effects that changed with the seasons, p = 1.8 × 10−3 was obtained, which was a statisti…”
-   קושיא (קל וחומר): S3 Itagi Ravi Kumar 2011 measured the opposite [controlled]: “Results indicated that there is a positive influence of pyramid on the emergence, radical emergence in terms of length and seedling vigor in terms of length an…”
-   קושיא: S5 A.V. Ashikhmin 2021 says the opposite
-   => תיובתא (a named party measured the opposite with a control (S1))
-מחלוקת: S1 Osamu Takagi et al. 2020-2023 (3 sources) [controlled] says there is an effect; S2 Giulia Caneva et al. 2020 [controlled] says there is none. Not settled.
-מחלוקת: S1 Osamu Takagi et al. 2020-2023 (3 sources) [controlled] says there is an effect; S4 Pyramid power - Wikipedia (nobody is named) [controlled] says there is none. Not settled.
-מחלוקת: S3 Itagi Ravi Kumar 2011 [controlled] says there is an effect; S2 Giulia Caneva et al. 2020 [controlled] says there is none. Not settled.
-המוציא מחברו עליו הראיה: no claim of an effect stands here yet; what is missing: a same-volume control of another shape; the same result from an independent group
+   קושיא: S3 A.V. Ashikhmin 2021 says the opposite
+   => תיקו (open: not measured)
+המוציא מחברו עליו הראיה: no claim of an effect stands here yet
 
 MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against):
 - The ATP level of cells in the PS group was upregulated by 20% and 35% at 4h and 24h respectively (Figure 4a) compared to that of the control group. [controlled | effect: by 20% | Xuemei Bai 2022, ENN (China)] [https://doi.org/10.26717/bjstr.2022.41.006537]
 - Two groups of 293T cells culture were used, including a treatment group (cultured in the pyramid model and named as ‘PS’), and a control group, named CK (away from the pyramid model). [controlled | Xuemei Bai 2022, ENN (China)] [https://doi.org/10.26717/bjstr.2022.41.006537]
-- Therefore, in this paper we analyzed the influence of the pyramid power and Bio-Entanglement, i.e., their influence on the phase, amplitude, and correlation coefficient of the periodic approximation curve representing the circadian rhythm of emitted gas concentrations. [uncontrolled | effect: correlation coefficient | Osamu Takagi et al. 2023] [https://doi.org/10.4236/ns.2023.151003]
 - The entanglement affected the gas concentration of the biosensors 8 m away, but not the biosensors at the PS apex. [uncontrolled | Osamu Takagi et al. 2021] [https://doi.org/10.4236/ns.2021.1312046]
 - Geophysical measurements detect consistent emissions in the 28–30 kHz range and unusual electromagnetic behavior, especially during lunar events. [uncontrolled | Sam Osmanagich 2025] [https://doi.org/10.37871/jbres2106]
 
 COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - The value of both top holding companies and their subsidiaries fall (rise) around the time of key legislative events suggesting a higher (lower) likelihood that PUHCA would be enacted, supporting the hypothesis that public shareholders benefited from the presence of a controlling shareholder. [theory | Paul G. Mahoney 2010] [https://doi.org/10.2139/ssrn.1687307]
 
-BACKGROUND (true to the page; no experiment in the sentence):
-No sentence I read passed the logic checks -- from the pages, NOT verified:
-- 1) The pyramid power shifted the phase of the periodic approximation curve representing the circadian rhythm by 43 minutes. [https://doi.org/10.4236/ns.2023.151003]
-- Since 2007, to demonstrate the pyramid power, we have undertaken strictly scientific experiments using a pyramidal structure (PS) that we have carefully constructed. [https://doi.org/10.4236/ns.2023.154013]
-- Based on the result that the biosensor had a periodic diurnal oscillation called a circadian rhythm, we questioned whether or not pyramid power and Bio-Entanglement also had periodic diurnal oscillations. [https://doi.org/10.4236/ns.2023.154013]
-- This paper formally investigates and mathematically formalizes the ancient "Pyramid Power Plant" hypothesis through the lens of Resilient Thermodynamic Elastic Boundary Theory (RTEBT). [https://doi.org/10.5281/zenodo.23559841]
-- By synthesizing acoustic resonance, quartz piezoelectricity, chemical hydrogen generation, and dielectric insulation parameters, this study models the Great Pyramid of Giza not as a sepulcher, but as an advanced geodetic energy transducer. [https://doi.org/10.5281/zenodo.23559841]
-- From our research results so far, we could classify pyramid effects by the PS into the following two types: (i) the pyramid effects due to the potential power of the PS and (ii) the pyramid effects due to the influence of the test subject meditating inside the PS. [https://doi.org/10.4236/ns.2021.137022]
-
-KNOWLEDGE BASE: 959 fact(s) from 573 source(s) kept between runs (0 new this run, 0 written to the file); 0 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 962 fact(s) from 574 source(s) kept between runs (0 new this run, 0 written to the file); 25 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Potential Power of the Pyramidal Structure IV: Discovery of Entanglement Due to Pyramid Effects -- https://doi.org/10.4236/ns.2021.137022 [paper (openalex: seed list), depth 0, 7 claim(s), 3 verified, guard suspicious]
-2. Potential Power of the Pyramidal Structure IV: Discovery of Entanglement Due to Pyramid Effects -- https://www.scirp.org/journal/paperinformation?paperid=110843 [paper page (the full text of a paper judged on the question), depth 0, 6 claim(s), 6 verified, guard suspicious]
-3. Potential Power of the Pyramidal Structure III: Discovery of Pyramid Effects with and without Seasonal Variation -- https://www.scirp.org/journal/paperinformation?paperid=106330 [paper page (the full text of a paper judged on the question), depth 0, 6 claim(s), 5 verified, guard suspicious]
-4. Potential Power of the Pyramidal Structure VII: Effects of Pyramid Power and Bio-Entanglement on the Circadian Rhythm of Biosensors -- https://doi.org/10.4236/ns.2023.151003 [paper (openalex: seed list), depth 0, 5 claim(s), 4 verified, guard suspicious]
-5. Potential Power of the Pyramidal Structure VIII: Exploration of Periodic Diurnal Oscillation of Pyramid Power and Bio-Entanglement -- https://doi.org/10.4236/ns.2023.154013 [paper (openalex: seed list), depth 0, 5 claim(s), 2 verified, guard suspicious]
-6. Potential Power of the Pyramidal Structure III: Discovery of Pyramid Effects with and without Seasonal Variation -- https://doi.org/10.4236/ns.2020.1212066 [paper (openalex: seed list), depth 0, 5 claim(s), 1 verified, guard suspicious]
-7. Potential Power of the Pyramidal Structure V: Seasonal Changes in the Periodicity of Diurnal Variation of Biosensors Caused by Entanglement Due to Pyramid Effects -- https://doi.org/10.4236/ns.2021.1312046 [paper (openalex: seed list), depth 0, 5 claim(s), 2 verified, guard suspicious]
-8. CLS-57: Ultra‑High‑Rigor Protocol for the "Pyramid Effect" on Blade Sharpness Retention -- https://doi.org/10.5281/zenodo.21923731 [paper (openalex: seed list), depth 0, 5 claim(s), 1 verified, guard suspicious]
-9. MACHINE OF IMMORTALITY: AN ENGINEERING RECONSTRUCTION OF THE WAVEGUIDE ARCHITECTURE OF THE GREAT PYRAMID -- https://doi.org/10.5281/zenodo.21131628 [paper (openalex: seed list), depth 0, 5 claim(s), 0 verified, guard suspicious]
-10. Pyramids and their Shapes Effect -- http://www.researchersworld.com/vol2/issue2/Paper_18.pdf [paper (openalex: seed list), depth 0, 5 claim(s), 1 verified, guard suspicious]
+(no page was successfully read)
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261209-134756-russian-pyramids-golod-experiments-claim/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261209-150134-russian-pyramids-golod-experiments-claim/journal.jsonl
