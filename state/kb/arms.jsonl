@@ -1204,3 +1204,9 @@
 {"arm": "openalex:cites", "n": 17, "qkey": "dna kolisko shape unwinding", "sum": 1.0, "t": "2026-12-09 01:00:53"}
 {"arm": "openalex:controlled", "n": 35, "qkey": "dna kolisko shape unwinding", "sum": 19.7, "t": "2026-12-09 01:00:53"}
 {"arm": "openalex:learned", "n": 18, "qkey": "dna kolisko shape unwinding", "sum": 0.3, "t": "2026-12-09 01:00:53"}
+{"arm": "epmc:learned", "n": 4, "qkey": "energy power pyramid", "sum": 9.6, "t": "2026-12-09 13:23:45"}
+{"arm": "epmc:plain", "n": 3, "qkey": "energy power pyramid", "sum": 0.0, "t": "2026-12-09 13:23:45"}
+{"arm": "openalex:cites", "n": 3, "qkey": "energy power pyramid", "sum": 9.3, "t": "2026-12-09 13:23:45"}
+{"arm": "openalex:controlled", "n": 1, "qkey": "energy power pyramid", "sum": 0.0, "t": "2026-12-09 13:23:45"}
+{"arm": "openalex:learned", "n": 8, "qkey": "energy power pyramid", "sum": 5.6, "t": "2026-12-09 13:23:45"}
+{"arm": "openalex:seed-file", "n": 61, "qkey": "energy power pyramid", "sum": 53.0, "t": "2026-12-09 13:23:45"}
