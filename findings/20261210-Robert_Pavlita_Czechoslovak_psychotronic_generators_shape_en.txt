@@ -1,0 +1,34 @@
+QUESTION: Robert Pavlita Czechoslovak psychotronic generators shape energy claims and evidence
+run 20261210-045400-robert-pavlita-czechoslovak-psychotronic -- 0 page(s) read (budget 80 / 25.0 min), depth 0, 41.6s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD -0.416 (verified 0, unverified 0, rejected 0, new domains 0, primary 0, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.42)
+SMART: 0 paper(s) read as their own source (0 more judged off the question, 0 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 1, dead road: 0); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 24 ask(s) to the paper indexes (+0 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1003 fact(s) from 597 source(s), 0 new this run
+OPENALEX: 17 ask(s) this run, limit 20, own key yes
+DAVID: Daat (the JEPA) has lived 12699 moment(s), 9938 of them papers (the weights were rebuilt from 12699 kept moment(s)); her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): none sensed; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 6 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.84, the vanilla twin 0.62, over 400 paper(s))
+
+EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
+- measured: 2 sentence(s) from 2 source(s), 2 independent group(s): 1 for, 0 against, 1 with no direction; strongest grade: uncontrolled
+- said, not measured: 3 sentence(s)
+- BELIEF that the claimed effect is real: 0.60 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
+- replication (for): one source only (Pinki Dey): not replicated
+
+SUGYA (every claim, who says it, what is asked against it, what stands)
+S1 מימרא: Pinki Dey et al. 2019 [uncontrolled | says there is an effect]
+   - The investigation shows that the effect stems from the ruggedness of the associated potential energy landscape, which is regulated by the protein-crowder and DNA-crowder interactions. [uncontrolled | supports the claim | Pinki Dey et al. 2019, Jawaharlal Nehru University, funder: Department of Biotechnology, Ministry of Science and Technology, India] [https://doi.org/10.1039/c8sm01933a]
+   קושיא: no control: nothing was measured beside it under the same conditions
+   קושיא: one source only: nobody else measured it
+   קושיות קלות: not named: control group, blinding (expectation), random assignment; the number of samples is not given in what was read
+   => תיקו (open: no control; one group only)
+המוציא מחברו עליו הראיה: no claim of an effect stands here yet; what is missing: a control measured beside it; the same result from an independent group
+
+MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against):
+- C-shape metallized DNA origamis were also analyzed by SEM with a 30 mM aperture size at 10 keV beam energy. [uncontrolled | Türkan Bayrak et al. 2021, Helmholtz-Zentrum Dresden-Rossendorf, funder: Secretaría de Ciencia, Humanidades, Tecnología e Innovación] [https://doi.org/10.1038/s41598-021-81178-8]
+
+COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
+- By combining analytical results and simulations of various coarse-grained models, we investigate the minimal energy shape of DNA minicircles which are torsionally constrained by an imposed over or undertwist. [theory | computed, not measured | Michele Caraglio et al. 2019, KU Leuven, funder: KU Leuven] [https://doi.org/10.1063/1.5084950]
+
+KNOWLEDGE BASE: 1003 fact(s) from 597 source(s) kept between runs (0 new this run, 0 written to the file); 0 paper(s) were already read for this question and were recalled, not read again.
+
+-- top pages this run --
+(no page was successfully read)
+
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261210-045400-robert-pavlita-czechoslovak-psychotronic/journal.jsonl
