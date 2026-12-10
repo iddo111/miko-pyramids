@@ -1,10 +1,9 @@
 QUESTION: Russian pyramids Golod experiments claims and evidence
-run 20261210-053539-russian-pyramids-golod-experiments-claim -- 14 page(s) read (budget 80 / 25.0 min), depth 0, 225.8s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 19.842 (verified 2, unverified 29, rejected 3, new domains 1, primary 14, contradictions resolved 0, dead ends 5, fetch fails 0, time -2.26, evidence value 0.3)
-SMART: 14 paper(s) read as their own source (109 more judged off the question, 26 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 2 skipped from memory (off the question: 1, dead road: 1); 1 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 14 ask(s) to the paper indexes (+15 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1020 fact(s) from 603 source(s), 1 new this run; asked the title lists with a name from one measured paper: pyramid structure, russian far
-OPENALEX: 8 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:replication 23 / 0.3 / 0.13; crossref:controlled 1 / 0.0 / 0.00; crossref:experiment 4 / 0.0 / 0.29; openalex:blind 16 / 0.0 / 0.17; openalex:controlled 14 / 0.0 / 0.32; openalex:experiment 7 / 0.0 / 0.08; openalex:measurement 15 / 0.0 / 0.16; openalex:no effect 4 / 0.0 / 0.23; the lesson moved an ask ahead of the plan's order 19 time(s)
-DAVID: Daat (the JEPA) has lived 13180 moment(s), 10396 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): papers 0.69 over 123; Hod turned back from 5 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 21 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.90, the vanilla twin 0.55, over 400 paper(s))
+run 20261210-054059-russian-pyramids-golod-experiments-claim -- 0 page(s) read (budget 80 / 25.0 min), depth 0, 4.0s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD -0.040 (verified 0, unverified 0, rejected 0, new domains 0, primary 0, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.04)
+SMART: 0 paper(s) read as their own source (0 more judged off the question, 25 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 2 skipped from memory (off the question: 1, dead road: 1); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+18 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1020 fact(s) from 603 source(s), 0 new this run; asked the title lists with a name from one measured paper: pyramid structure, russian far
+OPENALEX: 0 ask(s) this run, limit 20, own key yes
+DAVID: Daat (the JEPA) has lived 13181 moment(s), 10396 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): none sensed; Hod turned back from 2 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 11 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.90, the vanilla twin 0.55, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 17 sentence(s) from 7 source(s), 6 independent group(s): 6 for, 5 against, 6 with no direction; strongest grade: replicated
@@ -67,28 +66,9 @@ MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against)
 COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - The value of both top holding companies and their subsidiaries fall (rise) around the time of key legislative events suggesting a higher (lower) likelihood that PUHCA would be enacted, supporting the hypothesis that public shareholders benefited from the presence of a controlling shareholder. [theory | Paul G. Mahoney 2010] [https://doi.org/10.2139/ssrn.1687307]
 
-BACKGROUND (true to the page; no experiment in the sentence):
-Verified (passed the logic checks):
-- This created the pyramid of wealth enclaves in the Russian economy. [https://doi.org/10.17516/1997-1370-0587]
-
-From the pages, not yet verified:
-- In Russia, the disease is among the most prevalent in the Krasnodar region, which is the leader in the production of barley grain and has a favorable climate for disease development. [https://doi.org/10.3390/agronomy13041046]
-- The article highlights the resource-industrial and institutional conditions causing the fragmentation of the economic space in Russia. [https://doi.org/10.17516/1997-1370-0587]
-- The article reveals the process of the revival of the Caucasian style on the territory of the Russian Empire in the epoch of Historicism, first of all in the Armenian ecclesiastic architecture. [https://doi.org/10.5117/9789048557240/icassee.2021.025]
-- The article is based on the report at the seminar № 1 of “Russian Civilizational Development Project” dated to 27th October 2020. [https://doi.org/10.21146/2713-1483-2021-3-1-6-42]
-
-KNOWLEDGE BASE: 1020 fact(s) from 603 source(s) kept between runs (1 new this run, 1 written to the file); 26 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 1020 fact(s) from 603 source(s) kept between runs (0 new this run, 0 written to the file); 25 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Architect I. I. Esman's Hypothesis on the Construction of the Great Pyramid of Giza -- https://doi.org/10.21122/2227-1031-2026-25-5-399-413 [paper (openalex: russian pyramids project institute measurement), depth 0, 6 claim(s), 0 verified, guard suspicious]
-2. “Russian Civilizational Development Project” and anthroposociocultural approach -- https://doi.org/10.21146/2713-1483-2021-3-1-6-42 [paper (crossref: russian pyramids project institute controlled), depth 0, 5 claim(s), 0 verified, guard suspicious]
-3. Genetic structuring in the Pyramid Elimia, Elimia potosiensis (Gastropoda, Pleuroceridae), with implications for pleurocerid conservation -- https://doi.org/10.3897/zse.93.14856 [paper (openalex: russian pyramids project institute replication), depth 0, 5 claim(s), 0 verified, guard suspicious]
-4. Efficiency of Rph genes against Puccinia hordei in Southern Russia in 2019–2021 -- https://doi.org/10.3390/agronomy13041046 [paper (openalex: russian pyramids project institute replication), depth 0, 5 claim(s), 1 verified, guard suspicious]
-5. Illyrian Sky and the Golden Spiral: The Pleiades in Autochthonous Balkan Astronomical Tradition and the Bosnian Valley of the Pyramids -- https://doi.org/10.5281/zenodo.24792119 [paper (openalex: russian pyramids project institute replication), depth 0, 4 claim(s), 0 verified, guard suspicious]
-6. Russian Economy as a Pyramid of Wealth Enclaves: Political Economy Approach -- https://doi.org/10.17516/1997-1370-0587 [paper (openalex: russian pyramids project institute), depth 0, 3 claim(s), 1 verified, guard suspicious]
-7. Pyramid Firms and Value Transformation in Postsocialist Albania -- https://doi.org/10.3917/ethn.172.0321 [paper (openalex: russian pyramids project institute), depth 0, 3 claim(s), 0 verified, guard suspicious]
-8. Contribution of Graduates of the Institute of Civil Engineers to the Revival of the Caucasian Style in the Russian Empire -- https://doi.org/10.5117/9789048557240/icassee.2021.025 [paper (openalex: russian pyramids project institute), depth 0, 2 claim(s), 0 verified, guard suspicious]
-9. Russia in the Global Natural and Ecological Space -- https://doi.org/10.1134/s2079970522700472 [paper (openalex: russian pyramids project institute measurement), depth 0, 1 claim(s), 0 verified, guard suspicious]
-10. The secret chambers in the Chephren pyramid -- https://doi.org/10.1088/1361-6552/aab85c [paper (openalex: russian pyramids project institute), depth 0, 0 claim(s), 0 verified, guard suspicious]
+(no page was successfully read)
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261210-053539-russian-pyramids-golod-experiments-claim/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261210-054059-russian-pyramids-golod-experiments-claim/journal.jsonl
