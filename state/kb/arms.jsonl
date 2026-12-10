@@ -1587,3 +1587,6 @@
 {"arm": "openalex:experiment", "n": 1, "qkey": "2018 balezin electromagnetic geometry great physical pyramid resonance", "sum": 0.0, "t": "2026-12-11 00:44:23"}
 {"arm": "openalex:measurement", "n": 6, "qkey": "2018 balezin electromagnetic geometry great physical pyramid resonance", "sum": 1.9, "t": "2026-12-11 00:44:23"}
 {"arm": "openalex:replication", "n": 4, "qkey": "2018 balezin electromagnetic geometry great physical pyramid resonance", "sum": 0.6, "t": "2026-12-11 00:44:23"}
+{"arm": "openalex:controlled", "n": 1, "qkey": "golod pyramids russian", "sum": 0.0, "t": "2026-12-11 00:48:15"}
+{"arm": "openalex:plain", "n": 2, "qkey": "golod pyramids russian", "sum": 0.0, "t": "2026-12-11 00:48:15"}
+{"arm": "openalex:seed-file", "n": 19, "qkey": "golod pyramids russian", "sum": 30.4, "t": "2026-12-11 00:48:15"}
