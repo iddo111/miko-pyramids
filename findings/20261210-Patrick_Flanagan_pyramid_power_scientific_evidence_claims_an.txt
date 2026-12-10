@@ -1,0 +1,122 @@
+QUESTION: Patrick Flanagan pyramid power scientific evidence claims and replications
+run 20261210-045652-patrick-flanagan-pyramid-power-scientifi -- 0 page(s) read (budget 80 / 25.0 min), depth 0, 43.0s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD -0.430 (verified 0, unverified 0, rejected 0, new domains 0, primary 0, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.43)
+SMART: 0 paper(s) read as their own source (0 more judged off the question, 1 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 2 skipped from memory (off the question: 2, dead road: 0); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 22 ask(s) to the paper indexes (+3 answered from today's cache, 2 skipped: the index was out of budget); knowledge base: 1003 fact(s) from 597 source(s), 0 new this run
+OPENALEX: 16 ask(s) this run, limit 20, own key yes
+DAVID: Daat (the JEPA) has lived 12706 moment(s), 9945 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): none sensed; Hod turned back from 1 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 21 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.84, the vanilla twin 0.61, over 400 paper(s))
+
+EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
+- measured: 72 sentence(s) from 16 source(s), 9 independent group(s): 49 for, 7 against, 16 with no direction; strongest grade: controlled
+- said, not measured: 23 sentence(s)
+- BELIEF that the claimed effect is real: 0.87 (start 0.50; 4 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
+- BELIEF that the claimed effect on biosensor is real: 0.80 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
+- BELIEF that the claimed effect on physics is real: 0.75 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
+- replication (for): 4 independent groups measured it: Mohammad Rasekh; Samira Rahro Zargar; H. H. Otto; Erik Simanis
+- replication (for, on biosensor): 7 sources but ONE group (Osamu Takagi): not replicated outside the group
+- replication (for, on physics): one source only (Abdullah Demirli): not replicated
+- replication (against): one source only (Pyramid power - Wikipedia): not replicated
+- contradiction: Mohammad Rasekh (2021) [controlled, for] against Pyramid power - Wikipedia [controlled, against]
+- contradiction: Osamu Takagi (2021) [controlled, for] against Pyramid power - Wikipedia [controlled, against]
+- contradiction: Abdullah Demirli (2025) [controlled, for] against Pyramid power - Wikipedia [controlled, against]
+
+SUGYA (every claim, who says it, what is asked against it, what stands)
+S1 מימרא: Osamu Takagi et al. 2019-2023 (7 sources) [controlled | says there is an effect | on biosensor]
+   - From them we have demonstrated with high statistical accuracy the existence of the “pyramid power”, which was often recognized as having no scientific basis. [controlled | supports the claim | Osamu Takagi et al. 2019] [https://doi.org/10.4236/ns.2019.118026]
+   - 1) The presence of the potential power of the PS was demonstrated with 1% significance. [controlled | p<0.01 | supports the claim | hedged | Osamu Takagi et al. 2019] [https://doi.org/10.4236/ns.2019.118026]
+   - As a result of comparing winter and summer with respect to the pyramid effects that changed with the seasons, p = 1.8 × 10−3 was obtained, which was a statistically significant difference [9]. [controlled | p<0.0018 | supports the claim | Osamu Takagi et al. 2021] [https://doi.org/10.4236/ns.2021.137022]
+     (+35 more sentence(s) of this side in the knowledge base)
+   קושיא: no control of another shape with the same volume: the result may belong to any enclosure, not to this shape
+   קושיא: one group only: 7 sources, all from the same people; nobody outside measured it
+   קושיא: S3 Pyramid power - Wikipedia (nobody is named) measured the opposite [controlled]: “With control protocols in place, there was no significant difference between items in pyramids and items outside.”
+   קושיא: 3 p-values in one source of this side (many tests): is the best one more than luck?
+     תירוץ: by code: the smallest, p = 0.0018, times 3 tests = 0.0054: it survives the correction
+   קושיות קלות: not named: temperature, humidity / airflow, blind analysis, blinding (expectation), random assignment, light
+   כלל ופרט: the claim is general; what was measured is biosensor only
+   => תיקו (open: no same-volume control of another shape; one group only; S3 measured the opposite)
+S2 מימרא: Abdullah Demirli 2025 [controlled | says there is an effect | on physics]
+   - The findings indicated that the double pyramidal group experienced significantly greater improvements in body weight, body mass index, fat mass, lower extremity strength, and power output compared to the control and fast pyramidal groups (P<0.05). [controlled | n=30 | p<0.05 | supports the claim | randomised | Abdullah Demirli 2025, Istanbul University-Cerrahpaşa] [https://doi.org/10.56639/jsar.1680506]
+   - The findings indicated that the double pyramidal group experienced significantly greater improvements in body weight, body mass index, fat mass, lower extremity strength, and power output compared to the control and fast pyramidal groups (P [controlled | n=30 | significant | supports the claim | randomised | Abdullah Demirli 2025, Istanbul University-Cerrahpaşa] [https://doi.org/10.56639/jsar.1680506]
+   - Conversely, the fast pyrami-dal group showed significantly better results in 30-meter sprint performance than the other two groups (P<0.05). [controlled | n=30 | p<0.05 | supports the claim | randomised | Abdullah Demirli 2025, Istanbul University-Cerrahpaşa] [https://doi.org/10.56639/jsar.1680506]
+     (+1 more sentence(s) of this side in the knowledge base)
+   קושיא: no blank run without the object: the instrument alone may show it
+   קושיא: one source only: nobody else measured it
+   קושיא: S3 Pyramid power - Wikipedia (nobody is named) measured the opposite [controlled]: “With control protocols in place, there was no significant difference between items in pyramids and items outside.”
+   קושיות קלות: not named: instrument calibration / noise, electromagnetic interference / shielding, temperature drift, independent instrument or lab, blinding (expectation)
+   כלל ופרט: the claim is general; what was measured is physics only
+   => תיקו (open: no blank / empty control run; one group only; S3 measured the opposite)
+S3 מימרא: Pyramid power - Wikipedia (nobody is named) [controlled | says there is none]
+   - With control protocols in place, there was no significant difference between items in pyramids and items outside. [controlled | not significant | against the claim] [https://en.wikipedia.org/wiki/Pyramid_power]
+   - Pseudoscience belief that pyramids confer impossible powers A pyramid constructed in Sejlflod, Denmark, in 1980, inspired by the work of Patrick Flanagan. [anecdote | against the claim | nobody is named] [https://en.wikipedia.org/wiki/Pyramid_power]
+   - There is no evidence that pyramid power exists. [anecdote | against the claim] [https://en.wikipedia.org/wiki/Pyramid_power]
+   קושיא: one source only: nobody else measured it
+   קושיא: S1 Osamu Takagi et al. 2019-2023 (7 sources) measured the opposite [controlled]: “From them we have demonstrated with high statistical accuracy the existence of the “pyramid power”, which was often recognized as having no scientific basis.”
+   קושיא: S2 Abdullah Demirli 2025 measured the opposite [controlled]: “The findings indicated that the double pyramidal group experienced significantly greater improvements in body weight, body mass index, fat mass, lower extremit…”
+   קושיא: S4 Mohammad Rasekh et al. 2021 measured the opposite [controlled]: “Significant differences were observed among the studied groups in the variables of bench press, leg press, and deadlift, as well as in the variables of arm vol…”
+   קושיא: S5 Samira Rahro Zargar et al. 2016 measured the opposite [controlled]: “Results: The overall analysis revealed that RT has significant effect on strength, explosive power of all 3 RT groups.”
+   קושיא: S6 H. H. Otto 2020 measured the opposite [uncontrolled]: “Recently attention has been drawn to the frequently observed fifth power of the golden mean in many disciplines of science and technology.”
+   קושיא: S7 Erik Simanis et al. 2006 measured the opposite [uncontrolled]: “KickStart and its founders demonstrate the power of this enterprise-driven approach to poverty alleviation, as their MoneyMaker™ pump has empowered over 30,000…”
+   קושיות קלות: secondhand: the page does not name who ran the test
+   => תיקו (open: one group only; S1 measured the opposite; S2 measured the opposite; S4 measured the opposite; S5 measured the opposite)
+S4 מימרא: Mohammad Rasekh et al. 2021 [controlled | says there is an effect]
+   - Significant differences were observed among the studied groups in the variables of bench press, leg press, and deadlift, as well as in the variables of arm volume, chest volume, and thigh volume (P < 0.05). [controlled | n=30 | p<0.05 | supports the claim | randomised | Mohammad Rasekh et al. 2021, Islamic Azad University] [https://doi.org/10.15561/20755279.2021.0203]
+   קושיא: S3 Pyramid power - Wikipedia (nobody is named) measured the opposite [controlled]: “With control protocols in place, there was no significant difference between items in pyramids and items outside.”
+   קושיות קלות: not named: blinding (expectation)
+   תניא נמי הכי: S5 Samira Rahro Zargar et al. 2016 [controlled]; S6 H. H. Otto 2020 [uncontrolled]; S7 Erik Simanis et al. 2006 [uncontrolled]
+   => תיקו (open: S3 measured the opposite)
+S5 מימרא: Samira Rahro Zargar et al. 2016 [controlled | says there is an effect]
+   - Results: The overall analysis revealed that RT has significant effect on strength, explosive power of all 3 RT groups. [controlled | significant | supports the claim | Samira Rahro Zargar et al. 2016] [https://repository.uma.ac.ir/1154/]
+   קושיא: S3 Pyramid power - Wikipedia (nobody is named) measured the opposite [controlled]: “With control protocols in place, there was no significant difference between items in pyramids and items outside.”
+   קושיות קלות: not named: instrument calibration / noise, electromagnetic interference / shielding, temperature drift, independent instrument or lab, blinding (expectation), random assignment; the number of samples is not given in what was read
+   תניא נמי הכי: S4 Mohammad Rasekh et al. 2021 [controlled]; S6 H. H. Otto 2020 [uncontrolled]; S7 Erik Simanis et al. 2006 [uncontrolled]
+   => תיקו (open: S3 measured the opposite)
+S6 מימרא: H. H. Otto 2020 [uncontrolled | says there is an effect]
+   - Recently attention has been drawn to the frequently observed fifth power of the golden mean in many disciplines of science and technology. [uncontrolled | supports the claim | H. H. Otto 2020, Clausthal University of Technology] [https://doi.org/10.4236/jamp.2020.810154]
+   - DOI: 10.4236/jamp.2020.810154 PDF HTML XML 1,976 Downloads 23,557 Views Citations Abstract Recently attention has been drawn to the frequently observed fifth power of the golden mean in many disciplines of science and technology. [uncontrolled | supports the claim | H. H. Otto 2020, Clausthal University of Technology] [https://doi.org/10.4236/jamp.2020.810154]
+   - DOI: 10.4236/jamp.2020.810154 PDF HTML XML 1,977 Downloads 23,562 Views Citations Abstract Recently attention has been drawn to the frequently observed fifth power of the golden mean in many disciplines of science and technology. [uncontrolled | supports the claim | H. H. Otto 2020, Clausthal University of Technology] [https://doi.org/10.4236/jamp.2020.810154]
+     (+1 more sentence(s) of this side in the knowledge base)
+   קושיא: no control: nothing was measured beside it under the same conditions
+   קושיא (קל וחומר): S3 Pyramid power - Wikipedia (nobody is named) measured the opposite [controlled]: “With control protocols in place, there was no significant difference between items in pyramids and items outside.”
+   קושיות קלות: not named: control group, blinding (expectation), random assignment; the number of samples is not given in what was read
+   תניא נמי הכי: S4 Mohammad Rasekh et al. 2021 [controlled]; S5 Samira Rahro Zargar et al. 2016 [controlled]; S7 Erik Simanis et al. 2006 [uncontrolled]
+   => תיקו (open: no control; S3 measured the opposite)
+S7 מימרא: Erik Simanis et al. 2006 [uncontrolled | says there is an effect]
+   - KickStart and its founders demonstrate the power of this enterprise-driven approach to poverty alleviation, as their MoneyMaker™ pump has empowered over 30,000 income-poor people to start or expand their own income-generating businesses on their own terms. [uncontrolled | n=30000 | supports the claim | Erik Simanis et al. 2006, Cornell University] [https://doi.org/10.1162/itgg.2006.1.1.43]
+   קושיא: no control: nothing was measured beside it under the same conditions
+   קושיא (קל וחומר): S3 Pyramid power - Wikipedia (nobody is named) measured the opposite [controlled]: “With control protocols in place, there was no significant difference between items in pyramids and items outside.”
+   קושיות קלות: not named: control group, blinding (expectation), random assignment
+   תניא נמי הכי: S4 Mohammad Rasekh et al. 2021 [controlled]; S5 Samira Rahro Zargar et al. 2016 [controlled]; S6 H. H. Otto 2020 [uncontrolled]
+   => תיקו (open: no control; S3 measured the opposite)
+S8 מימרא: Yaser Al-Nasari et al. 2017 [anecdote | says there is an effect]
+   - Literature research yielded consistent and historical vetted cases where STEEP (social, technical, environmental, economic, political - sometimes abbreviated to PEST or PESTEL) perspectives were proven effective. [anecdote | supports the claim | not peer reviewed | Yaser Al-Nasari et al. 2017] [https://pdxscholar.library.pdx.edu/etm_studentprojects/125]
+   קושיא: said, not measured: no test and no number in the sentence
+   קושיא (קל וחומר): S3 Pyramid power - Wikipedia (nobody is named) measured the opposite [controlled]: “With control protocols in place, there was no significant difference between items in pyramids and items outside.”
+   קושיות קלות: not peer reviewed
+   => תיקו (open: not measured; S3 measured the opposite)
+מחלוקת: S1 Osamu Takagi et al. 2019-2023 (7 sources) [controlled] says there is an effect; S3 Pyramid power - Wikipedia (nobody is named) [controlled] says there is none. Not settled.
+מחלוקת: S2 Abdullah Demirli 2025 [controlled] says there is an effect; S3 Pyramid power - Wikipedia (nobody is named) [controlled] says there is none. Not settled.
+מחלוקת: S4 Mohammad Rasekh et al. 2021 [controlled] says there is an effect; S3 Pyramid power - Wikipedia (nobody is named) [controlled] says there is none. Not settled.
+המוציא מחברו עליו הראיה: no claim of an effect stands here yet; what is missing: a same-volume control of another shape; the same result from an independent group; a blank / empty control run; a control measured beside it
+
+MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against):
+- Bench press, leg press, deadlift, and the volume of arm, chest, and thigh were increased significantly from the pretest to the posttest in all three groups (P < 0.001). [controlled | n=30 | p<0.001 | randomised | Mohammad Rasekh et al. 2021, Islamic Azad University] [https://doi.org/10.15561/20755279.2021.0203]
+- The significance level was set at the P<0.05 level. [controlled | n=30 | p<0.05 | randomised | Mohammad Rasekh et al. 2021, Islamic Azad University] [https://doi.org/10.15561/20755279.2021.0203]
+- Data were analyzed using multivariate analysis of covariance (MANCOVA) and the Sheffe post-hoc test at a significance level of 0.05 using SPSS 21. [controlled | n=30 | significant | randomised | Abdullah Demirli 2025, Istanbul University-Cerrahpaşa] [https://doi.org/10.56639/jsar.1680506]
+- These results indicated that compared to the control, the pyramid power and the Bio-Entanglement reversed the magnitude of the correlation coefficient of gas concentration between the lower and upper layers. [controlled | effect: correlation coefficient | Osamu Takagi et al. 2023] [https://doi.org/10.4236/ns.2023.151003]
+- The experiments have been conducted by placing the biosensors at the same time for 30 minutes at the PS apex and the calibration control point 8 m away from the PS, and then measuring the concentration of the volatile components released from the biosensors. [controlled | Osamu Takagi et al. 2022] [https://doi.org/10.4236/ns.2022.146025]
+- In the experiment, GE1 and GE2 were placed on the PS apex in two layers, and GC1, GC2, GE3, GE4, GC3, and GC4 were placed on the calibration control point 8 m away from the PS in two layers (the right side of the Figure 1(b)). [controlled | Osamu Takagi et al. 2022] [https://doi.org/10.4236/ns.2022.146025]
+  (+10 more in the knowledge base)
+
+COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
+- This paper presents a limited framework using Hierarchical Decision Making model with STEEP perspectives to assist in site selection for an environmentally focused waste energy conversion project. [theory | Yaser Al-Nasari et al. 2017] [https://pdxscholar.library.pdx.edu/etm_studentprojects/125]
+- Case studies in different test systems validate the tightness and accuracy of the proposed PA method. [theory | Bo Zhou et al. 2020, State Key Laboratory of Advanced Electromagnetic Engineering and Technology, funder: National Natural Science Foundation of China] [https://doi.org/10.1049/iet-gtd.2019.1956]
+- The primary analysis uses a Linear Mixed Model (LMM) with fixed effects of Condition (pyramid vs. controls) and Time, with α = 0.025 (two‑tailed) and power ≥ 0.90 for a moderate effect (Cohen's d ≥ 0.20). [theory | a plan, not run | Vadim Streltsov 2026] [https://doi.org/10.5281/zenodo.21952846]
+- The primary analysis uses a Linear Mixed Model (LMM) with fixed effects of Condition (pyramid vs. controls) and Time, with α = 0.025 (two‑tailed, as the direction is not pre‑specified) and power ≥ 0.90 for a moderate effect (Cohen's d ≥ 0.20). [theory | a plan, not run | Vadim Streltsov 2026] [https://doi.org/10.5281/zenodo.21923731]
+- This presentation offers powerful tabular evidence that the principal architect of the Great pyramid of Giza, in the era of the Old Kingdom of Egypt, chose the 'foot' as the primary unit of linear measure for the design, then retained in secret the mathematical system that was used to define the unit of measure for the pyramid. [theory | Joseph Turbeville 2005] [http://world-mysteries.com/jotu_tbl10.pdf]
+  (+3 more in the knowledge base)
+
+KNOWLEDGE BASE: 1003 fact(s) from 597 source(s) kept between runs (0 new this run, 0 written to the file); 1 paper(s) were already read for this question and were recalled, not read again.
+
+-- top pages this run --
+(no page was successfully read)
+
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261210-045652-patrick-flanagan-pyramid-power-scientifi/journal.jsonl
