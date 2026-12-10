@@ -1,9 +1,9 @@
 QUESTION: pyramid shape golden mean torsion claims and evidence
-run 20261210-081722-pyramid-shape-golden-mean-torsion-claims -- 0 page(s) read (budget 80 / 25.0 min), depth 0, 12.2s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD -0.122 (verified 0, unverified 0, rejected 0, new domains 0, primary 0, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.12)
+run 20261210-081917-pyramid-shape-golden-mean-torsion-claims -- 0 page(s) read (budget 80 / 25.0 min), depth 0, 6.2s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD -0.062 (verified 0, unverified 0, rejected 0, new domains 0, primary 0, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.06)
 SMART: 0 paper(s) read as their own source (0 more judged off the question, 207 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+34 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1021 fact(s) from 604 source(s), 0 new this run; asked the libraries with names learned from the papers: pyramidal structure; asked the title lists with a name from one measured paper: pyramid exposure
 OPENALEX: 0 ask(s) this run, limit 20, own key yes
-DAVID: Daat (the JEPA) has lived 13413 moment(s), 10548 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): none sensed; Hod turned back from 3 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 63 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.92, the vanilla twin 0.54, over 400 paper(s))
+DAVID: Daat (the JEPA) has lived 13414 moment(s), 10548 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): none sensed; Hod turned back from 5 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 63 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.92, the vanilla twin 0.54, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 40 sentence(s) from 25 source(s), 19 independent group(s): 22 for, 4 against, 14 with no direction; strongest grade: controlled
@@ -139,4 +139,4 @@ KNOWLEDGE BASE: 1021 fact(s) from 604 source(s) kept between runs (0 new this ru
 -- top pages this run --
 (no page was successfully read)
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261210-081722-pyramid-shape-golden-mean-torsion-claims/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261210-081917-pyramid-shape-golden-mean-torsion-claims/journal.jsonl
