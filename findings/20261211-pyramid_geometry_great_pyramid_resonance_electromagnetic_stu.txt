@@ -1,0 +1,149 @@
+QUESTION: pyramid geometry great pyramid resonance electromagnetic studies Balezin 2018 Physical Review
+run 20261211-004229-pyramid-geometry-great-pyramid-resonance -- 12 page(s) read (budget 80 / 25.0 min), depth 0, 113.5s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD 34.165 (verified 17, unverified 23, rejected 2, new domains 1, primary 10, contradictions resolved 0, dead ends 2, fetch fails 0, time -1.14, evidence value 2.5)
+SMART: 12 paper(s) read as their own source (0 more judged off the question, 51 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 2 skipped from memory (off the question: 2, dead road: 0); 6 evidence sentence(s) verified of which 1 measured; 0 number check(s) recomputed (0 did not fit); 12 ask(s) to the paper indexes (+20 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1023 fact(s) from 604 source(s), 0 new this run; asked the title lists with a name from one measured paper: pyramid interior, published geometry
+OPENALEX: 6 ask(s) this run, limit 20, own key yes
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:measurement 6 / 1.9 / 0.16; openalex:replication 4 / 0.6 / 0.13; crossref:experiment 1 / 0.0 / 0.28; openalex:experiment 1 / 0.0 / 0.08; the lesson moved an ask ahead of the plan's order 22 time(s)
+DAVID: Daat (the JEPA) has lived 13726 moment(s), 10801 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): papers 0.12 over 12; Hod turned back from 2 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 90 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.95, the vanilla twin 0.60, over 400 paper(s))
+
+EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
+- measured: 33 sentence(s) from 21 source(s), 21 independent group(s): 14 for, 2 against, 17 with no direction; strongest grade: controlled
+- said, not measured: 35 sentence(s)
+- BELIEF that the claimed effect is real: 0.87 (start 0.50; 4 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
+- BELIEF that the claimed effect on physics is real: 0.75 (start 0.50; 2 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
+- BELIEF that the claimed effect on health is real: 0.80 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
+- BELIEF that the claimed effect on biosensor is real: 0.60 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
+- BELIEF that the claimed effect on growth is real: 0.75 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
+- replication (for): 4 independent groups measured it: Mohammad Rasekh; H. H. Otto; Ahmed Hamdy Mohammed; Franc Zalewski
+- replication (for, on physics): 2 independent groups measured it: Abdullah Demirli; Griff gurwell
+- replication (for, on biosensor): one source only (Osamu Takagi): not replicated
+- replication (for, on growth): one source only (Beverly Rubik): not replicated
+- replication (for, on health): one source only (B G Rao): not replicated
+- replication (against): one source only (Jenny Baur): not replicated
+- replication (against, on physics): one source only (Pierre Smolarek): not replicated
+- contradiction: Mohammad Rasekh (2021) [controlled, for] against Pierre Smolarek (2026) [uncontrolled, against]
+- contradiction: Mohammad Rasekh (2021) [controlled, for] against Jenny Baur (2026) [uncontrolled, against]
+- contradiction on physics: Abdullah Demirli (2025) [controlled, for] against Pierre Smolarek (2026) [uncontrolled, against]
+
+SUGYA (every claim, who says it, what is asked against it, what stands)
+S1 מימרא: Abdullah Demirli 2025 [controlled | says there is an effect | on physics]
+   - The findings indicated that the double pyramidal group experienced significantly greater improvements in body weight, body mass index, fat mass, lower extremity strength, and power output compared to the control and fast pyramidal groups (P<0.05). [controlled | n=30 | p<0.05 | supports the claim | randomised | Abdullah Demirli 2025, Istanbul University-Cerrahpaşa] [https://doi.org/10.56639/jsar.1680506]
+   - The findings indicated that the double pyramidal group experienced significantly greater improvements in body weight, body mass index, fat mass, lower extremity strength, and power output compared to the control and fast pyramidal groups (P [controlled | n=30 | significant | supports the claim | randomised | Abdullah Demirli 2025, Istanbul University-Cerrahpaşa] [https://doi.org/10.56639/jsar.1680506]
+   קושיא: no blank run without the object: the instrument alone may show it
+   קושיא: S10 Jenny Baur 2026 measured the opposite [uncontrolled]: “They do not imply any historical or architectural intention.”
+   קושיא: S11 Pierre Smolarek 2026 measured the opposite [uncontrolled]: “The novelty is not the existence of chamber resonances, but a proposed source-to-load, pulse-to-modal-carrier energy-concentration model.”
+   קושיות קלות: not named: instrument calibration / noise, electromagnetic interference / shielding, temperature drift, independent instrument or lab, blinding (expectation)
+   תניא נמי הכי: S9 Griff gurwell 2026 [uncontrolled]
+   => תיקו (open: no blank / empty control run)
+S2 מימרא: B G Rao 1997-2003 (2 sources) [controlled | says there is an effect | on health]
+   - The Great pyramid of Egypt has evoked a keen interest, both for its architectural marvel and mystical significance. [controlled | n=12 | significant | supports the claim | B G Rao 1997, Kasturba Medical College] [https://pubmed.ncbi.nlm.nih.gov/10225034/]
+   - Research done with such pyramid models has shown that they induced greater relaxation in human subjects, promoted better wound healing in rats and afforded protection against stress-induced neurodegnerative changes in mice. [anecdote | supports the claim | Surekha Bhat et al. 2003, International Centre for Health Sciences | nobody is named] [https://pubmed.ncbi.nlm.nih.gov/15332499/]
+   קושיא: one group only: 2 sources, all from the same people; nobody outside measured it
+   קושיא: no placebo or sham: expectation alone may give this result
+     תירוץ: its source names one
+   קושיא: S10 Jenny Baur 2026 measured the opposite [uncontrolled]: “They do not imply any historical or architectural intention.”
+   קושיות קלות: not named: blinding (expectation), random assignment, natural course / regression to the mean
+   כלל ופרט: measured on health only; the question asks about physics: nothing here measures that
+   => תיקו (open: one group only)
+S3 מימרא: Beverly Rubik 2016 [controlled | says there is an effect | on growth]
+   - In a controlled study on seed germination and growth, we observed an interaction of consciousness, whereby distant intent to facilitate faster plant growth together with placing plants under a pyramidal structure led to positive synergistic effects on plant growth, greater than intent alone or pyramid alone. [controlled | supports the claim | Beverly Rubik 2016] [https://cosmosandhistory.org/index.php/journal/article/view/565]
+   קושיא: no control of another shape with the same volume: the result may belong to any enclosure, not to this shape
+   קושיא: one source only: nobody else measured it
+   קושיא: S10 Jenny Baur 2026 measured the opposite [uncontrolled]: “They do not imply any historical or architectural intention.”
+   קושיות קלות: not named: light, water, temperature, soil / substrate, random assignment, blinding (expectation); the number of samples is not given in what was read
+   כלל ופרט: measured on growth only; the question asks about physics: nothing here measures that
+   => תיקו (open: no same-volume control of another shape; one group only)
+S4 מימרא: Mohammad Rasekh et al. 2021 [controlled | says there is an effect]
+   - Significant differences were observed among the studied groups in the variables of bench press, leg press, and deadlift, as well as in the variables of arm volume, chest volume, and thigh volume (P < 0.05). [controlled | n=30 | p<0.05 | supports the claim | randomised | Mohammad Rasekh et al. 2021, Islamic Azad University] [https://doi.org/10.15561/20755279.2021.0203]
+   קושיא: S10 Jenny Baur 2026 measured the opposite [uncontrolled]: “They do not imply any historical or architectural intention.”
+   קושיא: S11 Pierre Smolarek 2026 measured the opposite [uncontrolled]: “The novelty is not the existence of chamber resonances, but a proposed source-to-load, pulse-to-modal-carrier energy-concentration model.”
+   קושיות קלות: not named: blinding (expectation)
+   תניא נמי הכי: S5 H. H. Otto 2020 [uncontrolled]; S7 Ahmed Hamdy Mohammed et al. 2024 [uncontrolled]; S8 Franc Zalewski 2016 [uncontrolled]
+   => מסקנא (an effect stands)
+S5 מימרא: H. H. Otto 2020 [uncontrolled | says there is an effect]
+   - Recently attention has been drawn to the frequently observed fifth power of the golden mean in many disciplines of science and technology. [uncontrolled | supports the claim | H. H. Otto 2020, Clausthal University of Technology] [https://doi.org/10.4236/jamp.2020.810154]
+   - DOI: 10.4236/jamp.2020.810154 PDF HTML XML 1,976 Downloads 23,557 Views Citations Abstract Recently attention has been drawn to the frequently observed fifth power of the golden mean in many disciplines of science and technology. [uncontrolled | supports the claim | H. H. Otto 2020, Clausthal University of Technology] [https://doi.org/10.4236/jamp.2020.810154]
+   - DOI: 10.4236/jamp.2020.810154 PDF HTML XML 1,977 Downloads 23,562 Views Citations Abstract Recently attention has been drawn to the frequently observed fifth power of the golden mean in many disciplines of science and technology. [uncontrolled | supports the claim | H. H. Otto 2020, Clausthal University of Technology] [https://doi.org/10.4236/jamp.2020.810154]
+     (+1 more sentence(s) of this side in the knowledge base)
+   קושיא: no control: nothing was measured beside it under the same conditions
+   קושיא: S10 Jenny Baur 2026 measured the opposite [uncontrolled]: “They do not imply any historical or architectural intention.”
+   קושיא: S11 Pierre Smolarek 2026 measured the opposite [uncontrolled]: “The novelty is not the existence of chamber resonances, but a proposed source-to-load, pulse-to-modal-carrier energy-concentration model.”
+   קושיות קלות: not named: control group, blinding (expectation), random assignment; the number of samples is not given in what was read
+   תניא נמי הכי: S4 Mohammad Rasekh et al. 2021 [controlled]; S7 Ahmed Hamdy Mohammed et al. 2024 [uncontrolled]; S8 Franc Zalewski 2016 [uncontrolled]
+   => תיקו (open: no control; S10 measured the opposite; S11 measured the opposite)
+S6 מימרא: Osamu Takagi et al. 2023 [uncontrolled | says there is an effect | on biosensor]
+   - In Table 3, the areas ①through ⑩, represented in yellow, are those where the correlation coefficient was greater than 0.959 and the correlation coefficient met the 1% significance level. [uncontrolled | p<0.01 | effect: correlation coefficient | supports the claim | Osamu Takagi et al. 2023] [https://doi.org/10.4236/ns.2023.151003]
+   - We chose the yellow part because, when the number of data was n = 5, the significance of the correlation coefficient was calculated and found to be 1% significant if the correlation coefficient was greater than 0.959. [uncontrolled | n=5 | significant | effect: correlation coefficient | supports the claim | small sample | Osamu Takagi et al. 2023] [https://doi.org/10.4236/ns.2023.151003]
+   קושיא: no control: nothing was measured beside it under the same conditions
+   קושיא: no control of another shape with the same volume: the result may belong to any enclosure, not to this shape
+   קושיא: one source only: nobody else measured it
+   קושיא: S10 Jenny Baur 2026 measured the opposite [uncontrolled]: “They do not imply any historical or architectural intention.”
+   קושיות קלות: not named: temperature, humidity / airflow, same preparation of every sample, a control point away from the object, blind analysis, control group; small sample (n=5)
+   כלל ופרט: measured on biosensor only; the question asks about physics: nothing here measures that
+   => תיקו (open: no control; no same-volume control of another shape; one group only; S10 measured the opposite)
+S7 מימרא: Ahmed Hamdy Mohammed et al. 2024 [uncontrolled | says there is an effect]
+   - The results of the experiments indicated that the daily productivity of freshwater from MPSS was greater than that from CPSS and reached 6038 and 2612 mL/day, respectively, with an increase in the daily yield of 131%. [uncontrolled | n=3 | supports the claim | small sample | Ahmed Hamdy Mohammed et al. 2024, South Valley University, funder: Science and Technology Development Fund] [https://doi.org/10.1007/s10668-024-05272-3]
+   קושיא: no control: nothing was measured beside it under the same conditions
+   קושיא: S10 Jenny Baur 2026 measured the opposite [uncontrolled]: “They do not imply any historical or architectural intention.”
+   קושיא: S11 Pierre Smolarek 2026 measured the opposite [uncontrolled]: “The novelty is not the existence of chamber resonances, but a proposed source-to-load, pulse-to-modal-carrier energy-concentration model.”
+   קושיות קלות: not named: control group, blinding (expectation), random assignment; small sample (n=3)
+   תניא נמי הכי: S4 Mohammad Rasekh et al. 2021 [controlled]; S5 H. H. Otto 2020 [uncontrolled]; S8 Franc Zalewski 2016 [uncontrolled]
+   => תיקו (open: no control; S10 measured the opposite; S11 measured the opposite)
+S8 מימרא: Franc Zalewski 2016 [uncontrolled | says there is an effect]
+   - Observations of its walls showed difference in colour of some limestone blocks used for building its core. [uncontrolled | supports the claim | Franc Zalewski 2016] [https://doi.org/10.7494/geol.2016.42.1.141]
+   קושיא: no control: nothing was measured beside it under the same conditions
+   קושיא: S10 Jenny Baur 2026 measured the opposite [uncontrolled]: “They do not imply any historical or architectural intention.”
+   קושיא: S11 Pierre Smolarek 2026 measured the opposite [uncontrolled]: “The novelty is not the existence of chamber resonances, but a proposed source-to-load, pulse-to-modal-carrier energy-concentration model.”
+   קושיות קלות: not named: temperature, humidity, airflow, container material, blind assessment, control group; the number of samples is not given in what was read
+   תניא נמי הכי: S4 Mohammad Rasekh et al. 2021 [controlled]; S5 H. H. Otto 2020 [uncontrolled]; S7 Ahmed Hamdy Mohammed et al. 2024 [uncontrolled]
+   => תיקו (open: no control; S10 measured the opposite; S11 measured the opposite)
+לא קשיא: S2 measured health, S11 measured physics: they do not meet
+לא קשיא: S3 measured growth, S11 measured physics: they do not meet
+לא קשיא: S6 measured biosensor, S11 measured physics: they do not meet
+(+5 more claim(s) in the knowledge base)
+
+MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against):
+- - **Great Pyramid base-to-height ratio**: Measured base ≈ 230.33 m, height ≈ 146.6 m. [uncontrolled | not peer reviewed | Andrew Stewart Caldin 2026] [https://doi.org/10.5281/zenodo.23971915]
+- Petrie’s measurements yield a 2.303-m envelope and a 51.838° profile, differing from his historical comparisons by 1.69 mm and 23.7 arcsec. [uncontrolled | not peer reviewed | Ribeiro LG et al. 2026] [https://doi.org/10.21203/rs.3.rs-11530919/v1]
+- - **Slant height / half-base**: ≈ 1.618 (φ) within measurement tolerance (~0.1%). [uncontrolled | not peer reviewed | Andrew Stewart Caldin 2026] [https://doi.org/10.5281/zenodo.23971915]
+- Data also revealed that lifters from G2 executed their repetitions with greater mean and peak velocities than G1 (p ≤ 0.05), suggesting that relative strength influences barbell velocity. [controlled | n=18 | p<0.05 | randomised | Zachary Aaron Mang et al. 2024, Los Alamos National Laboratory, funder: Los Alamos National Laboratory] [https://doi.org/10.47206/ijsc.v4i1.268]
+- The significance level was set at the P<0.05 level. [controlled | n=30 | p<0.05 | randomised | Mohammad Rasekh et al. 2021, Islamic Azad University] [https://doi.org/10.15561/20755279.2021.0203]
+- Statistical tests (Rayleigh, binomial, FDR-corrected) show clustering near 14-cubits (p < 0.05), while mechanical analysis supports the granite superstructure (Modules 6–8) as “strong-ground” working platforms. [controlled | p<0.05 | not peer reviewed | Joonas Saarinen 2025] [https://doi.org/10.5281/zenodo.17582185]
+  (+11 more in the knowledge base)
+
+COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
+- Resonant response of the Great Pyramid interacting with external electromagnetic waves of the radio frequency range (the wavelength range is 200–600 m) is theoretically investigated. [theory | computed, not measured | Mikhail Balezin et al. 2018, ITMO University, funder: Deutsche Forschungsgemeinschaft | the claimant's own data (Balezin)] [https://doi.org/10.1063/1.5026556]
+- With the help of numerical simulations and multipole decomposition, it is found that spectra of the extinction and scattering cross sections include resonant features associated with excitation of the Pyramid's electromagnetic dipole and quadrupole moments. [theory | Mikhail Balezin et al. 2018, ITMO University, funder: Deutsche Forschungsgemeinschaft | the claimant's own data (Balezin)] [https://doi.org/10.1063/1.5026556]
+- This paper proposes a speculative but physically framed hypothesis that large pyramidal stone structures, especially the Great Pyramid of Giza, may exhibit antenna-like electromagnetic behaviors under certain natural electromagnetic conditions. [theory | Wang Fanxi 2026] [https://doi.org/10.5281/zenodo.20233195]
+- A mathematical reconstruction of the Great Pyramid of Giza as an acoustic-electromagnetic frequency converter is presented. [theory | Anton L. 2026] [https://doi.org/10.5281/zenodo.21005554]
+- – Have the courage to use your own reason") — Immanuel Kant, 1784 Pauca sed matura, („Few, but ripe“), Carl Friedrich Gauß, 1796 🇬🇧 Call for Collaboration & Validation This framework combines thermodynamics and frequency technology to physically explain the function of the Great Pyramid and the Nile Paradox of mummification. [theory | Joerg Seidl 2026] [https://doi.org/10.5281/zenodo.22040624]
+  (+22 more in the knowledge base)
+
+BACKGROUND (true to the page; no experiment in the sentence):
+Verified (passed the logic checks):
+- In this framework, the Great Pyramid is associated with Earth, the Khafre Pyramid with Venus, and the Menkaure Pyramid with Mercury in aphelion. [https://doi.org/10.6084/m9.figshare.30973153]
+- We will demonstrate that the gravitational characteristics of the Earth conducive to the emergence of life as we know it, appear indisputably in the dimensions of the Great Pyramid of Giza and that these same dimensions are linked to a very simple, unique, and magnificent equation. [https://vixra.org/pdf/2109.0009v1.pdf]
+- That the anomaly observed of 6° of the orbit of the Earth with the the plane of the equator of the sun is engraved deeply inside the architecture of the Great Pyramid and that it is as well the reason for the divergence between the flattening factors of the Earth. [https://vixra.org/pdf/2109.0009v1.pdf]
+- The Cross in the Pyramid investigates whether the geometry associated with the cross can provide a practical key to understanding aspects of the Great Pyramid's design and astronomical orientation. [https://doi.org/10.5281/zenodo.24974897]
+- Measurements in meters taken from known and prominent features of the Great Pyramid of Giza, when placed in a rational order based on the orientation and common understanding of its existing passage systems, yield the numbers in the speed of light given in meters per second in a vacuum: 299,792,458. [https://doi.org/10.4236/ad.2024.122008]
+
+From the pages, not yet verified:
+- | MATH: Core pyramid relationships: base perimeter / (2 × height) ≈ π (if base = 440 cubits, height = 280 cubits → 4×440/(2×280) = 1760/560 = 3.142857 ≈ π); slant height / half-base = √(φ² + 1) ≈ 1.618 (via 280/220 = 1.2727 ≈ √φ); φ = (1+√5)/2 = 1.6180339; 1/φ = 0.6180339; φ² = 2.6180339; φ⁻² = 0.381966. [https://doi.org/10.5281/zenodo.23490553]
+- This study investigates the planetary correlation model from Hans Jelitto, which proposes astronomical connections between the Giza Pyramids and the inner planets Mercury, Venus, and Earth. [https://doi.org/10.6084/m9.figshare.30973153]
+- The study brings together geometry, celestial observation, ancient measurement and experimental reconstruction. [https://doi.org/10.5281/zenodo.24974897]
+
+KNOWLEDGE BASE: 1023 fact(s) from 604 source(s) kept between runs (0 new this run, 0 written to the file); 51 paper(s) were already read for this question and were recalled, not read again.
+
+-- top pages this run --
+1. Great Pyramid Constants: Separating Measured Geometry from Numerological Overlay — E8 Intelligence Research -- https://doi.org/10.5281/zenodo.23971915 [paper (openalex: great pyramid measurement), depth 0, 5 claim(s), 2 verified, guard suspicious]
+2. Geometric Analysis of the Great Pyramid: Jelitto's Model Revisited -- https://doi.org/10.6084/m9.figshare.30973153 [paper (openalex: great pyramid measurement), depth 0, 5 claim(s), 2 verified, guard suspicious]
+3. THE CROSS IN THE PYRAMID -- https://doi.org/10.5281/zenodo.24974897 [paper (openalex: great pyramid measurement), depth 0, 5 claim(s), 2 verified, guard suspicious]
+4. A TESTABLE INSTRUMENTAL ORIGIN FOR THE 51.84° PYRAMID SLOPE -- https://doi.org/10.5281/zenodo.22080263 [paper (openalex: great pyramid replication), depth 0, 5 claim(s), 3 verified, guard suspicious]
+5. Математика пирамид Гизы ~ The Mathematics of the Giza Pyramids -- https://doi.org/10.5281/zenodo.19701969 [paper (openalex: great pyramid replication), depth 0, 5 claim(s), 0 verified, guard suspicious]
+6. Great Pyramid Geometry Encodes Pi and Phi Ratios — E8 Intelligence Research -- https://doi.org/10.5281/zenodo.23490553 [paper (openalex: great pyramid measurement), depth 0, 4 claim(s), 1 verified, guard suspicious]
+7. The EQUATION Earth Gravity & the Great Pyramid of Giza -- https://vixra.org/pdf/2109.0009v1.pdf [paper (openalex: great pyramid measurement), depth 0, 4 claim(s), 2 verified, guard suspicious]
+8. The Speed of Light Numbers Revealed by the Length in Meters of the Great Pyramid Chambers and Passage Systems -- https://doi.org/10.4236/ad.2024.122008 [paper (openalex: great pyramid measurement), depth 0, 3 claim(s), 2 verified, guard suspicious]
+9. Pyramids Convergence -- https://doi.org/10.5281/zenodo.18065082 [paper (openalex: great pyramid replication), depth 0, 3 claim(s), 2 verified, guard suspicious]
+10. E8 Phi-Harmonic Resonance Links Pyramids, Quantum Tunneling & Brain Waves — E8 Intelligence Research -- https://doi.org/10.5281/zenodo.22169416 [paper (openalex: great pyramid replication), depth 0, 3 claim(s), 1 verified, guard suspicious]
+
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261211-004229-pyramid-geometry-great-pyramid-resonance/journal.jsonl
