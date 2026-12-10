@@ -1,10 +1,10 @@
 QUESTION: pyramid energy pyramid power experiments history and criticism
-run 20261210-054554-pyramid-energy-pyramid-power-experiments -- 1 page(s) read (budget 80 / 25.0 min), depth 0, 16.0s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD -0.160 (verified 0, unverified 0, rejected 0, new domains 1, primary 0, contradictions resolved 0, dead ends 1, fetch fails 0, time -0.16)
-SMART: 0 paper(s) read as their own source (0 more judged off the question, 214 recalled from memory), 1 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 1, dead road: 0); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+38 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1020 fact(s) from 603 source(s), 0 new this run; asked the libraries with names learned from the papers: pyramidal structure, potential power; asked the title lists with a name from one measured paper: pyramidal structures, flat pyramid
+run 20261210-055007-pyramid-energy-pyramid-power-experiments -- 1 page(s) read (budget 80 / 25.0 min), depth 0, 9.2s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD -0.092 (verified 0, unverified 0, rejected 0, new domains 1, primary 0, contradictions resolved 0, dead ends 1, fetch fails 0, time -0.09)
+SMART: 0 paper(s) read as their own source (0 more judged off the question, 214 recalled from memory), 1 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 1, dead road: 0); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+38 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1021 fact(s) from 604 source(s), 0 new this run; asked the libraries with names learned from the papers: pyramidal structure, potential power; asked the title lists with a name from one measured paper: pyramidal structures, flat pyramid
 OPENALEX: 0 ask(s) this run, limit 20, own key yes
 ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): crossref:titles 1 / 0.0 / 0.00; the lesson moved an ask ahead of the plan's order 31 time(s)
-DAVID: Daat (the JEPA) has lived 13184 moment(s), 10396 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.61 over 1; Hod turned back from 4 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 26 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.90, the vanilla twin 0.55, over 400 paper(s))
+DAVID: Daat (the JEPA) has lived 13248 moment(s), 10458 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.62 over 1; Hod turned back from 4 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 36 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.90, the vanilla twin 0.59, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 97 sentence(s) from 34 source(s), 23 independent group(s): 56 for, 8 against, 33 with no direction; strongest grade: controlled
@@ -134,9 +134,9 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - The primary analysis uses a Linear Mixed Model (LMM) with fixed effects of Condition (pyramid vs. controls) and Time, with α = 0.025 (two‑tailed, as the direction is not pre‑specified) and power ≥ 0.90 for a moderate effect (Cohen's d ≥ 0.20). [theory | a plan, not run | Vadim Streltsov 2026] [https://doi.org/10.5281/zenodo.21923731]
   (+13 more in the knowledge base)
 
-KNOWLEDGE BASE: 1020 fact(s) from 603 source(s) kept between runs (0 new this run, 0 written to the file); 214 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 1021 fact(s) from 604 source(s) kept between runs (0 new this run, 0 written to the file); 214 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Pyramid power, people power | NatureClose bannerClose banner -- https://www.nature.com/articles/383218a0?error=cookies_not_supported&code=a7631efc-1b75-4c99-bf38-850e36050625 [paper page (an index knows it by title only), depth 0, 0 claim(s), 0 verified, guard suspicious]
+1. Pyramid power, people power | NatureClose bannerClose banner -- https://www.nature.com/articles/383218a0?error=cookies_not_supported&code=557a0377-fe6a-402d-baa9-23bdcc940a9b [paper page (an index knows it by title only), depth 0, 0 claim(s), 0 verified, guard suspicious]
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261210-054554-pyramid-energy-pyramid-power-experiments/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261210-055007-pyramid-energy-pyramid-power-experiments/journal.jsonl
