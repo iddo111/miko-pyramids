@@ -1,9 +1,10 @@
 QUESTION: pyramid geometry great pyramid resonance electromagnetic studies Balezin 2018 Physical Review
-run 20261211-212752-pyramid-geometry-great-pyramid-resonance -- 0 page(s) read (budget 80 / 25.0 min), depth 0, 3.8s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD -0.038 (verified 0, unverified 0, rejected 0, new domains 0, primary 0, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.04)
-SMART: 0 paper(s) read as their own source (0 more judged off the question, 64 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 2 skipped from memory (off the question: 2, dead road: 0); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+32 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1063 fact(s) from 623 source(s), 0 new this run; asked the title lists with a name from one measured paper: pyramid interior, published geometry
+run 20261211-212946-pyramid-geometry-great-pyramid-resonance -- 4 page(s) read (budget 80 / 25.0 min), depth 0, 29.1s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD 11.909 (verified 5, unverified 9, rejected 0, new domains 1, primary 4, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.29)
+SMART: 4 paper(s) read as their own source (0 more judged off the question, 60 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 1, dead road: 0); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+32 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1063 fact(s) from 623 source(s), 0 new this run; asked the title lists with a name from one measured paper: pyramid interior, published geometry
 OPENALEX: 0 ask(s) this run, limit 20, own key yes
-DAVID: Daat (the JEPA) has lived 15996 moment(s), 12805 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): none sensed; Hod turned back from 2 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 71 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.96, the vanilla twin 0.51, over 400 paper(s))
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:blind 1 / 0.0 / 0.18; openalex:controlled 1 / 0.0 / 0.35; openalex:measurement 1 / 0.0 / 0.18; openalex:seed-file 1 / 0.0 / 1.22; the lesson moved an ask ahead of the plan's order 23 time(s)
+DAVID: Daat (the JEPA) has lived 16003 moment(s), 12811 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): papers 0.05 over 4; Hod turned back from 2 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 69 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.96, the vanilla twin 0.51, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 35 sentence(s) from 22 source(s), 22 independent group(s): 15 for, 2 against, 18 with no direction; strongest grade: controlled
@@ -118,9 +119,21 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - – Have the courage to use your own reason") — Immanuel Kant, 1784 Pauca sed matura, („Few, but ripe“), Carl Friedrich Gauß, 1796 🇬🇧 Call for Collaboration & Validation This framework combines thermodynamics and frequency technology to physically explain the function of the Great Pyramid and the Nile Paradox of mummification. [theory | Joerg Seidl 2026] [https://doi.org/10.5281/zenodo.22040624]
   (+23 more in the knowledge base)
 
-KNOWLEDGE BASE: 1063 fact(s) from 623 source(s) kept between runs (0 new this run, 0 written to the file); 64 paper(s) were already read for this question and were recalled, not read again.
+BACKGROUND (true to the page; no experiment in the sentence):
+Verified (passed the logic checks):
+- This paper presents a unified model for Old Kingdom pyramid construction that integrates astronomical observation, ritual metrology, and practical geometry into a single system of sacred engineering. [https://doi.org/10.5281/zenodo.17566313]
+- It integrates metrology, mechanical engineering, archaeoastronomy, ritual phasing, and archaeometallurgy into a single unified model for the construction of the Great Pyramid of Giza. [https://doi.org/10.5281/zenodo.17642108]
+
+From the pages, not yet verified:
+- The spatial distribution of the intensity and structure of the shape field of the pyramid was determined by the method of scattering of laser radiation by studying its effect on the structural properties of water. [https://doi.org/10.6084/m9.figshare.5697496]
+- An inhomogeneous distribution of the structure of the internal shape field of a pyramid without a base was found, which is due to the presence of a variable in height degree of mutual compensation of the intensity of torsion fields of opposite faces [https://doi.org/10.6084/m9.figshare.5697496]
+
+KNOWLEDGE BASE: 1063 fact(s) from 623 source(s) kept between runs (0 new this run, 0 written to the file); 60 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-(no page was successfully read)
+1. The Great Pyramid of Giza as a Scaled Geodetic-Celestial Model of the Awash River System (Revised Edition) -- https://doi.org/10.5281/zenodo.17665900 [paper (openalex: great pyramid blind), depth 0, 5 claim(s), 1 verified, guard suspicious]
+2. Sacred Engineering: How Astronomical Observation, Ritual Metrology, and Practical Geometry Unified Egyptian Pyramid Construction -- https://doi.org/10.5281/zenodo.17566313 [paper (openalex: great pyramid controlled), depth 0, 4 claim(s), 3 verified, guard suspicious]
+3. Sacred engineering of the great pyramid capstone paper -- https://doi.org/10.5281/zenodo.17642108 [paper (openalex: great pyramid measurement), depth 0, 3 claim(s), 1 verified, guard suspicious]
+4. INVESTIGATION OF THE SPATIAL DISTRIBUTION OF THE FORMAL FIELD OF THE PYRAMIDES -- https://doi.org/10.6084/m9.figshare.5697496 [paper (openalex: seed list), depth 0, 2 claim(s), 0 verified, guard suspicious]
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261211-212752-pyramid-geometry-great-pyramid-resonance/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261211-212946-pyramid-geometry-great-pyramid-resonance/journal.jsonl
