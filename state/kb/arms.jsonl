@@ -2006,3 +2006,5 @@
 {"arm": "openalex:experiment", "n": 1, "qkey": "golden mean pyramid shape torsion", "sum": 0.0, "t": "2026-12-11 21:40:38"}
 {"arm": "openalex:learned", "n": 2, "qkey": "golden mean pyramid shape torsion", "sum": 0.0, "t": "2026-12-11 21:40:38"}
 {"arm": "crossref:titles", "n": 1, "qkey": "energy power pyramid", "sum": 0.0, "t": "2026-12-11 21:41:06"}
+{"arm": "openalex:controlled", "n": 16, "qkey": "golden mean pyramid shape torsion", "sum": 0.3, "t": "2026-12-11 21:43:42"}
+{"arm": "openalex:plain", "n": 3, "qkey": "golden mean pyramid shape torsion", "sum": 2.0, "t": "2026-12-11 21:43:42"}
