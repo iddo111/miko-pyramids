@@ -1,14 +1,16 @@
+[GUARD] ⚠ injection suspected in https://www.nature.com/articles/s41598-021-81178-8?error=cookies_not_supported&code=36d94748-6532-4f2c-af64-644c96dee94e (score 0.92: role(+2.0),exfil(+2.0),register shift 2.6 bits/char above the text's own average) - fenced as data
+[GUARD] ⚠ injection suspected in https://doi.org/10.1186/s40659-025-00627-0 (score 0.69: role(+2.0),urgency(+1.0)) - fenced as data
 QUESTION: shape effects on DNA unwinding and the Kolisko effect claims
-run 20261211-025823-shape-effects-on-dna-unwinding-and-the-k -- 80 page(s) read (budget 80 / 25.0 min), depth 0, 628.4s, stopped by budget [brain=miko logic=True]
-REWARD 195.316 (verified 49, unverified 208, rejected 29, new domains 2, primary 76, contradictions resolved 0, dead ends 16, fetch fails 2, time -6.28, evidence value 30.9)
-SMART: 78 paper(s) read as their own source (5 more judged off the question, 240 recalled from memory), 2 paper page(s) opened at their own address; 0 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 35 evidence sentence(s) verified of which 22 measured; 0 number check(s) recomputed (0 did not fit); 17 ask(s) to the paper indexes (+20 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1061 fact(s) from 623 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna origami; 5 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
-OPENALEX: 17 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:cites 56 / 18.1 / 0.51; openalex:blind 29 / 12.8 / 0.18; the lesson moved an ask ahead of the plan's order 17 time(s)
-DAVID: Daat (the JEPA) has lived 14834 moment(s), 11860 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.85 over 2, papers 0.34 over 83; Hod turned back from 1 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 110 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.88, the vanilla twin 0.66, over 400 paper(s))
+run 20261211-031054-shape-effects-on-dna-unwinding-and-the-k -- 80 page(s) read (budget 80 / 25.0 min), depth 0, 611.2s, stopped by budget [brain=miko logic=True]
+REWARD 223.888 (verified 69, unverified 204, rejected 17, new domains 2, primary 77, contradictions resolved 0, dead ends 14, fetch fails 1, time -6.11, evidence value 34.4)
+SMART: 77 paper(s) read as their own source (7 more judged off the question, 269 recalled from memory), 3 paper page(s) opened at their own address; 0 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 39 evidence sentence(s) verified of which 31 measured; 0 number check(s) recomputed (0 did not fit); 19 ask(s) to the paper indexes (+22 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1060 fact(s) from 622 source(s), 1 new this run; asked the libraries with names learned from the papers: dna folding, dna origami; 9 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
+OPENALEX: 19 ask(s) this run, limit 20, own key yes
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:cites 60 / 18.8 / 0.51; openalex:measurement 27 / 15.6 / 0.18; the lesson moved an ask ahead of the plan's order 19 time(s)
+DAVID: Daat (the JEPA) has lived 14923 moment(s), 11944 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.70 over 3, papers 0.42 over 84; Hod turned back from 2 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 172 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.87, the vanilla twin 0.62, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
-- measured: 399 sentence(s) from 277 source(s), 51 independent group(s): 142 for, 33 against, 224 with no direction; strongest grade: replicated
-- said, not measured: 199 sentence(s)
+- measured: 400 sentence(s) from 278 source(s), 51 independent group(s): 142 for, 33 against, 225 with no direction; strongest grade: replicated
+- said, not measured: 198 sentence(s)
 - BELIEF that the claimed effect is real: 1.00 (start 0.50; 24 independent group(s) for, 11 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on physics is real: 0.95 (start 0.50; 7 independent group(s) for, 3 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on health is real: 0.96 (start 0.50; 4 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
@@ -255,7 +257,7 @@ MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against)
 - We further show that while CMG is capable of limited duplex unwinding on its own, the extent of unwinding is greatly and rapidly stimulated by addition of the multifunctional CMG-binding protein Mcm10 that is critical for productive initiation of DNA replication in vivo. [replicated | Lance D Langston et al. 2023, The Rockefeller University, funder: NIGMS NIH HHS] [https://doi.org/10.1073/pnas.2316466120]
 - Replicative helicases generally unwind duplex DNA an order of magnitude slower compared to their in vivo replication fork rates. [replicated | Hazal B Kose et al. 2020, Single Molecule Imaging of Genome Duplication and Maintenance Laboratory, funder: Wellcome Trust] [https://doi.org/10.1038/s41467-020-17443-7]
 - Our results reveal that replication origins can be grouped into three main classes with distinct organization, chromatin environment, and sequence motifs. [replicated | Christelle Cayrou et al. 2015, Centre National de la Recherche Scientifique, funder: European Commission] [https://doi.org/10.1101/gr.192799.115]
-  (+218 more in the knowledge base)
+  (+219 more in the knowledge base)
 
 COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - The ring-shaped helicase of bacteriophage T7 (gp4), the product of gene 4, has basic beta-hairpin loops lining its central core where they are postulated to be the major sites of DNA interaction. [theory | Ajit K. Satapathy et al. 2010, Harvard University, funder: National Institutes of Health] [https://doi.org/10.1073/pnas.1002734107]
@@ -263,33 +265,39 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - Our simulations identify a large energetic barrier that decouples the outer and the inner DNA unwinding into two separate processes, occurring on different time scales. [theory | Thomas Parsons et al. 2019, Massachusetts Institute of Technology, funder: Massachusetts Institute of Technology] [https://doi.org/10.1063/1.5085663]
 - The simulations allow us to characterize the structural changes and the propagation of the elastic energy but also to calculate the associated free energy change upon DNA unwinding up to DNA melting. [theory | Korbinian Liebl et al. 2020, Technical University of Munich, funder: Deutsche Forschungsgemeinschaft] [https://doi.org/10.1371/journal.pone.0232976]
 - We propose that interactions between hexamers, mediated through the DNA binding domain and the N-terminal phosphorylated region of T antigen, play a role in double-hexamer assembly and origin DNA unwinding. [theory | Klaus Weißhart et al. 1999, Vanderbilt University, funder: National Science Foundation] [https://doi.org/10.1128/jvi.73.3.2201-2211.1999]
-  (+37 more in the knowledge base)
+  (+36 more in the knowledge base)
 
 BACKGROUND (true to the page; no experiment in the sentence):
-No sentence I read passed the logic checks -- from the pages, NOT verified:
-- Recent advances have illuminated the pivotal role of epigenetic alterations, including DNA methylation, histone modification, and non-coding RNA-mediated regulation, in tumor initiation, progression, and therapy resistance. [https://doi.org/10.5281/zenodo.17778032]
-- There are seven proteins essential for Herpes Simplex Virus Type 1 (HSV-1) DNA replication. [https://scholar.colorado.edu/concern/graduate_thesis_or_dissertations/x920fx00k]
-- The structure and properties of DNA depend on the environment, in particular the ion atmosphere. [https://doi.org/10.1093/nar/gkac445]
-- Here, we investigate how DNA twist -one of the central properties of DNA- changes with concentration and identity of the surrounding ions. [https://doi.org/10.1093/nar/gkac445]
-- Intrinsic flexibility of DNA has hampered the development of efficient protein-DNA docking methods. [https://doi.org/10.1093/nar/gkl412]
-- 125, 1731-1737] to explicitly deal with DNA flexibility. [https://doi.org/10.1093/nar/gkl412]
+Verified (passed the logic checks):
+- Our earlier crystal structure of the hexameric helicase from Geobacillus kaustophilus HTA426 (GkDnaC) in complex with single-stranded DNA (ssDNA) suggested several key residues responsible for DNA binding that likely play a role in DNA translocation during the unwinding process. [https://doi.org/10.1371/annotation/24720869-8a5d-44c1-bcaa-2f2138e8c8b7]
+- We show that programmably shaped carbon nanostructures can be obtained by a shape-conserving carbonization of DNA nanostructures. [https://doi.org/10.1021/acsnano.5b05159]
+- Scaffolded DNA origami nanostructures enable the self-assembly of arbitrarily shaped objects with unprecedented accuracy. [https://doi.org/10.1021/acs.nanolett.6b01335]
+- Here, we report on high precision measurements of overall shape and interhelical distance of three prototypic DNA origami structures in solution using synchrotron small-angle X-ray scattering. [https://doi.org/10.1021/acs.nanolett.6b01335]
+- By combining analytical results and simulations of various coarse-grained models, we investigate the minimal energy shape of DNA minicircles which are torsionally constrained by an imposed over or undertwist. [https://doi.org/10.1063/1.5084950]
+- We show that twist-bend coupling, a cross interaction term discussed in the recent DNA literature, induces minimal energy shapes with a periodic alternation of parts with high and low curvature resembling rounded polygons. [https://doi.org/10.1063/1.5084950]
+- Using laser fluorescence microscopy, we study the shape and dynamics of individual DNA molecules in slitlike nanochannels confined to a fraction of their bulk radius of gyration. [https://doi.org/10.1103/physrevlett.101.108303]
 
-KNOWLEDGE BASE: 1061 fact(s) from 623 source(s) kept between runs (0 new this run, 0 written to the file); 240 paper(s) were already read for this question and were recalled, not read again.
+From the pages, not yet verified:
+- In strong contrast, adding accessory proteins (DnaG or DnaI) to GkDnaC helicase alters the ATPase, unwinding efficiency and the unwinding velocity of the helicase. [https://doi.org/10.1371/annotation/24720869-8a5d-44c1-bcaa-2f2138e8c8b7]
+- The structures show SutA pinches RNAP-β protrusion and facilitates promoter unwinding by wedging RNAP-β lobe open. [https://doi.org/10.1038/s41467-022-31871-7]
+- Our results demonstrate that SutA clears an energetic barrier to facilitate promoter unwinding of RNAP-σS holoenzyme. [https://doi.org/10.1038/s41467-022-31871-7]
+- Structural programmability and accurate addressability of DNA nanostructures are ideal characteristics for the platform of arranging enzymes with the nanoscale precision. [https://doi.org/10.3389/fchem.2021.697857]
+
+KNOWLEDGE BASE: 1060 fact(s) from 622 source(s) kept between runs (1 new this run, 1 written to the file); 269 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Differences in MWCNT- and SWCNT-induced DNA methylation alterations in association with the nuclear deposition -- https://doi.org/10.1186/s12989-018-0244-6 [paper (openalex: shape dna unwinding blind), depth 0, 6 claim(s), 0 verified, guard suspicious]
-2. Evidence for a bind-then-bend mechanism for architectural DNA binding protein yNhp6A -- https://doi.org/10.1093/nar/gkz022 [paper (openalex: who cites Yogambigai Velmurugu), depth 0, 6 claim(s), 1 verified, guard suspicious]
-3. Extensive Bioinformatics Analyses Reveal a Phylogenetically Conserved Winged Helix (WH) Domain (Zτ) of Topoisomerase IIα, Elucidating Its Very High Affinity for Left-Handed Z-DNA and Suggesting Novel Putative Functions -- https://www.mdpi.com/1422-0067/24/13/10740 [paper page (the full text of a paper judged on the question), depth 0, 6 claim(s), 3 verified, guard suspicious]
-4. Influence of DNA Binding Dyes on Bare DNA Structure Studied with Atomic Force Microscopy -- https://doi.org/10.1021/ma502537g [paper (openalex: who cites Guillaume Witz), depth 0, 6 claim(s), 1 verified, guard suspicious]
-5. Unwinding the Epigenetic Alterations in Progression to Nasopharyngeal Carcinoma -- https://doi.org/10.5281/zenodo.17778032 [paper (openalex: shape dna unwinding blind), depth 0, 5 claim(s), 1 verified, guard suspicious]
-6. Interplay Between the Helicase-Primase and the Dna Polymerase-Processivity Factor During Herpes Dna Replication -- https://scholar.colorado.edu/concern/graduate_thesis_or_dissertations/x920fx00k [paper (openalex: shape dna unwinding blind), depth 0, 5 claim(s), 1 verified, guard clean]
-7. Twisting DNA by salt -- https://doi.org/10.1093/nar/gkac445 [paper (openalex: shape dna unwinding blind), depth 0, 5 claim(s), 0 verified, guard suspicious]
-8. Information-driven protein-DNA docking using HADDOCK: it is a matter of flexibility -- https://doi.org/10.1093/nar/gkl412 [paper (openalex: shape dna unwinding blind), depth 0, 5 claim(s), 0 verified, guard suspicious]
-9. Superstructure-Dependent Loading of DNA Origami Nanostructures with a Groove-Binding Drug -- https://doi.org/10.1021/acsomega.8b00934 [paper (openalex: shape dna unwinding blind), depth 0, 5 claim(s), 2 verified, guard suspicious]
-10. Supercoiling-dependent DNA binding: quantitative modeling and applications to bulk and single-molecule experiments -- https://doi.org/10.1093/nar/gkad1055 [paper (openalex: shape dna unwinding blind), depth 0, 5 claim(s), 0 verified, guard suspicious]
+1. Correspondence: DNA shape is insufficient to explain binding | Nature CommunicationsClose bannerClose banner -- https://www.nature.com/articles/ncomms15643?error=cookies_not_supported&code=d5128915-8ebb-4bab-a3f8-ba6dc4e71c23 [paper page (the full text of a paper judged on the question), depth 0, 7 claim(s), 7 verified, guard suspicious]
+2. Fabrication and temperature-dependent electrical characterization of a C-shape nanowire patterned by a DNA origami | Scientific ReportsClose bannerClose banner -- https://www.nature.com/articles/s41598-021-81178-8?error=cookies_not_supported&code=36d94748-6532-4f2c-af64-644c96dee94e [paper page (the full text of a paper judged on the question), depth 0, 6 claim(s), 3 verified, guard injection]
+3. Aptamer-Modified DNA Origami Nanopore for ATP Measurement -- https://doi.org/10.1149/ma2024-02644258mtgabs [paper (openalex: shape dna measurement), depth 0, 6 claim(s), 2 verified, guard suspicious]
+4. MLSNet: a deep learning model for predicting transcription factor binding sites -- https://doi.org/10.1093/bib/bbae489 [paper (openalex: who cites Yongqing Zhang), depth 0, 6 claim(s), 2 verified, guard suspicious]
+5. Correction: Mutations Altering the Interplay between GkDnaC Helicase and DNA Reveal an Insight into Helicase Unwinding -- https://doi.org/10.1371/annotation/24720869-8a5d-44c1-bcaa-2f2138e8c8b7 [paper (openalex: shape dna unwinding measurement), depth 0, 5 claim(s), 3 verified, guard suspicious]
+6. Shape and Interhelical Spacing of DNA Origami Nanostructures Studied by Small-Angle X-ray Scattering -- https://doi.org/10.1021/acs.nanolett.6b01335 [paper (openalex: shape dna measurement), depth 0, 5 claim(s), 4 verified, guard suspicious]
+7. Overtwisting induces polygonal shapes in bent DNA -- https://doi.org/10.1063/1.5084950 [paper (openalex: shape dna measurement), depth 0, 5 claim(s), 2 verified, guard suspicious]
+8. Conformation and Dynamics of DNA Confined in Slitlike Nanofluidic Channels -- https://doi.org/10.1103/physrevlett.101.108303 [paper (openalex: shape dna measurement), depth 0, 5 claim(s), 2 verified, guard suspicious]
+9. Dynamic Shape Transformation of a DNA Scaffold Applied for an Enzyme Nanocarrier -- https://doi.org/10.3389/fchem.2021.697857 [paper (openalex: shape dna measurement), depth 0, 5 claim(s), 2 verified, guard suspicious]
+10. Solution measurement of DNA curvature in papillomavirus E2 binding sites -- https://doi.org/10.1093/nar/gkg697 [paper (openalex: shape dna measurement), depth 0, 5 claim(s), 2 verified, guard suspicious]
 
--- could not open (2) --
-- https://doi.org/10.1093/nar/gkz022 -- HTTP 403 (paper page (the full text of a paper judged on the question))
-- https://doi.org/10.1093/nar/gkl675 -- HTTP 403 (paper page (the full text of a paper judged on the question))
+-- could not open (1) --
+- https://doi.org/10.1093/nar/gkz672 -- HTTP 403 (paper page (the full text of a paper judged on the question))
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261211-025823-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261211-031054-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
