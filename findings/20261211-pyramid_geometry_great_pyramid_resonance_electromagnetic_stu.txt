@@ -1,14 +1,13 @@
 QUESTION: pyramid geometry great pyramid resonance electromagnetic studies Balezin 2018 Physical Review
-run 20261211-204346-pyramid-geometry-great-pyramid-resonance -- 12 page(s) read (budget 80 / 25.0 min), depth 0, 68.4s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 34.616 (verified 17, unverified 23, rejected 2, new domains 1, primary 10, contradictions resolved 0, dead ends 2, fetch fails 0, time -0.68, evidence value 2.5)
-SMART: 12 paper(s) read as their own source (0 more judged off the question, 52 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 1, dead road: 0); 6 evidence sentence(s) verified of which 1 measured; 0 number check(s) recomputed (0 did not fit); 1 ask(s) to the paper indexes (+32 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1063 fact(s) from 623 source(s), 0 new this run; asked the title lists with a name from one measured paper: pyramid interior, published geometry
-OPENALEX: 1 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:measurement 6 / 1.9 / 0.18; openalex:replication 4 / 0.6 / 0.16; crossref:experiment 1 / 0.0 / 0.30; openalex:experiment 1 / 0.0 / 0.09; the lesson moved an ask ahead of the plan's order 23 time(s)
-DAVID: Daat (the JEPA) has lived 15612 moment(s), 12456 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): papers 0.10 over 12; Hod turned back from 2 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 104 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.96, the vanilla twin 0.58, over 400 paper(s))
+run 20261211-204716-pyramid-geometry-great-pyramid-resonance -- 0 page(s) read (budget 80 / 25.0 min), depth 0, 3.7s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD -0.037 (verified 0, unverified 0, rejected 0, new domains 0, primary 0, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.04)
+SMART: 0 paper(s) read as their own source (0 more judged off the question, 64 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 2 skipped from memory (off the question: 2, dead road: 0); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+32 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1063 fact(s) from 623 source(s), 0 new this run; asked the title lists with a name from one measured paper: pyramid interior, published geometry
+OPENALEX: 0 ask(s) this run, limit 20, own key yes
+DAVID: Daat (the JEPA) has lived 15619 moment(s), 12460 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): none sensed; Hod turned back from 2 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 198 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.96, the vanilla twin 0.58, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 35 sentence(s) from 22 source(s), 22 independent group(s): 15 for, 2 against, 18 with no direction; strongest grade: controlled
-- said, not measured: 36 sentence(s)
+- said, not measured: 34 sentence(s)
 - BELIEF that the claimed effect is real: 0.87 (start 0.50; 4 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on physics is real: 0.75 (start 0.50; 2 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on health is real: 0.80 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
@@ -119,31 +118,9 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - – Have the courage to use your own reason") — Immanuel Kant, 1784 Pauca sed matura, („Few, but ripe“), Carl Friedrich Gauß, 1796 🇬🇧 Call for Collaboration & Validation This framework combines thermodynamics and frequency technology to physically explain the function of the Great Pyramid and the Nile Paradox of mummification. [theory | Joerg Seidl 2026] [https://doi.org/10.5281/zenodo.22040624]
   (+23 more in the knowledge base)
 
-BACKGROUND (true to the page; no experiment in the sentence):
-Verified (passed the logic checks):
-- In this framework, the Great Pyramid is associated with Earth, the Khafre Pyramid with Venus, and the Menkaure Pyramid with Mercury in aphelion. [https://doi.org/10.6084/m9.figshare.30973153]
-- We will demonstrate that the gravitational characteristics of the Earth conducive to the emergence of life as we know it, appear indisputably in the dimensions of the Great Pyramid of Giza and that these same dimensions are linked to a very simple, unique, and magnificent equation. [https://vixra.org/pdf/2109.0009v1.pdf]
-- That the anomaly observed of 6° of the orbit of the Earth with the the plane of the equator of the sun is engraved deeply inside the architecture of the Great Pyramid and that it is as well the reason for the divergence between the flattening factors of the Earth. [https://vixra.org/pdf/2109.0009v1.pdf]
-- The Cross in the Pyramid investigates whether the geometry associated with the cross can provide a practical key to understanding aspects of the Great Pyramid's design and astronomical orientation. [https://doi.org/10.5281/zenodo.24974897]
-- Measurements in meters taken from known and prominent features of the Great Pyramid of Giza, when placed in a rational order based on the orientation and common understanding of its existing passage systems, yield the numbers in the speed of light given in meters per second in a vacuum: 299,792,458. [https://doi.org/10.4236/ad.2024.122008]
-
-From the pages, not yet verified:
-- | MATH: Core pyramid relationships: base perimeter / (2 × height) ≈ π (if base = 440 cubits, height = 280 cubits → 4×440/(2×280) = 1760/560 = 3.142857 ≈ π); slant height / half-base = √(φ² + 1) ≈ 1.618 (via 280/220 = 1.2727 ≈ √φ); φ = (1+√5)/2 = 1.6180339; 1/φ = 0.6180339; φ² = 2.6180339; φ⁻² = 0.381966. [https://doi.org/10.5281/zenodo.23490553]
-- This study investigates the planetary correlation model from Hans Jelitto, which proposes astronomical connections between the Giza Pyramids and the inner planets Mercury, Venus, and Earth. [https://doi.org/10.6084/m9.figshare.30973153]
-- The study brings together geometry, celestial observation, ancient measurement and experimental reconstruction. [https://doi.org/10.5281/zenodo.24974897]
-
-KNOWLEDGE BASE: 1063 fact(s) from 623 source(s) kept between runs (0 new this run, 0 written to the file); 52 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 1063 fact(s) from 623 source(s) kept between runs (0 new this run, 0 written to the file); 64 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Great Pyramid Constants: Separating Measured Geometry from Numerological Overlay — E8 Intelligence Research -- https://doi.org/10.5281/zenodo.23971915 [paper (openalex: great pyramid measurement), depth 0, 5 claim(s), 2 verified, guard suspicious]
-2. Geometric Analysis of the Great Pyramid: Jelitto's Model Revisited -- https://doi.org/10.6084/m9.figshare.30973153 [paper (openalex: great pyramid measurement), depth 0, 5 claim(s), 2 verified, guard suspicious]
-3. THE CROSS IN THE PYRAMID -- https://doi.org/10.5281/zenodo.24974897 [paper (openalex: great pyramid measurement), depth 0, 5 claim(s), 2 verified, guard suspicious]
-4. A TESTABLE INSTRUMENTAL ORIGIN FOR THE 51.84° PYRAMID SLOPE -- https://doi.org/10.5281/zenodo.22080263 [paper (openalex: great pyramid replication), depth 0, 5 claim(s), 3 verified, guard suspicious]
-5. Математика пирамид Гизы ~ The Mathematics of the Giza Pyramids -- https://doi.org/10.5281/zenodo.19701969 [paper (openalex: great pyramid replication), depth 0, 5 claim(s), 0 verified, guard suspicious]
-6. Great Pyramid Geometry Encodes Pi and Phi Ratios — E8 Intelligence Research -- https://doi.org/10.5281/zenodo.23490553 [paper (openalex: great pyramid measurement), depth 0, 4 claim(s), 1 verified, guard suspicious]
-7. The EQUATION Earth Gravity & the Great Pyramid of Giza -- https://vixra.org/pdf/2109.0009v1.pdf [paper (openalex: great pyramid measurement), depth 0, 4 claim(s), 2 verified, guard suspicious]
-8. The Speed of Light Numbers Revealed by the Length in Meters of the Great Pyramid Chambers and Passage Systems -- https://doi.org/10.4236/ad.2024.122008 [paper (openalex: great pyramid measurement), depth 0, 3 claim(s), 2 verified, guard suspicious]
-9. E8 Phi-Harmonic Resonance Links Pyramids, Quantum Tunneling & Brain Waves — E8 Intelligence Research -- https://doi.org/10.5281/zenodo.22169416 [paper (openalex: great pyramid replication), depth 0, 3 claim(s), 1 verified, guard suspicious]
-10. Pyramids Convergence -- https://doi.org/10.5281/zenodo.18065082 [paper (openalex: great pyramid replication), depth 0, 3 claim(s), 2 verified, guard suspicious]
+(no page was successfully read)
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261211-204346-pyramid-geometry-great-pyramid-resonance/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261211-204716-pyramid-geometry-great-pyramid-resonance/journal.jsonl
