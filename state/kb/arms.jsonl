@@ -1935,3 +1935,12 @@
 {"arm": "openalex:blind", "n": 1, "qkey": "blade food plants preservation pyramid razor shape", "sum": 0.0, "t": "2026-12-11 20:53:22"}
 {"arm": "openalex:experiment", "n": 3, "qkey": "blade food plants preservation pyramid razor shape", "sum": 1.0, "t": "2026-12-11 20:53:22"}
 {"arm": "openalex:replication", "n": 5, "qkey": "blade food plants preservation pyramid razor shape", "sum": 0.0, "t": "2026-12-11 20:53:22"}
+{"arm": "openalex:blind", "n": 1, "qkey": "energy pyramid", "sum": 1.0, "t": "2026-12-11 20:56:31"}
+{"arm": "openalex:controlled", "n": 5, "qkey": "energy pyramid", "sum": 2.3, "t": "2026-12-11 20:56:31"}
+{"arm": "openalex:learned", "n": 4, "qkey": "energy pyramid", "sum": 7.0, "t": "2026-12-11 20:56:31"}
+{"arm": "openalex:measurement", "n": 6, "qkey": "energy pyramid", "sum": 0.3, "t": "2026-12-11 20:56:31"}
+{"arm": "openalex:no effect", "n": 5, "qkey": "energy pyramid", "sum": 0.0, "t": "2026-12-11 20:56:31"}
+{"arm": "openalex:plain", "n": 1, "qkey": "energy pyramid", "sum": 0.0, "t": "2026-12-11 20:56:31"}
+{"arm": "openalex:replication", "n": 7, "qkey": "energy pyramid", "sum": 2.6, "t": "2026-12-11 20:56:31"}
+{"arm": "openalex:seed-file", "n": 8, "qkey": "energy pyramid", "sum": 3.3, "t": "2026-12-11 20:56:31"}
+{"arm": "pubmed:plain", "n": 3, "qkey": "energy pyramid", "sum": 10.9, "t": "2026-12-11 20:56:31"}
