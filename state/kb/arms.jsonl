@@ -2000,3 +2000,8 @@
 {"arm": "openalex:controlled", "n": 1, "qkey": "energy pyramid", "sum": 0.0, "t": "2026-12-11 21:38:48"}
 {"arm": "openalex:learned", "n": 29, "qkey": "energy pyramid", "sum": 28.9, "t": "2026-12-11 21:38:48"}
 {"arm": "openalex:plain", "n": 1, "qkey": "biogeometry energy ibrahim karim shape", "sum": 0.0, "t": "2026-12-11 21:39:07"}
+{"arm": "crossref:experiment", "n": 6, "qkey": "golden mean pyramid shape torsion", "sum": 2.3, "t": "2026-12-11 21:40:38"}
+{"arm": "epmc:plain", "n": 3, "qkey": "golden mean pyramid shape torsion", "sum": 0.0, "t": "2026-12-11 21:40:38"}
+{"arm": "openalex:controlled", "n": 8, "qkey": "golden mean pyramid shape torsion", "sum": 4.6, "t": "2026-12-11 21:40:38"}
+{"arm": "openalex:experiment", "n": 1, "qkey": "golden mean pyramid shape torsion", "sum": 0.0, "t": "2026-12-11 21:40:38"}
+{"arm": "openalex:learned", "n": 2, "qkey": "golden mean pyramid shape torsion", "sum": 0.0, "t": "2026-12-11 21:40:38"}
