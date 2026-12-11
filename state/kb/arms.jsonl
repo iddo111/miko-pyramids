@@ -1751,3 +1751,16 @@
 {"arm": "openalex:learned", "n": 10, "qkey": "energy power pyramid", "sum": 9.9, "t": "2026-12-11 17:01:21"}
 {"arm": "openalex:no effect", "n": 1, "qkey": "energy power pyramid", "sum": 0.0, "t": "2026-12-11 17:01:21"}
 {"arm": "openalex:seed-file", "n": 35, "qkey": "energy power pyramid", "sum": 6.3, "t": "2026-12-11 17:01:21"}
+{"arm": "epmc:learned", "n": 3, "qkey": "blade food plants preservation pyramid razor shape", "sum": 9.3, "t": "2026-12-11 17:05:42"}
+{"arm": "epmc:plain", "n": 2, "qkey": "blade food plants preservation pyramid razor shape", "sum": 6.9, "t": "2026-12-11 17:05:42"}
+{"arm": "openalex:blind", "n": 1, "qkey": "blade food plants preservation pyramid razor shape", "sum": 0.0, "t": "2026-12-11 17:05:42"}
+{"arm": "openalex:cites", "n": 3, "qkey": "blade food plants preservation pyramid razor shape", "sum": 12.6, "t": "2026-12-11 17:05:42"}
+{"arm": "openalex:controlled", "n": 1, "qkey": "blade food plants preservation pyramid razor shape", "sum": 0.0, "t": "2026-12-11 17:05:42"}
+{"arm": "openalex:experiment", "n": 2, "qkey": "blade food plants preservation pyramid razor shape", "sum": 0.0, "t": "2026-12-11 17:05:42"}
+{"arm": "openalex:learned", "n": 7, "qkey": "blade food plants preservation pyramid razor shape", "sum": 3.3, "t": "2026-12-11 17:05:42"}
+{"arm": "openalex:measurement", "n": 2, "qkey": "blade food plants preservation pyramid razor shape", "sum": 0.0, "t": "2026-12-11 17:05:42"}
+{"arm": "openalex:no effect", "n": 1, "qkey": "blade food plants preservation pyramid razor shape", "sum": 0.0, "t": "2026-12-11 17:05:42"}
+{"arm": "openalex:plain", "n": 1, "qkey": "blade food plants preservation pyramid razor shape", "sum": 0.0, "t": "2026-12-11 17:05:42"}
+{"arm": "openalex:replication", "n": 1, "qkey": "blade food plants preservation pyramid razor shape", "sum": 0.3, "t": "2026-12-11 17:05:42"}
+{"arm": "openalex:review", "n": 1, "qkey": "blade food plants preservation pyramid razor shape", "sum": 0.0, "t": "2026-12-11 17:05:42"}
+{"arm": "openalex:seed-file", "n": 22, "qkey": "blade food plants preservation pyramid razor shape", "sum": 53.6, "t": "2026-12-11 17:05:42"}
