@@ -1,10 +1,9 @@
 QUESTION: shape effects on DNA unwinding and the Kolisko effect claims
-run 20261211-033408-shape-effects-on-dna-unwinding-and-the-k -- 23 page(s) read (budget 80 / 25.0 min), depth 0, 159.4s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 62.406 (verified 31, unverified 40, rejected 13, new domains 2, primary 22, contradictions resolved 0, dead ends 4, fetch fails 0, time -1.59, evidence value 3.9)
-SMART: 22 paper(s) read as their own source (0 more judged off the question, 357 recalled from memory), 1 paper page(s) opened at their own address; 0 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 6 evidence sentence(s) verified of which 3 measured; 0 number check(s) recomputed (0 did not fit); 10 ask(s) to the paper indexes (+30 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1060 fact(s) from 622 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna origami; 3 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
-OPENALEX: 5 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:experiment 20 / 3.6 / 0.09; openalex:cites 3 / 0.3 / 0.50; the lesson moved an ask ahead of the plan's order 29 time(s)
-DAVID: Daat (the JEPA) has lived 15028 moment(s), 12044 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.92 over 1, papers 0.31 over 22; Hod turned back from 1 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 174 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.85, the vanilla twin 0.58, over 400 paper(s))
+run 20261211-033844-shape-effects-on-dna-unwinding-and-the-k -- 0 page(s) read (budget 80 / 25.0 min), depth 0, 12.0s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD -0.120 (verified 0, unverified 0, rejected 0, new domains 0, primary 0, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.12)
+SMART: 0 paper(s) read as their own source (0 more judged off the question, 376 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+37 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1060 fact(s) from 622 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna origami
+OPENALEX: 0 ask(s) this run, limit 20, own key yes
+DAVID: Daat (the JEPA) has lived 15029 moment(s), 12044 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): none sensed; Hod turned back from 1 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 245 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.85, the vanilla twin 0.58, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 400 sentence(s) from 278 source(s), 51 independent group(s): 142 for, 33 against, 225 with no direction; strongest grade: replicated
@@ -265,34 +264,9 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - We propose that interactions between hexamers, mediated through the DNA binding domain and the N-terminal phosphorylated region of T antigen, play a role in double-hexamer assembly and origin DNA unwinding. [theory | Klaus Weißhart et al. 1999, Vanderbilt University, funder: National Science Foundation] [https://doi.org/10.1128/jvi.73.3.2201-2211.1999]
   (+36 more in the knowledge base)
 
-BACKGROUND (true to the page; no experiment in the sentence):
-Verified (passed the logic checks):
-- DNA shape information also plays a role in revealing the underlying logic of gene expression, yet current methods ignore the influence of DNA shape features when distinguishing coding and non-coding regions. [https://doi.org/10.1016/j.nbt.2023.12.006]
-- We propose a method to predict protein-coding regions using the CNNS-BRNN model, which incorporates DNA shape features and improves the model's ability to distinguish between intronic and exonic features. [https://doi.org/10.1016/j.nbt.2023.12.006]
-- The four possible nucleotides have slightly different geometries, and their sequence along the DNA molecule are thought to influence the shape and the stiffness of the double helix on a scale of few tens to a few hundred base pairs, and thereby its biological activity. [https://doi.org/10.5075/epfl-thesis-3995]
-- Its minimal energy shape and its energy of formation depend on the sequence of base pairs, and can be efficiently computed by polymer and rod models, if shape and stiffness parameters of DNA are provided as inputs. [https://doi.org/10.5075/epfl-thesis-3995]
-- The resulting torsional and bending strain allows DNA to adopt a surprisingly wide variety of 3-D shapes. [https://doi.org/10.1093/nar/gkad183]
-- In previous work (Slattery et al., 2011; Joshi et al., 2007), we described the importance of the 3-D structure of the DNA double helix – DNA shape – in the recognition of DNA binding sites by the Hox family of transcription factors. [https://doi.org/10.1080/07391102.2013.786502]
-- Transcription factors (TFs) achieve DNA-binding specificity through contacts with functional groups of bases (base readout) and readout of structural properties of the double helix (shape readout). [https://doi.org/10.15252/msb.20167238]
-- Currently, it remains unclear whether DNA shape readout is utilized by only a few selected TF families, or whether this mechanism is used extensively by most TF families. [https://doi.org/10.15252/msb.20167238]
-
-From the pages, not yet verified:
-- To understand the consequences of negative supercoiling and curvature on the hydrodynamic properties of DNA, we submitted 336 bp and 672 bp DNA minicircles to analytical ultracentrifugation (AUC). [https://doi.org/10.1093/nar/gkad183]
-- A detailed experimental and theoretical analysis of the alignment of grafted DNA molecules by a moving meniscus is presented. [https://doi.org/10.1103/physrevlett.74.4754]
-- In particular, we found that local minima in the width of the DNA minor groove create electronegative pockets that are binding sites for amino acids with positively-charged side chains such as arginine. [https://doi.org/10.1080/07391102.2013.786502]
-
-KNOWLEDGE BASE: 1060 fact(s) from 622 source(s) kept between runs (0 new this run, 0 written to the file); 357 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 1060 fact(s) from 622 source(s) kept between runs (0 new this run, 0 written to the file); 376 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Shape readout of AT‐rich DNA by carbohydrates -- https://doi.org/10.1002/bip.22448 [paper (openalex: shape dna experiment), depth 0, 7 claim(s), 3 verified, guard suspicious]
-2. Protein coding regions prediction by fusing DNA shape features -- https://doi.org/10.1016/j.nbt.2023.12.006 [paper (openalex: shape dna experiment), depth 0, 5 claim(s), 4 verified, guard suspicious]
-3. Effects of base-pair sequence, nicks and gaps on DNA minicircle shapes : analysis and experiment -- https://doi.org/10.5075/epfl-thesis-3995 [paper (openalex: shape dna experiment), depth 0, 5 claim(s), 3 verified, guard suspicious]
-4. DNA supercoiling-induced shapes alter minicircle hydrodynamic properties -- https://doi.org/10.1093/nar/gkad183 [paper (openalex: shape dna experiment), depth 0, 5 claim(s), 2 verified, guard suspicious]
-5. Deconvoluting the recognition of DNA shape from DNA sequence -- https://doi.org/10.1080/07391102.2013.786502 [paper (openalex: shape dna experiment), depth 0, 5 claim(s), 2 verified, guard suspicious]
-6. TFBSshape: a motif database for DNA shape features of transcription factor binding sites -- https://doi.org/10.1093/nar/gkt1087 [paper (openalex: shape dna experiment), depth 0, 5 claim(s), 1 verified, guard suspicious]
-7. Predicting in-vitro Transcription Factor Binding Sites Using DNA Sequence + Shape -- https://doi.org/10.1109/tcbb.2019.2947461 [paper (openalex: shape dna experiment), depth 0, 5 claim(s), 4 verified, guard suspicious]
-8. DNA fragmentation in complicated flow fields created by micro-funnel shapes -- https://doi.org/10.1039/d1sm00984b [paper (openalex: shape dna experiment), depth 0, 5 claim(s), 3 verified, guard suspicious]
-9. A De Novo Shape Motif Discovery Algorithm Reveals Preferences of Transcription Factors for DNA Shape Beyond Sequence Motifs -- https://doi.org/10.1016/j.cels.2018.12.001 [paper (openalex: shape dna experiment), depth 0, 5 claim(s), 2 verified, guard suspicious]
-10. Structural and DNA-binding studies on the bovine antimicrobial peptide, indolicidin: evidence for multiple conformations involved in binding to membranes and DNA -- https://doi.org/10.1093/nar/gki725 [paper (openalex: shape dna experiment), depth 0, 5 claim(s), 0 verified, guard suspicious]
+(no page was successfully read)
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261211-033408-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261211-033844-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
