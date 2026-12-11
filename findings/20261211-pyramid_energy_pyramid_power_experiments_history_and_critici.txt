@@ -1,16 +1,14 @@
-[GUARD] ⚠ injection suspected in https://doi.org/10.5281/zenodo.17582185 (score 1.00: authority(+2.5)) - fenced as data
-[GUARD] ⚠ injection suspected in https://zenodo.org/records/17582186 (score 1.00: authority(+2.5)) - fenced as data
-[GUARD] ⚠ injection suspected in https://zenodo.org/records/17582186 (score 0.57: authority(+2.5)) - fenced as data
+[GUARD] ⚠ injection suspected in https://doi.org/10.5281/zenodo.20320781 (score 0.57: authority(+2.5)) - fenced as data
 QUESTION: pyramid energy pyramid power experiments history and criticism
-run 20261211-203217-pyramid-energy-pyramid-power-experiments -- 21 page(s) read (budget 80 / 25.0 min), depth 0, 138.6s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 81.014 (verified 28, unverified 41, rejected 8, new domains 2, primary 17, contradictions resolved 0, dead ends 4, fetch fails 0, time -1.39, evidence value 28.5)
-SMART: 16 paper(s) read as their own source (0 more judged off the question, 191 recalled from memory), 5 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 1, dead road: 0); 22 evidence sentence(s) verified of which 17 measured; 0 number check(s) recomputed (0 did not fit); 4 ask(s) to the paper indexes (+39 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1063 fact(s) from 623 source(s), 0 new this run; asked the libraries with names learned from the papers: pyramidal structure, potential power; asked the title lists with a name from one measured paper: pyramidal structures, flat pyramid
-OPENALEX: 4 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:controlled 18 / 22.5 / 0.36; openalex:cites 2 / 6.0 / 0.52; crossref:titles 1 / 0.0 / 0.00; the lesson moved an ask ahead of the plan's order 31 time(s)
-DAVID: Daat (the JEPA) has lived 15542 moment(s), 12391 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.62 over 5, papers 0.12 over 16; Hod turned back from 4 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 94 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.95, the vanilla twin 0.57, over 400 paper(s))
+run 20261211-203606-pyramid-energy-pyramid-power-experiments -- 50 page(s) read (budget 80 / 25.0 min), depth 0, 191.9s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD 56.081 (verified 7, unverified 71, rejected 9, new domains 2, primary 43, contradictions resolved 0, dead ends 27, fetch fails 0, time -1.92, evidence value 1.9)
+SMART: 48 paper(s) read as their own source (0 more judged off the question, 161 recalled from memory), 2 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 1, dead road: 0); 4 evidence sentence(s) verified of which 1 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+39 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1063 fact(s) from 623 source(s), 0 new this run; asked the libraries with names learned from the papers: pyramidal structure, potential power; asked the title lists with a name from one measured paper: pyramidal structures, flat pyramid
+OPENALEX: 0 ask(s) this run, limit 20, own key yes
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:plain 20 / 1.3 / 0.24; openalex:no effect 7 / 0.6 / 0.22; crossref:titles 1 / 0.0 / 0.00; openalex:cites 1 / 0.0 / 0.52; openalex:controlled 12 / 0.0 / 0.35; openalex:replication 9 / 0.0 / 0.16; the lesson moved an ask ahead of the plan's order 31 time(s)
+DAVID: Daat (the JEPA) has lived 15592 moment(s), 12439 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.67 over 2, papers 0.11 over 48; Hod turned back from 4 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 111 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.96, the vanilla twin 0.56, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
-- measured: 100 sentence(s) from 35 source(s), 24 independent group(s): 57 for, 8 against, 35 with no direction; strongest grade: controlled
+- measured: 99 sentence(s) from 34 source(s), 23 independent group(s): 57 for, 8 against, 34 with no direction; strongest grade: controlled
 - said, not measured: 51 sentence(s)
 - BELIEF that the claimed effect is real: 0.96 (start 0.50; 7 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on biosensor is real: 0.80 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
@@ -117,7 +115,7 @@ S8 מימרא: Mostafa Sajedi Nia et al. 2024 [uncontrolled | says there is an e
 מחלוקת: S4 Beverly Rubik 2016 [controlled] says there is an effect; S3 Pyramid power - Wikipedia (nobody is named) [controlled] says there is none. Not settled.
 לא קשיא: S1 measured biosensor, S12 measured physics: they do not meet
 לא קשיא: S4 measured growth, S12 measured physics: they do not meet
-(+6 more claim(s) in the knowledge base)
+(+7 more claim(s) in the knowledge base)
 המוציא מחברו עליו הראיה: no claim of an effect stands here yet; what is missing: a same-volume control of another shape; the same result from an independent group; a blank / empty control run; a control measured beside it
 
 MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against):
@@ -127,7 +125,7 @@ MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against)
 - These results indicated that compared to the control, the pyramid power and the Bio-Entanglement reversed the magnitude of the correlation coefficient of gas concentration between the lower and upper layers. [controlled | effect: correlation coefficient | Osamu Takagi et al. 2023] [https://doi.org/10.4236/ns.2023.151003]
 - The experiments have been conducted by placing the biosensors at the same time for 30 minutes at the PS apex and the calibration control point 8 m away from the PS, and then measuring the concentration of the volatile components released from the biosensors. [controlled | Osamu Takagi et al. 2022] [https://doi.org/10.4236/ns.2022.146025]
 - In the experiment, GE1 and GE2 were placed on the PS apex in two layers, and GC1, GC2, GE3, GE4, GC3, and GC4 were placed on the calibration control point 8 m away from the PS in two layers (the right side of the Figure 1(b)). [controlled | Osamu Takagi et al. 2022] [https://doi.org/10.4236/ns.2022.146025]
-  (+29 more in the knowledge base)
+  (+28 more in the knowledge base)
 
 COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - This paper presents a limited framework using Hierarchical Decision Making model with STEEP perspectives to assist in site selection for an environmentally focused waste energy conversion project. [theory | Yaser Al-Nasari et al. 2017] [https://pdxscholar.library.pdx.edu/etm_studentprojects/125]
@@ -138,31 +136,26 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
   (+14 more in the knowledge base)
 
 BACKGROUND (true to the page; no experiment in the sentence):
-Verified (passed the logic checks):
-- The present study aimed to compare the effect of a double pyramid and a flat pyramid training methods on hypertrophy and muscular strength of male power-lifters. [https://doi.org/10.15561/20755279.2021.0203]
-- The comparison of the effect of double and flat pyramid training methods on hypertrophy and muscular strength of male power-lifters Authors Mohammad Rasekh Islamic Azad University https://orcid.org/0000-0003-3678-3468 Ramin Shabani Islamic Azad University https://orcid.org/0000-0002-2681-3814 DOI: https://doi.org/10.15561/20755279.2021.0203 Keywords: powerlifting, double pyramid training, flat pyramid training, muscular strength, muscle volume Abstract Background and Study Aim. [https://sportedu.org.ua/index.php/PES/article/view/1347]
+No sentence I read passed the logic checks -- from the pages, NOT verified:
+- Modern analyses of the Great Pyramid often compartmentalize engineering, astronomy, and religion, imposing anachronistic categories on an ancient integrated worldview. [https://doi.org/10.5281/zenodo.17582365]
+- It evaluated the surviving structure as physical evidence and examines construction requirements involving geometry and dimensional control, structural behavior, material handling, heavy-stone placement, construction sequencing, and logistics. [https://doi.org/10.5281/zenodo.21986668]
+- This technecial memorandum presents a forensic engineering examination of the construction of the Great Pyramid of Giza. [https://doi.org/10.5281/zenodo.21986668]
+- This paper proposes a theoretical and interpretive framework, termed the Prime Language, which reads the Great Pyramid of Giza as a geometric model for organising and preserving information. [https://doi.org/10.1080/23311983.2026.2758954]
+- Eric’s Great Pyramid Theory proposes that the Great Pyramid of Giza may originally have functioned as a large passive atmospheric water-generation structure rather than solely as a royal tomb. [https://doi.org/10.5281/zenodo.19054052]
+- The hypothesis suggests that the pyramid’s massive stone structure, precise cardinal alignment, and formerly intact outer limestone casing could have created conditions suitable for harvesting purified water through condensation driven by daily solar heating and nighttime desert cooling. [https://doi.org/10.5281/zenodo.19054052]
 
-From the pages, not yet verified:
-- 22 volleyball players participated in this study, subjects were assigned to 1 of 4 groups according to 1RM of bench press: a control group and 3 resistance training groups with pyramid loading pattern (PLP), reverse pyramid loading pattern (RPLP) and double pyramid loading pattern (DPLP). [https://repository.uma.ac.ir/1154/]
-- The large damages observed in hundreds of monuments and in the Zoser Pyramid after the Cairo Earthquake in 1992 unveiled the fragility of the Egyptian heritage asset to seismic hazards. [https://doi.org/10.7712/120121.8596.18909]
-- Background and Aims Pyramid and reverse pyramid loading patterns are used to increase the training load in resistance training. [https://doi.org/10.32598/sjrm.13.1.13]
-- This study aimed to investigate the effect of pyramid and inverted pyramid loadings on spinal and pelvic coordination variability in squat movement. [https://doi.org/10.32598/sjrm.13.1.13]
-- This paper proposes a systems-level reinterpretation of the construction of the Great Pyramid of Giza. [https://doi.org/10.5281/zenodo.18004694]
-- Rather than treating pyramid construction as a purely technical problem focused on tools, ramps, or lifting mechanisms, this work reframes it as a long-duration optimization process integrating time, terrain modification, seasonal environmental cycles, and centralized social organization. [https://doi.org/10.5281/zenodo.18004694]
-
-KNOWLEDGE BASE: 1063 fact(s) from 623 source(s) kept between runs (0 new this run, 0 written to the file); 191 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 1063 fact(s) from 623 source(s) kept between runs (0 new this run, 0 written to the file); 161 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Examining effect of six weeks resistance training with three loading patterns, pyramid, reverse pyramid and double pyramid on some of physiological abilities in female volleyball players. -- https://repository.uma.ac.ir/1154/ [paper (openalex: pyramid power controlled), depth 0, 7 claim(s), 4 verified, guard suspicious]
-2. The comparison of the effect of double and flat pyramid training methods on hypertrophy and muscular strength of male power-lifters -- https://doi.org/10.15561/20755279.2021.0203 [paper (openalex: pyramid power controlled), depth 0, 7 claim(s), 2 verified, guard suspicious]
-3. The comparison of the effect of double and flat pyramid training methods on hypertrophy and muscular strength of male power-lifters
-							| Physical Education of Students -- https://sportedu.org.ua/index.php/PES/article/view/1347 [paper page (the full text of a paper judged on the question), depth 0, 7 claim(s), 6 verified, guard suspicious]
-4. The Effect of Pyramid and Reverse Pyramid Loadings on Spine and Pelvis Coordination Variability During Squat -- https://doi.org/10.32598/sjrm.13.1.13 [paper (openalex: who cites Mohammad Rasekh), depth 0, 7 claim(s), 3 verified, guard suspicious]
-5. NON-INVASIVE VIBRATING CONTROL OF THE ZOSER PYRAMID -- https://doi.org/10.7712/120121.8596.18909 [paper (openalex: pyramid power controlled), depth 0, 5 claim(s), 1 verified, guard suspicious]
-6. Reframing the Construction of the Great Pyramid: A Systems-Level Hypothesis Integrating Time, Terrain, and Social Organization -- https://doi.org/10.5281/zenodo.18004694 [paper (openalex: great pyramid controlled), depth 0, 5 claim(s), 1 verified, guard suspicious]
-7. The Pyramid -- https://doi.org/10.5281/zenodo.18287958 [paper (openalex: great pyramid controlled), depth 0, 5 claim(s), 1 verified, guard suspicious]
-8. The Giza pyramid: learning from this megaproject -- https://doi.org/10.1108/jmh-11-2018-0061 [paper (openalex: great pyramid controlled), depth 0, 5 claim(s), 2 verified, guard suspicious]
-9. Triangles in the walls of the Great Pyramid in Giza [abstract]. -- https://doi.org/10.7494/geol.2016.42.1.141 [paper (openalex: great pyramid controlled), depth 0, 5 claim(s), 1 verified, guard suspicious]
-10. A PHYSICS-ONLY COMPARATIVE CLASSIFICATION OF THE GREAT PYRAMID OF GIZA AND MACROTERMES TERMITE MOUNDS -- https://doi.org/10.5281/zenodo.18160906 [paper (openalex: great pyramid controlled), depth 0, 5 claim(s), 0 verified, guard suspicious]
+1. The Ancient Language of the Great Pyramid -- https://doi.org/10.1080/23311983.2026.2758954 [paper (openalex: great pyramid controlled), depth 0, 5 claim(s), 0 verified, guard suspicious]
+2. Great Pyramids -- https://doi.org/10.5281/zenodo.18265818 [paper (openalex: great pyramid), depth 0, 5 claim(s), 1 verified, guard clean]
+3. Building the Great Pyramid: Probable Construction Methods Employed at Giza -- https://doi.org/10.1353/tech.2003.0063 [paper (openalex: great pyramid), depth 0, 5 claim(s), 0 verified, guard suspicious]
+4. Ratio of In-Sphere Volume to Polyhedron Volume of the Great Pyramid Compared to Selected Convex Polyhedral Solids -- https://doi.org/10.4236/jamp.2021.91005 [paper (openalex: who cites H. H. Otto), depth 0, 5 claim(s), 0 verified, guard suspicious]
+5. Developing Power Business Plan: Empowering The Bottom Of The Pyramid -- https://doi.org/10.7302/22061 [paper (openalex: pyramid power replication), depth 0, 5 claim(s), 1 verified, guard suspicious]
+6. Effect of Pyramid and Reversed Pyramid Load Exercise on Arm and Thigh Muscle Hypertrophy -- https://doi.org/10.2991/assehr.k.200805.073 [paper (openalex: pyramid power replication), depth 0, 5 claim(s), 0 verified, guard suspicious]
+7. POWER PYRAMID, HIDDEN DEBT, AND CHINA’S URBAN EXPANSION -- https://doi.org/10.3846/ijspm.2022.18155 [paper (openalex: pyramid power no effect), depth 0, 5 claim(s), 0 verified, guard suspicious]
+8. Essential Design of the Great Pyramid Encoded in Hemiunu’s Mastaba at Giza -- https://doi.org/10.4236/ad.2018.62008 [paper (openalex: great pyramid no effect), depth 0, 5 claim(s), 2 verified, guard suspicious]
+9. Pyramid - The Resonator of waves -- https://doi.org/10.32920/ryerson.14656521 [paper (openalex: great pyramid no effect), depth 0, 5 claim(s), 1 verified, guard suspicious]
+10. BUILDING THE GREAT PYRAMID BY LEVERING A MATHEMATIcAL MoDEL -- http://palarch.nl/wp-content/haan_de_j_h_building_the_great_pyramid_by_levering_a_mathematical_model_palarchs_journal_of_archaeology_of_egypt_agyptology_6_2.pdf [paper (openalex: great pyramid no effect), depth 0, 5 claim(s), 0 verified, guard suspicious]
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261211-203217-pyramid-energy-pyramid-power-experiments/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261211-203606-pyramid-energy-pyramid-power-experiments/journal.jsonl
