@@ -1,10 +1,10 @@
 QUESTION: shape effects on DNA unwinding and the Kolisko effect claims
-run 20261212-124153-shape-effects-on-dna-unwinding-and-the-k -- 80 page(s) read (budget 80 / 25.0 min), depth 0, 349.5s, stopped by budget [brain=miko logic=True]
-REWARD 204.905 (verified 43, unverified 197, rejected 36, new domains 2, primary 77, contradictions resolved 0, dead ends 16, fetch fails 1, time -3.50, evidence value 47.6)
-SMART: 77 paper(s) read as their own source (4 more judged off the question, 294 recalled from memory), 3 paper page(s) opened at their own address; 0 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 32 evidence sentence(s) verified of which 20 measured; 0 number check(s) recomputed (0 did not fit); 14 ask(s) to the paper indexes (+24 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1083 fact(s) from 624 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna origami; 3 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
-OPENALEX: 14 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:cites 67 / 35.6 / 0.53; openalex:replication 17 / 12.0 / 0.17; the lesson moved an ask ahead of the plan's order 20 time(s)
-DAVID: Daat (the JEPA) has lived 16954 moment(s), 13711 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.91 over 3, papers 0.34 over 81; Hod turned back from 1 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 142 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.90, the vanilla twin 0.57, over 400 paper(s))
+run 20261212-124918-shape-effects-on-dna-unwinding-and-the-k -- 53 page(s) read (budget 80 / 25.0 min), depth 0, 213.9s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD 110.461 (verified 43, unverified 87, rejected 26, new domains 3, primary 50, contradictions resolved 0, dead ends 16, fetch fails 0, time -2.14, evidence value 7.8)
+SMART: 51 paper(s) read as their own source (0 more judged off the question, 338 recalled from memory), 2 paper page(s) opened at their own address; 0 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 11 evidence sentence(s) verified of which 5 measured; 0 number check(s) recomputed (0 did not fit); 15 ask(s) to the paper indexes (+27 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1084 fact(s) from 625 source(s), 1 new this run; asked the libraries with names learned from the papers: dna folding, dna origami; 6 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
+OPENALEX: 9 ask(s) this run, limit 20, own key yes
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:experiment 21 / 3.6 / 0.10; openalex:review 22 / 3.3 / 0.13; openalex:cites 10 / 0.9 / 0.53; the lesson moved an ask ahead of the plan's order 29 time(s)
+DAVID: Daat (the JEPA) has lived 17008 moment(s), 13762 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.77 over 2, papers 0.30 over 51; Hod turned back from 1 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 245 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.89, the vanilla twin 0.59, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 417 sentence(s) from 279 source(s), 50 independent group(s): 149 for, 35 against, 233 with no direction; strongest grade: replicated
@@ -267,35 +267,32 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - Our simulations identify a large energetic barrier that decouples the outer and the inner DNA unwinding into two separate processes, occurring on different time scales. [theory | Thomas Parsons et al. 2019, Massachusetts Institute of Technology, funder: Massachusetts Institute of Technology] [https://doi.org/10.1063/1.5085663]
 - The simulations allow us to characterize the structural changes and the propagation of the elastic energy but also to calculate the associated free energy change upon DNA unwinding up to DNA melting. [theory | Korbinian Liebl et al. 2020, Technical University of Munich, funder: Deutsche Forschungsgemeinschaft] [https://doi.org/10.1371/journal.pone.0232976]
 - We propose that interactions between hexamers, mediated through the DNA binding domain and the N-terminal phosphorylated region of T antigen, play a role in double-hexamer assembly and origin DNA unwinding. [theory | Klaus Weißhart et al. 1999, Vanderbilt University, funder: National Science Foundation] [https://doi.org/10.1128/jvi.73.3.2201-2211.1999]
-  (+36 more in the knowledge base)
+  (+37 more in the knowledge base)
 
 BACKGROUND (true to the page; no experiment in the sentence):
 Verified (passed the logic checks):
-- Nonpolar DNA base shape mimics of thymine and adenine (abbreviated F and Q, respectively) were introduced into Escherichia coli by insertion into a phage genome followed by transfection of the vector into bacteria. [https://doi.org/10.1073/pnas.0837277100]
+- The replicative helicase-catalyzed unwinding of the DNA double helix is the initiation of DNA replication. [https://doi.org/10.1038/s41467-025-60539-1]
 
 From the pages, not yet verified:
-- We report studies testing the importance of Watson-Crick hydrogen bonding, base-pair geometry, and steric effects during DNA replication in living bacterial cells. [https://doi.org/10.1073/pnas.0837277100]
-- DNA in bacterial chromosomes and bacterial plasmids is supercoiled. [https://doi.org/10.1093/nar/gkv055]
-- Using Brownian dynamics simulations and atomic force microscopy we show here that thanks to physiological DNA-DNA crowding DNA molecules with reduced supercoiling density are still sufficiently supercoiled to stimulate interaction between cis-regulatory elements. [https://doi.org/10.1093/nar/gkv055]
-- At every cell cycle, faithful inheritance of metazoan genomes requires the concerted activation of thousands of DNA replication origins. [https://doi.org/10.1016/j.celrep.2015.03.070]
-- Using live-cell sensors developed in this study to track CG methylation (mCG) dynamics, we uncovered that mCG maintenance extends far beyond DNA replication in the model plant Arabidopsis, with the major CG methyltransferase 1 (MET1) remaining associated with chromatin from S phase till G2 phase. [https://doi.org/10.1016/j.celrep.2026.117702]
-- Mutagenesis in human skin cells can be also caused by endogenous DNA damage and by DNA replication errors. [https://doi.org/10.1371/journal.pgen.1009302]
+- Typically a helicase translocates along one of the NA single strands while unwinding and uses adenosine triphosphate (ATP) hydrolysis as an energy source. [https://doi.org/10.1103/physreve.77.061910]
+- To date, biochemical analyses of Pura have indicated that this protein might be involved in diverse cellular functions, including DNA replication, transcription, translation and cell growth control (Gallia et al., 2000). [https://doi.org/10.5282/edoc.216]
+- Pura is a ubiquitous DNA- and RNA-binding protein that is highly conserved in eukaryotic organisms. [https://doi.org/10.5282/edoc.216]
+- Utilizing single-molecule FRET, we discovered that MERS-CoV nsp13 unwinds DNA in distinct steps of about 9 bp when ATP is employed. [https://doi.org/10.1021/cbmi.4c00077]
+- Here we demonstrate that although Escherichia coli DNA helicase II (UvrD) is capable of dimerization as evidenced by a positive interaction in the yeast two-hybrid system, gel filtration chromatography, and equilibrium sedimentation ultracentrifugation (Kd = 3.4 microM), the protein is active in vivo and in vitro as a monomer. [https://doi.org/10.1074/jbc.274.18.12488]
+- Thus, the origin, or initiation site for DNA replication, must melt during the initiation of DNA replication to allow for the helicase to surround a single-DNA strand. [https://doi.org/10.3390/genes8010026]
 
-KNOWLEDGE BASE: 1083 fact(s) from 624 source(s) kept between runs (0 new this run, 0 written to the file); 294 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 1084 fact(s) from 625 source(s) kept between runs (1 new this run, 1 written to the file); 338 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Activities of gyrase and topoisomerase IV on positively supercoiled DNA -- https://doi.org/10.1093/nar/gkx649 [paper (openalex: who cites Nancy J. Crisona), depth 0, 6 claim(s), 1 verified, guard clean]
-2. Crystal Structures of Escherichia coli Topoisomerase IV ParE Subunit (24 and 43 Kilodaltons): a Single Residue Dictates Differences in Novobiocin Potency against Topoisomerase IV and DNA Gyrase -- https://doi.org/10.1128/aac.48.5.1856-1864.2004 [paper (openalex: who cites Nancy J. Crisona), depth 0, 6 claim(s), 4 verified, guard suspicious]
-3. High-fidelity in vivo replication of DNA base shape mimics without Watson–Crick hydrogen bonds -- https://doi.org/10.1073/pnas.0837277100 [paper (openalex: shape dna replication), depth 0, 5 claim(s), 1 verified, guard suspicious]
-4. High-Resolution Profiling of Drosophila Replication Start Sites Reveals a DNA Shape and Chromatin Signature of Metazoan Origins -- https://doi.org/10.1016/j.celrep.2015.03.070 [paper (openalex: shape dna replication), depth 0, 5 claim(s), 1 verified, guard suspicious]
-5. Replication-uncoupled MET1/DNMT1 activity shapes inheritance of DNA methylation -- https://doi.org/10.1016/j.celrep.2026.117702 [paper (openalex: shape dna replication), depth 0, 5 claim(s), 0 verified, guard suspicious]
-6. The Escherichia coli SMC Complex, MukBEF, Shapes Nucleoid Organization Independently of DNA Replication -- https://doi.org/10.1128/jb.00957-12 [paper (openalex: shape dna replication), depth 0, 5 claim(s), 1 verified, guard suspicious]
-7. UV-exposure, endogenous DNA damage, and DNA replication errors shape the spectra of genome changes in human skin -- https://doi.org/10.1371/journal.pgen.1009302 [paper (openalex: shape dna replication), depth 0, 5 claim(s), 0 verified, guard suspicious]
-8. DNA Replication Fidelity -- https://doi.org/10.1074/jbc.r400006200 [paper (openalex: shape dna replication), depth 0, 5 claim(s), 1 verified, guard clean]
-9. Replication by a single DNA polymerase of a stretched single-stranded DNA -- https://doi.org/10.1073/pnas.97.22.12002 [paper (openalex: shape dna replication), depth 0, 5 claim(s), 1 verified, guard suspicious]
-10. Preferential relaxation of positively supercoiled DNA by E. coli topoisomerase IV in single-molecule and ensemble measurements -- https://doi.org/10.1101/gad.838900 [paper (openalex: who cites Berenike Maier), depth 0, 5 claim(s), 1 verified, guard suspicious]
+1. Shape readout of AT‐rich DNA by carbohydrates -- https://doi.org/10.1002/bip.22448 [paper (openalex: shape dna experiment), depth 0, 7 claim(s), 3 verified, guard suspicious]
+2. Functional characterization of Pura in vivo and in vitro - Pura knock-out mice and Pura DNA unwinding activity -- https://doi.org/10.5282/edoc.216 [paper (openalex: shape dna unwinding review), depth 0, 6 claim(s), 1 verified, guard suspicious]
+3. Two-state model for helicase translocation and unwinding of nucleic acids -- https://doi.org/10.1103/physreve.77.061910 [paper (openalex: shape dna unwinding review), depth 0, 5 claim(s), 1 verified, guard suspicious]
+4. Duplex Unwinding Mechanism of Coronavirus MERS-CoV nsp13 Helicase -- https://doi.org/10.1021/cbmi.4c00077 [paper (openalex: shape dna unwinding review), depth 0, 5 claim(s), 0 verified, guard suspicious]
+5. Deconvoluting the recognition of DNA shape from DNA sequence -- https://doi.org/10.1080/07391102.2013.786502 [paper (openalex: shape dna review), depth 0, 5 claim(s), 2 verified, guard suspicious]
+6. Origins of Specificity in Protein-DNA Recognition -- https://doi.org/10.1146/annurev-biochem-060408-091030 [paper (openalex: shape dna review), depth 0, 5 claim(s), 2 verified, guard suspicious]
+7. Abrupt Buckling Transition Observed during the Plectoneme Formation of Individual DNA Molecules -- https://doi.org/10.1103/physrevlett.100.148301 [paper (openalex: who cites Philip Nelson), depth 0, 5 claim(s), 0 verified, guard suspicious]
+8. A Triplex-forming Sequence from the Human c-MYC Promoter Interferes with DNA Transcription -- https://doi.org/10.1074/jbc.m704618200 [paper (openalex: who cites Philip Nelson), depth 0, 5 claim(s), 0 verified, guard suspicious]
+9. Effects of DNA supercoiling on chromatin architecture -- https://doi.org/10.1007/s12551-016-0210-1 [paper (openalex: who cites Philip Nelson), depth 0, 5 claim(s), 0 verified, guard suspicious]
+10. Effects of Model Shape, Volume, and Softness of the Capsid for DNA Packaging of phi29 -- https://doi.org/10.1021/acs.jpcb.0c07478 [paper (openalex: shape dna experiment), depth 0, 5 claim(s), 2 verified, guard suspicious]
 
--- could not open (1) --
-- https://doi.org/10.1093/nar/gkl677 -- HTTP 403 (paper page (the full text of a paper judged on the question))
-
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261212-124153-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261212-124918-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
