@@ -1,21 +1,20 @@
 QUESTION: pyramid geometry great pyramid resonance electromagnetic studies Balezin 2018 Physical Review
-run 20261213-075713-pyramid-geometry-great-pyramid-resonance -- 5 page(s) read (budget 80 / 25.0 min), depth 0, 42.9s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 30.071 (verified 14, unverified 6, rejected 2, new domains 1, primary 3, contradictions resolved 0, dead ends 0, fetch fails 1, time -0.43, evidence value 12.3)
-SMART: 4 paper(s) read as their own source (0 more judged off the question, 64 recalled from memory), 1 paper page(s) opened at their own address; 0 web page(s) judged off the question, 2 skipped from memory (off the question: 2, dead road: 0); 13 evidence sentence(s) verified of which 12 measured; 0 number check(s) recomputed (0 did not fit); 4 ask(s) to the paper indexes (+32 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1098 fact(s) from 628 source(s), 4 new this run; asked the title lists with a name from one measured paper: pyramid interior, published geometry; 2 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
+run 20261213-080752-pyramid-geometry-great-pyramid-resonance -- 0 page(s) read (budget 80 / 25.0 min), depth 0, 11.1s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD -0.111 (verified 0, unverified 0, rejected 0, new domains 0, primary 0, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.11)
+SMART: 0 paper(s) read as their own source (0 more judged off the question, 65 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 2 skipped from memory (off the question: 2, dead road: 0); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+32 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1098 fact(s) from 628 source(s), 0 new this run; asked the title lists with a name from one measured paper: pyramid interior, published geometry
 OPENALEX: 0 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): pubmed:plain 5 / 12.3 / 0.77; the lesson moved an ask ahead of the plan's order 24 time(s)
-DAVID: Daat (the JEPA) has lived 18163 moment(s), 14752 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 1.00 over 1, papers 0.29 over 4; Hod turned back from 2 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 81 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.95, the vanilla twin 0.56, over 400 paper(s))
+DAVID: Daat (the JEPA) has lived 18256 moment(s), 14840 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): none sensed; Hod turned back from 2 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 74 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.93, the vanilla twin 0.56, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
-- measured: 45 sentence(s) from 23 source(s), 22 independent group(s): 21 for, 2 against, 22 with no direction; strongest grade: controlled
-- said, not measured: 35 sentence(s)
-- BELIEF that the claimed effect is real: 0.87 (start 0.50; 4 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
-- BELIEF that the claimed effect on physics is real: 0.83 (start 0.50; 3 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
+- measured: 41 sentence(s) from 22 source(s), 22 independent group(s): 20 for, 2 against, 19 with no direction; strongest grade: controlled
+- said, not measured: 34 sentence(s)
+- BELIEF that the claimed effect is real: 0.91 (start 0.50; 5 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
+- BELIEF that the claimed effect on physics is real: 0.75 (start 0.50; 2 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on health is real: 0.80 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on biosensor is real: 0.60 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on growth is real: 0.75 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - replication (for): 5 independent groups measured it: Wangli Hao; Mohammad Rasekh; H. H. Otto; Ahmed Hamdy Mohammed
-- replication (for, on physics): 3 independent groups measured it: Mingyan Xue; Abdullah Demirli; Griff gurwell
+- replication (for, on physics): 2 independent groups measured it: Abdullah Demirli; Griff gurwell
 - replication (for, on biosensor): one source only (Osamu Takagi): not replicated
 - replication (for, on growth): one source only (Beverly Rubik): not replicated
 - replication (for, on health): one source only (B G Rao): not replicated
@@ -33,7 +32,7 @@ S1 מימרא: Abdullah Demirli 2025 [controlled | says there is an effect | on 
    קושיא: S11 Jenny Baur 2026 measured the opposite [uncontrolled]: “They do not imply any historical or architectural intention.”
    קושיא: S12 Pierre Smolarek 2026 measured the opposite [uncontrolled]: “The novelty is not the existence of chamber resonances, but a proposed source-to-load, pulse-to-modal-carrier energy-concentration model.”
    קושיות קלות: not named: instrument calibration / noise, electromagnetic interference / shielding, temperature drift, independent instrument or lab, blinding (expectation)
-   תניא נמי הכי: S6 Wangli Hao et al. 2022-2023 (2 sources) [uncontrolled]; S10 Griff gurwell 2026 [uncontrolled]
+   תניא נמי הכי: S10 Griff gurwell 2026 [uncontrolled]
    => תיקו (open: no blank / empty control run)
 S2 מימרא: B G Rao 1997-2003 (2 sources) [controlled | says there is an effect | on health]
    - The Great pyramid of Egypt has evoked a keen interest, both for its architectural marvel and mystical significance. [controlled | n=12 | significant | supports the claim | B G Rao 1997, Kasturba Medical College] [https://pubmed.ncbi.nlm.nih.gov/10225034/]
@@ -58,7 +57,7 @@ S4 מימרא: Mohammad Rasekh et al. 2021 [controlled | says there is an effect
    קושיא: S11 Jenny Baur 2026 measured the opposite [uncontrolled]: “They do not imply any historical or architectural intention.”
    קושיא: S12 Pierre Smolarek 2026 measured the opposite [uncontrolled]: “The novelty is not the existence of chamber resonances, but a proposed source-to-load, pulse-to-modal-carrier energy-concentration model.”
    קושיות קלות: not named: blinding (expectation)
-   תניא נמי הכי: S5 H. H. Otto 2020 [uncontrolled]; S8 Ahmed Hamdy Mohammed et al. 2024 [uncontrolled]; S9 Franc Zalewski 2016 [uncontrolled]
+   תניא נמי הכי: S5 H. H. Otto 2020 [uncontrolled]; S6 Wangli Hao et al. 2022 [uncontrolled]; S8 Ahmed Hamdy Mohammed et al. 2024 [uncontrolled]
    => מסקנא (an effect stands)
 S5 מימרא: H. H. Otto 2020 [uncontrolled | says there is an effect]
    - Recently attention has been drawn to the frequently observed fifth power of the golden mean in many disciplines of science and technology. [uncontrolled | supports the claim | H. H. Otto 2020, Clausthal University of Technology] [https://doi.org/10.4236/jamp.2020.810154]
@@ -69,20 +68,18 @@ S5 מימרא: H. H. Otto 2020 [uncontrolled | says there is an effect]
    קושיא: S11 Jenny Baur 2026 measured the opposite [uncontrolled]: “They do not imply any historical or architectural intention.”
    קושיא: S12 Pierre Smolarek 2026 measured the opposite [uncontrolled]: “The novelty is not the existence of chamber resonances, but a proposed source-to-load, pulse-to-modal-carrier energy-concentration model.”
    קושיות קלות: not named: control group, blinding (expectation), random assignment; the number of samples is not given in what was read
-   תניא נמי הכי: S4 Mohammad Rasekh et al. 2021 [controlled]; S8 Ahmed Hamdy Mohammed et al. 2024 [uncontrolled]; S9 Franc Zalewski 2016 [uncontrolled]
+   תניא נמי הכי: S4 Mohammad Rasekh et al. 2021 [controlled]; S6 Wangli Hao et al. 2022 [uncontrolled]; S8 Ahmed Hamdy Mohammed et al. 2024 [uncontrolled]
    => תיקו (open: no control; S11 measured the opposite; S12 measured the opposite)
-S6 מימרא: Wangli Hao et al. 2022-2023 (2 sources) [uncontrolled | says there is an effect | on physics]
-   - Consequently, YOLOv3-SC implements fast and efficient pig detection and achieves 99.24% mAP, which is significantly better than other models. [uncontrolled | n=4019 | significant | supports the claim | Wangli Hao et al. 2022, School of Software, funder: Shanxi Province Education Science &quot;14th Five-Year Plan&quot; 2021 Annual Project General Planning Project + &quot; Industry-University-Research&quot;-driven Smart Agricultural Talent Training Model in Agriculture and Forestry Colleges] [https://doi.org/10.3390/s22228792] (new this run)
-   - Initially, the vast majority of pigs were monitored manually, which led to significant increases in labor intensity. [uncontrolled | n=4019 | significant | supports the claim | Wangli Hao et al. 2022, School of Software, funder: Shanxi Province Education Science &quot;14th Five-Year Plan&quot; 2021 Annual Project General Planning Project + &quot; Industry-University-Research&quot;-driven Smart Agricultural Talent Training Model in Agriculture and Forestry Colleges] [https://doi.org/10.3390/s22228792] (new this run)
-   - Specifically, the YOLOv3-SC achieves 99.24% mAP performance, which is significantly higher than those of the other popular models. [uncontrolled | n=4019 | significant | supports the claim | Wangli Hao et al. 2022, School of Software, funder: Shanxi Province Education Science &quot;14th Five-Year Plan&quot; 2021 Annual Project General Planning Project + &quot; Industry-University-Research&quot;-driven Smart Agricultural Talent Training Model in Agriculture and Forestry Colleges] [https://doi.org/10.3390/s22228792] (new this run)
-     (+1 more sentence(s) of this side in the knowledge base)
+S6 מימרא: Wangli Hao et al. 2022 [uncontrolled | says there is an effect]
+   - Consequently, YOLOv3-SC implements fast and efficient pig detection and achieves 99.24% mAP, which is significantly better than other models. [uncontrolled | n=4019 | significant | supports the claim | Wangli Hao et al. 2022, School of Software, funder: Shanxi Province Education Science &quot;14th Five-Year Plan&quot; 2021 Annual Project General Planning Project + &quot; Industry-University-Research&quot;-driven Smart Agricultural Talent Training Model in Agriculture and Forestry Colleges] [https://doi.org/10.3390/s22228792]
+   - Initially, the vast majority of pigs were monitored manually, which led to significant increases in labor intensity. [uncontrolled | n=4019 | significant | supports the claim | Wangli Hao et al. 2022, School of Software, funder: Shanxi Province Education Science &quot;14th Five-Year Plan&quot; 2021 Annual Project General Planning Project + &quot; Industry-University-Research&quot;-driven Smart Agricultural Talent Training Model in Agriculture and Forestry Colleges] [https://doi.org/10.3390/s22228792]
+   - Specifically, the YOLOv3-SC achieves 99.24% mAP performance, which is significantly higher than those of the other popular models. [uncontrolled | n=4019 | significant | supports the claim | Wangli Hao et al. 2022, School of Software, funder: Shanxi Province Education Science &quot;14th Five-Year Plan&quot; 2021 Annual Project General Planning Project + &quot; Industry-University-Research&quot;-driven Smart Agricultural Talent Training Model in Agriculture and Forestry Colleges] [https://doi.org/10.3390/s22228792]
    קושיא: no control: nothing was measured beside it under the same conditions
-   קושיא: no blank run without the object: the instrument alone may show it
    קושיא: S11 Jenny Baur 2026 measured the opposite [uncontrolled]: “They do not imply any historical or architectural intention.”
    קושיא: S12 Pierre Smolarek 2026 measured the opposite [uncontrolled]: “The novelty is not the existence of chamber resonances, but a proposed source-to-load, pulse-to-modal-carrier energy-concentration model.”
    קושיות קלות: not named: temperature, humidity, airflow, container material, blind assessment, control group
-   תניא נמי הכי: S1 Abdullah Demirli 2025 [controlled]; S10 Griff gurwell 2026 [uncontrolled]
-   => תיקו (open: no control; no blank / empty control run; S11 measured the opposite; S12 measured the opposite)
+   תניא נמי הכי: S4 Mohammad Rasekh et al. 2021 [controlled]; S5 H. H. Otto 2020 [uncontrolled]; S8 Ahmed Hamdy Mohammed et al. 2024 [uncontrolled]
+   => תיקו (open: no control; S11 measured the opposite; S12 measured the opposite)
 S7 מימרא: Osamu Takagi et al. 2023 [uncontrolled | says there is an effect | on biosensor]
    - In Table 3, the areas ①through ⑩, represented in yellow, are those where the correlation coefficient was greater than 0.959 and the correlation coefficient met the 1% significance level. [uncontrolled | p<0.01 | effect: correlation coefficient | supports the claim | Osamu Takagi et al. 2023] [https://doi.org/10.4236/ns.2023.151003]
    - We chose the yellow part because, when the number of data was n = 5, the significance of the correlation coefficient was calculated and found to be 1% significant if the correlation coefficient was greater than 0.959. [uncontrolled | n=5 | significant | effect: correlation coefficient | supports the claim | small sample | Osamu Takagi et al. 2023] [https://doi.org/10.4236/ns.2023.151003]
@@ -99,7 +96,7 @@ S8 מימרא: Ahmed Hamdy Mohammed et al. 2024 [uncontrolled | says there is an
    קושיא: S11 Jenny Baur 2026 measured the opposite [uncontrolled]: “They do not imply any historical or architectural intention.”
    קושיא: S12 Pierre Smolarek 2026 measured the opposite [uncontrolled]: “The novelty is not the existence of chamber resonances, but a proposed source-to-load, pulse-to-modal-carrier energy-concentration model.”
    קושיות קלות: not named: control group, blinding (expectation), random assignment; small sample (n=3)
-   תניא נמי הכי: S4 Mohammad Rasekh et al. 2021 [controlled]; S5 H. H. Otto 2020 [uncontrolled]; S9 Franc Zalewski 2016 [uncontrolled]
+   תניא נמי הכי: S4 Mohammad Rasekh et al. 2021 [controlled]; S5 H. H. Otto 2020 [uncontrolled]; S6 Wangli Hao et al. 2022 [uncontrolled]
    => תיקו (open: no control; S11 measured the opposite; S12 measured the opposite)
 לא קשיא: S2 measured health, S12 measured physics: they do not meet
 לא קשיא: S3 measured growth, S12 measured physics: they do not meet
@@ -113,7 +110,7 @@ MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against)
 - Data also revealed that lifters from G2 executed their repetitions with greater mean and peak velocities than G1 (p ≤ 0.05), suggesting that relative strength influences barbell velocity. [controlled | n=18 | p<0.05 | randomised | Zachary Aaron Mang et al. 2024, Los Alamos National Laboratory, funder: Los Alamos National Laboratory] [https://doi.org/10.47206/ijsc.v4i1.268]
 - The significance level was set at the P<0.05 level. [controlled | n=30 | p<0.05 | randomised | Mohammad Rasekh et al. 2021, Islamic Azad University] [https://doi.org/10.15561/20755279.2021.0203]
 - Statistical tests (Rayleigh, binomial, FDR-corrected) show clustering near 14-cubits (p < 0.05), while mechanical analysis supports the granite superstructure (Modules 6–8) as “strong-ground” working platforms. [controlled | p<0.05 | not peer reviewed | Joonas Saarinen 2025] [https://doi.org/10.5281/zenodo.17582185]
-  (+16 more in the knowledge base)
+  (+13 more in the knowledge base)
 
 COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - Resonant response of the Great Pyramid interacting with external electromagnetic waves of the radio frequency range (the wavelength range is 200–600 m) is theoretically investigated. [theory | computed, not measured | Mikhail Balezin et al. 2018, ITMO University, funder: Deutsche Forschungsgemeinschaft | the claimant's own data (Balezin)] [https://doi.org/10.1063/1.5026556]
@@ -123,20 +120,9 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - – Have the courage to use your own reason") — Immanuel Kant, 1784 Pauca sed matura, („Few, but ripe“), Carl Friedrich Gauß, 1796 🇬🇧 Call for Collaboration & Validation This framework combines thermodynamics and frequency technology to physically explain the function of the Great Pyramid and the Nile Paradox of mummification. [theory | Joerg Seidl 2026] [https://doi.org/10.5281/zenodo.22040624]
   (+23 more in the knowledge base)
 
-BACKGROUND (true to the page; no experiment in the sentence):
-No sentence I read passed the logic checks -- from the pages, NOT verified:
-- The method of fabricating SERS substrates is of great importance for improving the detection resolution. [https://doi.org/10.1021/acs.langmuir.2c00187]
-
-KNOWLEDGE BASE: 1098 fact(s) from 628 source(s) kept between runs (4 new this run, 4 written to the file); 64 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 1098 fact(s) from 628 source(s) kept between runs (0 new this run, 0 written to the file); 65 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Pyro-Phototronic Effect Enhanced Pyramid Structured p-Si/n-ZnO Nanowires Heterojunction Photodetector -- https://doi.org/10.1021/acsami.2c18011 [paper (pubmed: great pyramid), depth 0, 6 claim(s), 4 verified, guard suspicious]
-2. A Novel Improved YOLOv3-SC Model for Individual Pig Detection -- https://www.mdpi.com/1424-8220/22/22/8792 [paper page (the full text of a paper judged on the question), depth 0, 6 claim(s), 6 verified, guard suspicious]
-3. Study of the Fabrication of Gold Nanoparticle-Graphene-Arrayed Micro/Nanocavities as SERS Substrates Compared to Two Different Angles of Triangular Pyramid Tips -- https://doi.org/10.1021/acs.langmuir.2c00187 [paper (pubmed: great pyramid), depth 0, 5 claim(s), 1 verified, guard suspicious]
-4. Peseshet--the first female physician? -- https://pubmed.ncbi.nlm.nih.gov/2685681/ [paper (pubmed: great pyramid), depth 0, 3 claim(s), 1 verified, guard suspicious]
-5. A Novel Improved YOLOv3-SC Model for Individual Pig Detection -- https://doi.org/10.3390/s22228792 [paper (pubmed: great pyramid), depth 0, 2 claim(s), 2 verified, guard suspicious]
+(no page was successfully read)
 
--- could not open (1) --
-- https://doi.org/10.1021/acsami.2c18011 -- HTTP 403 (paper page (the full text of a paper judged on the question))
-
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261213-075713-pyramid-geometry-great-pyramid-resonance/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261213-080752-pyramid-geometry-great-pyramid-resonance/journal.jsonl
