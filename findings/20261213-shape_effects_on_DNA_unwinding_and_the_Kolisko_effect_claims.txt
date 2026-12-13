@@ -1,10 +1,10 @@
 QUESTION: shape effects on DNA unwinding and the Kolisko effect claims
-run 20261213-075932-shape-effects-on-dna-unwinding-and-the-k -- 80 page(s) read (budget 80 / 25.0 min), depth 0, 455.5s, stopped by budget [brain=miko logic=True]
-REWARD 213.045 (verified 59, unverified 211, rejected 28, new domains 1, primary 76, contradictions resolved 0, dead ends 13, fetch fails 2, time -4.55, evidence value 34.7)
-SMART: 79 paper(s) read as their own source (0 more judged off the question, 129 recalled from memory), 1 paper page(s) opened at their own address; 0 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 34 evidence sentence(s) verified of which 25 measured; 0 number check(s) recomputed (0 did not fit); 11 ask(s) to the paper indexes (+13 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1098 fact(s) from 628 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna origami; 5 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
-OPENALEX: 11 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:cites 55 / 23.8 / 0.56; openalex:plain 24 / 10.6 / 0.26; pubmed:plain 1 / 0.3 / 0.77; the lesson moved an ask ahead of the plan's order 8 time(s)
-DAVID: Daat (the JEPA) has lived 18255 moment(s), 14840 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.88 over 1, papers 0.30 over 79; Hod turned back from 1 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 104 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.93, the vanilla twin 0.56, over 400 paper(s))
+run 20261213-080855-shape-effects-on-dna-unwinding-and-the-k -- 80 page(s) read (budget 80 / 25.0 min), depth 0, 447.4s, stopped by budget [brain=miko logic=True]
+REWARD 246.426 (verified 96, unverified 170, rejected 35, new domains 2, primary 78, contradictions resolved 0, dead ends 9, fetch fails 2, time -4.47, evidence value 40.9)
+SMART: 79 paper(s) read as their own source (0 more judged off the question, 153 recalled from memory), 1 paper page(s) opened at their own address; 0 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 38 evidence sentence(s) verified of which 25 measured; 0 number check(s) recomputed (0 did not fit); 4 ask(s) to the paper indexes (+16 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1098 fact(s) from 628 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna origami; 1 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
+OPENALEX: 0 ask(s) this run, limit 20, own key yes
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): crossref:experiment 59 / 22.1 / 0.33; openalex:controlled 11 / 8.6 / 0.37; pubmed:plain 2 / 8.3 / 0.78; pubmed:cites 8 / 1.9 / 0.43; the lesson moved an ask ahead of the plan's order 10 time(s)
+DAVID: Daat (the JEPA) has lived 18338 moment(s), 14919 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.55 over 1, papers 0.25 over 79; Hod turned back from 1 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 170 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.93, the vanilla twin 0.62, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 423 sentence(s) from 280 source(s), 50 independent group(s): 149 for, 36 against, 238 with no direction; strongest grade: replicated
@@ -269,35 +269,34 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 
 BACKGROUND (true to the page; no experiment in the sentence):
 Verified (passed the logic checks):
-- The pre-sensor 1 (PS1) hairpin is found in ring-shaped helicases of the AAA+ family (ATPases associated with a variety of cellular activities) of proteins and is implicated in DNA translocation during DNA unwinding of archaeal mini-chromosome maintenance (MCM) and superfamily 3 viral replicative helicases. [https://doi.org/10.1371/journal.pone.0082177]
-- To prevent detrimental chromosome re-replication, DNA loading of a double hexamer of the minichromosome maintenance (MCM) replicative helicase is temporally separated from DNA unwinding. [https://doi.org/10.1038/s41594-024-01280-z]
-- Upon S-phase transition in yeast, DNA unwinding is achieved in two steps: limited opening of the double helix and topological separation of the two DNA strands. [https://doi.org/10.1038/s41594-024-01280-z]
-- Increasing the level of covalent adducts beyond rb approximately 0.06 in the case of the (+)-BPDE enantiomer, leads to further unwinding and a minimum in the mobilities (corresponding to comigration of the nicked form and the covalently closed relaxed modified form) at rb 0.10 +/- 0.01; at still higher rb values, rewinding of the modified DNA in the opposite sense is observed. [https://doi.org/10.1093/nar/20.23.6167]
+- A ring-shaped helicase unwinds DNA during chromosome replication in all organisms. [https://doi.org/10.1038/s41467-020-17443-7]
+- However, the origin of slow DNA unwinding rates by replicative helicases and the mechanism by which other replication components increase helicase speed are unclear. [https://doi.org/10.1038/s41467-020-17443-7]
+- Data represent mean ± SD (n = 3). c CMG-catalyzed single-turnover unwinding of fork DNA containing a single biotin on the lagging-strand arm in the absence (black) and presence (green) of streptavidin (SA). [https://www.nature.com/articles/s41467-020-17443-7?error=cookies_not_supported&code=285fab08-2970-4e73-9003-017a07984f32]
+- Faithful replication of eukaryotic chromatin requires the CMG helicase to translocate directionally along single-stranded DNA (ssDNA) while unwinding double-stranded DNA (dsDNA) and navigating nucleosomes. [https://doi.org/10.1038/s41467-025-65232-x]
+- Here, using coarse-grained molecular dynamics simulations with ATP-driven conformational switching, we show that asymmetric rotational transitions among four distinct ssDNA-binding states enable CMG to achieve directional translocation and DNA unwinding. [https://doi.org/10.1038/s41467-025-65232-x]
+- We find here that CMG does hydrolyze ATPγS and couples it to DNA unwinding. [https://doi.org/10.1073/pnas.2119580119]
 
 From the pages, not yet verified:
-- We report here crystal structures of Deinococcus radiodurans UvrD (drUvrD) in complex with DNA in different nucleotide-free and bound states. [https://doi.org/10.1371/journal.pone.0077364]
-- These structures provide us with three distinct snapshots of drUvrD in action and for the first time trap a DNA helicase undergoing a large-scale spiral movement around duplexed DNA. [https://doi.org/10.1371/journal.pone.0077364]
-- RHSP bound both single- and double-stranded DNA with apparent equal affinity, forming an unusually stable complex. [https://doi.org/10.1093/nar/19.14.3943]
-- Electron microscopy illustrated that the RHSP-DNA complex consisted of large protein aggregates bound to DNA forming a highly condensed, aggregated DNA-protein complex. [https://doi.org/10.1093/nar/19.14.3943]
-- This is achieved by strongly controlled and regulated cellular processes such as DNA replication, -repair and -recombination. [http://tud.qucosa.de/id/qucosa%3A26170]
-- Each organism has to maintain the integrity of its genetic code, which is stored in its DNA. [http://tud.qucosa.de/id/qucosa%3A26170]
+- We show that a specific serine/threonine residue in the MCM3 subunit of CMG, which has been previously linked to phosphorylation-dependent control mechanisms of genomic DNA replication in human cells, is a conserved phosphorylation site for Chk1 and potentially other protein kinases. [https://doi.org/10.1016/j.jbc.2025.108408]
+- The CMG helicase is a crucial enzyme complex that plays a vital role in the replication of genomic DNA in eukaryotes. [https://doi.org/10.1016/j.jbc.2025.108408]
+- These findings imply that a conformational change is the rate-limiting step during CMG unwinding, not hydrolysis. [https://doi.org/10.1073/pnas.2119580119]
 
-KNOWLEDGE BASE: 1098 fact(s) from 628 source(s) kept between runs (0 new this run, 0 written to the file); 129 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 1098 fact(s) from 628 source(s) kept between runs (0 new this run, 0 written to the file); 153 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. The DNA unwinding reaction catalyzed by Rep protein is facilitated by an RHSP - DNA interaction -- https://doi.org/10.1093/nar/19.14.3943 [paper (openalex: shape dna unwinding), depth 0, 6 claim(s), 4 verified, guard suspicious]
-2. DNA Unwinding by Helicases Investigated on the Single Molecule Level -- http://tud.qucosa.de/id/qucosa%3A26170 [paper (openalex: shape dna unwinding), depth 0, 6 claim(s), 3 verified, guard suspicious]
-3. Light-scattering studies on supercoil unwinding -- https://doi.org/10.1042/bj1330209 [paper (openalex: shape dna unwinding), depth 0, 6 claim(s), 3 verified, guard suspicious]
-4. RecQ helicase translocates along single-stranded DNA with a moderate processivity and tight mechanochemical coupling -- https://doi.org/10.1073/pnas.1114468109 [paper (openalex: who cites Na Li), depth 0, 6 claim(s), 0 verified, guard suspicious]
-5. Noncovalent DNA Binding Drives DNA Alkylation by Leinamycin: Evidence That the Z,E-5-(Thiazol-4-yl)-penta-2,4-dienone Moiety of the Natural Product Serves as an Atypical DNA Intercalator -- https://doi.org/10.1021/ja2046149 [paper (openalex: who cites Rong Xu), depth 0, 6 claim(s), 0 verified, guard suspicious]
-6. The PS1 hairpin of Mcm3 is essential for viability and for DNA unwinding in vitro -- https://doi.org/10.1371/journal.pone.0082177 [paper (pubmed: shape dna unwinding), depth 0, 5 claim(s), 3 verified, guard suspicious]
-7. Structural and Mechanistic Insight into DNA Unwinding by Deinococcus radiodurans UvrD -- https://doi.org/10.1371/journal.pone.0077364 [paper (openalex: shape dna unwinding), depth 0, 5 claim(s), 1 verified, guard clean]
-8. Differences in unwinding of supercoiled DNA induced by the two enantiomers of anti-benzo[a]pyrene diol epoxide -- https://doi.org/10.1093/nar/20.23.6167 [paper (openalex: shape dna unwinding), depth 0, 5 claim(s), 3 verified, guard suspicious]
-9. Interaction of Dinuclear Ruthenium(II) Supramolecular Cylinders with DNA: Sequence‐Specific Binding, Unwinding, and Photocleavage -- https://doi.org/10.1002/chem.200801364 [paper (openalex: shape dna unwinding), depth 0, 5 claim(s), 1 verified, guard suspicious]
-10. Multiple Escherichia coli RecQ Helicase Monomers Cooperate to Unwind Long DNA Substrates: A fluorescence cross-correlation spectroscopy study -- https://doi.org/10.1074/jbc.m109.069286 [paper (openalex: shape dna unwinding), depth 0, 5 claim(s), 4 verified, guard suspicious]
+1. Duplex DNA engagement and RPA oppositely regulate the DNA-unwinding rate of CMG helicase | Nature CommunicationsClose bannerClose banner -- https://www.nature.com/articles/s41467-020-17443-7?error=cookies_not_supported&code=285fab08-2970-4e73-9003-017a07984f32 [paper page (the full text of a paper judged on the question), depth 0, 9 claim(s), 8 verified, guard suspicious]
+2. Duplex DNA engagement and RPA oppositely regulate the DNA-unwinding rate of CMG helicase -- https://doi.org/10.1038/s41467-020-17443-7 [paper (pubmed: shape dna unwinding), depth 0, 6 claim(s), 5 verified, guard suspicious]
+3. Role of the Excluded Strand in DNA Unwinding by Hexameric Helicases -- https://doi.org/10.1096/fasebj.31.1_supplement.592.1 [paper (crossref: shape dna unwinding experiment), depth 0, 6 claim(s), 0 verified, guard suspicious]
+4. Structure of HIRAN domain of human HLTF bound to duplex DNA provides structural basis for DNA unwinding to initiate replication fork regression -- https://doi.org/10.1093/jb/mvaa008 [paper (crossref: shape dna unwinding experiment), depth 0, 6 claim(s), 1 verified, guard suspicious]
+5. Mechanism of DNA unwinding by hexameric MCM8-9 in complex with HROB -- https://doi.org/10.21203/rs.3.rs-3054483/v1 [paper (pubmed: who cites Hazal B Kose), depth 0, 5 claim(s), 1 verified, guard suspicious]
+6. A conserved phosphorylation mechanism for regulating the interaction between the CMG replicative helicase and its forked DNA substrate -- https://doi.org/10.1016/j.jbc.2025.108408 [paper (pubmed: who cites Hazal B Kose), depth 0, 5 claim(s), 0 verified, guard suspicious]
+7. The replication protein of duck circovirus unwinds dsDNA in an ATP-driven and metal ion-dependent manner from 3' to 5' -- https://doi.org/10.3389/fvets.2025.1679348 [paper (pubmed: who cites Nina Y Yao), depth 0, 5 claim(s), 2 verified, guard suspicious]
+8. Supporting evidence for DNA shearing as a mechanism for origin unwinding in eukaryotes -- https://doi.org/10.1101/739557 [paper (crossref: shape dna unwinding experiment), depth 0, 5 claim(s), 3 verified, guard suspicious]
+9. DNA unwinding is the primary determinant of CRISPR-Cas9 activity -- https://doi.org/10.1101/205823 [paper (crossref: shape dna unwinding experiment), depth 0, 5 claim(s), 0 verified, guard suspicious]
+10. Repetitive DNA reeling by the Cascade-Cas3 complex in nucleotide unwinding steps -- https://doi.org/10.1101/207886 [paper (crossref: shape dna unwinding experiment), depth 0, 5 claim(s), 1 verified, guard suspicious]
 
 -- could not open (2) --
-- https://doi.org/10.1093/nar/19.14.3943 -- HTTP 403 (paper page (the full text of a paper judged on the question))
-- https://doi.org/10.1042/bj1330209 -- HTTP 403 (paper page (the full text of a paper judged on the question))
+- https://doi.org/10.1101/739557 -- HTTP 403 (paper page (the full text of a paper judged on the question))
+- https://doi.org/10.1042/bj20100612 -- HTTP 403 (paper page (the full text of a paper judged on the question))
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261213-075932-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261213-080855-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
