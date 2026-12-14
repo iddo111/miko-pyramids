@@ -1,14 +1,14 @@
 QUESTION: shape effects on DNA unwinding and the Kolisko effect claims
-run 20261214-233057-shape-effects-on-dna-unwinding-and-the-k -- 12 page(s) read (budget 80 / 25.0 min), depth 0, 61.1s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 27.189 (verified 11, unverified 20, rejected 5, new domains 2, primary 11, contradictions resolved 0, dead ends 2, fetch fails 0, time -0.61, evidence value 1.3)
-SMART: 11 paper(s) read as their own source (0 more judged off the question, 377 recalled from memory), 1 paper page(s) opened at their own address; 0 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 2 evidence sentence(s) verified of which 1 measured; 0 number check(s) recomputed (0 did not fit); 2 ask(s) to the paper indexes (+37 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1120 fact(s) from 628 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna origami
+run 20261214-233340-shape-effects-on-dna-unwinding-and-the-k -- 44 page(s) read (budget 80 / 25.0 min), depth 0, 256.4s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD 142.936 (verified 51, unverified 115, rejected 14, new domains 2, primary 41, contradictions resolved 0, dead ends 3, fetch fails 2, time -2.56, evidence value 24.7)
+SMART: 42 paper(s) read as their own source (0 more judged off the question, 387 recalled from memory), 2 paper page(s) opened at their own address; 0 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 21 evidence sentence(s) verified of which 12 measured; 0 number check(s) recomputed (0 did not fit); 10 ask(s) to the paper indexes (+38 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1121 fact(s) from 629 source(s), 1 new this run; asked the libraries with names learned from the papers: dna folding, dna origami; 3 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
 OPENALEX: 0 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): pubmed:plain 10 / 1.3 / 0.81; openalex:plain 1 / 0.0 / 0.27; pubmed:cites 1 / 0.0 / 0.47; the lesson moved an ask ahead of the plan's order 28 time(s)
-DAVID: Daat (the JEPA) has lived 20571 moment(s), 17605 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.95 over 1, papers 0.16 over 11; Hod turned back from 1 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 250 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.97, the vanilla twin 0.52, over 400 paper(s))
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): pubmed:cites 29 / 18.1 / 0.49; pubmed:plain 15 / 6.6 / 0.81; the lesson moved an ask ahead of the plan's order 28 time(s)
+DAVID: Daat (the JEPA) has lived 20618 moment(s), 17647 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.87 over 2, papers 0.36 over 42; Hod turned back from 1 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 344 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.96, the vanilla twin 0.52, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 423 sentence(s) from 280 source(s), 50 independent group(s): 149 for, 36 against, 238 with no direction; strongest grade: replicated
-- said, not measured: 199 sentence(s)
+- said, not measured: 200 sentence(s)
 - BELIEF that the claimed effect is real: 1.00 (start 0.50; 24 independent group(s) for, 10 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on physics is real: 0.95 (start 0.50; 7 independent group(s) for, 3 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on preservation is real: 0.94 (start 0.50; 4 independent group(s) for, 2 against; hand-set weights, a rule of thumb, not a meta-analysis)
@@ -269,29 +269,36 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 
 BACKGROUND (true to the page; no experiment in the sentence):
 Verified (passed the logic checks):
-- Using a combination of site-specific DNA footprinting, single-turnover unwinding assays, and unique fluorescence translocation monitoring, we have been able to quantify the binding distribution and the translocation orientation of Saccharolobus (formally Sulfolobus) solfataricus MCM on DNA. [https://doi.org/10.7554/eLife.46096]
-- UL9 protein and ICP8 encoded by the herpes simplex virus type 1 (HSV-1) were shown to catalyze a highly active, non-origin-dependent unwinding of DNA. [https://doi.org/10.1006/jmbi.1996.0287]
+- We probed the kinetics of individual ring-shaped T7 helicase molecules as they unwound double-stranded DNA (dsDNA) or translocated on single-stranded DNA (ssDNA). [https://doi.org/10.1016/j.cell.2007.04.038]
+- A crucial component of the human mitochondrial DNA replisome is the ring-shaped helicase TWINKLE-a phage T7-gene 4-like protein expressed in the nucleus and localized in the human mitochondria. [https://doi.org/10.1093/nar/gkw098]
+- In the eukaryotic replisome, DNA unwinding by the Cdc45-MCM-Go-Ichi-Ni-San (GINS) (CMG) helicase requires a hexameric ring-shaped ATPase named minichromosome maintenance (MCM), which spools single-stranded DNA through its central channel. [https://doi.org/10.1016/j.celrep.2019.07.104]
+- The size and shape of this helicase complex imply that the T-antigen dodecamer complex, assembled at the origin and active in the localized melting of duplex DNA, is subsequently also used to continue DNA unwinding bidirectionally. [https://doi.org/10.1128/JVI.66.2.804-815.1992]
+- Whether CMG translocation occurs on single- or double-stranded DNA and how ATP hydrolysis drives DNA unwinding remain open questions. [https://doi.org/10.1038/ncomms10708]
 
 From the pages, not yet verified:
-- The cell division cycle protein 45 (Cdc45) represents an essential replication factor that, together with the Mcm2-7 complex and the four subunits of GINS, forms the replicative DNA helicase in eukaryotes. [https://doi.org/10.1093/nar/gkt1217]
-- Collectively, our findings suggest that hCdc45 not only binds to but also slides on DNA with a 3'-5' polarity and, thereby acts as a molecular 'wedge' to initiate DNA strand displacement. [https://doi.org/10.1093/nar/gkt1217]
-- Our results show that both the DNA substrate and the C-terminal winged-helix (WH) domain influence the orientation but that translocation on DNA proceeds N-first. [https://doi.org/10.7554/eLife.46096]
-- When the binding of UL9 protein to double strand (ds) DNA containing ss tails was examined by shadowcasting methods, UL9 protein was seen bound to the ss tails or ss/ds junctions; addition of ATP led to its appearance internally along the ds segment. [https://doi.org/10.1006/jmbi.1996.0287]
-- The sequence specificity and programmability of DNA binding and cleavage have enabled widespread applications of CRISPR-Cas12a in genetic engineering. [https://doi.org/10.1038/s41467-025-57703-y]
-- As an RNA-guided CRISPR endonuclease, Cas12a engages a 20-base pair (bp) DNA segment by forming a three-stranded R-loop structure in which the guide RNA hybridizes to the DNA target. [https://doi.org/10.1038/s41467-025-57703-y]
+- The Cdc45-MCM-GINS (CMG) helicase unwinds DNA during the elongation step of eukaryotic genome duplication and this process depends on the MCM ATPase function. [https://doi.org/10.1038/ncomms10708]
+- These observations reveal a fundamental difference between the mechanisms of ring-shaped and nonring-shaped helicases. [https://doi.org/10.1016/j.cell.2007.04.038]
+- Our previous studies showed that despite being a helicase, TWINKLE has unique DNA annealing activity. [https://doi.org/10.1093/nar/gkw098]
+- We imaged ATP-hydrolysis-driven translocation of the CMG using cryo-electron microscopy (cryo-EM) and found that the six MCM subunits engage DNA using four neighboring protomers at a time, with ATP binding promoting DNA engagement. [https://doi.org/10.1016/j.celrep.2019.07.104]
+- The role of simian virus 40 (SV40) large tumor antigen (T antigen) as a DNA helicase at the replication fork was studied. [https://doi.org/10.1128/JVI.66.2.804-815.1992]
+- We found that T7 helicase does in fact unwind dsDNA in the presence of ATP and that the unwinding rate is even faster than that with dTTP. [https://doi.org/10.1038/nature10409]
 
-KNOWLEDGE BASE: 1120 fact(s) from 628 source(s) kept between runs (0 new this run, 0 written to the file); 377 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 1121 fact(s) from 629 source(s) kept between runs (1 new this run, 1 written to the file); 387 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Switching from single-stranded to double-stranded DNA limits the unwinding processivity of ring-shaped T7 DNA helicase -- https://doi.org/10.1093/nar/gkt133 [paper (pubmed: shape dna unwinding), depth 0, 6 claim(s), 3 verified, guard suspicious]
-2. Dynamic basis of supercoiling-dependent DNA interrogation by Cas12a via R-loop intermediates -- https://doi.org/10.1038/s41467-025-57703-y [paper (pubmed: shape dna unwinding), depth 0, 5 claim(s), 2 verified, guard suspicious]
-3. DnaB drives DNA branch migration and dislodges proteins while encircling two DNA strands -- https://doi.org/10.1016/s1097-2765(02)00642-1 [paper (pubmed: shape dna unwinding), depth 0, 5 claim(s), 1 verified, guard suspicious]
-4. First passage time study of DNA strand displacement -- https://doi.org/10.1016/j.bpj.2021.01.043 [paper (pubmed: who cites Chenyang Mi), depth 0, 4 claim(s), 0 verified, guard suspicious]
-5. DNA binding properties of human Cdc45 suggest a function as molecular wedge for DNA unwinding -- https://doi.org/10.1093/nar/gkt1217 [paper (openalex: shape dna unwinding), depth 0, 3 claim(s), 0 verified, guard suspicious]
-6. Amidst multiple binding orientations on fork DNA, Saccharolobus MCM helicase proceeds N-first for unwinding -- https://doi.org/10.7554/eLife.46096 [paper (pubmed: shape dna unwinding), depth 0, 3 claim(s), 1 verified, guard suspicious]
-7. Visualization of the unwinding of long DNA chains by the herpes simplex virus type 1 UL9 protein and ICP8 -- https://doi.org/10.1006/jmbi.1996.0287 [paper (pubmed: shape dna unwinding), depth 0, 3 claim(s), 2 verified, guard suspicious]
-8. Strand displacement DNA synthesis by DNA polymerase gp90 exo- of Pseudomonas aeruginosa phage 1 -- https://doi.org/10.1016/j.biochi.2019.12.013 [paper (pubmed: shape dna unwinding), depth 0, 3 claim(s), 1 verified, guard suspicious]
-9. T7 DNA helicase: a molecular motor that processively and unidirectionally translocates along single-stranded DNA -- https://doi.org/10.1016/s0022-2836(02)00733-7 [paper (pubmed: shape dna unwinding), depth 0, 3 claim(s), 1 verified, guard suspicious]
-10. Perpetuating the double helix: molecular machines at eukaryotic DNA replication origins -- https://doi.org/10.1002/bies.10370 [paper (pubmed: shape dna unwinding), depth 0, 1 claim(s), 0 verified, guard suspicious]
+1. Regulation of Pfh1 helicase activity by nucleic acid interactions and mitochondrial SSB -- https://doi.org/10.1073/pnas.2602528123 [paper (pubmed: who cites Daniel S Johnson), depth 0, 6 claim(s), 3 verified, guard suspicious]
+2. Single-molecule studies reveal dynamics of DNA unwinding by the ring-shaped T7 helicase -- https://doi.org/10.1016/j.cell.2007.04.038 [paper (pubmed: shape dna unwinding), depth 0, 5 claim(s), 2 verified, guard suspicious]
+3. Homologous DNA strand exchange activity of the human mitochondrial DNA helicase TWINKLE -- https://doi.org/10.1093/nar/gkw098 [paper (pubmed: shape dna unwinding), depth 0, 5 claim(s), 3 verified, guard suspicious]
+4. Cryo-EM structures of the eukaryotic replicative helicase bound to a translocation substrate -- https://doi.org/10.1038/ncomms10708 [paper (pubmed: shape dna unwinding), depth 0, 5 claim(s), 2 verified, guard suspicious]
+5. Structure of the Cpf1 endonuclease R-loop complex after target DNA cleavage -- https://doi.org/10.1038/nature22398 [paper (pubmed: shape dna unwinding), depth 0, 5 claim(s), 1 verified, guard suspicious]
+6. DnaB helicase activity is modulated by DNA geometry and force -- https://doi.org/10.1016/j.bpj.2010.07.039 [paper (pubmed: shape dna unwinding), depth 0, 5 claim(s), 3 verified, guard suspicious]
+7. Mechanochemical coupling and bi-phasic force-velocity dependence in the ultra-fast ring ATPase SpoIIIE -- https://doi.org/10.7554/eLife.32354 [paper (pubmed: shape dna unwinding), depth 0, 5 claim(s), 1 verified, guard suspicious]
+8. G-quadruplex-induced instability during leading-strand replication -- https://doi.org/10.1038/emboj.2011.316 [paper (pubmed: shape dna unwinding), depth 0, 5 claim(s), 0 verified, guard suspicious]
+9. Induction and subsequent repair of DNA damage by fast neutrons in cultured mammalian cells -- https://pubmed.ncbi.nlm.nih.gov/3588839/ [paper (pubmed: shape dna unwinding), depth 0, 5 claim(s), 1 verified, guard suspicious]
+10. Structural and dynamic basis of DNA capture and translocation by mitochondrial Twinkle helicase -- https://doi.org/10.1093/nar/gkac1089 [paper (pubmed: who cites Bo Sun), depth 0, 5 claim(s), 1 verified, guard suspicious]
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261214-233057-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
+-- could not open (2) --
+- https://doi.org/10.1101/2024.10.09.617451 -- HTTP 429 (paper page (the full text of a paper judged on the question))
+- https://doi.org/10.1021/jacs.3c04970 -- HTTP 403 (paper page (the full text of a paper judged on the question))
+
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261214-233340-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
