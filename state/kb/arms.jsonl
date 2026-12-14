@@ -2908,3 +2908,6 @@
 {"arm": "openalex:experiment", "n": 2, "qkey": "energy pyramid", "sum": 0.0, "t": "2026-12-15 00:03:51"}
 {"arm": "openalex:measurement", "n": 2, "qkey": "energy pyramid", "sum": 0.0, "t": "2026-12-15 00:03:51"}
 {"arm": "openalex:replication", "n": 7, "qkey": "energy pyramid", "sum": 0.9, "t": "2026-12-15 00:03:51"}
+{"arm": "crossref:experiment", "n": 1, "qkey": "golden mean pyramid shape torsion", "sum": 2.0, "t": "2026-12-15 00:04:38"}
+{"arm": "epmc:plain", "n": 3, "qkey": "golden mean pyramid shape torsion", "sum": 1.6, "t": "2026-12-15 00:04:38"}
+{"arm": "openalex:learned", "n": 1, "qkey": "golden mean pyramid shape torsion", "sum": 0.0, "t": "2026-12-15 00:04:38"}
