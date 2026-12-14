@@ -2905,3 +2905,6 @@
 {"arm": "openalex:measurement", "n": 3, "qkey": "energy pyramid", "sum": 0.3, "t": "2026-12-15 00:00:41"}
 {"arm": "openalex:no effect", "n": 5, "qkey": "energy pyramid", "sum": 0.0, "t": "2026-12-15 00:00:41"}
 {"arm": "crossref:titles", "n": 1, "qkey": "energy power pyramid", "sum": 0.0, "t": "2026-12-15 00:01:47"}
+{"arm": "openalex:experiment", "n": 2, "qkey": "energy pyramid", "sum": 0.0, "t": "2026-12-15 00:03:51"}
+{"arm": "openalex:measurement", "n": 2, "qkey": "energy pyramid", "sum": 0.0, "t": "2026-12-15 00:03:51"}
+{"arm": "openalex:replication", "n": 7, "qkey": "energy pyramid", "sum": 0.9, "t": "2026-12-15 00:03:51"}
