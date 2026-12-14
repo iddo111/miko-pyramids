@@ -1,14 +1,14 @@
 QUESTION: pyramid energy pyramid power experiments history and criticism
-run 20261214-234414-pyramid-energy-pyramid-power-experiments -- 15 page(s) read (budget 80 / 25.0 min), depth 0, 88.9s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 24.911 (verified 3, unverified 34, rejected 1, new domains 2, primary 14, contradictions resolved 0, dead ends 6, fetch fails 0, time -0.89, evidence value 0.9)
-SMART: 14 paper(s) read as their own source (0 more judged off the question, 197 recalled from memory), 1 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 1, dead road: 0); 3 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+38 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1123 fact(s) from 629 source(s), 0 new this run; asked the libraries with names learned from the papers: pyramidal structure, potential power; asked the title lists with a name from one measured paper: pyramidal structures, flat pyramid
+run 20261214-234716-pyramid-energy-pyramid-power-experiments -- 13 page(s) read (budget 80 / 25.0 min), depth 0, 75.8s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD 11.642 (verified 1, unverified 19, rejected 1, new domains 1, primary 9, contradictions resolved 0, dead ends 8, fetch fails 1, time -0.76, evidence value 1.0)
+SMART: 12 paper(s) read as their own source (0 more judged off the question, 199 recalled from memory), 1 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 1, dead road: 0); 1 evidence sentence(s) verified of which 1 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+39 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1123 fact(s) from 629 source(s), 0 new this run; asked the libraries with names learned from the papers: pyramidal structure, potential power; asked the title lists with a name from one measured paper: pyramidal structures, flat pyramid
 OPENALEX: 0 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:measurement 7 / 0.9 / 0.20; crossref:titles 1 / 0.0 / 0.00; openalex:blind 7 / 0.0 / 0.20; the lesson moved an ask ahead of the plan's order 29 time(s)
-DAVID: Daat (the JEPA) has lived 20679 moment(s), 17702 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.72 over 1, papers 0.06 over 14; Hod turned back from 4 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 92 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.96, the vanilla twin 0.49, over 400 paper(s))
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:measurement 11 / 1.0 / 0.19; crossref:titles 1 / 0.0 / 0.00; openalex:replication 1 / 0.0 / 0.20; the lesson moved an ask ahead of the plan's order 29 time(s)
+DAVID: Daat (the JEPA) has lived 20693 moment(s), 17714 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.72 over 1, papers 0.08 over 12; Hod turned back from 4 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 87 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.96, the vanilla twin 0.50, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 108 sentence(s) from 38 source(s), 22 independent group(s): 63 for, 8 against, 37 with no direction; strongest grade: controlled
-- said, not measured: 54 sentence(s)
+- said, not measured: 52 sentence(s)
 - BELIEF that the claimed effect is real: 0.97 (start 0.50; 8 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on biosensor is real: 0.80 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on physics is real: 0.71 (start 0.50; 1 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
@@ -137,24 +137,28 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 
 BACKGROUND (true to the page; no experiment in the sentence):
 No sentence I read passed the logic checks -- from the pages, NOT verified:
-- In this article I, along with my Egyptian and American colleagues, describe two skeletons of dwarfs that date to 2700-2184 BCE and were unearthed from a funerary complex near the Great Pyramids in Giza. [https://doi.org/10.1002/ajmg.a.34038]
-- This paper is based on a curious set of consciousness experiments at the Pyramid Valley International in India by Anil Sinha, an engineer and consciousness researcher. [https://doi.org/10.69573/jqsc.2023.1.1.31.96-117]
-- Dr. Amit Goswami, Ph.D., who is a quantum physicist and consciousness researcher of global eminence, decided to take interest in the data produced in these experiments and examine them in the light of the current state of development of quantum physics. [https://doi.org/10.69573/jqsc.2023.1.1.31.96-117]
-- This paper proposes a hybrid model for the construction of the Great Pyramid of Giza. [https://doi.org/10.5281/zenodo.19951008]
-- In 1998-1999, Prahalad and colleagues introduced the base/bottom of the pyramid (BOP) concept in an article and a working paper. [https://doi.org/10.1177/0007650312474928]
+- Through integrated analysis of architectural geometry, stellar alignments, and metrological systems, the research proposes a coherent origin for the Great Pyramid’s Descending Passage rooted in pre‑dynastic observational practices. [https://doi.org/10.5281/zenodo.22009808]
+- The Cross in the Pyramid investigates whether the geometry associated with the cross can provide a practical key to understanding aspects of the Great Pyramid's design and astronomical orientation. [https://doi.org/10.5281/zenodo.24974897]
+- The mathematical constant Pi (π) appears to have been programmed into The Great Pyramid of Giza with a value of 3.1419. [https://ir.uitm.edu.my/id/eprint/143935/1/143935.pdf]
+- To build the Giza Pyramid, Pi and the Golden Ratio Phi were employed to determine its proportions. [https://ir.uitm.edu.my/id/eprint/143935/1/143935.pdf]
+- We will demonstrate that the gravitational characteristics of the Earth conducive to the emergence of life as we know it, appear indisputably in the dimensions of the Great Pyramid of Giza and that these same dimensions are linked to a very simple, unique, and magnificent equation. [https://vixra.org/pdf/2109.0009v1.pdf]
+- Measurements in meters taken from known and prominent features of the Great Pyramid of Giza, when placed in a rational order based on the orientation and common understanding of its existing passage systems, yield the numbers in the speed of light given in meters per second in a vacuum: 299,792,458. [https://doi.org/10.4236/ad.2024.122008]
 
-KNOWLEDGE BASE: 1123 fact(s) from 629 source(s) kept between runs (0 new this run, 0 written to the file); 197 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 1123 fact(s) from 629 source(s) kept between runs (0 new this run, 0 written to the file); 199 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Pyramidical Model of Schizophrenia -- https://doi.org/10.1093/schbul/16.3.537 [paper (openalex: great pyramid blind), depth 0, 5 claim(s), 0 verified, guard suspicious]
-2. The Great Pyramid of Giza as a Scaled Geodetic-Celestial Model of the Awash River System (Revised Edition) -- https://doi.org/10.5281/zenodo.17665900 [paper (openalex: great pyramid blind), depth 0, 5 claim(s), 0 verified, guard suspicious]
-3. The ancient Egyptian dwarfs of the pyramids: The high official and the female worker -- https://doi.org/10.1002/ajmg.a.34038 [paper (openalex: great pyramid blind), depth 0, 5 claim(s), 0 verified, guard suspicious]
-4. Geometric Analysis of the Great Pyramid: Jelitto's Model Revisited -- https://doi.org/10.6084/m9.figshare.30973153 [paper (openalex: great pyramid measurement), depth 0, 5 claim(s), 1 verified, guard suspicious]
-5. RADIONICS, SACRED GEOMETRY OF PYRAMID AND QUANTUM SCIENCE -- https://doi.org/10.69573/jqsc.2023.1.1.31.96-117 [paper (openalex: pyramid power measurement), depth 0, 4 claim(s), 0 verified, guard suspicious]
-6. Reviewing a Decade of Research on the “Base/Bottom of the Pyramid” (BOP) Concept -- https://doi.org/10.1177/0007650312474928 [paper (openalex: pyramid power measurement), depth 0, 4 claim(s), 0 verified, guard suspicious]
-7. Great Pyramid Geometry Encodes Pi and Phi Ratios — E8 Intelligence Research -- https://doi.org/10.5281/zenodo.23490553 [paper (openalex: great pyramid measurement), depth 0, 4 claim(s), 1 verified, guard suspicious]
-8. A Hybrid Construction Model for the Great Pyramid of Giza: Quarried Lower Courses, Cast-in-Place Upper Courses A Preliminary Hypothesis -- https://doi.org/10.5281/zenodo.19951008 [paper (openalex: great pyramid blind), depth 0, 3 claim(s), 0 verified, guard suspicious]
-9. Do the Pyramids Show Continental Drift? -- https://doi.org/10.1126/science.179.4076.892 [paper (openalex: great pyramid measurement), depth 0, 3 claim(s), 1 verified, guard suspicious]
-10. The Pyramid for Ascension Hypothesis: Flight from Earth to the Sky Through the Wedjat Sensorium — Pyramid Texts, Utterance 467 -- https://doi.org/10.5281/zenodo.24337708 [paper (openalex: great pyramid blind), depth 0, 0 claim(s), 0 verified, guard suspicious]
+1. THE CROSS IN THE PYRAMID -- https://doi.org/10.5281/zenodo.24974897 [paper (openalex: great pyramid replication), depth 0, 5 claim(s), 0 verified, guard suspicious]
+2. Relation between Pi, PHI, The Great Pyramid of Giza and square based pyramid -- https://ir.uitm.edu.my/id/eprint/143935/1/143935.pdf [paper (openalex: great pyramid measurement), depth 0, 5 claim(s), 0 verified, guard suspicious]
+3. A NEOLITHIC ASTRONOMICAL INSTRUMENT AND THE ORIGINS OF THE GREAT PYRAMID'S DESCENDING PASSAGE -- https://doi.org/10.5281/zenodo.22009808 [paper (openalex: great pyramid measurement), depth 0, 4 claim(s), 1 verified, guard suspicious]
+4. The Speed of Light Numbers Revealed by the Length in Meters of the Great Pyramid Chambers and Passage Systems -- https://doi.org/10.4236/ad.2024.122008 [paper (openalex: great pyramid measurement), depth 0, 4 claim(s), 0 verified, guard suspicious]
+5. The EQUATION Earth Gravity & the Great Pyramid of Giza -- https://vixra.org/pdf/2109.0009v1.pdf [paper (openalex: great pyramid measurement), depth 0, 3 claim(s), 0 verified, guard suspicious]
+6. What would be the exact dimensions of the Great Pyramid of Giza if only the meter unit of measurement had been used during its construction? -- https://doi.org/10.5281/zenodo.18148567 [paper (openalex: great pyramid measurement), depth 0, 0 claim(s), 0 verified, guard suspicious]
+7. The Pyramids And Temples Of Gizeh -- https://assets.cambridge.org/97811080/65726/copyright/9781108065726_copyright_info.pdf [paper (openalex: great pyramid measurement), depth 0, 0 claim(s), 0 verified, guard suspicious]
+8. The Great Pyramid at Giza is a 60-degree Pyramid According to Early Authors' Writings -- https://doi.org/10.21608/mjthr.2022.128449.1032 [paper (openalex: great pyramid measurement), depth 0, 0 claim(s), 0 verified, guard suspicious]
+9. Pyramids and their Purpose II. The Pyramid of Khufu (The Great Pyramid) -- https://doi.org/10.1017/s0003598x00010218 [paper (openalex: great pyramid measurement), depth 0, 0 claim(s), 0 verified, guard suspicious]
+10. The Great Pyramid as a Galactic Calendar: An Equatorial–Galactic Geometric Model for Julian Year 2281.0 -- https://doi.org/10.5281/zenodo.21322082 [paper (openalex: great pyramid measurement), depth 0, 0 claim(s), 0 verified, guard suspicious]
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261214-234414-pyramid-energy-pyramid-power-experiments/journal.jsonl
+-- could not open (1) --
+- https://doi.org/10.5281/zenodo.22009808 -- The read operation timed out (paper page (the full text of a paper judged on the question))
+
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261214-234716-pyramid-energy-pyramid-power-experiments/journal.jsonl
