@@ -1,16 +1,19 @@
 QUESTION: Russian pyramids Golod experiments claims and evidence
-run 20261214-204056-russian-pyramids-golod-experiments-claim -- 0 page(s) read (budget 80 / 25.0 min), depth 0, 6.3s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD -0.063 (verified 0, unverified 0, rejected 0, new domains 0, primary 0, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.06)
-SMART: 0 paper(s) read as their own source (0 more judged off the question, 22 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 1, dead road: 0); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+18 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1105 fact(s) from 627 source(s), 0 new this run; asked the title lists with a name from one measured paper: pyramid structure, russian far
-OPENALEX: 0 ask(s) this run, limit 20, own key yes
-DAVID: Daat (the JEPA) has lived 20850 moment(s), 17109 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): none sensed; Hod turned back from 3 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 26 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.94, the vanilla twin 0.58, over 400 paper(s))
+run 20261214-205027-russian-pyramids-golod-experiments-claim -- 27 page(s) read (budget 80 / 25.0 min), depth 0, 303.4s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD 73.166 (verified 19, unverified 81, rejected 11, new domains 2, primary 22, contradictions resolved 0, dead ends 4, fetch fails 1, time -3.03, evidence value 15.7)
+SMART: 24 paper(s) read as their own source (1 more judged off the question, 19 recalled from memory), 3 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 1, dead road: 0); 19 evidence sentence(s) verified of which 10 measured; 0 number check(s) recomputed (0 did not fit); 25 ask(s) to the paper indexes (+3 answered from today's cache, 5 skipped: the index was out of budget); knowledge base: 1104 fact(s) from 626 source(s), 0 new this run; asked the title lists with a name from one measured paper: pyramid structure, russian far; 2 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
+OPENALEX: 20 ask(s) this run, limit 20, own key yes
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:replication 2 / 8.6 / 0.20; openalex:controlled 3 / 3.0 / 0.38; openalex:seed-file 1 / 1.6 / 1.23; openalex:cites 12 / 1.3 / 0.58; openalex:blind 3 / 0.6 / 0.20; openalex:plain 5 / 0.6 / 0.28; openalex:measurement 1 / 0.0 / 0.20; openalex:no effect 1 / 0.0 / 0.24; the lesson moved an ask ahead of the plan's order 19 time(s)
+DAVID: Daat (the JEPA) has lived 20031 moment(s), 17136 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.83 over 3, papers 0.32 over 25; Hod turned back from 6 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 29 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.94, the vanilla twin 0.55, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
-- measured: 18 sentence(s) from 8 source(s), 7 independent group(s): 7 for, 5 against, 6 with no direction; strongest grade: replicated
-- said, not measured: 15 sentence(s)
+- measured: 19 sentence(s) from 9 source(s), 7 independent group(s): 8 for, 5 against, 6 with no direction; strongest grade: replicated
+- said, not measured: 16 sentence(s)
 - BELIEF that the claimed effect is real: 0.12 (start 0.50; 1 independent group(s) for, 2 against; hand-set weights, a rule of thumb, not a meta-analysis)
+- BELIEF that the claimed effect on biosensor is real: 0.60 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on preservation is real: 0.60 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - replication (for): one source only (William Jarhult): not replicated
+- replication (for, on biosensor): one source only (Osamu Takagi): not replicated
 - replication (for, on preservation): one source only (Nikolay N. Nityagovsky): not replicated
 - replication (against): 2 independent groups measured it: Giulia Caneva; Pyramid power - Wikipedia
 - contradiction: Nikolay N. Nityagovsky (2024) [uncontrolled, for] against Giulia Caneva (2020) [controlled, against]
@@ -21,13 +24,15 @@ SUGYA (every claim, who says it, what is asked against it, what stands)
 S1 מימרא: Giulia Caneva et al. 2020 [controlled | says there is none]
    - The colonisation of stone by different organisms often leaves biodeterioration patterns (BPs) on the surfaces even if their presence is no longer detectable. [controlled | against the claim | Giulia Caneva et al. 2020, Roma Tre University, funder: Università degli Studi Roma Tre] [https://doi.org/10.3390/su12031132]
    קושיא: S3 Nikolay N. Nityagovsky et al. 2024 measured the opposite [uncontrolled]: “Based on the number of 16S ASVs, samples affected by P. viticola are characterized by a reduced richness of the bacterial community compared to healthy samples…”
-   קושיא: S4 William Jarhult et al. 2013 measured the opposite [uncontrolled]: “The results revealed that the organizations had applied the five concepts when entering the BOP market segment in ways that resulted in some similarities and s…”
+   קושיא: S4 Osamu Takagi et al. 2022 measured the opposite [uncontrolled]: “As a result of analyzing the concentration of volatile components emitted from the biosensors, we demonstrated the existence of pyramid power near the PS apex…”
+   קושיא: S5 William Jarhult et al. 2013 measured the opposite [uncontrolled]: “The results revealed that the organizations had applied the five concepts when entering the BOP market segment in ways that resulted in some similarities and s…”
    תניא נמי הכי: S2 Pyramid power - Wikipedia (nobody is named) [controlled]
    => מסקנא (no effect stands)
 S2 מימרא: Pyramid power - Wikipedia (nobody is named) [controlled | says there is none]
    - With control protocols in place, there was no significant difference between items in pyramids and items outside. [controlled | not significant | against the claim] [https://en.wikipedia.org/wiki/Pyramid_power]
    קושיא: S3 Nikolay N. Nityagovsky et al. 2024 measured the opposite [uncontrolled]: “Based on the number of 16S ASVs, samples affected by P. viticola are characterized by a reduced richness of the bacterial community compared to healthy samples…”
-   קושיא: S4 William Jarhult et al. 2013 measured the opposite [uncontrolled]: “The results revealed that the organizations had applied the five concepts when entering the BOP market segment in ways that resulted in some similarities and s…”
+   קושיא: S4 Osamu Takagi et al. 2022 measured the opposite [uncontrolled]: “As a result of analyzing the concentration of volatile components emitted from the biosensors, we demonstrated the existence of pyramid power near the PS apex…”
+   קושיא: S5 William Jarhult et al. 2013 measured the opposite [uncontrolled]: “The results revealed that the organizations had applied the five concepts when entering the BOP market segment in ways that resulted in some similarities and s…”
    קושיות קלות: secondhand: the page does not name who ran the test
    תניא נמי הכי: S1 Giulia Caneva et al. 2020 [controlled]
    => מסקנא (no effect stands)
@@ -44,7 +49,17 @@ S3 מימרא: Nikolay N. Nityagovsky et al. 2024 [uncontrolled | says there is 
    קושיות קלות: not named: temperature, humidity, airflow, container material, blind assessment, control group
    כלל ופרט: the claim is general; what was measured is preservation only
    => תיובתא (a named party measured the opposite with a control (S1))
-S4 מימרא: William Jarhult et al. 2013 [uncontrolled | says there is an effect]
+S4 מימרא: Osamu Takagi et al. 2022 [uncontrolled | says there is an effect | on biosensor]
+   - As a result of analyzing the concentration of volatile components emitted from the biosensors, we demonstrated the existence of pyramid power near the PS apex and discovered that the PS has the function of converting the unexplained energy of the meditator test subject. [uncontrolled | supports the claim | Osamu Takagi et al. 2022] [https://doi.org/10.4236/ns.2022.146025]
+   קושיא: no control: nothing was measured beside it under the same conditions
+   קושיא: no control of another shape with the same volume: the result may belong to any enclosure, not to this shape
+   קושיא: one source only: nobody else measured it
+   קושיא (קל וחומר): S1 Giulia Caneva et al. 2020 measured the opposite [controlled]: “The colonisation of stone by different organisms often leaves biodeterioration patterns (BPs) on the surfaces even if their presence is no longer detectable.”
+   קושיא (קל וחומר): S2 Pyramid power - Wikipedia (nobody is named) measured the opposite [controlled]: “With control protocols in place, there was no significant difference between items in pyramids and items outside.”
+   קושיות קלות: not named: temperature, humidity / airflow, a control point away from the object, blind analysis, control group, blinding (expectation); the number of samples is not given in what was read
+   כלל ופרט: the claim is general; what was measured is biosensor only
+   => תיובתא (a named party measured the opposite with a control (S1))
+S5 מימרא: William Jarhult et al. 2013 [uncontrolled | says there is an effect]
    - The results revealed that the organizations had applied the five concepts when entering the BOP market segment in ways that resulted in some similarities and some differences. [uncontrolled | supports the claim | not peer reviewed | William Jarhult et al. 2013, Linnaeus University] [http://urn.kb.se/resolve?urn=urn:nbn:se:lnu:diva-26746]
    קושיא: no control: nothing was measured beside it under the same conditions
    קושיא: one source only: nobody else measured it
@@ -52,28 +67,21 @@ S4 מימרא: William Jarhult et al. 2013 [uncontrolled | says there is an effe
    קושיא (קל וחומר): S2 Pyramid power - Wikipedia (nobody is named) measured the opposite [controlled]: “With control protocols in place, there was no significant difference between items in pyramids and items outside.”
    קושיות קלות: not named: control group, blinding (expectation), random assignment; the number of samples is not given in what was read; not peer reviewed
    => תיובתא (a named party measured the opposite with a control (S1))
-S5 מימרא: A.V. Ashikhmin 2021 [anecdote | says there is an effect]
+S6 מימרא: A.V. Ashikhmin 2021 [anecdote | says there is an effect]
    - Since the documentary basis, related to the activities of the prince, is stored in various Russian scientific and archival institutions, the article attempts to give a general description of some documents from the founds of the Russian State Historical Archive, revealing the significance of A.N. Golitsyn outside his activities as the chief of the postal department, Chief Prosecutor of the Holy Synod and Minister of Public Education. [anecdote | supports the claim | A.V. Ashikhmin 2021] [https://doi.org/10.22281/2413-9912-2021-05-03-07-15]
    קושיא: said, not measured: no test and no number in the sentence
    קושיא (קל וחומר): S1 Giulia Caneva et al. 2020 measured the opposite [controlled]: “The colonisation of stone by different organisms often leaves biodeterioration patterns (BPs) on the surfaces even if their presence is no longer detectable.”
    קושיא (קל וחומר): S2 Pyramid power - Wikipedia (nobody is named) measured the opposite [controlled]: “With control protocols in place, there was no significant difference between items in pyramids and items outside.”
-   קושיא: S6 Edward H. Adelson et al. 1987 says the opposite
-   קושיא: S7 Sam Osmanagich 2025 says the opposite
+   קושיא: S7 Edward H. Adelson et al. 1987 says the opposite
    => תיובתא (a named party measured the opposite with a control (S1))
-S6 מימרא: Edward H. Adelson et al. 1987 [anecdote | says there is none]
+S7 מימרא: Edward H. Adelson et al. 1987 [anecdote | says there is none]
    - Unlike ordinary pyramids, there is no increase in the number of samples needed to represent an image, and the sampling functions are identical to the basis functions. [anecdote | against the claim | Edward H. Adelson et al. 1987] [https://doi.org/10.1364/oam.1987.wl6]
    קושיא: said, not measured: no test and no number in the sentence
    קושיא (קל וחומר): S3 Nikolay N. Nityagovsky et al. 2024 measured the opposite [uncontrolled]: “Based on the number of 16S ASVs, samples affected by P. viticola are characterized by a reduced richness of the bacterial community compared to healthy samples…”
-   קושיא (קל וחומר): S4 William Jarhult et al. 2013 measured the opposite [uncontrolled]: “The results revealed that the organizations had applied the five concepts when entering the BOP market segment in ways that resulted in some similarities and s…”
-   קושיא: S5 A.V. Ashikhmin 2021 says the opposite
-   => תיקו (open: not measured; S3 measured the opposite; S4 measured the opposite)
-S7 מימרא: Sam Osmanagich 2025 [anecdote | says there is none]
-   - Furthermore, we contrast the transparent, field-based research efforts of supporters with the unsubstantiated public discreditation campaigns waged by opponents. [anecdote | against the claim | Sam Osmanagich 2025] [https://doi.org/10.33140/psi.03.02.01]
-   קושיא: said, not measured: no test and no number in the sentence
-   קושיא (קל וחומר): S3 Nikolay N. Nityagovsky et al. 2024 measured the opposite [uncontrolled]: “Based on the number of 16S ASVs, samples affected by P. viticola are characterized by a reduced richness of the bacterial community compared to healthy samples…”
-   קושיא (קל וחומר): S4 William Jarhult et al. 2013 measured the opposite [uncontrolled]: “The results revealed that the organizations had applied the five concepts when entering the BOP market segment in ways that resulted in some similarities and s…”
-   קושיא: S5 A.V. Ashikhmin 2021 says the opposite
-   => תיקו (open: not measured; S3 measured the opposite; S4 measured the opposite)
+   קושיא (קל וחומר): S4 Osamu Takagi et al. 2022 measured the opposite [uncontrolled]: “As a result of analyzing the concentration of volatile components emitted from the biosensors, we demonstrated the existence of pyramid power near the PS apex…”
+   קושיא (קל וחומר): S5 William Jarhult et al. 2013 measured the opposite [uncontrolled]: “The results revealed that the organizations had applied the five concepts when entering the BOP market segment in ways that resulted in some similarities and s…”
+   קושיא: S6 A.V. Ashikhmin 2021 says the opposite
+   => תיקו (open: not measured; S3 measured the opposite; S4 measured the opposite; S5 measured the opposite)
 המוציא מחברו עליו הראיה: no claim of an effect stands here yet; what is missing: a control measured beside it; a same-volume control of another shape; a result that survives the correction for many tests; the same result from an independent group
 
 MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against):
@@ -87,9 +95,30 @@ MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against)
 COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - The value of both top holding companies and their subsidiaries fall (rise) around the time of key legislative events suggesting a higher (lower) likelihood that PUHCA would be enacted, supporting the hypothesis that public shareholders benefited from the presence of a controlling shareholder. [theory | Paul G. Mahoney 2010] [https://doi.org/10.2139/ssrn.1687307]
 
-KNOWLEDGE BASE: 1105 fact(s) from 627 source(s) kept between runs (0 new this run, 0 written to the file); 22 paper(s) were already read for this question and were recalled, not read again.
+BACKGROUND (true to the page; no experiment in the sentence):
+No sentence I read passed the logic checks -- from the pages, NOT verified:
+- Since October 2007, we have been conducting research to experimentally elucidate the unexplained phenomenon of a pyramid by using a pyramidal structure (PS). [https://doi.org/10.4236/ns.2022.146025]
+- In its collection the Hermitage holds unique showcases shaped as pyramids. [https://doi.org/10.18688/aa188-8-70]
+- We have no documents about the reason for their appearance, but some facts give us possibility to suggest their connection with the memory of Catherine II.In 1811 the unique item was made for the Hermitage — a wooden pyramid made by Heinrich Daniel Gambs. [https://doi.org/10.18688/aa188-8-70]
+- 3D Scanners Lab from Digital Humanities Laboratory at the University of Warsaw initiated the scientific project, the purpose of which was to call attention to systematically penetrated and devastated pyramid-shaped tomb from the XVIII/XIX century, of family von Fahrenheid in Rapa in Banie Mazurskie commune (NE Poland). [https://doi.org/10.5194/isprs-archives-xlii-2-w5-105-2017]
+- Through the integration of terrestrial (TLS) and airborne laser scanning (ALS) authors managed to analyse the surroundings of Fahrenheid pyriamid and influence of some objects (like trees) on the condition and visibility of the Pyramids in the landscape. [https://doi.org/10.5194/isprs-archives-xlii-2-w5-105-2017]
+- There have been two main types of experiments: (i) an experiment to detect the pyramid effects that appear due to the potential power (pyramid power) that the PS inherently has; and (ii) an experiment to detect the pyramid effects that appear when a test subject meditates inside the PS. [https://doi.org/10.4236/ns.2022.146025]
+
+KNOWLEDGE BASE: 1104 fact(s) from 626 source(s) kept between runs (0 new this run, 0 written to the file); 19 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-(no page was successfully read)
+1. Distribution of Plasmopara viticola Causing Downy Mildew in Russian Far East Grapevines -- https://doi.org/10.3390/horticulturae10040326 [paper (openalex: russian pyramids historical archive replication), depth 0, 7 claim(s), 2 verified, guard suspicious]
+2. Multidisciplinary Evaluation of the Pyramid-Shaped Formation near Visoko, Bosnia-Herzegovina: A Case for Anthropogenic Construction -- https://doi.org/10.37871/jbres2106 [paper (openalex: russian pyramids historical archive controlled), depth 0, 6 claim(s), 1 verified, guard suspicious]
+3. When Landscape Becomes Geometry: Fibonacci Spiral Patterning Anchored at the Bosnian Pyramid of the Sun -- https://doi.org/10.4236/ijg.2026.172007 [paper (openalex: who cites Sam Osmanagich), depth 0, 6 claim(s), 0 verified, guard suspicious]
+4. When Landscape Becomes Geometry II: Multi-Anchor Fibonacci Spiral Modeling in the Bosnian Valley of the Pyramids -- https://doi.org/10.4236/ijg.2026.173011 [paper (openalex: who cites Sam Osmanagich), depth 0, 6 claim(s), 0 verified, guard suspicious]
+5. Distribution of Plasmopara viticola Causing Downy Mildew in Russian Far East Grapevines -- https://www.mdpi.com/2311-7524/10/4/326 [paper page (the full text of a paper judged on the question), depth 0, 6 claim(s), 6 verified, guard suspicious]
+6. Potential Power of the Pyramidal Structure VI: Pyramid Effects due to Potential Power and Pyramid Effects due to Bio-Entanglement -- https://doi.org/10.4236/ns.2022.146025 [paper (openalex: seed list), depth 0, 5 claim(s), 3 verified, guard suspicious]
+7. Artifact in Historical Space of the New Hermitage. The Pyramid with Cameos and Showcases for Gems in the Shape of a Pyramid -- https://doi.org/10.18688/aa188-8-70 [paper (openalex: russian pyramids historical archive), depth 0, 5 claim(s), 1 verified, guard suspicious]
+8. Famous Russian brains: historical attempts to understand intelligence -- https://doi.org/10.1093/brain/awm326 [paper (openalex: russian pyramids historical archive), depth 0, 5 claim(s), 0 verified, guard suspicious]
+9. To Serve Russia: Continuity and Contemporary Practises of Russian Patriotism. -- https://hal.science/tel-04086580v1 [paper (openalex: russian pyramids historical archive), depth 0, 5 claim(s), 0 verified, guard suspicious]
+10. Pyramids Beneath the Forest: A Global Phenomenon and the Dilemma Between Archaeological Discovery and Ecological Preservation -- https://doi.org/10.33140/wjfr.04.01.07 [paper (openalex: who cites Sam Osmanagich), depth 0, 5 claim(s), 1 verified, guard clean]
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261214-204056-russian-pyramids-golod-experiments-claim/journal.jsonl
+-- could not open (1) --
+- https://en.wikipedia.org/wiki/Vladimir_Zhirinovsky_Russian_Pyramids_Conspiracy_Theory -- HTTP 404 (seed: wikipedia-guess (entity: Vladimir Zhirinovsky Russian Pyramids Conspiracy Theory))
+
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261214-205027-russian-pyramids-golod-experiments-claim/journal.jsonl
