@@ -1,14 +1,14 @@
 QUESTION: pyramid energy practical use building a test pyramid controlled blinded measurement
-run 20261214-230009-pyramid-energy-practical-use-building-a -- 8 page(s) read (budget 80 / 25.0 min), depth 0, 47.3s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 22.327 (verified 4, unverified 21, rejected 1, new domains 2, primary 7, contradictions resolved 0, dead ends 1, fetch fails 0, time -0.47, evidence value 5.3)
-SMART: 7 paper(s) read as their own source (0 more judged off the question, 111 recalled from memory), 1 paper page(s) opened at their own address; 0 web page(s) judged off the question, 3 skipped from memory (off the question: 3, dead road: 0); 4 evidence sentence(s) verified of which 3 measured; 0 number check(s) recomputed (0 did not fit); 2 ask(s) to the paper indexes (+38 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1120 fact(s) from 628 source(s), 0 new this run; asked the libraries with names learned from the papers: pyramid solar, triangular pyramid; asked the title lists with a name from one measured paper: square pyramid
-OPENALEX: 2 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:controlled 7 / 4.3 / 0.39; openalex:learned 1 / 1.0 / 0.48; the lesson moved an ask ahead of the plan's order 29 time(s)
-DAVID: Daat (the JEPA) has lived 20391 moment(s), 17448 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.51 over 1, papers 0.11 over 7; Hod turned back from 4 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 137 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.93, the vanilla twin 0.55, over 400 paper(s))
+run 20261214-230245-pyramid-energy-practical-use-building-a -- 4 page(s) read (budget 80 / 25.0 min), depth 0, 40.9s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD 17.291 (verified 8, unverified 10, rejected 1, new domains 2, primary 2, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.41, evidence value 4.0)
+SMART: 3 paper(s) read as their own source (0 more judged off the question, 115 recalled from memory), 1 paper page(s) opened at their own address; 0 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 2 evidence sentence(s) verified of which 2 measured; 0 number check(s) recomputed (0 did not fit); 1 ask(s) to the paper indexes (+38 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1120 fact(s) from 628 source(s), 0 new this run; asked the libraries with names learned from the papers: pyramid solar, triangular pyramid; asked the title lists with a name from one measured paper: square pyramid
+OPENALEX: 1 ask(s) this run, limit 20, own key yes
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:replication 3 / 4.0 / 0.20; openalex:plain 1 / 0.0 / 0.27; the lesson moved an ask ahead of the plan's order 29 time(s)
+DAVID: Daat (the JEPA) has lived 20396 moment(s), 17451 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.53 over 1, papers 0.05 over 3; Hod turned back from 2 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 133 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.93, the vanilla twin 0.55, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 129 sentence(s) from 64 source(s), 30 independent group(s): 40 for, 5 against, 84 with no direction; strongest grade: controlled
-- said, not measured: 27 sentence(s)
+- said, not measured: 26 sentence(s)
 - BELIEF that the claimed effect is real: 0.99 (start 0.50; 9 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on physics is real: 0.75 (start 0.50; 3 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on biosensor is real: 0.80 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
@@ -149,23 +149,22 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
   (+10 more in the knowledge base)
 
 BACKGROUND (true to the page; no experiment in the sentence):
-No sentence I read passed the logic checks -- from the pages, NOT verified:
-- Background: Pyramidal structures are a specific ownership pattern adopted worldwide, which increases the power of controlling shareholder allowing for lower capital investment. [https://doi.org/10.4102/sajbm.v49i1.1]
-- This research presents a comprehensive experimental and numerical investigation of a low‐cost pyramid solar still (PSS) optimized for the climatic conditions of Baghdad. [https://doi.org/10.1002/htj.70195]
-- Specifically, we tested three alternative rationales – control leverage, venture and governance – which provide competitive arguments to explain the formation of pyramids. [https://doi.org/10.4102/sajbm.v49i1.1]
-- Inferential methods for comparing a single case with a control sample: Modified t tests versus Mycroft et al.'s (2002) modified ANOVA. [https://doi.org/10.1080/02643290601181890]
-- This paper presents a unified model for Old Kingdom pyramid construction that integrates astronomical observation, ritual metrology, and practical geometry into a single system of sacred engineering. [https://doi.org/10.5281/zenodo.17566313]
+Verified (passed the logic checks):
+- 12 No. 2 (2016): Foundations of Mind III: Homage to Walter Freeman III / Articles Interactions of Pyramidal Structures with Energy and Consciousness [https://cosmosandhistory.org/index.php/journal/article/view/565]
+- Pyramid, Biofield, Vital force, Subtle energy, Bioenergy, Geomagnetic field, Aether, Intention, Belief, Sacred geometry, Consciousness, DMILS (direct mental intention on living systems) [https://cosmosandhistory.org/index.php/journal/article/view/565]
 
-KNOWLEDGE BASE: 1120 fact(s) from 628 source(s) kept between runs (0 new this run, 0 written to the file); 111 paper(s) were already read for this question and were recalled, not read again.
+From the pages, not yet verified:
+- The article challenges the current principle theories proposed by Egyptologists and historians, namely, that the building blocks used in the construction of the Great Pyramid were elevated into position using ramps or levers. [https://doi.org/10.1353/tech.2003.0063]
+- Using contemporary and ancient evidence, certain scientific parameters relating to the hauling of stone blocks are deduced, from which a more logical and practical alternative methodology emerged: utilizing the angled faces of the structure itself as a means of transporting the blocks used to construct the pyramid. [https://doi.org/10.1353/tech.2003.0063]
+- Swedish families exploit the strong separation between ownership and control in pyramiding to establish control over several firms' internal cash flows via a very small capital investment. [https://doi.org/10.1111/j.1468-2443.2009.01088.x]
+- We establish that the discounts on the portfolio firms at the bottom of the pyramid as well as pyramid holding company are directly linked to costs from overinvestment that increase with the separation between ownership and control. [https://doi.org/10.1111/j.1468-2443.2009.01088.x]
+
+KNOWLEDGE BASE: 1120 fact(s) from 628 source(s) kept between runs (0 new this run, 0 written to the file); 115 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Pyramidal structures: The evidence from Poland -- https://doi.org/10.4102/sajbm.v49i1.1 [paper (openalex: pyramid power controlled), depth 0, 6 claim(s), 1 verified, guard suspicious]
-2. Maximizing the power of comparing single cases against a control sample: An argument, a program for making comparisons, and a worked example from the Pyramids and Palm Trees Test -- https://doi.org/10.1080/02643290601181890 [paper (openalex: pyramid power controlled), depth 0, 6 claim(s), 0 verified, guard suspicious]
-3. Numerical and Experimental Modeling of a Low‐Cost Square Pyramid Solar Still in Baghdad -- https://doi.org/10.1002/htj.70195 [paper (openalex: pyramid solar), depth 0, 5 claim(s), 1 verified, guard suspicious]
-4. Sacred Engineering: How Astronomical Observation, Ritual Metrology, and Practical Geometry Unified Egyptian Pyramid Construction -- https://doi.org/10.5281/zenodo.17566313 [paper (openalex: great pyramid controlled), depth 0, 5 claim(s), 0 verified, guard suspicious]
-5. Pyramidal structures: The evidence from Poland | Aluchna | South African Journal of Business Management -- https://sajbm.org/index.php/sajbm/article/view/1 [paper page (the full text of a paper judged on the question), depth 0, 2 claim(s), 1 verified, guard suspicious]
-6. Great Pyramid Equinox Shadow Geometry as Long‑Term Astronomical Encoding -- https://doi.org/10.5281/zenodo.19957287 [paper (openalex: great pyramid controlled), depth 0, 1 claim(s), 1 verified, guard suspicious]
-7. The 2015 Survey of the Base of the Great Pyramid -- https://doi.org/10.1177/030751331610200114 [paper (openalex: great pyramid controlled), depth 0, 1 claim(s), 0 verified, guard suspicious]
-8. The Pyramid -- https://doi.org/10.5281/zenodo.24052392 [paper (openalex: pyramid power controlled), depth 0, 0 claim(s), 0 verified, guard suspicious]
+1. Interactions of Pyramidal Structures with Energy and Consciousness -- https://cosmosandhistory.org/index.php/journal/article/view/565 [paper (openalex: pyramid power replication), depth 0, 6 claim(s), 3 verified, guard suspicious]
+2. Building the Great Pyramid: Probable Construction Methods Employed at Giza -- https://doi.org/10.1353/tech.2003.0063 [paper (openalex: great pyramid), depth 0, 5 claim(s), 0 verified, guard suspicious]
+3. Interactions of Pyramidal Structures with Energy and Consciousness  | Cosmos and History: The Journal of Natural and Social Philosophy -- https://cosmosandhistory.org/index.php/journal/article/view/565 [paper page (the full text of a paper judged on the question), depth 0, 5 claim(s), 5 verified, guard suspicious]
+4. Pyramidal Discounts: Tunneling or Overinvestment?* -- https://doi.org/10.1111/j.1468-2443.2009.01088.x [paper (openalex: pyramid power replication), depth 0, 3 claim(s), 0 verified, guard suspicious]
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261214-230009-pyramid-energy-practical-use-building-a/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261214-230245-pyramid-energy-practical-use-building-a/journal.jsonl
