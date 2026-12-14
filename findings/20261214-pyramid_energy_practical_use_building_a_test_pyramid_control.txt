@@ -1,15 +1,14 @@
-[GUARD] ⚠ injection suspected in https://www.mdpi.com/2071-1050/14/21/14116 (score 0.62: role(+2.0),register shift 3.5 bits/char above the text's own average) - fenced as data
 QUESTION: pyramid energy practical use building a test pyramid controlled blinded measurement
-run 20261214-225613-pyramid-energy-practical-use-building-a -- 24 page(s) read (budget 80 / 25.0 min), depth 0, 126.7s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 89.633 (verified 30, unverified 52, rejected 11, new domains 2, primary 17, contradictions resolved 0, dead ends 4, fetch fails 0, time -1.27, evidence value 32.6)
-SMART: 20 paper(s) read as their own source (0 more judged off the question, 105 recalled from memory), 4 paper page(s) opened at their own address; 0 web page(s) judged off the question, 3 skipped from memory (off the question: 3, dead road: 0); 28 evidence sentence(s) verified of which 26 measured; 0 number check(s) recomputed (0 did not fit); 9 ask(s) to the paper indexes (+38 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1120 fact(s) from 628 source(s), 5 new this run; asked the libraries with names learned from the papers: pyramid solar, triangular pyramid; asked the title lists with a name from one measured paper: square pyramid; 6 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
-OPENALEX: 9 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:cites 6 / 18.0 / 0.58; openalex:learned 18 / 14.6 / 0.48; the lesson moved an ask ahead of the plan's order 29 time(s)
-DAVID: Daat (the JEPA) has lived 20382 moment(s), 17441 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.94 over 4, papers 0.19 over 20; Hod turned back from 3 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 184 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.92, the vanilla twin 0.55, over 400 paper(s))
+run 20261214-230009-pyramid-energy-practical-use-building-a -- 8 page(s) read (budget 80 / 25.0 min), depth 0, 47.3s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD 22.327 (verified 4, unverified 21, rejected 1, new domains 2, primary 7, contradictions resolved 0, dead ends 1, fetch fails 0, time -0.47, evidence value 5.3)
+SMART: 7 paper(s) read as their own source (0 more judged off the question, 111 recalled from memory), 1 paper page(s) opened at their own address; 0 web page(s) judged off the question, 3 skipped from memory (off the question: 3, dead road: 0); 4 evidence sentence(s) verified of which 3 measured; 0 number check(s) recomputed (0 did not fit); 2 ask(s) to the paper indexes (+38 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1120 fact(s) from 628 source(s), 0 new this run; asked the libraries with names learned from the papers: pyramid solar, triangular pyramid; asked the title lists with a name from one measured paper: square pyramid
+OPENALEX: 2 ask(s) this run, limit 20, own key yes
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:controlled 7 / 4.3 / 0.39; openalex:learned 1 / 1.0 / 0.48; the lesson moved an ask ahead of the plan's order 29 time(s)
+DAVID: Daat (the JEPA) has lived 20391 moment(s), 17448 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.51 over 1, papers 0.11 over 7; Hod turned back from 4 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 137 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.93, the vanilla twin 0.55, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 129 sentence(s) from 64 source(s), 30 independent group(s): 40 for, 5 against, 84 with no direction; strongest grade: controlled
-- said, not measured: 26 sentence(s)
+- said, not measured: 27 sentence(s)
 - BELIEF that the claimed effect is real: 0.99 (start 0.50; 9 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on physics is real: 0.75 (start 0.50; 3 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on biosensor is real: 0.80 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
@@ -151,25 +150,22 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 
 BACKGROUND (true to the page; no experiment in the sentence):
 No sentence I read passed the logic checks -- from the pages, NOT verified:
-- Finally, a Si triangular pyramidal needle was fabricated by photolithography and anisotropic TMAH (25.0 wt.%, 70℃) wet etching. [https://doi.org/10.1299/jsmemnm.2014.6._22am2-a5-]
-- We invent a calibration target, which is an arbitrary triangular pyramid with three chessboard patterns on its three planes. [https://doi.org/10.3390/app11020582]
-- Based on the concept of tensegrity system, the concept of modular design and the module of the truncated triangular pyramid are proposed. [https://oversea.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=JZKX200504015]
-- According to the actual engineering requests and the concept of modular design, model analysis and design of the tensegrity tower composed of the truncated triangular pyramid are carried out in the following aspects: form, components, boundary conditions, prestress and load values. [https://oversea.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=JZKX200504015]
-- We propose a triangular pyramid slit-ray projection method for finding the distance to the objective plane surface and attitude (orientation and tilt). [https://doi.org/10.9746/sicetr1965.32.445]
-- Solution-based fabrication of triangular pyramid polymer shells with one face open is demonstrated through deposition onto a triangular-pyramid template with anisotropic surface properties. [https://doi.org/10.1021/cg900077u]
+- Background: Pyramidal structures are a specific ownership pattern adopted worldwide, which increases the power of controlling shareholder allowing for lower capital investment. [https://doi.org/10.4102/sajbm.v49i1.1]
+- This research presents a comprehensive experimental and numerical investigation of a low‐cost pyramid solar still (PSS) optimized for the climatic conditions of Baghdad. [https://doi.org/10.1002/htj.70195]
+- Specifically, we tested three alternative rationales – control leverage, venture and governance – which provide competitive arguments to explain the formation of pyramids. [https://doi.org/10.4102/sajbm.v49i1.1]
+- Inferential methods for comparing a single case with a control sample: Modified t tests versus Mycroft et al.'s (2002) modified ANOVA. [https://doi.org/10.1080/02643290601181890]
+- This paper presents a unified model for Old Kingdom pyramid construction that integrates astronomical observation, ritual metrology, and practical geometry into a single system of sacred engineering. [https://doi.org/10.5281/zenodo.17566313]
 
-KNOWLEDGE BASE: 1120 fact(s) from 628 source(s) kept between runs (5 new this run, 5 written to the file); 105 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 1120 fact(s) from 628 source(s) kept between runs (0 new this run, 0 written to the file); 111 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Enhancing pyramid solar still performance using suspended v-steps, reflectors, Peltier cooling, forced condensation, and thermal storing materials -- https://doi.org/10.1016/j.csite.2024.105109 [paper (openalex: who cites Suha A. Mohammed), depth 0, 7 claim(s), 4 verified, guard suspicious]
-2. Pyramidal Solar Stills via Hollow Cylindrical Perforated Fins, Inclined Rectangular Perforated Fins, and Nanocomposites: An Experimental Investigation -- https://www.mdpi.com/2071-1050/14/21/14116 [paper page (the full text of a paper judged on the question), depth 0, 6 claim(s), 5 verified, guard injection]
-3. Optimizing cord pyramid solar distillers: A comprehensive study on square baffles, reflectors, and phase transition materials -- https://doi.org/10.1016/j.csite.2024.105304 [paper (openalex: who cites Suha A. Mohammed), depth 0, 6 claim(s), 2 verified, guard clean]
-4. Energy, Exergy, Economic, and Environmental Prospects of Solar Distiller with Three-Vertical Stages and Thermo-Storing Material -- https://doi.org/10.3390/pr11123337 [paper (openalex: who cites Suha A. Mohammed), depth 0, 6 claim(s), 0 verified, guard suspicious]
-5. 22am2-A5 Sharp Needle Tip Formation Based on Triangular Pyramidal Structure -- https://doi.org/10.1299/jsmemnm.2014.6._22am2-a5- [paper (openalex: triangular pyramid), depth 0, 5 claim(s), 2 verified, guard suspicious]
-6. Calibration of Camera and Flash LiDAR System with a Triangular Pyramid Target -- https://doi.org/10.3390/app11020582 [paper (openalex: triangular pyramid), depth 0, 5 claim(s), 0 verified, guard suspicious]
-7. Determination of Distance and Attitude Using Triangular Pyramid Slit-Ray Projection -- https://doi.org/10.9746/sicetr1965.32.445 [paper (openalex: triangular pyramid), depth 0, 5 claim(s), 0 verified, guard suspicious]
-8. A Solution-Based Anisotropic Template Route to Triangular Pyramid Shells -- https://doi.org/10.1021/cg900077u [paper (openalex: triangular pyramid), depth 0, 5 claim(s), 0 verified, guard suspicious]
-9. Elastic Analysis of a Triangular Pyramidal Indentation of a Two-Layer Thin Film. -- https://doi.org/10.1299/kikaia.60.2731 [paper (openalex: triangular pyramid), depth 0, 5 claim(s), 0 verified, guard suspicious]
-10. Pyramidal Solar Stills via Hollow Cylindrical Perforated Fins, Inclined Rectangular Perforated Fins, and Nanocomposites: An Experimental Investigation -- https://doi.org/10.3390/su142114116 [paper (openalex: pyramid solar), depth 0, 5 claim(s), 2 verified, guard suspicious]
+1. Pyramidal structures: The evidence from Poland -- https://doi.org/10.4102/sajbm.v49i1.1 [paper (openalex: pyramid power controlled), depth 0, 6 claim(s), 1 verified, guard suspicious]
+2. Maximizing the power of comparing single cases against a control sample: An argument, a program for making comparisons, and a worked example from the Pyramids and Palm Trees Test -- https://doi.org/10.1080/02643290601181890 [paper (openalex: pyramid power controlled), depth 0, 6 claim(s), 0 verified, guard suspicious]
+3. Numerical and Experimental Modeling of a Low‐Cost Square Pyramid Solar Still in Baghdad -- https://doi.org/10.1002/htj.70195 [paper (openalex: pyramid solar), depth 0, 5 claim(s), 1 verified, guard suspicious]
+4. Sacred Engineering: How Astronomical Observation, Ritual Metrology, and Practical Geometry Unified Egyptian Pyramid Construction -- https://doi.org/10.5281/zenodo.17566313 [paper (openalex: great pyramid controlled), depth 0, 5 claim(s), 0 verified, guard suspicious]
+5. Pyramidal structures: The evidence from Poland | Aluchna | South African Journal of Business Management -- https://sajbm.org/index.php/sajbm/article/view/1 [paper page (the full text of a paper judged on the question), depth 0, 2 claim(s), 1 verified, guard suspicious]
+6. Great Pyramid Equinox Shadow Geometry as Long‑Term Astronomical Encoding -- https://doi.org/10.5281/zenodo.19957287 [paper (openalex: great pyramid controlled), depth 0, 1 claim(s), 1 verified, guard suspicious]
+7. The 2015 Survey of the Base of the Great Pyramid -- https://doi.org/10.1177/030751331610200114 [paper (openalex: great pyramid controlled), depth 0, 1 claim(s), 0 verified, guard suspicious]
+8. The Pyramid -- https://doi.org/10.5281/zenodo.24052392 [paper (openalex: pyramid power controlled), depth 0, 0 claim(s), 0 verified, guard suspicious]
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261214-225613-pyramid-energy-practical-use-building-a/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261214-230009-pyramid-energy-practical-use-building-a/journal.jsonl
