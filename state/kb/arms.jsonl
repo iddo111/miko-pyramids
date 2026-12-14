@@ -2798,3 +2798,6 @@
 {"arm": "crossref:titles", "n": 1, "qkey": "energy power pyramid", "sum": 0.0, "t": "2026-12-14 22:27:08"}
 {"arm": "openalex:controlled", "n": 5, "qkey": "energy power pyramid", "sum": 4.3, "t": "2026-12-14 22:27:08"}
 {"arm": "openalex:no effect", "n": 2, "qkey": "energy power pyramid", "sum": 6.0, "t": "2026-12-14 22:27:08"}
+{"arm": "crossref:titles", "n": 1, "qkey": "energy power pyramid", "sum": 0.0, "t": "2026-12-14 22:31:57"}
+{"arm": "openalex:controlled", "n": 23, "qkey": "energy power pyramid", "sum": 1.6, "t": "2026-12-14 22:31:57"}
+{"arm": "openalex:plain", "n": 6, "qkey": "energy power pyramid", "sum": 1.0, "t": "2026-12-14 22:31:57"}
