@@ -1,13 +1,13 @@
 {
  "lib": "almasave 1.0 (2026-10-31, claude-cli-DAVIDINFRA)",
  "name": "mind",
- "round": 12543,
- "sha256": "668dc7a099b7998232ecbc8e2d77adf9b6547bdf72da609e301f42db71afafe9",
+ "round": 12544,
+ "sha256": "a50e4cb1ced59c0050edca2761e68d841f2b43511fd3dab9a9733e18617886b2",
  "bytes": 4432588,
- "at": "2026-12-14T20:01:43",
+ "at": "2026-12-14T20:01:59",
  "host": "runnervm5g69j",
- "pid": 59092,
+ "pid": 59166,
  "file": "mind.ckpt",
- "why": "run 20261214-200129-pyramid-shape-golden-mean-torsion-claims",
+ "why": "run 20261214-200146-shape-effects-on-dna-unwinding-and-the-k",
  "saves": 1
 }
