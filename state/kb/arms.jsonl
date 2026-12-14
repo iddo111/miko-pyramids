@@ -2535,3 +2535,10 @@
 {"arm": "crossref:titles", "n": 1, "qkey": "energy power pyramid", "sum": 0.0, "t": "2026-12-14 02:15:26"}
 {"arm": "crossref:titles", "n": 1, "qkey": "energy power pyramid", "sum": 0.0, "t": "2026-12-14 02:17:31"}
 {"arm": "crossref:titles", "n": 1, "qkey": "energy power pyramid", "sum": 0.0, "t": "2026-12-14 02:19:36"}
+{"arm": "epmc:plain", "n": 1, "qkey": "energy power pyramid", "sum": 0.0, "t": "2026-12-14 02:37:22"}
+{"arm": "openalex:cites", "n": 3, "qkey": "energy power pyramid", "sum": 6.0, "t": "2026-12-14 02:37:22"}
+{"arm": "openalex:controlled", "n": 33, "qkey": "energy power pyramid", "sum": 32.5, "t": "2026-12-14 02:37:22"}
+{"arm": "openalex:no effect", "n": 11, "qkey": "energy power pyramid", "sum": 1.6, "t": "2026-12-14 02:37:22"}
+{"arm": "openalex:plain", "n": 21, "qkey": "energy power pyramid", "sum": 1.0, "t": "2026-12-14 02:37:22"}
+{"arm": "openalex:replication", "n": 10, "qkey": "energy power pyramid", "sum": 0.3, "t": "2026-12-14 02:37:22"}
+{"arm": "openalex:seed-file", "n": 1, "qkey": "energy power pyramid", "sum": 0.0, "t": "2026-12-14 02:37:22"}
