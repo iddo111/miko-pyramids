@@ -3396,3 +3396,12 @@
 {"arm": "epmc:plain", "n": 1, "qkey": "blade food plants preservation pyramid razor shape", "sum": 6.9, "t": "2026-12-15 20:33:22"}
 {"arm": "pubmed:plain", "n": 1, "qkey": "blade food plants preservation pyramid razor shape", "sum": 0.0, "t": "2026-12-15 20:33:22"}
 {"arm": "crossref:experiment", "n": 1, "qkey": "2018 balezin electromagnetic geometry great physical pyramid resonance", "sum": 0.0, "t": "2026-12-15 20:35:09"}
+{"arm": "openalex:blind", "n": 3, "qkey": "energy pyramid", "sum": 2.0, "t": "2026-12-15 20:44:12"}
+{"arm": "openalex:cites", "n": 10, "qkey": "energy pyramid", "sum": 9.3, "t": "2026-12-15 20:44:12"}
+{"arm": "openalex:controlled", "n": 1, "qkey": "energy pyramid", "sum": 0.0, "t": "2026-12-15 20:44:12"}
+{"arm": "openalex:experiment", "n": 3, "qkey": "energy pyramid", "sum": 0.0, "t": "2026-12-15 20:44:12"}
+{"arm": "openalex:learned", "n": 31, "qkey": "energy pyramid", "sum": 37.6, "t": "2026-12-15 20:44:12"}
+{"arm": "openalex:measurement", "n": 4, "qkey": "energy pyramid", "sum": 0.3, "t": "2026-12-15 20:44:12"}
+{"arm": "openalex:no effect", "n": 5, "qkey": "energy pyramid", "sum": 0.0, "t": "2026-12-15 20:44:12"}
+{"arm": "openalex:replication", "n": 7, "qkey": "energy pyramid", "sum": 0.9, "t": "2026-12-15 20:44:12"}
+{"arm": "pubmed:plain", "n": 1, "qkey": "energy pyramid", "sum": 0.0, "t": "2026-12-15 20:44:12"}
