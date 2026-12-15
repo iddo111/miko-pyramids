@@ -3254,3 +3254,6 @@
 {"arm": "openalex:controlled", "n": 1, "qkey": "blade food plants preservation pyramid razor shape", "sum": 1.0, "t": "2026-12-15 14:32:20"}
 {"arm": "openalex:learned", "n": 1, "qkey": "blade food plants preservation pyramid razor shape", "sum": 0.0, "t": "2026-12-15 14:32:20"}
 {"arm": "openalex:review", "n": 1, "qkey": "flanagan patrick power pyramid", "sum": 0.0, "t": "2026-12-15 14:34:16"}
+{"arm": "openalex:cites", "n": 10, "qkey": "energy pyramid", "sum": 3.0, "t": "2026-12-15 14:37:38"}
+{"arm": "openalex:learned", "n": 2, "qkey": "energy pyramid", "sum": 2.0, "t": "2026-12-15 14:37:38"}
+{"arm": "pubmed:plain", "n": 1, "qkey": "energy pyramid", "sum": 0.0, "t": "2026-12-15 14:37:38"}
