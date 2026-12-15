@@ -1,9 +1,10 @@
 QUESTION: pyramid energy pyramid power experiments history and criticism
-run 20261215-024211-pyramid-energy-pyramid-power-experiments -- 4 page(s) read (budget 80 / 25.0 min), depth 2, 136.3s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD -0.363 (verified 0, unverified 0, rejected 0, new domains 2, primary 3, contradictions resolved 0, dead ends 4, fetch fails 2, time -1.36)
-SMART: 0 paper(s) read as their own source (0 more judged off the question, 205 recalled from memory), 0 paper page(s) opened at their own address; 2 web page(s) judged off the question, 5 skipped from memory (off the question: 5, dead road: 0); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 30 ask(s) to the paper indexes (+1 answered from today's cache, 1 skipped: the index was out of budget); knowledge base: 1129 fact(s) from 629 source(s), 0 new this run; asked the libraries with names learned from the papers: pyramidal structure, potential power; asked the title lists with a name from one measured paper: pyramidal structures, flat pyramid
-OPENALEX: 17 ask(s) this run, limit 20, own key yes
-DAVID: Daat (the JEPA) has lived 20006 moment(s), 17860 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.91 over 4; Hod turned back from 3 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 65 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.97, the vanilla twin 0.51, over 400 paper(s))
+run 20261215-025336-pyramid-energy-pyramid-power-experiments -- 2 page(s) read (budget 80 / 25.0 min), depth 0, 33.0s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD 0.670 (verified 0, unverified 0, rejected 0, new domains 2, primary 1, contradictions resolved 0, dead ends 2, fetch fails 0, time -0.33)
+SMART: 1 paper(s) read as their own source (0 more judged off the question, 211 recalled from memory), 1 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 1, dead road: 0); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 2 ask(s) to the paper indexes (+36 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1129 fact(s) from 629 source(s), 0 new this run; asked the libraries with names learned from the papers: pyramidal structure, potential power; asked the title lists with a name from one measured paper: pyramidal structures, flat pyramid
+OPENALEX: 0 ask(s) this run, limit 20, own key yes
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): crossref:titles 1 / 0.0 / 0.00; pubmed:plain 1 / 0.0 / 0.81; the lesson moved an ask ahead of the plan's order 29 time(s)
+DAVID: Daat (the JEPA) has lived 20010 moment(s), 17863 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.67 over 1, papers 0.23 over 1; Hod turned back from 4 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 73 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.97, the vanilla twin 0.51, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 111 sentence(s) from 40 source(s), 23 independent group(s): 65 for, 8 against, 38 with no direction; strongest grade: controlled
@@ -135,16 +136,10 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - The primary analysis uses a Linear Mixed Model (LMM) with fixed effects of Condition (pyramid vs. controls) and Time, with α = 0.025 (two‑tailed) and power ≥ 0.90 for a moderate effect (Cohen's d ≥ 0.20). [theory | a plan, not run | Vadim Streltsov 2026] [https://doi.org/10.5281/zenodo.21952846]
   (+14 more in the knowledge base)
 
-KNOWLEDGE BASE: 1129 fact(s) from 629 source(s) kept between runs (0 new this run, 0 written to the file); 205 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 1129 fact(s) from 629 source(s) kept between runs (0 new this run, 0 written to the file); 211 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. [2201.00525] The gravitational potential energy of the Great Pyramid -- https://arxiv.org/abs/2201.00525 [seed: arxiv, depth 0, 0 claim(s), 0 verified, guard suspicious]
-2. [2201.00525v1] The gravitational potential energy of the Great Pyramid -- https://arxiv.org/abs/2201.00525v1 [guided pick from https://arxiv.org/abs/2201.00525, depth 1, 0 claim(s), 0 verified, guard suspicious]
-3. Explore | alphaXiv -- https://www.alphaxiv.org/ [guided pick from https://arxiv.org/abs/2201.00525v1, depth 2, 0 claim(s), 0 verified, guard suspicious]
-4. Our Major Funders - arXiv info | arXiv e-print repository -- https://info.arxiv.org/about/major_funders.html [guided pick from https://arxiv.org/abs/2201.00525v1, depth 2, 0 claim(s), 0 verified, guard clean]
+1. Nutrition, Physical Activity, and Dietary Supplementation to Prevent Bone Mineral Density Loss: A Food Pyramid -- https://doi.org/10.3390/nu14010074 [paper (pubmed: great pyramid), depth 0, 0 claim(s), 0 verified, guard suspicious]
+2. Pyramid power, people power | NatureClose bannerClose banner -- https://www.nature.com/articles/383218a0?error=cookies_not_supported&code=6c88a17f-5ea7-43a8-a307-b5937189ea88 [paper page (an index knows it by title only), depth 0, 0 claim(s), 0 verified, guard suspicious]
 
--- could not open (2) --
-- https://arxiv.org/search/advanced -- robots: disallowed by robots.txt (guided pick from https://arxiv.org/abs/2201.00525v1)
-- http://www.bibsonomy.org/BibtexHandler?requTask=upload&url=https://arxiv.org/abs/2201.00525&description=The gravitational potential energy of the Great Pyramid -- robots: disallowed by robots.txt (guided pick from https://arxiv.org/abs/2201.00525)
-
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261215-024211-pyramid-energy-pyramid-power-experiments/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261215-025336-pyramid-energy-pyramid-power-experiments/journal.jsonl
