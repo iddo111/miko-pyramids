@@ -3196,3 +3196,14 @@
 {"arm": "openalex:controlled", "n": 1, "qkey": "energy power pyramid", "sum": 0.0, "t": "2026-12-15 12:04:15"}
 {"arm": "openalex:learned", "n": 9, "qkey": "energy power pyramid", "sum": 9.9, "t": "2026-12-15 12:04:15"}
 {"arm": "openalex:seed-file", "n": 34, "qkey": "energy power pyramid", "sum": 6.3, "t": "2026-12-15 12:04:15"}
+{"arm": "crossref:experiment", "n": 1, "qkey": "blade food plants preservation pyramid razor shape", "sum": 0.0, "t": "2026-12-15 12:11:10"}
+{"arm": "epmc:learned", "n": 3, "qkey": "blade food plants preservation pyramid razor shape", "sum": 9.3, "t": "2026-12-15 12:11:10"}
+{"arm": "epmc:plain", "n": 1, "qkey": "blade food plants preservation pyramid razor shape", "sum": 0.0, "t": "2026-12-15 12:11:10"}
+{"arm": "openalex:cites", "n": 3, "qkey": "blade food plants preservation pyramid razor shape", "sum": 12.6, "t": "2026-12-15 12:11:10"}
+{"arm": "openalex:controlled", "n": 1, "qkey": "blade food plants preservation pyramid razor shape", "sum": 0.0, "t": "2026-12-15 12:11:10"}
+{"arm": "openalex:experiment", "n": 2, "qkey": "blade food plants preservation pyramid razor shape", "sum": 1.0, "t": "2026-12-15 12:11:10"}
+{"arm": "openalex:learned", "n": 7, "qkey": "blade food plants preservation pyramid razor shape", "sum": 3.3, "t": "2026-12-15 12:11:10"}
+{"arm": "openalex:measurement", "n": 1, "qkey": "blade food plants preservation pyramid razor shape", "sum": 0.0, "t": "2026-12-15 12:11:10"}
+{"arm": "openalex:plain", "n": 1, "qkey": "blade food plants preservation pyramid razor shape", "sum": 0.0, "t": "2026-12-15 12:11:10"}
+{"arm": "openalex:replication", "n": 1, "qkey": "blade food plants preservation pyramid razor shape", "sum": 0.3, "t": "2026-12-15 12:11:10"}
+{"arm": "openalex:seed-file", "n": 22, "qkey": "blade food plants preservation pyramid razor shape", "sum": 53.6, "t": "2026-12-15 12:11:10"}
