@@ -3921,3 +3921,6 @@
 {"arm": "openalex:seed-file", "n": 8, "qkey": "energy pyramid", "sum": 3.3, "t": "2026-12-16 15:05:16"}
 {"arm": "pubmed:plain", "n": 3, "qkey": "energy pyramid", "sum": 8.6, "t": "2026-12-16 15:05:16"}
 {"arm": "crossref:titles", "n": 1, "qkey": "energy power pyramid", "sum": 0.0, "t": "2026-12-16 15:06:18"}
+{"arm": "openalex:cites", "n": 9, "qkey": "energy pyramid", "sum": 18.0, "t": "2026-12-16 15:08:56"}
+{"arm": "openalex:controlled", "n": 4, "qkey": "energy pyramid", "sum": 2.3, "t": "2026-12-16 15:08:56"}
+{"arm": "openalex:learned", "n": 4, "qkey": "energy pyramid", "sum": 12.3, "t": "2026-12-16 15:08:56"}
