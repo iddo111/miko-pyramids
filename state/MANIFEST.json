@@ -1,13 +1,13 @@
 {
  "lib": "almasave 1.0 (2026-10-31, claude-cli-DAVIDINFRA)",
  "name": "mind",
- "round": 21104,
- "sha256": "c4f6f15aa5c563504546f8a4aa99f0e2afb0305d0ef3eda818964f4d49261172",
+ "round": 21105,
+ "sha256": "bff525e42dbca2d867692ee1ca19442f989115733728de8fbd4e18838f5fdee3",
  "bytes": 4457643,
- "at": "2026-12-16T17:46:38",
+ "at": "2026-12-16T17:46:53",
  "host": "ip-10-0-137-161",
- "pid": 57274,
+ "pid": 57324,
  "file": "mind.ckpt",
- "why": "run 20261216-174634-pyramid-shape-effects-measurements-contr",
+ "why": "run 20261216-174641-patrick-flanagan-pyramid-power-scientifi",
  "saves": 1
 }
