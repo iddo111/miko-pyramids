@@ -1,10 +1,10 @@
 QUESTION: shape effects on DNA unwinding and the Kolisko effect claims
-run 20261216-112110-shape-effects-on-dna-unwinding-and-the-k -- 17 page(s) read (budget 80 / 25.0 min), depth 0, 108.8s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 53.212 (verified 32, unverified 23, rejected 7, new domains 2, primary 16, contradictions resolved 0, dead ends 3, fetch fails 0, time -1.09, evidence value 2.0)
-SMART: 16 paper(s) read as their own source (0 more judged off the question, 360 recalled from memory), 1 paper page(s) opened at their own address; 0 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 2 evidence sentence(s) verified of which 2 measured; 0 number check(s) recomputed (0 did not fit); 2 ask(s) to the paper indexes (+37 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1160 fact(s) from 649 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna origami; 1 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
+run 20261216-112449-shape-effects-on-dna-unwinding-and-the-k -- 26 page(s) read (budget 80 / 25.0 min), depth 0, 175.2s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD 48.548 (verified 10, unverified 60, rejected 10, new domains 1, primary 25, contradictions resolved 0, dead ends 8, fetch fails 0, time -1.75, evidence value 3.8)
+SMART: 26 paper(s) read as their own source (0 more judged off the question, 358 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 8 evidence sentence(s) verified of which 2 measured; 0 number check(s) recomputed (0 did not fit); 2 ask(s) to the paper indexes (+37 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1160 fact(s) from 649 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna origami; 4 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
 OPENALEX: 2 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:experiment 17 / 2.0 / 0.21; the lesson moved an ask ahead of the plan's order 21 time(s)
-DAVID: Daat (the JEPA) has lived 20670 moment(s), 20077 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.89 over 1, papers 0.20 over 16; Hod turned back from 1 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 241 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.94, the vanilla twin 0.67, over 400 paper(s))
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:blind 13 / 2.2 / 0.21; openalex:experiment 12 / 1.6 / 0.21; openalex:cites 1 / 0.0 / 0.61; the lesson moved an ask ahead of the plan's order 21 time(s)
+DAVID: Daat (the JEPA) has lived 20697 moment(s), 20103 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): papers 0.19 over 26; Hod turned back from 1 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 240 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.94, the vanilla twin 0.66, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 444 sentence(s) from 295 source(s), 50 independent group(s): 154 for, 39 against, 251 with no direction; strongest grade: replicated
@@ -289,33 +289,28 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 
 BACKGROUND (true to the page; no experiment in the sentence):
 Verified (passed the logic checks):
-- We consider the effects of the capsid shape and volume on the DNA distribution. [https://doi.org/10.1021/acs.jpcb.0c07478]
-- By combining analytical results and simulations of various coarse-grained models, we investigate the minimal energy shape of DNA minicircles which are torsionally constrained by an imposed over or undertwist. [https://doi.org/10.1063/1.5084950]
-- We show that twist-bend coupling, a cross interaction term discussed in the recent DNA literature, induces minimal energy shapes with a periodic alternation of parts with high and low curvature resembling rounded polygons. [https://doi.org/10.1063/1.5084950]
-- The four possible nucleotides have slightly different geometries, and their sequence along the DNA molecule are thought to influence the shape and the stiffness of the double helix on a scale of few tens to a few hundred base pairs, and thereby its biological activity. [https://doi.org/10.5075/epfl-thesis-3995]
-- Its minimal energy shape and its energy of formation depend on the sequence of base pairs, and can be efficiently computed by polymer and rod models, if shape and stiffness parameters of DNA are provided as inputs. [https://doi.org/10.5075/epfl-thesis-3995]
-- DNA shape information also plays a role in revealing the underlying logic of gene expression, yet current methods ignore the influence of DNA shape features when distinguishing coding and non-coding regions. [https://doi.org/10.1016/j.nbt.2023.12.006]
-- We propose a method to predict protein-coding regions using the CNNS-BRNN model, which incorporates DNA shape features and improves the model's ability to distinguish between intronic and exonic features. [https://doi.org/10.1016/j.nbt.2023.12.006]
-- DNA shape adds specificity to sequence motifs but has not been explored systematically outside this context. [https://doi.org/10.1016/j.cels.2018.12.001]
-- We hypothesized that DNA-binding proteins (DBPs) preferentially occupy DNA with specific structures ("shape motifs") regardless of whether or not these correspond to high information content sequence motifs. [https://doi.org/10.1016/j.cels.2018.12.001]
-- The resulting torsional and bending strain allows DNA to adopt a surprisingly wide variety of 3-D shapes. [https://doi.org/10.1093/nar/gkad183]
-- This interplay between negative supercoiling, looping, and shape influences how DNA is stored, replicated, transcribed, repaired, and likely every other aspect of DNA activity. [https://doi.org/10.1093/nar/gkad183]
+- We have characterized a carbohydrate scaffold (1) exhibiting DNA "shape readout" properties. [https://doi.org/10.1002/bip.22448]
 
 From the pages, not yet verified:
-- The shape of the capsid determined from experiment is elongated. [https://doi.org/10.1021/acs.jpcb.0c07478]
+- Thermodynamic studies with 1 and model duplex DNAs demonstrate the molecule's high affinity and selectivity towards B* form (continuous AT-rich) DNA. [https://doi.org/10.1002/bip.22448]
+- Unusual DNA elasticity has been observed in a few recent experiments for DNA under tight bending conditions. [https://doi.org/10.1142/s0217979210056682]
+- Here we present new experimental evidence demonstrating unusual DNA bending elasticity by analyzing the atomic force microscope (AFM) images of DNA minicircles of sizes 189 and 378 base-pairs that are relaxed on 2D surface. [https://doi.org/10.1142/s0217979210056682]
+- Double mutants which carry mutations in genes (rodA, pbpA) required for cell elongation (i.e., maintenance of rod shape) in combination with mutations in genes (ftsA, ftsI, ftsQ, or ftsZ) required for septation were constructed. [https://doi.org/10.1128/jb.163.2.615-622.1985]
+- Individual DNA molecules undergoing agarose gel electrophoresis were viewed with the aid of a fluorescence microscope. [https://doi.org/10.1126/science.2911733]
+- The DNA repair enzyme human uracil DNA glycosylase (UNG) scans short stretches of genomic DNA and captures rare uracil bases as they transiently emerge from the DNA duplex via spontaneous base pair breathing motions. [https://doi.org/10.1093/nar/gkp161]
 
-KNOWLEDGE BASE: 1160 fact(s) from 649 source(s) kept between runs (0 new this run, 0 written to the file); 360 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 1160 fact(s) from 649 source(s) kept between runs (0 new this run, 0 written to the file); 358 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Effects of Model Shape, Volume, and Softness of the Capsid for DNA Packaging of phi29 -- https://doi.org/10.1021/acs.jpcb.0c07478 [paper (openalex: shape dna experiment), depth 0, 5 claim(s), 2 verified, guard suspicious]
-2. Overtwisting induces polygonal shapes in bent DNA -- https://doi.org/10.1063/1.5084950 [paper (openalex: shape dna experiment), depth 0, 5 claim(s), 2 verified, guard suspicious]
-3. Effects of base-pair sequence, nicks and gaps on DNA minicircle shapes : analysis and experiment -- https://doi.org/10.5075/epfl-thesis-3995 [paper (openalex: shape dna experiment), depth 0, 5 claim(s), 3 verified, guard suspicious]
-4. Protein coding regions prediction by fusing DNA shape features -- https://doi.org/10.1016/j.nbt.2023.12.006 [paper (openalex: shape dna experiment), depth 0, 5 claim(s), 4 verified, guard suspicious]
-5. A De Novo Shape Motif Discovery Algorithm Reveals Preferences of Transcription Factors for DNA Shape Beyond Sequence Motifs -- https://doi.org/10.1016/j.cels.2018.12.001 [paper (openalex: shape dna experiment), depth 0, 5 claim(s), 2 verified, guard suspicious]
-6. DNA supercoiling-induced shapes alter minicircle hydrodynamic properties -- https://doi.org/10.1093/nar/gkad183 [paper (openalex: shape dna experiment), depth 0, 5 claim(s), 2 verified, guard suspicious]
-7. DNA fragmentation in complicated flow fields created by micro-funnel shapes -- https://doi.org/10.1039/d1sm00984b [paper (openalex: shape dna experiment), depth 0, 5 claim(s), 3 verified, guard suspicious]
-8. Predicting in-vitro Transcription Factor Binding Sites Using DNA Sequence + Shape -- https://doi.org/10.1109/tcbb.2019.2947461 [paper (openalex: shape dna experiment), depth 0, 5 claim(s), 4 verified, guard suspicious]
-9. Deconvoluting the recognition of DNA shape from DNA sequence -- https://doi.org/10.1080/07391102.2013.786502 [paper (openalex: shape dna experiment), depth 0, 5 claim(s), 2 verified, guard suspicious]
-10. TFBSshape: a motif database for DNA shape features of transcription factor binding sites -- https://doi.org/10.1093/nar/gkt1087 [paper (openalex: shape dna experiment), depth 0, 5 claim(s), 1 verified, guard suspicious]
+1. Shape readout of AT‐rich DNA by carbohydrates -- https://doi.org/10.1002/bip.22448 [paper (openalex: shape dna experiment), depth 0, 7 claim(s), 3 verified, guard suspicious]
+2. Amyloid-like DNA bridging: a new mode of DNA shaping -- https://doi.org/10.1093/nar/gkaf169 [paper (openalex: shape dna experiment), depth 0, 5 claim(s), 0 verified, guard suspicious]
+3. Structural and DNA-binding studies on the bovine antimicrobial peptide, indolicidin: evidence for multiple conformations involved in binding to membranes and DNA -- https://doi.org/10.1093/nar/gki725 [paper (openalex: shape dna experiment), depth 0, 5 claim(s), 0 verified, guard suspicious]
+4. Thermodynamics of d(GGGGCCCC) Binding to Neomycin-Class Aminoglycosides -- https://doi.org/10.1021/acs.biochem.3c00049 [paper (openalex: who cites Sunil Kumar), depth 0, 5 claim(s), 0 verified, guard suspicious]
+5. Interplay Between the Helicase-Primase and the Dna Polymerase-Processivity Factor During Herpes Dna Replication -- https://scholar.colorado.edu/concern/graduate_thesis_or_dissertations/x920fx00k [paper (openalex: shape dna unwinding blind), depth 0, 5 claim(s), 1 verified, guard clean]
+6. Unwinding the Epigenetic Alterations in Progression to Nasopharyngeal Carcinoma -- https://doi.org/10.5281/zenodo.17778032 [paper (openalex: shape dna unwinding blind), depth 0, 5 claim(s), 1 verified, guard suspicious]
+7. Twisting DNA by salt -- https://doi.org/10.1093/nar/gkac445 [paper (openalex: shape dna unwinding blind), depth 0, 5 claim(s), 0 verified, guard suspicious]
+8. Information-driven protein-DNA docking using HADDOCK: it is a matter of flexibility -- https://doi.org/10.1093/nar/gkl412 [paper (openalex: shape dna unwinding blind), depth 0, 5 claim(s), 0 verified, guard suspicious]
+9. Superstructure-Dependent Loading of DNA Origami Nanostructures with a Groove-Binding Drug -- https://doi.org/10.1021/acsomega.8b00934 [paper (openalex: shape dna unwinding blind), depth 0, 5 claim(s), 2 verified, guard suspicious]
+10. Supercoiling-dependent DNA binding: quantitative modeling and applications to bulk and single-molecule experiments -- https://doi.org/10.1093/nar/gkad1055 [paper (openalex: shape dna unwinding blind), depth 0, 5 claim(s), 0 verified, guard suspicious]
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261216-112110-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261216-112449-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
