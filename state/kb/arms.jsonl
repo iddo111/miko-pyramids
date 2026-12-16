@@ -3726,3 +3726,6 @@
 {"arm": "openalex:experiment", "n": 7, "qkey": "energy power pyramid", "sum": 7.3, "t": "2026-12-16 09:12:45"}
 {"arm": "openalex:replication", "n": 1, "qkey": "energy power pyramid", "sum": 0.0, "t": "2026-12-16 09:12:45"}
 {"arm": "openalex:review", "n": 4, "qkey": "energy power pyramid", "sum": 1.0, "t": "2026-12-16 09:12:45"}
+{"arm": "epmc:plain", "n": 3, "qkey": "dna kolisko shape unwinding", "sum": 0.0, "t": "2026-12-16 09:28:09"}
+{"arm": "openalex:cites", "n": 67, "qkey": "dna kolisko shape unwinding", "sum": 35.2, "t": "2026-12-16 09:28:09"}
+{"arm": "openalex:plain", "n": 32, "qkey": "dna kolisko shape unwinding", "sum": 16.1, "t": "2026-12-16 09:28:09"}
