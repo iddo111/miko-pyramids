@@ -1,10 +1,10 @@
 QUESTION: shape effects on DNA unwinding and the Kolisko effect claims
-run 20261216-112943-shape-effects-on-dna-unwinding-and-the-k -- 7 page(s) read (budget 80 / 25.0 min), depth 0, 68.2s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 17.818 (verified 4, unverified 11, rejected 2, new domains 2, primary 5, contradictions resolved 0, dead ends 3, fetch fails 0, time -0.68, evidence value 7.3)
-SMART: 6 paper(s) read as their own source (0 more judged off the question, 370 recalled from memory), 1 paper page(s) opened at their own address; 0 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 4 evidence sentence(s) verified of which 3 measured; 0 number check(s) recomputed (0 did not fit); 2 ask(s) to the paper indexes (+37 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1160 fact(s) from 649 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna origami; 1 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
-OPENALEX: 2 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:blind 5 / 7.3 / 0.21; openalex:cites 2 / 0.0 / 0.61; the lesson moved an ask ahead of the plan's order 21 time(s)
-DAVID: Daat (the JEPA) has lived 20705 moment(s), 20109 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.77 over 1, papers 0.14 over 6; Hod turned back from 1 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 195 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.94, the vanilla twin 0.67, over 400 paper(s))
+run 20261216-113300-shape-effects-on-dna-unwinding-and-the-k -- 48 page(s) read (budget 80 / 25.0 min), depth 0, 307.7s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD 112.923 (verified 28, unverified 121, rejected 13, new domains 1, primary 48, contradictions resolved 0, dead ends 9, fetch fails 1, time -3.08, evidence value 12.1)
+SMART: 48 paper(s) read as their own source (6 more judged off the question, 370 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 16 evidence sentence(s) verified of which 9 measured; 0 number check(s) recomputed (0 did not fit); 8 ask(s) to the paper indexes (+37 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1160 fact(s) from 649 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna origami; 3 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
+OPENALEX: 8 ask(s) this run, limit 20, own key yes
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:cites 46 / 8.8 / 0.60; openalex:blind 8 / 3.3 / 0.21; the lesson moved an ask ahead of the plan's order 23 time(s)
+DAVID: Daat (the JEPA) has lived 20761 moment(s), 20163 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): papers 0.34 over 54; Hod turned back from 1 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 202 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.93, the vanilla twin 0.65, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 444 sentence(s) from 295 source(s), 50 independent group(s): 154 for, 39 against, 251 with no direction; strongest grade: replicated
@@ -288,21 +288,33 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
   (+37 more in the knowledge base)
 
 BACKGROUND (true to the page; no experiment in the sentence):
-No sentence I read passed the logic checks -- from the pages, NOT verified:
-- Here, by combining immunofluorescence and DNA combing, we show that ADSCs cultured under 21% oxygen accumulate endogenous oxidative DNA lesions, which interfere with DNA replication by increasing fork stalling events, thereby leading to incomplete DNA replication and fork collapse. [https://doi.org/10.5966/sctm.2015-0401]
-- METHODS: We used a micronucleus assay to measure chromosomal damage and alkali denaturation analysis to test host-cell DNA integrity in cells infected with HTLV, BLV, or simian T-lymphotropic virus or in cells transfected with the tax gene of HTLV or BLV. [https://doi.org/10.1093/jnci/91.11.933]
-- The remarkable observation that single-stranded (ss) oligonucleotides (DNA) adsorb onto like-charged gold nanoparticles (Au-np) while double-stranded DNA (dsDNA) does not was investigated by the use of binding kinetics. [http://hdl.handle.net/1802/14419]
-- These results demonstrate that the electrostatic interaction between DNA and gold nanoparticles is of little importance to the overall theory of interaction and the largest effects are from solvation forces, specifically the hydrophobic effect. [http://hdl.handle.net/1802/14419]
+Verified (passed the logic checks):
+- Here we report the development of a set of differentially shaped, highly hybridizable self-assembled DNA origami nanostructures serving as shape IDs for magnified nanomechanical imaging of single-nucleotide polymorphisms. [https://doi.org/10.1038/ncomms14738]
+- We use cryo-electron microscopy to compare 3D shapes of 158 bp long DNA minicircles that differ only in the sequence within an 18 bp block containing either a TATA box or a catabolite activator protein binding site. [https://doi.org/10.1093/nar/gkl675]
+
+From the pages, not yet verified:
+- We have gained considerable insight into the mechanisms which recognize and repair DNA damage, but how they adapt to extreme environmental challenges remains poorly understood. [https://doi.org/10.1371/journal.pgen.1009356]
+- Variations on DNA sequences profoundly affect how we develop diseases and respond to pathogens and drugs. [https://doi.org/10.1038/ncomms14738]
+- Most living systems rely on double-stranded DNA (dsDNA) to store their genetic information and perpetuate themselves. [https://doi.org/10.48550/arxiv.1905.00621]
+- Nanopore sequencing has the potential to become a direct, fast, and inexpensive DNA sequencing technology. [https://doi.org/10.1073/pnas.1001831107]
+- The simplest form of nanopore DNA sequencing utilizes the hypothesis that individual nucleotides of single-stranded DNA passing through a nanopore will uniquely modulate an ionic current flowing through the pore, allowing the record of the current to yield the DNA sequence. [https://doi.org/10.1073/pnas.1001831107]
+- Genome stability depends on the accurate repair of DNA double-strand breaks (DSBs). [https://doi.org/10.1038/s41556-026-02096-3]
 
 KNOWLEDGE BASE: 1160 fact(s) from 649 source(s) kept between runs (0 new this run, 0 written to the file); 370 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Human Adipose-Derived Stem Cells Expanded Under Ambient Oxygen Concentration Accumulate Oxidative DNA Lesions and Experience Procarcinogenic DNA Replication Stress -- https://doi.org/10.5966/sctm.2015-0401 [paper (openalex: shape dna unwinding blind), depth 0, 5 claim(s), 2 verified, guard suspicious]
-2. Defective DNA Repair in Cells With Human T-Cell Leukemia/Bovine Leukemia Viruses: Role of tax Gene -- https://doi.org/10.1093/jnci/91.11.933 [paper (openalex: shape dna unwinding blind), depth 0, 5 claim(s), 1 verified, guard suspicious]
-3. Polyamine supplementation reduces DNA damage in adipose stem cells cultured in 3-D -- https://doi.org/10.1038/s41598-019-50543-z [paper (openalex: who cites Rémy Betous), depth 0, 4 claim(s), 0 verified, guard suspicious]
-4. The adsorption of DNA onto unmodified gold nanoparticles -- http://hdl.handle.net/1802/14419 [paper (openalex: shape dna unwinding blind), depth 0, 3 claim(s), 1 verified, guard suspicious]
-5. Sequencing a DNA analog composed of artificial bases -- https://doi.org/10.1038/s41467-025-61991-9 [paper (openalex: shape dna unwinding blind), depth 0, 0 claim(s), 0 verified, guard suspicious]
-6. The adsorption of DNA onto unmodified gold nanoparticles -- https://urresearch.rochester.edu/institutionalPublicationPublicView.action?institutionalItemId=13985&versionNumber=1 [paper page (the full text of a paper judged on the question), depth 0, 0 claim(s), 0 verified, guard suspicious]
-7. Investigating the use of in situ liquid cell scanning transmission electron microscopy -- https://doi.org/10.2172/1342540 [paper (openalex: who cites Edward M. Nelson), depth 0, 0 claim(s), 0 verified, guard suspicious]
+1. Influence of DNA Binding Dyes on Bare DNA Structure Studied with Atomic Force Microscopy -- https://doi.org/10.1021/ma502537g [paper (openalex: who cites Guillaume Witz), depth 0, 6 claim(s), 1 verified, guard suspicious]
+2. Regulation of ddb2 expression in blind cavefish and zebrafish reveals plasticity in the control of sunlight-induced DNA damage repair -- https://doi.org/10.1371/journal.pgen.1009356 [paper (openalex: shape dna blind), depth 0, 5 claim(s), 1 verified, guard suspicious]
+3. Taxonomic Blind Spots: A Limitation of Environmental DNA Metabarcoding‐Based Detection for Canadian Freshwater Fishes -- https://doi.org/10.1002/edn3.70054 [paper (openalex: shape dna blind), depth 0, 5 claim(s), 2 verified, guard clean]
+4. Tubulin acetylation regulates nuclear shape fluctuations and DNA repair -- https://doi.org/10.1038/s41556-026-02096-3 [paper (openalex: shape dna blind), depth 0, 5 claim(s), 0 verified, guard suspicious]
+5. Analysis of Fish Diversity and Invasive Species in the Cuijiang River Based on Environmental DNA Metabarcoding -- https://doi.org/10.3390/biology15151276 [paper (openalex: who cites Kevin C. Morey), depth 0, 5 claim(s), 0 verified, guard suspicious]
+6. Structural interplay between DNA-shape protein recognition and supercoiling: The case of IHF -- https://doi.org/10.1016/j.csbj.2022.09.020 [paper (openalex: who cites Arnaud Amzallag), depth 0, 5 claim(s), 1 verified, guard suspicious]
+7. Intercalation-Based Single-Molecule Fluorescence Assay To Study DNA Supercoil Dynamics -- https://doi.org/10.1021/acs.nanolett.6b02213 [paper (openalex: who cites Arnaud Amzallag), depth 0, 5 claim(s), 1 verified, guard suspicious]
+8. Cryo-EM structure of a 95-base-pair double-stranded DNA minicircle at 5.3 Å resolution -- https://doi.org/10.1093/nar/gkag885 [paper (openalex: who cites Arnaud Amzallag), depth 0, 5 claim(s), 0 verified, guard suspicious]
+9. DNA Bending through Large Angles Is Aided by Ionic Screening -- https://doi.org/10.1021/ct300177r [paper (openalex: who cites Guillaume Witz), depth 0, 5 claim(s), 1 verified, guard suspicious]
+10. Knotting and metric scaling properties of DNA confined in nano-channels: a Monte Carlo study -- https://doi.org/10.1039/c2sm26401c [paper (openalex: who cites Guillaume Witz), depth 0, 5 claim(s), 0 verified, guard suspicious]
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261216-112943-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
+-- could not open (1) --
+- https://doi.org/10.1002/ange.202508917 -- HTTP 403 (paper page (the full text of a paper judged on the question))
+
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261216-113300-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
