@@ -3852,3 +3852,5 @@
 {"arm": "openalex:experiment", "n": 1, "qkey": "blade food plants preservation pyramid razor shape", "sum": 0.0, "t": "2026-12-16 12:56:30"}
 {"arm": "pubmed:plain", "n": 12, "qkey": "blade food plants preservation pyramid razor shape", "sum": 19.9, "t": "2026-12-16 12:56:30"}
 {"arm": "crossref:titles", "n": 1, "qkey": "energy power pyramid", "sum": 0.0, "t": "2026-12-16 12:58:15"}
+{"arm": "pubmed:cites", "n": 2, "qkey": "energy pyramid", "sum": 18.0, "t": "2026-12-16 13:00:09"}
+{"arm": "pubmed:plain", "n": 2, "qkey": "energy pyramid", "sum": 2.0, "t": "2026-12-16 13:00:09"}
