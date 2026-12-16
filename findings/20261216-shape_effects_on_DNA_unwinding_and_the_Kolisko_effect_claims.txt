@@ -1,9 +1,10 @@
 QUESTION: shape effects on DNA unwinding and the Kolisko effect claims
-run 20261216-104111-shape-effects-on-dna-unwinding-and-the-k -- 0 page(s) read (budget 80 / 25.0 min), depth 0, 4.7s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD -0.047 (verified 0, unverified 0, rejected 0, new domains 0, primary 0, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.05)
-SMART: 0 paper(s) read as their own source (0 more judged off the question, 374 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+37 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1159 fact(s) from 648 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna origami
-OPENALEX: 0 ask(s) this run, limit 20, own key yes
-DAVID: Daat (the JEPA) has lived 20542 moment(s), 19967 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): none sensed; Hod turned back from 2 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 175 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.94, the vanilla twin 0.67, over 400 paper(s))
+run 20261216-104311-shape-effects-on-dna-unwinding-and-the-k -- 9 page(s) read (budget 80 / 25.0 min), depth 0, 54.5s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD 27.255 (verified 10, unverified 17, rejected 4, new domains 1, primary 9, contradictions resolved 0, dead ends 1, fetch fails 0, time -0.55, evidence value 4.9)
+SMART: 9 paper(s) read as their own source (0 more judged off the question, 370 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 5 evidence sentence(s) verified of which 2 measured; 0 number check(s) recomputed (0 did not fit); 2 ask(s) to the paper indexes (+37 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1159 fact(s) from 648 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna origami; 2 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
+OPENALEX: 2 ask(s) this run, limit 20, own key yes
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:controlled 8 / 4.9 / 0.40; epmc:plain 1 / 0.0 / 0.25; the lesson moved an ask ahead of the plan's order 21 time(s)
+DAVID: Daat (the JEPA) has lived 20552 moment(s), 19976 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): papers 0.18 over 9; Hod turned back from 1 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 194 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.94, the vanilla twin 0.67, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 443 sentence(s) from 294 source(s), 50 independent group(s): 154 for, 39 against, 250 with no direction; strongest grade: replicated
@@ -286,9 +287,29 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - We propose that interactions between hexamers, mediated through the DNA binding domain and the N-terminal phosphorylated region of T antigen, play a role in double-hexamer assembly and origin DNA unwinding. [theory | Klaus Weißhart et al. 1999, Vanderbilt University, funder: National Science Foundation] [https://doi.org/10.1128/jvi.73.3.2201-2211.1999]
   (+37 more in the knowledge base)
 
-KNOWLEDGE BASE: 1159 fact(s) from 648 source(s) kept between runs (0 new this run, 0 written to the file); 374 paper(s) were already read for this question and were recalled, not read again.
+BACKGROUND (true to the page; no experiment in the sentence):
+Verified (passed the logic checks):
+- Due to their unusual thermodynamic stability, G4s serve as physical barriers to DNA/RNA unwinding, thereby impeding replication, transcription, and translation and compromising genome integrity. [https://doi.org/10.3390/ijms27041629]
+- In multicellular cyanobacteria such as Anabaena sp., we found that a chromosomally encoded ParMR system has evolved into a cytoskeletal system named CorMR with a function in cell shape control rather than DNA segregation. [https://doi.org/10.1126/science.aea6343]
+- Within a group of structurally related compounds that differ in transfection capacity, we have investigated the role of the shape and structure of the pyridinium molecule on the stability of bilayers formed from a given SAINT and dioleoylphosphatidylethanolamine (DOPE) and on the polymorphism of SAINT/DOPE-DNA complexes. [https://doi.org/10.1074/jbc.m106199200]
+
+From the pages, not yet verified:
+- The effects of different DNA molecules of the same length on the morphology of gold nanoparticles during synthesis are investigated. [https://doi.org/10.1021/nl100675p]
+- We report the rational design and fabrication of unusual low-dimensional DNA nanostructures through programmable and sequence-specific peptide interactions. [https://doi.org/10.1021/acsnano.9b09312]
+- Unlike prototypical DNA block copolymers, which typically form simple spherical micelles, DNA-b-poly(amino acid) assemble into various low-dimensional structures such as nanofibers, ribbons, and sheets through controllable amino acid interactions. [https://doi.org/10.1021/acsnano.9b09312]
+- Pyridinium amphiphiles, abbreviated as SAINT, are highly efficient vectors for delivery of DNA into cells. [https://doi.org/10.1074/jbc.m106199200]
+
+KNOWLEDGE BASE: 1159 fact(s) from 648 source(s) kept between runs (0 new this run, 0 written to the file); 370 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-(no page was successfully read)
+1. Molecular Shape of the Cationic Lipid Controls the Structure of Cationic Lipid/Dioleylphosphatidylethanolamine-DNA Complexes and the Efficiency of Gene Delivery -- https://doi.org/10.1074/jbc.m106199200 [paper (openalex: shape dna controlled), depth 0, 5 claim(s), 2 verified, guard suspicious]
+2. G-Quadruplex Unwinding Molecular Mechanisms by Helicases and Their Applications -- https://doi.org/10.3390/ijms27041629 [paper (epmc: shape dna unwinding), depth 0, 4 claim(s), 1 verified, guard suspicious]
+3. Modulation of the Cellular Uptake of DNA Origami through Control over Mass and Shape -- https://doi.org/10.1021/acs.nanolett.8b00660 [paper (openalex: shape dna controlled), depth 0, 4 claim(s), 2 verified, guard suspicious]
+4. DNA-Mediated Control of Metal Nanoparticle Shape: One-Pot Synthesis and Cellular Uptake of Highly Stable and Functional Gold Nanoflowers -- https://doi.org/10.1021/nl100675p [paper (openalex: shape dna controlled), depth 0, 4 claim(s), 2 verified, guard suspicious]
+5. The DNA Methyltransferase 1 (DNMT1) Controls the Shape and Dynamics of Migrating POA-Derived Interneurons Fated for the Murine Cerebral Cortex -- https://doi.org/10.1093/cercor/bhw341 [paper (openalex: shape dna controlled), depth 0, 4 claim(s), 1 verified, guard clean]
+6. Shape-Controlled Synthesis of Gold Nanostructures Using DNA Origami Molds -- https://doi.org/10.1021/nl503441v [paper (openalex: shape dna controlled), depth 0, 4 claim(s), 0 verified, guard suspicious]
+7. Repurposing of a DNA segregation machinery into a cytoskeletal system controlling cell shape -- https://doi.org/10.1126/science.aea6343 [paper (openalex: shape dna controlled), depth 0, 3 claim(s), 1 verified, guard suspicious]
+8. Peptide-Driven Shape Control of Low-Dimensional DNA Nanostructures -- https://doi.org/10.1021/acsnano.9b09312 [paper (openalex: shape dna controlled), depth 0, 3 claim(s), 1 verified, guard suspicious]
+9. Plasmid‐Templated Shape Control of Condensed DNA–Block Copolymer Nanoparticles -- https://doi.org/10.1002/adma.201202932 [paper (openalex: shape dna controlled), depth 0, 0 claim(s), 0 verified, guard suspicious]
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261216-104111-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261216-104311-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
