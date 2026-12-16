@@ -1,10 +1,10 @@
 QUESTION: shape effects on DNA unwinding and the Kolisko effect claims
-run 20261216-110402-shape-effects-on-dna-unwinding-and-the-k -- 24 page(s) read (budget 80 / 25.0 min), depth 0, 182.0s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 78.480 (verified 28, unverified 68, rejected 10, new domains 1, primary 23, contradictions resolved 0, dead ends 2, fetch fails 1, time -1.82, evidence value 12.9)
-SMART: 24 paper(s) read as their own source (0 more judged off the question, 356 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 11 evidence sentence(s) verified of which 8 measured; 0 number check(s) recomputed (0 did not fit); 6 ask(s) to the paper indexes (+37 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1160 fact(s) from 649 source(s), 1 new this run; asked the libraries with names learned from the papers: dna folding, dna origami; 2 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
-OPENALEX: 6 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:no effect 16 / 11.9 / 0.24; openalex:cites 1 / 1.0 / 0.61; epmc:plain 7 / 0.0 / 0.25; the lesson moved an ask ahead of the plan's order 21 time(s)
-DAVID: Daat (the JEPA) has lived 20644 moment(s), 20059 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): papers 0.20 over 24; Hod turned back from 1 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 169 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.94, the vanilla twin 0.67, over 400 paper(s))
+run 20261216-110900-shape-effects-on-dna-unwinding-and-the-k -- 2 page(s) read (budget 80 / 25.0 min), depth 0, 16.2s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD 5.538 (verified 1, unverified 5, rejected 1, new domains 1, primary 2, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.16, evidence value 1.0)
+SMART: 2 paper(s) read as their own source (0 more judged off the question, 372 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 1 evidence sentence(s) verified of which 1 measured; 0 number check(s) recomputed (0 did not fit); 1 ask(s) to the paper indexes (+37 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1160 fact(s) from 649 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna origami
+OPENALEX: 1 ask(s) this run, limit 20, own key yes
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:no effect 2 / 1.0 / 0.24; the lesson moved an ask ahead of the plan's order 21 time(s)
+DAVID: Daat (the JEPA) has lived 20647 moment(s), 20061 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): papers 0.15 over 2; Hod turned back from 1 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 213 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.93, the vanilla twin 0.67, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 444 sentence(s) from 295 source(s), 50 independent group(s): 154 for, 39 against, 251 with no direction; strongest grade: replicated
@@ -288,32 +288,16 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
   (+37 more in the knowledge base)
 
 BACKGROUND (true to the page; no experiment in the sentence):
-Verified (passed the logic checks):
-- The present work investigates the effects of the size and shape of the nitrogen-containing aromatic (NCA) skeleton on the structure of DNA damaged through adduct formation at C8 of 2'-deoxyguanosine (dG), a common DNA lesion associated with chemical carcinogenesis. [https://doi.org/10.1021/acs.jcim.8b00238]
+No sentence I read passed the logic checks -- from the pages, NOT verified:
+- The average of triplet exciton path length evaluated from the dependence of phosphorescence/fluorescence intensity ratio on the relative concentration of nickel ions is 30–20 DNA pair sequence length. [https://doi.org/10.1063/10.0003523]
+- The optical absorption, fluorescence, phosphorescence in UV and visible spectral range, and effect of light irradiation on spectral properties of DNA with the presence of nickel ions are studied. [https://doi.org/10.1063/10.0003523]
+- Summary The results of the optical absorption, fluorescence, phosphorescence in UV and visible spectral range, and effect of light irradiation on spectral properties of cobalt ions of different ratios interacted with DNA are studied. [https://doi.org/10.1002/masy.201200131]
+- Quantity of Co ions varies from 1 metal ion per 500 base pairs of DNA to 2 ions per one base pair. [https://doi.org/10.1002/masy.201200131]
 
-From the pages, not yet verified:
-- Prematurely terminated DNA replication processes in bacteria must be restarted for successful genome duplication. [https://doi.org/10.1093/nar/gkag911]
-- In Escherichia coli, the PriA DNA helicase orchestrates replication restart by assembling the PriA/PriB/DnaT preprimosome complex onto abandoned DNA replication forks and reloading the replicative machinery. [https://doi.org/10.1093/nar/gkag911]
-- We highlight the multifunctionality of the Hel308 and HELQ Ski2-like 'helicases' as they toggle between DNA annealing and DNA translocation across multiple DNA repair pathways. [https://doi.org/10.1042/bst20250255]
-- Here, we identify two evolutionarily conserved arginine residues, R100 and R101, located proximal to the active site, as critical determinants of duplex unwinding. [https://doi.org/10.1093/nar/gkag170]
-- These effects are particularly pronounced on structured substrates, including RNA-DNA hybrids, implicating the local electrostatic environment in facilitating duplex destabilization via tight gripping 5' overhangs. [https://doi.org/10.1093/nar/gkag170]
-- In this study, we identify Ped1, a protein from Pseudomonas aeruginosa phage PaoP5, which suppresses bacterial growth through two mechanisms: degradation of genomic DNA and direct inhibition of the replication machinery. [https://doi.org/10.1038/s44318-026-00924-8]
-
-KNOWLEDGE BASE: 1160 fact(s) from 649 source(s) kept between runs (1 new this run, 1 written to the file); 356 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 1160 fact(s) from 649 source(s) kept between runs (0 new this run, 0 written to the file); 372 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Effect of Guanine Adduct Size, Shape, and Linker Type on the Conformation of Adducted DNA: A DFT and Molecular Dynamics Study -- https://doi.org/10.1021/acs.jpcb.3c04864 [paper (openalex: shape dna no effect), depth 0, 6 claim(s), 3 verified, guard suspicious]
-2. DNA Origami Nanoparticles for Cell Delivery: The Effect of Shape and Surface Functionalization on Cell Internalization -- http://dissertations.umi.com/gsas.harvard:10259 [paper (openalex: shape dna no effect), depth 0, 6 claim(s), 2 verified, guard suspicious]
-3. Carbonless DNA -- https://doi.org/10.1039/d4cp04410j [paper (openalex: who cites Ye Eun Rebecca Jeong), depth 0, 6 claim(s), 1 verified, guard suspicious]
-4. Stepwise DNA-unwinding gates TnpB genome-editing activity -- https://doi.org/10.1016/j.molcel.2026.07.015 [paper (epmc: shape dna unwinding), depth 0, 5 claim(s), 2 verified, guard suspicious]
-5. Domain dynamics within the PriA DNA helicase regulate DNA replication restart -- https://doi.org/10.1093/nar/gkag911 [paper (epmc: shape dna unwinding), depth 0, 5 claim(s), 0 verified, guard suspicious]
-6. A spring-loaded grip-and-pull mechanism for stepwise RNA duplex unwinding by Xrn1 -- https://doi.org/10.1093/nar/gkag170 [paper (epmc: shape dna unwinding), depth 0, 5 claim(s), 0 verified, guard clean]
-7. A dual-action bacteriophage protein Ped1 degrades DNA and blocks replication in Pseudomonas aeruginosa -- https://doi.org/10.1038/s44318-026-00924-8 [paper (epmc: shape dna unwinding), depth 0, 5 claim(s), 0 verified, guard suspicious]
-8. Mechanistic Investigation into the Effect of Different DNA Sequences on the Shape and Morphology of Nanoparticles -- https://doi.org/10.1149/ma2015-01/15/1182 [paper (openalex: shape dna no effect), depth 0, 5 claim(s), 3 verified, guard suspicious]
-9. Gemini Surfactant/DNA Complex Monolayers at the Air−Water Interface: Effect of Surfactant Structure on the Assembly, Stability, and Topography of Monolayers -- https://doi.org/10.1021/la025600l [paper (openalex: shape dna no effect), depth 0, 5 claim(s), 1 verified, guard suspicious]
-10. Systematic prediction of DNA shape changes due to CpG methylation explains epigenetic effects on protein–DNA binding -- https://doi.org/10.1186/s13072-018-0174-4 [paper (openalex: shape dna no effect), depth 0, 5 claim(s), 3 verified, guard suspicious]
+1. Effect of Ni ions on the DNA spectral properties and photostability -- https://doi.org/10.1063/10.0003523 [paper (openalex: shape dna no effect), depth 0, 4 claim(s), 1 verified, guard suspicious]
+2. Effect of Co Ions on the Spectral Properties and Photostability of DNA -- https://doi.org/10.1002/masy.201200131 [paper (openalex: shape dna no effect), depth 0, 3 claim(s), 0 verified, guard suspicious]
 
--- could not open (1) --
-- https://doi.org/10.1039/d4cp04410j -- HTTP 403 (paper page (the full text of a paper judged on the question))
-
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261216-110402-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261216-110900-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
