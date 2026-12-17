@@ -1,10 +1,10 @@
 QUESTION: shape effects on DNA unwinding and the Kolisko effect claims
-run 20261217-071408-shape-effects-on-dna-unwinding-and-the-k -- 80 page(s) read (budget 80 / 25.0 min), depth 0, 694.1s, stopped by budget [brain=miko logic=True]
-REWARD 229.159 (verified 65, unverified 225, rejected 38, new domains 1, primary 78, contradictions resolved 0, dead ends 7, fetch fails 2, time -6.94, evidence value 41.0)
-SMART: 79 paper(s) read as their own source (0 more judged off the question, 222 recalled from memory), 1 paper page(s) opened at their own address; 0 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 48 evidence sentence(s) verified of which 28 measured; 0 number check(s) recomputed (0 did not fit); 23 ask(s) to the paper indexes (+17 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1172 fact(s) from 656 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna origami; 26 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
-OPENALEX: 19 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:cites 62 / 28.1 / 0.62; openalex:no effect 17 / 12.9 / 0.24; openalex:experiment 1 / 0.0 / 0.23; the lesson moved an ask ahead of the plan's order 14 time(s)
-DAVID: Daat (the JEPA) has lived 20818 moment(s), 21759 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.81 over 1, papers 0.27 over 79; Hod turned back from 1 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 209 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.94, the vanilla twin 0.64, over 400 paper(s))
+run 20261217-082928-shape-effects-on-dna-unwinding-and-the-k -- 69 page(s) read (budget 80 / 25.0 min), depth 0, 409.5s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD 166.805 (verified 56, unverified 154, rejected 28, new domains 3, primary 64, contradictions resolved 0, dead ends 14, fetch fails 1, time -4.09, evidence value 19.1)
+SMART: 66 paper(s) read as their own source (0 more judged off the question, 212 recalled from memory), 3 paper page(s) opened at their own address; 0 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 20 evidence sentence(s) verified of which 13 measured; 0 number check(s) recomputed (0 did not fit); 30 ask(s) to the paper indexes (+1 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1172 fact(s) from 656 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna origami; 7 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
+OPENALEX: 20 ask(s) this run, limit 20, own key yes
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:blind 18 / 8.9 / 0.22; openalex:cites 21 / 6.6 / 0.62; openalex:experiment 27 / 2.6 / 0.22; openalex:no effect 1 / 1.0 / 0.24; pubmed:plain 2 / 0.0 / 0.81; the lesson moved an ask ahead of the plan's order 15 time(s)
+DAVID: Daat (the JEPA) has lived 20075 moment(s), 21830 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.84 over 3, papers 0.18 over 66; Hod turned back from 1 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 149 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.94, the vanilla twin 0.62, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 445 sentence(s) from 296 source(s), 50 independent group(s): 155 for, 39 against, 251 with no direction; strongest grade: replicated
@@ -289,35 +289,33 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 
 BACKGROUND (true to the page; no experiment in the sentence):
 Verified (passed the logic checks):
-- Leveraging the anisotropic shape of DNA-functionalized nanoparticles holds potential for shape-directed crystallization of a wide collection of superlattice structures. [https://doi.org/10.1063/5.0148139]
-- The present work investigates the effects of the size and shape of the nitrogen-containing aromatic (NCA) skeleton on the structure of DNA damaged through adduct formation at C8 of 2'-deoxyguanosine (dG), a common DNA lesion associated with chemical carcinogenesis. [https://doi.org/10.1021/acs.jcim.8b00238]
-- The present study uses density functional theory (DFT) calculations and quintuplicate 1 μs molecular dynamics (MD) simulations to characterize the structure of DNA containing 21 model C8-dG adducts that systematically differ in size (phenyl to pyrenyl), shape (α (2,3), β (3,4) fusion, or ring substitution), and nucleobase-aryl group linkage (N, O, and C-linked). [https://doi.org/10.1021/acs.jpcb.3c04864]
-- Recently we have demonstrated successfully that DNA can be used as a ligand for shape control of gold and silver nanoparticles.2We have also expanded the scope of DNA mediated shape control into bimetallic nanoparticle systems. [https://doi.org/10.1149/ma2015-01/15/1182]
+- During the last five years, considerable accumulation of data on nucleic acids metabolism leads to the discovery of a number of proteins designed to change the conformation of DNA and to "shape" it. [https://doi.org/10.1016/s0300-9084(81)80214-3]
+- In this study, fragmentation experiments of λ DNA were carried out in microfluidic chips with four different micro-funnel shapes, namely a sudden finish, a linear contraction, a constant acceleration, and an increasing extension rate funnel. [https://doi.org/10.1039/d1sm00984b]
+- Its minimal energy shape and its energy of formation depend on the sequence of base pairs, and can be efficiently computed by polymer and rod models, if shape and stiffness parameters of DNA are provided as inputs. [https://doi.org/10.5075/epfl-thesis-3995]
 
 From the pages, not yet verified:
-- Using coarse-grained molecular dynamics simulations, we study the self-assembly of a binary mixture of cubic gold nanoparticles, which are functionalized by complementary DNA strands. [https://doi.org/10.1063/5.0148139]
-- DFT calculations reveal that the NCA moiety shape affects the structure at the nucleobase-carcinogen linkage. [https://doi.org/10.1021/acs.jcim.8b00238]
-- Controlling the shape and size of noble metal nanoparticles such as Ag, Au, Pt, and Pd enables the fine tuning of their inherent physical and chemical properties. [https://doi.org/10.1149/ma2015-01/15/1182]
-- The relationship between DNA size and trapping pattern was examined using five different sizes of DNA samples. [https://doi.org/10.1143/jjap.46.5358]
-- The polyion-complex monolayers formed in situ through the electrostatic attraction between the ammonium groups of gemini surfactants and the phosphate groups of DNA. [https://doi.org/10.1021/la025600l]
-- The effect of surfactant spacer length on the surface properties was investigated. [https://doi.org/10.1021/la025600l]
+- Experimental results emphasize the importance of the conformation and the flexibility of DNA itself in such interactions. [https://doi.org/10.1016/s0300-9084(81)80214-3]
+- These DNA-shaping abilities place SMC complexes at the heart of many DNA-based processes, including chromosome segregation in mitosis, transcription control and DNA replication, repair and recombination. [https://doi.org/10.1038/s41580-023-00609-8]
+- Micro-funnels have been widely applied to produce extensionally dominant flows for DNA manipulation, such as DNA extension for DNA mapping and DNA fragmentation for gene sequencing. [https://doi.org/10.1039/d1sm00984b]
+- Efficient on-chip DNA fragmentation protocols would be beneficial to process integration and open new opportunities for microfluidics in genetic applications. [https://doi.org/10.1039/d1lc00933h]
+- Here we present an acoustic microfluidic chip comprising an array of ultrasound-actuated microbubbles located at dedicated positions adjacent to a channel containing the DNA sample solution. [https://doi.org/10.1039/d1lc00933h]
+- Here we demonstrate fast acoustofluidic DNA fragmentation via ultrasound-actuated elastic polydimethylsiloxane (PDMS) microstructures that induce acoustic streaming and associated shear forces when placed in the field of an ultrasonic transducer. [https://doi.org/10.1039/d2lc00366j]
 
-KNOWLEDGE BASE: 1172 fact(s) from 656 source(s) kept between runs (0 new this run, 0 written to the file); 222 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 1172 fact(s) from 656 source(s) kept between runs (0 new this run, 0 written to the file); 212 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Effect of Guanine Adduct Size, Shape, and Linker Type on the Conformation of Adducted DNA: A DFT and Molecular Dynamics Study -- https://doi.org/10.1021/acs.jpcb.3c04864 [paper (openalex: shape dna no effect), depth 0, 6 claim(s), 3 verified, guard suspicious]
-2. DNA Origami Nanoparticles for Cell Delivery: The Effect of Shape and Surface Functionalization on Cell Internalization -- http://dissertations.umi.com/gsas.harvard:10259 [paper (openalex: shape dna no effect), depth 0, 6 claim(s), 2 verified, guard suspicious]
-3. Dynamic Light Scattering and Fluorescence Study of the Interaction between Double-Stranded DNA and Poly(amido amine) Dendrimers -- https://doi.org/10.1021/bm061194z [paper (openalex: who cites Marité Cárdenas), depth 0, 6 claim(s), 2 verified, guard suspicious]
-4. Characterization of the Nanostructure of Complexes Formed by a Redox-Active Cationic Lipid and DNA -- https://doi.org/10.1021/jp7103903 [paper (openalex: who cites Melissa E. Hays), depth 0, 6 claim(s), 3 verified, guard suspicious]
-5. Reversible DNA Compaction -- https://doi.org/10.2174/1568026614666140118221948 [paper (openalex: who cites Melissa E. Hays), depth 0, 6 claim(s), 0 verified, guard suspicious]
-6. Influence of Biological Media on the Structure and Behavior of Ferrocene-Containing Cationic Lipid/DNA Complexes Used for DNA Delivery -- https://doi.org/10.1021/la200450x [paper (openalex: who cites Claire L. Pizzey), depth 0, 6 claim(s), 1 verified, guard suspicious]
-7. DNA Compaction Induced by a Cationic Polymer or Surfactant Impact Gene Expression and DNA Degradation | PLOS One -- https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0092692 [paper page (the full text of a paper judged on the question), depth 0, 6 claim(s), 3 verified, guard suspicious]
-8. Shape-induced crystallization of binary DNA-functionalized nanocubes -- https://doi.org/10.1063/5.0148139 [paper (openalex: shape dna experiment), depth 0, 5 claim(s), 1 verified, guard suspicious]
-9. Mechanistic Investigation into the Effect of Different DNA Sequences on the Shape and Morphology of Nanoparticles -- https://doi.org/10.1149/ma2015-01/15/1182 [paper (openalex: shape dna no effect), depth 0, 5 claim(s), 3 verified, guard suspicious]
-10. Gemini Surfactant/DNA Complex Monolayers at the Air−Water Interface: Effect of Surfactant Structure on the Assembly, Stability, and Topography of Monolayers -- https://doi.org/10.1021/la025600l [paper (openalex: shape dna no effect), depth 0, 5 claim(s), 1 verified, guard suspicious]
+1. Shape readout of AT‐rich DNA by carbohydrates -- https://doi.org/10.1002/bip.22448 [paper (openalex: shape dna experiment), depth 0, 7 claim(s), 3 verified, guard suspicious]
+2. The Deleterious F109S Mutation Disrupts Binding of Sex-Determining Region Y with DNA -- https://doi.org/10.33640/2405-609x.2082 [paper (openalex: who cites Yogambigai Velmurugu), depth 0, 6 claim(s), 0 verified, guard suspicious]
+3. Extensive Bioinformatics Analyses Reveal a Phylogenetically Conserved Winged Helix (WH) Domain (Zτ) of Topoisomerase IIα, Elucidating Its Very High Affinity for Left-Handed Z-DNA and Suggesting Novel Putative Functions -- https://www.mdpi.com/1422-0067/24/13/10740 [paper page (the full text of a paper judged on the question), depth 0, 6 claim(s), 3 verified, guard suspicious]
+4. Genome control by SMC complexes -- https://doi.org/10.1038/s41580-023-00609-8 [paper (pubmed: shape dna), depth 0, 5 claim(s), 1 verified, guard suspicious]
+5. DNA fragmentation in complicated flow fields created by micro-funnel shapes -- https://doi.org/10.1039/d1sm00984b [paper (openalex: shape dna no effect), depth 0, 5 claim(s), 3 verified, guard suspicious]
+6. Bubble-enhanced ultrasonic microfluidic chip for rapid DNA fragmentation -- https://doi.org/10.1039/d1lc00933h [paper (openalex: who cites Shuyi Wu), depth 0, 5 claim(s), 1 verified, guard suspicious]
+7. Polydimethylsiloxane microstructure-induced acoustic streaming for enhanced ultrasonic DNA fragmentation on a microfluidic chip -- https://doi.org/10.1039/d2lc00366j [paper (openalex: who cites Shuyi Wu), depth 0, 5 claim(s), 0 verified, guard clean]
+8. Effects of base-pair sequence, nicks and gaps on DNA minicircle shapes : analysis and experiment -- https://doi.org/10.5075/epfl-thesis-3995 [paper (openalex: shape dna experiment), depth 0, 5 claim(s), 2 verified, guard suspicious]
+9. Protein coding regions prediction by fusing DNA shape features -- https://doi.org/10.1016/j.nbt.2023.12.006 [paper (openalex: shape dna experiment), depth 0, 5 claim(s), 4 verified, guard suspicious]
+10. DNA supercoiling-induced shapes alter minicircle hydrodynamic properties -- https://doi.org/10.1093/nar/gkad183 [paper (openalex: shape dna experiment), depth 0, 5 claim(s), 2 verified, guard suspicious]
 
--- could not open (2) --
-- https://doi.org/10.1093/femsre/fuaf035 -- HTTP 403 (paper page (the full text of a paper judged on the question))
-- https://doi.org/10.1021/acsabm.1c00683 -- HTTP 403 (paper page (the full text of a paper judged on the question))
+-- could not open (1) --
+- https://doi.org/10.1093/nar/gkz022 -- HTTP 403 (paper page (the full text of a paper judged on the question))
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261217-071408-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261217-082928-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
