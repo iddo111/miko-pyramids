@@ -1,9 +1,10 @@
 QUESTION: Russian pyramids Golod experiments claims and evidence
-run 20261217-202412-russian-pyramids-golod-experiments-claim -- 0 page(s) read (budget 80 / 25.0 min), depth 0, 5.4s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD -0.054 (verified 0, unverified 0, rejected 0, new domains 0, primary 0, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.05)
-SMART: 0 paper(s) read as their own source (0 more judged off the question, 20 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 1, dead road: 0); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+12 answered from today's cache, 6 skipped: the index was out of budget); knowledge base: 1186 fact(s) from 661 source(s), 0 new this run; asked the title lists with a name from one measured paper: pyramid structure, russian far
-OPENALEX: 0 ask(s) this run, limit 20, own key yes
-DAVID: Daat (the JEPA) has lived 20009 moment(s), 22770 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): none sensed; Hod turned back from 6 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 26 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.96, the vanilla twin 0.54, over 400 paper(s))
+run 20261217-202620-russian-pyramids-golod-experiments-claim -- 9 page(s) read (budget 80 / 25.0 min), depth 0, 60.2s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD 12.398 (verified 2, unverified 16, rejected 1, new domains 1, primary 7, contradictions resolved 0, dead ends 3, fetch fails 1, time -0.60, evidence value 1.0)
+SMART: 9 paper(s) read as their own source (0 more judged off the question, 26 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 2 skipped from memory (off the question: 1, dead road: 1); 1 evidence sentence(s) verified of which 1 measured; 0 number check(s) recomputed (0 did not fit); 14 ask(s) to the paper indexes (+12 answered from today's cache, 4 skipped: the index was out of budget); knowledge base: 1186 fact(s) from 661 source(s), 0 new this run; asked the title lists with a name from one measured paper: pyramid structure, russian far
+OPENALEX: 9 ask(s) this run, limit 20, own key yes
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:experiment 1 / 1.0 / 0.22; openalex:blind 1 / 0.0 / 0.22; openalex:controlled 1 / 0.0 / 0.40; openalex:measurement 2 / 0.0 / 0.20; openalex:plain 4 / 0.0 / 0.28; the lesson moved an ask ahead of the plan's order 15 time(s)
+DAVID: Daat (the JEPA) has lived 20021 moment(s), 22780 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): papers 0.43 over 9; Hod turned back from 6 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 27 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.96, the vanilla twin 0.57, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 18 sentence(s) from 8 source(s), 7 independent group(s): 7 for, 5 against, 6 with no direction; strongest grade: replicated
@@ -79,9 +80,31 @@ MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against)
 COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - The value of both top holding companies and their subsidiaries fall (rise) around the time of key legislative events suggesting a higher (lower) likelihood that PUHCA would be enacted, supporting the hypothesis that public shareholders benefited from the presence of a controlling shareholder. [theory | Paul G. Mahoney 2010] [https://doi.org/10.2139/ssrn.1687307]
 
-KNOWLEDGE BASE: 1186 fact(s) from 661 source(s) kept between runs (0 new this run, 0 written to the file); 20 paper(s) were already read for this question and were recalled, not read again.
+BACKGROUND (true to the page; no experiment in the sentence):
+Verified (passed the logic checks):
+- This created the pyramid of wealth enclaves in the Russian economy. [https://doi.org/10.17516/1997-1370-0587]
+
+From the pages, not yet verified:
+- The article describes the history of research and development of surface-penetrating radar in the USSR, starting from the 60s and ending today in Russia and neighboring states formed after the collapse of the USSR. [https://doi.org/10.33140/jass.04.02.03]
+- The purpose of this study was to investigate how organizations have entered the Base of the Pyramid market segment using the five concept of; awareness, affordability, accessibility, availability and acceptability. [http://urn.kb.se/resolve?urn=urn:nbn:se:lnu:diva-26746]
+- The article highlights the resource-industrial and institutional conditions causing the fragmentation of the economic space in Russia. [https://doi.org/10.17516/1997-1370-0587]
+- Kolokol: Spectres of the Russian Bell, submitted by Jason Kaminski in fulfilment of the requirements of PhD (Humanities and Social Sciences) candidature at the University of Technology, Sydney, is an interpretative history of Russian bells (kolokola) and bell music (zvon). [http://hdl.handle.net/10453/20075]
+- As a cultural object and sign, the Russian bell is associated with ideas of transcendence, and ideological and creative ‘vision.’ [http://hdl.handle.net/10453/20075]
+
+KNOWLEDGE BASE: 1186 fact(s) from 661 source(s) kept between runs (0 new this run, 0 written to the file); 26 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-(no page was successfully read)
+1. Kolokol : spectres of the Russian bell -- http://hdl.handle.net/10453/20075 [paper (openalex: russian pyramids historical society blind), depth 0, 5 claim(s), 0 verified, guard suspicious]
+2. A Historical Review of Research, Development, and Applications of Subsurface Radar in the Soviet Union and Russia from the 1960s to the Present -- https://doi.org/10.33140/jass.04.02.03 [paper (openalex: russian pyramids historical society controlled), depth 0, 4 claim(s), 0 verified, guard suspicious]
+3. Russian Economy as a Pyramid of Wealth Enclaves: Political Economy Approach -- https://doi.org/10.17516/1997-1370-0587 [paper (openalex: russian pyramids historical society), depth 0, 3 claim(s), 1 verified, guard suspicious]
+4. Pyramid Firms and Value Transformation in Postsocialist Albania -- https://doi.org/10.3917/ethn.172.0321 [paper (openalex: russian pyramids historical society), depth 0, 3 claim(s), 0 verified, guard suspicious]
+5. Reaching the Mass Market of the Base of the Pyramid : Using the five A’s concept -- http://urn.kb.se/resolve?urn=urn:nbn:se:lnu:diva-26746 [paper (openalex: russian pyramids historical society experiment), depth 0, 3 claim(s), 1 verified, guard suspicious]
+6. Russia in the Global Natural and Ecological Space -- https://doi.org/10.1134/s2079970522700472 [paper (openalex: russian pyramids historical society measurement), depth 0, 1 claim(s), 0 verified, guard suspicious]
+7. The Pyramid of Blame and Related Concepts -- https://doi.org/10.5281/zenodo.24988848 [paper (openalex: russian pyramids historical society), depth 0, 0 claim(s), 0 verified, guard suspicious]
+8. Russia -- https://doi.org/10.4324/9781003213529-15 [paper (openalex: russian pyramids historical society), depth 0, 0 claim(s), 0 verified, guard suspicious]
+9. Russian Astronomical Sites on the World Heritage List -- https://doi.org/10.52526/25792776-26.73.1-151 [paper (openalex: russian pyramids historical society measurement), depth 0, 0 claim(s), 0 verified, guard suspicious]
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261217-202412-russian-pyramids-golod-experiments-claim/journal.jsonl
+-- could not open (1) --
+- http://urn.kb.se/resolve?urn=urn:nbn:se:lnu:diva-26746 -- robots: disallowed by robots.txt (paper page (the full text of a paper judged on the question))
+
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261217-202620-russian-pyramids-golod-experiments-claim/journal.jsonl
