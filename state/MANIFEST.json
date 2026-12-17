@@ -1,13 +1,13 @@
 {
  "lib": "almasave 1.0 (2026-10-31, claude-cli-DAVIDINFRA)",
  "name": "mind",
- "round": 24998,
- "sha256": "1bed948984615ebb8eaa103505f7066379dca1a38ef50beb6b35c197df6bb069",
+ "round": 24999,
+ "sha256": "ed67ec5d3bee9becd945c36ff6133a165a2149bff41bdb93971d64e21a31ab95",
  "bytes": 4461822,
- "at": "2026-12-17T17:09:25",
+ "at": "2026-12-17T17:09:41",
  "host": "runnervm5g69j",
- "pid": 60071,
+ "pid": 60133,
  "file": "mind.ckpt",
- "why": "run 20261217-170921-biogeometry-ibrahim-karim-shape-energy-s",
+ "why": "run 20261217-170928-pyramid-shape-golden-mean-torsion-claims",
  "saves": 1
 }
