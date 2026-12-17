@@ -1,14 +1,14 @@
 QUESTION: shape effects on DNA unwinding and the Kolisko effect claims
-run 20261217-050130-shape-effects-on-dna-unwinding-and-the-k -- 80 page(s) read (budget 80 / 25.0 min), depth 0, 734.5s, stopped by budget [brain=miko logic=True]
-REWARD 211.455 (verified 75, unverified 191, rejected 28, new domains 2, primary 77, contradictions resolved 0, dead ends 13, fetch fails 1, time -7.34, evidence value 23.9)
-SMART: 78 paper(s) read as their own source (0 more judged off the question, 48 recalled from memory), 2 paper page(s) opened at their own address; 0 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 29 evidence sentence(s) verified of which 16 measured; 0 number check(s) recomputed (0 did not fit); 15 ask(s) to the paper indexes (+10 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1170 fact(s) from 655 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna origami; 8 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
-OPENALEX: 5 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): pubmed:plain 26 / 11.8 / 0.82; openalex:cites 15 / 5.3 / 0.62; openalex:plain 13 / 3.6 / 0.28; pubmed:cites 8 / 1.9 / 0.59; openalex:learned 18 / 1.3 / 0.53; the lesson moved an ask ahead of the plan's order 10 time(s)
-DAVID: Daat (the JEPA) has lived 20423 moment(s), 21399 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.72 over 2, papers 0.17 over 78; Hod turned back from 1 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 150 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.95, the vanilla twin 0.62, over 400 paper(s))
+run 20261217-051827-shape-effects-on-dna-unwinding-and-the-k -- 80 page(s) read (budget 80 / 25.0 min), depth 0, 748.9s, stopped by budget [brain=miko logic=True]
+REWARD 240.211 (verified 68, unverified 218, rejected 31, new domains 2, primary 76, contradictions resolved 0, dead ends 11, fetch fails 1, time -7.49, evidence value 52.6)
+SMART: 77 paper(s) read as their own source (9 more judged off the question, 83 recalled from memory), 3 paper page(s) opened at their own address; 0 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 43 evidence sentence(s) verified of which 31 measured; 0 number check(s) recomputed (0 did not fit); 16 ask(s) to the paper indexes (+8 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1172 fact(s) from 656 source(s), 2 new this run; asked the libraries with names learned from the papers: dna folding, dna origami; 6 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
+OPENALEX: 12 ask(s) this run, limit 20, own key yes
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:cites 57 / 36.5 / 0.62; openalex:plain 32 / 16.1 / 0.28; the lesson moved an ask ahead of the plan's order 8 time(s)
+DAVID: Daat (the JEPA) has lived 20526 moment(s), 21495 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.90 over 3, papers 0.30 over 86; Hod turned back from 1 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 129 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.96, the vanilla twin 0.63, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
-- measured: 444 sentence(s) from 295 source(s), 50 independent group(s): 154 for, 39 against, 251 with no direction; strongest grade: replicated
-- said, not measured: 206 sentence(s)
+- measured: 445 sentence(s) from 296 source(s), 50 independent group(s): 155 for, 39 against, 251 with no direction; strongest grade: replicated
+- said, not measured: 207 sentence(s)
 - BELIEF that the claimed effect is real: 1.00 (start 0.50; 25 independent group(s) for, 11 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on physics is real: 0.88 (start 0.50; 7 independent group(s) for, 4 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on preservation is real: 0.94 (start 0.50; 4 independent group(s) for, 2 against; hand-set weights, a rule of thumb, not a meta-analysis)
@@ -33,11 +33,11 @@ EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote
 - contradiction: Olga Nováková (2010) [replicated, for] against Klaus Weißhart (1998) [replicated, against]
 
 SUGYA (every claim, who says it, what is asked against it, what stands)
-S1 מימרא: Ye Eun Rebecca Jeong et al. 1990-2026 (57 sources) [replicated | says there is an effect | on physics]
+S1 מימרא: Ye Eun Rebecca Jeong et al. 1990-2026 (58 sources) [replicated | says there is an effect | on physics]
    - Overall, this work uncovers the significant effect of bulky moiety size and linker type, as well as the lesser impact of aryl group shape, on adducted DNA structure, which suggests differential replication and repair outcomes, and thereby represents an important step toward rationalizing connections between the structure and biological consequences of diverse DNA adducts. [replicated | significant | supports the claim | hedged | Ye Eun Rebecca Jeong et al. 2023, University of Lethbridge, funder: University of Lethbridge] [https://doi.org/10.1021/acs.jpcb.3c04864]
    - Moreover, replication track analysis of individual, stretched DNA fibers showed that WRN depletion significantly reduced the speed at which replication forks elongated in vivo after MMS or HU treatment. [replicated | significant | supports the claim | Julia M. Sidorova et al. 2008, University of Washington, funder: U.S. Public Health Service] [https://doi.org/10.4161/cc.7.6.5566]
    - In this study, we examined physical interactions within the DNA replication restart primosome of N. gonorrhoeae and the functional consequences of those interactions to gain insight into the biological significance of species variation in… [replicated | significant | supports the claim | Cui Feng et al. 2011] [https://doi.org/10.1186/1471-2180-11-189]
-     (+73 more sentence(s) of this side in the knowledge base)
+     (+74 more sentence(s) of this side in the knowledge base)
    קושיא: S4 Klaus Weißhart et al. 1998 measured the opposite [replicated]: “Two monoclonal antibodies whose epitopes map within this region specifically interfered with RPA binding to T antigen but did not affect T-antigen binding to o…”
    קושיא: no blank run without the object: the instrument alone may show it
      תירוץ: its source names one: “Expression of both markers fell to baseline in operators after 24 hours (P<0.003 for both).”
@@ -110,7 +110,7 @@ S3 מימרא: Hazal B Kose et al. 2020 [replicated | says there is an effect]
    => תיקו (open: S4 measured the opposite)
 S4 מימרא: Klaus Weißhart et al. 1998 [replicated | says there is none]
    - Two monoclonal antibodies whose epitopes map within this region specifically interfered with RPA binding to T antigen but did not affect T-antigen binding to origin DNA or Pol/Prim, ATPase, or DNA helicase activity and had only a modest effect on origin DNA unwinding, suggesting that they could be used to test the functional importance of this RPA binding site in the initiation of viral DNA replication. [replicated | against the claim | hedged | Klaus Weißhart et al. 1998, Vanderbilt University, funder: National Institute of General Medical Sciences] [https://doi.org/10.1128/jvi.72.12.9771-9781.1998]
-   קושיא: S1 Ye Eun Rebecca Jeong et al. 1990-2026 (57 sources) measured the opposite [replicated]: “Overall, this work uncovers the significant effect of bulky moiety size and linker type, as well as the lesser impact of aryl group shape, on adducted DNA stru…”
+   קושיא: S1 Ye Eun Rebecca Jeong et al. 1990-2026 (58 sources) measured the opposite [replicated]: “Overall, this work uncovers the significant effect of bulky moiety size and linker type, as well as the lesser impact of aryl group shape, on adducted DNA stru…”
    קושיא: S2 Tracy M. Bryan 2019 measured the opposite [replicated]: “The ability of PrimPol to bypass replicative lesions is not limited to G-quadruplexes; it also counteracts epigenetic instability caused by replication across…”
    קושיא: S3 Hazal B Kose et al. 2020 measured the opposite [replicated]: “The observation that unwinding rates are reduced when CMG uncouples from the leading-strand synthesis26,27 indicates that pol ε increases replication fork rate…”
    קושיא: S5 Olga Nováková et al. 2010 measured the opposite [replicated]: “Moreover, affinity of replication protein A to the DNA duplex containing adduct of 1 was pronouncedly lower than to the adduct of 2.”
@@ -199,7 +199,7 @@ S6 מימרא: David Löf et al. 2004-2025 (9 sources) [controlled | says there 
    קושיא: S53 Nandanuri M. S. Reddy et al. 1992 measured the opposite [uncontrolled]: “Their data indicate that: (a) trypsin did not influence cell killing by ionizing radiation (i.e., the radiation sensitivity of round cells in spheroids with an…”
    קושיא: S54 Pauline Lascaux et al. 2024 measured the opposite [uncontrolled]: “Although autophagy helps maintain genome stability, there is no evidence of its direct role in the repair of DNA lesions.”
    קושיות קלות: not named: instrument calibration / noise, independent instrument or lab, blinding (expectation), random assignment, temperature, container material / contamination; the number of samples is not given in what was read
-   תניא נמי הכי: S1 Ye Eun Rebecca Jeong et al. 1990-2026 (57 sources) [replicated]; S8 Soumya Chandrasekhar et al. 2008-2026 (2 sources) [controlled]; S55 Peggy L. Olive et al. 1992 [uncontrolled]
+   תניא נמי הכי: S1 Ye Eun Rebecca Jeong et al. 1990-2026 (58 sources) [replicated]; S8 Soumya Chandrasekhar et al. 2008-2026 (2 sources) [controlled]; S55 Peggy L. Olive et al. 1992 [uncontrolled]
    כלל ופרט: the claim is general; what was measured is physics only
    => תיקו (open: no blank / empty control run; S4 measured the opposite; S10 measured the opposite; S13 measured the opposite)
 S7 מימרא: Audrey Costes et al. 2004-2022 (11 sources) [controlled | says there is none | on preservation]
@@ -258,12 +258,12 @@ S8 מימרא: Soumya Chandrasekhar et al. 2008-2026 (2 sources) [controlled | s
    קושיא: S53 Nandanuri M. S. Reddy et al. 1992 measured the opposite [uncontrolled]: “Their data indicate that: (a) trypsin did not influence cell killing by ionizing radiation (i.e., the radiation sensitivity of round cells in spheroids with an…”
    קושיא: S54 Pauline Lascaux et al. 2024 measured the opposite [uncontrolled]: “Although autophagy helps maintain genome stability, there is no evidence of its direct role in the repair of DNA lesions.”
    קושיות קלות: not named: blinding (expectation), random assignment, natural course / regression to the mean, instrument calibration / noise, electromagnetic interference / shielding, temperature drift; the number of samples is not given in what was read
-   תניא נמי הכי: S1 Ye Eun Rebecca Jeong et al. 1990-2026 (57 sources) [replicated]; S6 David Löf et al. 2004-2025 (9 sources) [controlled]; S55 Peggy L. Olive et al. 1992 [uncontrolled]
+   תניא נמי הכי: S1 Ye Eun Rebecca Jeong et al. 1990-2026 (58 sources) [replicated]; S6 David Löf et al. 2004-2025 (9 sources) [controlled]; S55 Peggy L. Olive et al. 1992 [uncontrolled]
    כלל ופרט: the claim is general; what was measured is physics, sharpness only
    => תיקו (open: no blank / empty control run; S4 measured the opposite; S9 measured the opposite; S10 measured the opposite; S13 measured the opposite)
-מחלוקת: S1 Ye Eun Rebecca Jeong et al. 1990-2026 (57 sources) [replicated] says there is an effect; S4 Klaus Weißhart et al. 1998 [replicated] says there is none. Not settled.
-מחלוקת: S1 Ye Eun Rebecca Jeong et al. 1990-2026 (57 sources) [replicated] says there is an effect; S9 Anna Margareta Carnerup et al. 2005-2011 (2 sources) [controlled] says there is none. Not settled.
-מחלוקת: S1 Ye Eun Rebecca Jeong et al. 1990-2026 (57 sources) [replicated] says there is an effect; S10 Gábor M. Harami et al. 2015 [controlled] says there is none. Not settled.
+מחלוקת: S1 Ye Eun Rebecca Jeong et al. 1990-2026 (58 sources) [replicated] says there is an effect; S4 Klaus Weißhart et al. 1998 [replicated] says there is none. Not settled.
+מחלוקת: S1 Ye Eun Rebecca Jeong et al. 1990-2026 (58 sources) [replicated] says there is an effect; S9 Anna Margareta Carnerup et al. 2005-2011 (2 sources) [controlled] says there is none. Not settled.
+מחלוקת: S1 Ye Eun Rebecca Jeong et al. 1990-2026 (58 sources) [replicated] says there is an effect; S10 Gábor M. Harami et al. 2015 [controlled] says there is none. Not settled.
 לא קשיא: S1 measured physics, S21 measured enzyme: they do not meet
 לא קשיא: S1 measured physics, S44 measured preservation: they do not meet
 לא קשיא: S1 measured physics, S49 measured health: they do not meet
@@ -289,34 +289,33 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 
 BACKGROUND (true to the page; no experiment in the sentence):
 Verified (passed the logic checks):
-- Single-molecule pH sensors have been developed by utilizing molecular imaging of pH-responsive shape transition of nanomechanical DNA origami devices with atomic force microscopy (AFM). [https://doi.org/10.3390/s141019329]
-- Short DNA fragments that can form i-motifs were introduced to nanomechanical DNA origami devices with pliers-like shape (DNA Origami Pliers), which consist of two levers of 170-nm long and 20-nm wide connected at a Holliday-junction fulcrum. [https://doi.org/10.3390/s141019329]
-- A ring-shaped helicase unwinds DNA during chromosome replication in all organisms. [https://doi.org/10.1038/s41467-020-17443-7]
-- However, the origin of slow DNA unwinding rates by replicative helicases and the mechanism by which other replication components increase helicase speed are unclear. [https://doi.org/10.1038/s41467-020-17443-7]
-- Data represent mean ± SD (n = 3). c CMG-catalyzed single-turnover unwinding of fork DNA containing a single biotin on the lagging-strand arm in the absence (black) and presence (green) of streptavidin (SA). [https://www.nature.com/articles/s41467-020-17443-7?error=cookies_not_supported&code=87effb86-4771-44e7-a7ff-a49e2d7ac393]
-- Duplication of DNA genomes requires unwinding of the double-strand (ds) DNA so that each single strand (ss) can be copied by a DNA polymerase. [https://doi.org/10.1073/pnas.2216240119]
-- DNA replication relies on hexameric, ring-shaped helicases to unwind parental DNA for supporting fork progression over tens of thousands of base pairs. [https://doi.org/10.1038/s41467-026-73652-6]
+- Fluorescein mercuric acetate causes the unwinding of DNA and binds to the separated bases. [https://doi.org/10.1002/bip.1980.360190505]
+- Here, an optical method has been developed to follow the unwinding of multiple DNA molecules simultaneously in real time. [https://doi.org/10.1093/nar/gkq173]
+- The type IB enzyme from variola virus (vTopo) has proven to be useful in addressing mechanistic questions about topoisomerase function because it forms a reversible 3'-phosphotyrosyl adduct with the DNA backbone at a specific target sequence (5'-CCCTT-3') from which DNA unwinding can proceed. [https://doi.org/10.1021/bi500571q]
 
 From the pages, not yet verified:
-- Here, single-molecule studies reveal that when properly loaded, the Escherichia coli (E. coli) replicative helicase, DnaB, is a tremendously fast single-stranded DNA translocase that moves up to three times more rapidly than the replisome (3 knt/s). [https://doi.org/10.1038/s41467-026-73652-6]
-- The end-joining reaction catalysed by DNA ligases is required by all organisms and serves as the ultimate step of DNA replication, repair and recombination processes. [https://doi.org/10.1038/nature03082]
-- One of three well characterized mammalian DNA ligases, DNA ligase I, joins Okazaki fragments during DNA replication. [https://doi.org/10.1038/nature03082]
+- We propose that the strand annealing activity of TWINKLE may play a role in recombination-mediated replication initiation found in the mitochondria of mammalian brain and heart or in replication fork regression during repair of damaged DNA replication forks. [https://doi.org/10.1074/jbc.m111.309468]
+- We show that TWINKLE, although a helicase, has an antagonistic activity of annealing two complementary ssDNAs that interferes with unwinding in the absence of gp2.5 or ssDNA trap. [https://doi.org/10.1074/jbc.m111.309468]
+- This unwinding process can be followed by measuring absorption changes of this reagent. [https://doi.org/10.1002/bip.1980.360190505]
+- Single molecule approaches enable us to address detailed mechanistic questions about how such enzymes move processively along DNA. [https://doi.org/10.1093/nar/gkq173]
+- Type IB topoisomerases unwind positive and negative DNA supercoils and play a key role in removing supercoils that would otherwise accumulate at replication and transcription forks. [https://doi.org/10.1021/bi500571q]
+- All cellular single-stranded (ss) DNA is rapidly bound and stabilized by single stranded DNA-binding proteins (SSBs). [https://doi.org/10.1093/nar/gkq067]
 
-KNOWLEDGE BASE: 1170 fact(s) from 655 source(s) kept between runs (0 new this run, 0 written to the file); 48 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 1172 fact(s) from 656 source(s) kept between runs (2 new this run, 2 written to the file); 83 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Duplex DNA engagement and RPA oppositely regulate the DNA-unwinding rate of CMG helicase | Nature CommunicationsClose bannerClose banner -- https://www.nature.com/articles/s41467-020-17443-7?error=cookies_not_supported&code=87effb86-4771-44e7-a7ff-a49e2d7ac393 [paper page (the full text of a paper judged on the question), depth 0, 9 claim(s), 8 verified, guard suspicious]
-2. Duplex DNA engagement and RPA oppositely regulate the DNA-unwinding rate of CMG helicase -- https://doi.org/10.1038/s41467-020-17443-7 [paper (pubmed: shape dna unwinding), depth 0, 6 claim(s), 5 verified, guard suspicious]
-3. An NIR light-responsive "on-off-on" photoelectrochemical aptasensor for carcinoembryonic antigen assay based on Y-shaped DNA -- https://doi.org/10.1016/j.bios.2023.115241 [paper (pubmed: shape dna), depth 0, 6 claim(s), 2 verified, guard suspicious]
-4. G-quadruplexes Significantly Stimulate Pif1 Helicase-catalyzed Duplex DNA Unwinding -- https://doi.org/10.1074/jbc.m114.628008 [paper (openalex: shape dna unwinding), depth 0, 6 claim(s), 1 verified, guard suspicious]
-5. SV40 T-antigen uses a DNA shearing mechanism to initiate origin unwinding -- https://doi.org/10.1073/pnas.2216240119 [paper (pubmed: shape dna unwinding), depth 0, 5 claim(s), 1 verified, guard suspicious]
-6. Cellular replisomes are powered by flex-fuel motors for unwinding DNA -- https://doi.org/10.1038/s41467-026-73652-6 [paper (pubmed: shape dna unwinding), depth 0, 5 claim(s), 2 verified, guard suspicious]
-7. Human DNA ligase I completely encircles and partially unwinds nicked DNA -- https://doi.org/10.1038/nature03082 [paper (pubmed: shape dna unwinding), depth 0, 5 claim(s), 0 verified, guard suspicious]
-8. DNA unwinding by ring-shaped T4 helicase gp41 is hindered by tension on the occluded strand -- https://doi.org/10.1371/journal.pone.0079237 [paper (pubmed: shape dna unwinding), depth 0, 5 claim(s), 2 verified, guard suspicious]
-9. Dynamics of monomeric and hexameric helicases -- https://doi.org/10.1016/j.bpc.2016.02.003 [paper (pubmed: shape dna unwinding), depth 0, 5 claim(s), 0 verified, guard suspicious]
-10. Mechanism of DNA unwinding by hexameric MCM8-9 in complex with HROB -- https://doi.org/10.21203/rs.3.rs-3054483/v1 [paper (pubmed: who cites Hazal B Kose), depth 0, 5 claim(s), 1 verified, guard suspicious]
+1. Radiation-Induced DNA Damage in Operators Performing Endovascular Aortic Repair -- https://doi.org/10.1161/circulationaha.117.029550 [paper (openalex: who cites Laura J. Eccles), depth 0, 7 claim(s), 3 verified, guard clean]
+2. The DNA unwinding reaction catalyzed by Rep protein is facilitated by an RHSP - DNA interaction -- https://doi.org/10.1093/nar/19.14.3943 [paper (openalex: shape dna unwinding), depth 0, 6 claim(s), 4 verified, guard suspicious]
+3. DNA Unwinding by Helicases Investigated on the Single Molecule Level -- http://tud.qucosa.de/id/qucosa%3A26170 [paper (openalex: shape dna unwinding), depth 0, 6 claim(s), 3 verified, guard suspicious]
+4. Light-scattering studies on supercoil unwinding -- https://doi.org/10.1042/bj1330209 [paper (openalex: shape dna unwinding), depth 0, 6 claim(s), 3 verified, guard suspicious]
+5. Noncovalent DNA Binding Drives DNA Alkylation by Leinamycin: Evidence That the Z,E-5-(Thiazol-4-yl)-penta-2,4-dienone Moiety of the Natural Product Serves as an Atypical DNA Intercalator -- https://doi.org/10.1021/ja2046149 [paper (openalex: who cites Rong Xu), depth 0, 6 claim(s), 0 verified, guard suspicious]
+6. Human Mitochondrial DNA Helicase TWINKLE Is Both an Unwinding and Annealing Helicase -- https://doi.org/10.1074/jbc.m111.309468 [paper (openalex: shape dna unwinding), depth 0, 5 claim(s), 1 verified, guard suspicious]
+7. Unwinding of DNA induced by fluorescein mercuric acetate -- https://doi.org/10.1002/bip.1980.360190505 [paper (openalex: shape dna unwinding), depth 0, 5 claim(s), 3 verified, guard suspicious]
+8. Visualizing helicases unwinding DNA at the single molecule level -- https://doi.org/10.1093/nar/gkq173 [paper (openalex: shape dna unwinding), depth 0, 5 claim(s), 2 verified, guard suspicious]
+9. Variola Type IB DNA Topoisomerase: DNA Binding and Supercoil Unwinding Using Engineered DNA Minicircles -- https://doi.org/10.1021/bi500571q [paper (openalex: shape dna unwinding), depth 0, 5 claim(s), 3 verified, guard suspicious]
+10. Torsional regulation of hRPA-induced unwinding of double-stranded DNA -- https://doi.org/10.1093/nar/gkq067 [paper (openalex: shape dna unwinding), depth 0, 5 claim(s), 1 verified, guard suspicious]
 
 -- could not open (1) --
-- https://doi.org/10.1073/pnas.2119580119 -- HTTP 403 (paper page (the full text of a paper judged on the question))
+- https://doi.org/10.1042/bj1330209 -- HTTP 403 (paper page (the full text of a paper judged on the question))
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261217-050130-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261217-051827-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
