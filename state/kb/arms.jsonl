@@ -4542,3 +4542,8 @@
 {"arm": "crossref:titles", "n": 1, "qkey": "energy power pyramid", "sum": 0.0, "t": "2026-12-17 12:57:26"}
 {"arm": "openalex:blind", "n": 3, "qkey": "golden mean pyramid shape torsion", "sum": 0.0, "t": "2026-12-17 13:00:00"}
 {"arm": "openalex:no effect", "n": 9, "qkey": "golden mean pyramid shape torsion", "sum": 0.0, "t": "2026-12-17 13:00:00"}
+{"arm": "epmc:learned", "n": 10, "qkey": "dna kolisko shape unwinding", "sum": 0.3, "t": "2026-12-17 13:06:39"}
+{"arm": "openalex:learned", "n": 18, "qkey": "dna kolisko shape unwinding", "sum": 0.3, "t": "2026-12-17 13:06:39"}
+{"arm": "openalex:seed-file", "n": 3, "qkey": "dna kolisko shape unwinding", "sum": 3.3, "t": "2026-12-17 13:06:39"}
+{"arm": "pubmed:cites", "n": 7, "qkey": "dna kolisko shape unwinding", "sum": 0.3, "t": "2026-12-17 13:06:39"}
+{"arm": "pubmed:plain", "n": 42, "qkey": "dna kolisko shape unwinding", "sum": 12.8, "t": "2026-12-17 13:06:39"}
