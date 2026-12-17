@@ -4465,3 +4465,8 @@
 {"arm": "openalex:seed-file", "n": 4, "qkey": "golden mean pyramid shape torsion", "sum": 25.9, "t": "2026-12-17 11:15:51"}
 {"arm": "epmc:plain", "n": 8, "qkey": "dna kolisko shape unwinding", "sum": 0.0, "t": "2026-12-17 11:17:11"}
 {"arm": "crossref:titles", "n": 1, "qkey": "energy power pyramid", "sum": 0.0, "t": "2026-12-17 11:18:07"}
+{"arm": "epmc:learned", "n": 5, "qkey": "golden mean pyramid shape torsion", "sum": 9.3, "t": "2026-12-17 11:29:20"}
+{"arm": "openalex:cites", "n": 2, "qkey": "golden mean pyramid shape torsion", "sum": 9.3, "t": "2026-12-17 11:29:20"}
+{"arm": "openalex:learned", "n": 10, "qkey": "golden mean pyramid shape torsion", "sum": 6.3, "t": "2026-12-17 11:29:20"}
+{"arm": "openalex:seed-file", "n": 55, "qkey": "golden mean pyramid shape torsion", "sum": 42.9, "t": "2026-12-17 11:29:20"}
+{"arm": "pubmed:plain", "n": 6, "qkey": "golden mean pyramid shape torsion", "sum": 15.2, "t": "2026-12-17 11:29:20"}
