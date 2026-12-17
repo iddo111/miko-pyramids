@@ -4447,3 +4447,6 @@
 {"arm": "openalex:learned", "n": 2, "qkey": "energy pyramid", "sum": 0.0, "t": "2026-12-17 11:00:14"}
 {"arm": "openalex:seed-file", "n": 2, "qkey": "energy pyramid", "sum": 9.6, "t": "2026-12-17 11:00:14"}
 {"arm": "crossref:experiment", "n": 11, "qkey": "golod pyramids russian", "sum": 0.3, "t": "2026-12-17 11:01:30"}
+{"arm": "crossref:titles", "n": 1, "qkey": "energy power pyramid", "sum": 0.0, "t": "2026-12-17 11:04:22"}
+{"arm": "epmc:plain", "n": 3, "qkey": "energy power pyramid", "sum": 0.0, "t": "2026-12-17 11:04:22"}
+{"arm": "openalex:controlled", "n": 1, "qkey": "energy power pyramid", "sum": 0.6, "t": "2026-12-17 11:04:22"}
