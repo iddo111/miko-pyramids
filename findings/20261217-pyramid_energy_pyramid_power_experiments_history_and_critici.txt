@@ -1,18 +1,19 @@
+[GUARD] ⚠ injection suspected in https://arxiv.org/abs/1502.07319 (score 0.57: authority(+2.5)) - fenced as data
 QUESTION: pyramid energy pyramid power experiments history and criticism
-run 20261217-035012-pyramid-energy-pyramid-power-experiments -- 1 page(s) read (budget 80 / 25.0 min), depth 0, 122.7s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD -1.227 (verified 0, unverified 0, rejected 0, new domains 1, primary 0, contradictions resolved 0, dead ends 1, fetch fails 0, time -1.23)
-SMART: 0 paper(s) read as their own source (0 more judged off the question, 205 recalled from memory), 1 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 1, dead road: 0); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 8 ask(s) to the paper indexes (+31 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1163 fact(s) from 649 source(s), 0 new this run; asked the libraries with names learned from the papers: pyramidal structure, potential power; asked the title lists with a name from one measured paper: pyramidal structures, flat pyramid
-OPENALEX: 0 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): crossref:titles 1 / 0.0 / 0.00; the lesson moved an ask ahead of the plan's order 26 time(s)
-DAVID: Daat (the JEPA) has lived 20036 moment(s), 21045 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.68 over 1; Hod turned back from 4 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 83 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.97, the vanilla twin 0.53, over 400 paper(s))
+run 20261217-035501-pyramid-energy-pyramid-power-experiments -- 23 page(s) read (budget 80 / 25.0 min), depth 0, 352.6s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD 47.474 (verified 18, unverified 36, rejected 5, new domains 2, primary 18, contradictions resolved 0, dead ends 6, fetch fails 1, time -3.53, evidence value 8.2)
+SMART: 21 paper(s) read as their own source (72 more judged off the question, 107 recalled from memory), 2 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 1, dead road: 0); 10 evidence sentence(s) verified of which 6 measured; 0 number check(s) recomputed (0 did not fit); 20 ask(s) to the paper indexes (+21 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1170 fact(s) from 655 source(s), 7 new this run; asked the libraries with names learned from the papers: pyramidal structure, potential power; asked the title lists with a name from one measured paper: pyramidal structures, flat pyramid; 3 paper(s) let in by the knowledge base, not the small model (their people measured this subject before); 1 paper(s) let in by a rule, not the small model (the title itself says the subject was the treatment of a test)
+OPENALEX: 12 ask(s) this run, limit 20, own key yes
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:experiment 10 / 2.0 / 0.20; openalex:measurement 6 / 2.0 / 0.20; openalex:plain 14 / 2.0 / 0.28; openalex:blind 16 / 1.3 / 0.21; openalex:replication 14 / 0.6 / 0.21; openalex:controlled 16 / 0.3 / 0.39; crossref:titles 1 / 0.0 / 0.00; openalex:cites 3 / 0.0 / 0.61; the lesson moved an ask ahead of the plan's order 24 time(s)
+DAVID: Daat (the JEPA) has lived 20132 moment(s), 21138 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.85 over 2, papers 0.68 over 93; Hod turned back from 4 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 68 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.93, the vanilla twin 0.56, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
-- measured: 116 sentence(s) from 41 source(s), 24 independent group(s): 69 for, 8 against, 39 with no direction; strongest grade: controlled
-- said, not measured: 53 sentence(s)
+- measured: 120 sentence(s) from 44 source(s), 27 independent group(s): 69 for, 8 against, 43 with no direction; strongest grade: controlled
+- said, not measured: 57 sentence(s)
 - BELIEF that the claimed effect is real: 0.98 (start 0.50; 9 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on biosensor is real: 0.80 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
-- BELIEF that the claimed effect on physics is real: 0.71 (start 0.50; 1 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on growth is real: 0.75 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
+- BELIEF that the claimed effect on physics is real: 0.71 (start 0.50; 1 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - replication (for): 9 independent groups measured it: Mohammad Rasekh; Samira Rahro Zargar; Alberto Donini; Mostafa Sajedi Nia
 - replication (for, on biosensor): 7 sources but ONE group (Osamu Takagi): not replicated outside the group
 - replication (for, on growth): one source only (Beverly Rubik): not replicated
@@ -116,7 +117,7 @@ S8 מימרא: Mostafa Sajedi Nia et al. 2024 [uncontrolled | says there is an e
 מחלוקת: S4 Beverly Rubik 2016 [controlled] says there is an effect; S3 Pyramid power - Wikipedia (nobody is named) [controlled] says there is none. Not settled.
 לא קשיא: S1 measured biosensor, S14 measured physics: they do not meet
 לא קשיא: S4 measured growth, S14 measured physics: they do not meet
-(+8 more claim(s) in the knowledge base)
+(+9 more claim(s) in the knowledge base)
 המוציא מחברו עליו הראיה: no claim of an effect stands here yet; what is missing: a same-volume control of another shape; the same result from an independent group; a blank / empty control run; a control measured beside it
 
 MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against):
@@ -126,7 +127,7 @@ MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against)
 - These results indicated that compared to the control, the pyramid power and the Bio-Entanglement reversed the magnitude of the correlation coefficient of gas concentration between the lower and upper layers. [controlled | effect: correlation coefficient | Osamu Takagi et al. 2023] [https://doi.org/10.4236/ns.2023.151003]
 - The experiments have been conducted by placing the biosensors at the same time for 30 minutes at the PS apex and the calibration control point 8 m away from the PS, and then measuring the concentration of the volatile components released from the biosensors. [controlled | Osamu Takagi et al. 2022] [https://doi.org/10.4236/ns.2022.146025]
 - In the experiment, GE1 and GE2 were placed on the PS apex in two layers, and GC1, GC2, GE3, GE4, GC3, and GC4 were placed on the calibration control point 8 m away from the PS in two layers (the right side of the Figure 1(b)). [controlled | Osamu Takagi et al. 2022] [https://doi.org/10.4236/ns.2022.146025]
-  (+33 more in the knowledge base)
+  (+37 more in the knowledge base)
 
 COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - This paper presents a limited framework using Hierarchical Decision Making model with STEEP perspectives to assist in site selection for an environmentally focused waste energy conversion project. [theory | Yaser Al-Nasari et al. 2017] [https://pdxscholar.library.pdx.edu/etm_studentprojects/125]
@@ -136,9 +137,36 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - The primary analysis uses a Linear Mixed Model (LMM) with fixed effects of Condition (pyramid vs. controls) and Time, with α = 0.025 (two‑tailed) and power ≥ 0.90 for a moderate effect (Cohen's d ≥ 0.20). [theory | a plan, not run | Vadim Streltsov 2026] [https://doi.org/10.5281/zenodo.21952846]
   (+14 more in the knowledge base)
 
-KNOWLEDGE BASE: 1163 fact(s) from 649 source(s) kept between runs (0 new this run, 0 written to the file); 205 paper(s) were already read for this question and were recalled, not read again.
+BACKGROUND (true to the page; no experiment in the sentence):
+Verified (passed the logic checks):
+- The escalating human energy demand, particularly in the realm of electricity consumption, imposes a substantial burden on power system planning, resulting in the emergence of the optimal power flow (OPF) problem. [https://doi.org/10.1016/j.egyr.2024.02.038]
+- Additionally, the study compares power output data for hexagonal pyramid structures with varying vertex angles—30°, 90°, and 120°—to evaluate their performance. [https://doi.org/10.1109/stpec66316.2025.11490316]
+- Contrary to the conventional interpretation of pyramids as funerary monuments, this research suggests that these structures were deliberately designed as energy machines, amplifying natural electromagnetic fields, generating focused energy beams, and exhibiting geometric and material properties that defy natural formation. [https://doi.org/10.64559/tasetv1i1a004]
+- A pronounced pyramid-shaped enhancement in the axion density power spectrum induced by the QCD phase transition is identified. [https://doi.org/10.48550/arxiv.2610.08079]
+
+From the pages, not yet verified:
+- This study challenges long-held assumptions about the function of pyramidal structures by presenting multidisciplinary evidence from the Bosnian Pyramid Complex in Visoko, Bosnia-Herzegovina. [https://doi.org/10.64559/tasetv1i1a004]
+- This article introduces the ESS Pyramid, a hierarchical framework combining conceptual insights with quantitative metrics to assess supply security. [https://doi.org/10.1016/j.isci.2025.112407]
+- The ESS Pyramid has five levels, including foundational elements, such as Self-Production and Autonomy, and higher-order requirements, such as System Adequacy, Self-Sufficiency, and Autarky. [https://doi.org/10.1016/j.isci.2025.112407]
+- Policies of dealing with energy programs are often misdirected. [https://hdl.handle.net/1969.1/4557]
+- Solar energy emerges as a beacon of hope, offering a sustainable and environmentally friendly solution to desalination. [https://doi.org/10.32604/fhmt.2024.047329]
+- This paper presents a new application of the Colony Predation Algorithm (CPA) in the domain of Optimal Power Flow (OPF) through the introduction of an enhanced Colony Predation Algorithm (PNMCPA). [https://doi.org/10.1016/j.egyr.2024.02.038]
+
+KNOWLEDGE BASE: 1170 fact(s) from 655 source(s) kept between runs (7 new this run, 7 written to the file); 107 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Pyramid power, people power | NatureClose bannerClose banner -- https://www.nature.com/articles/383218a0?error=cookies_not_supported&code=18468ff3-8bbf-4614-b7be-21ff1bd28577 [paper page (an index knows it by title only), depth 0, 0 claim(s), 0 verified, guard suspicious]
+1. Three decades of the Mediterranean diet pyramid: A narrative review of its history, evolution, and advances -- https://doi.org/10.1016/j.ajcnut.2025.04.036 [paper (openalex: pyramid energy power review), depth 0, 6 claim(s), 0 verified, guard suspicious]
+2. The energy supply security pyramid: A quantitative framework for planning and policy making -- https://doi.org/10.1016/j.isci.2025.112407 [paper (openalex: pyramid energy power controlled), depth 0, 5 claim(s), 1 verified, guard suspicious]
+3. Energy and Exergy Analysis of Pyramid-Type Solar Still Coupled with Magnetic and Electrical Effects by Using Matlab Simulation -- https://doi.org/10.32604/fhmt.2024.047329 [paper (openalex: pyramid energy power), depth 0, 5 claim(s), 1 verified, guard suspicious]
+4. Gradient pyramid mechanism and Nelder-Mead simplex enhanced Colony Predation Algorithm for optimal power flow problems -- https://doi.org/10.1016/j.egyr.2024.02.038 [paper (openalex: pyramid energy power), depth 0, 5 claim(s), 1 verified, guard suspicious]
+5. The Bosnian Pyramids as Prehistoric Energy Machines: Multidisciplinary Evidence for Ancient Technology and Focused Energy Beams -- https://doi.org/10.64559/tasetv1i1a004 [paper (openalex: pyramid energy power no effect), depth 0, 5 claim(s), 2 verified, guard suspicious]
+6. POWERING RURAL HEALTHCARE WITH SUSTAINABLE ENERGY: A GLOBAL REVIEW OF SOLAR SOLUTIONS -- https://doi.org/10.51594/estj.v4i4.582 [paper (openalex: pyramid energy power replication), depth 0, 5 claim(s), 2 verified, guard suspicious]
+7. Axion Pyramid -- https://doi.org/10.48550/arxiv.2610.08079 [paper (openalex: pyramid energy power no effect), depth 0, 4 claim(s), 1 verified, guard suspicious]
+8. Innovation and the base of the pyramid (BOP) context -- https://doi.org/10.4337/9781035306459.00070 [paper (openalex: pyramid energy power blind), depth 0, 4 claim(s), 1 verified, guard clean]
+9. Pyramidal Ownership and Company Value: Evidence from Polish Listed Companies -- https://doi.org/10.5709/ce.1897-9254.462 [paper (openalex: who cites Susan Perkins), depth 0, 4 claim(s), 0 verified, guard suspicious]
+10. The Energy Policy Pyramid - A Hierarchal Tool For Decision Makers -- https://hdl.handle.net/1969.1/4557 [paper (openalex: pyramid energy power controlled), depth 0, 3 claim(s), 1 verified, guard suspicious]
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261217-035012-pyramid-energy-pyramid-power-experiments/journal.jsonl
+-- could not open (1) --
+- https://doi.org/10.1002/gsj.1087 -- HTTP 403 (paper page (the full text of a paper judged on the question))
+
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261217-035501-pyramid-energy-pyramid-power-experiments/journal.jsonl
