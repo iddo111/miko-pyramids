@@ -29900,3 +29900,7 @@
 {"error": "title: model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-18 10:06:14", "url": "https://doi.org/10.1016/s0262-4079(14)60466-8"}
 {"error": "title: model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-18 10:06:15", "url": "https://doi.org/10.1038/118226a0"}
 {"error": "title: model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-18 10:06:16", "url": "https://doi.org/10.1038/nmiddleeast.2017.155"}
+{"kind": "page", "n_claims": 4, "n_evidence": 2, "n_verified": 4, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-18 10:06:30", "url": "https://en.wikipedia.org/wiki/Alexander_Golod"}
+{"error": "HTTP 404", "kind": "page", "ok": 0, "qkey": "golod pyramids russian", "t": "2026-12-18 10:06:31", "url": "https://en.wikipedia.org/wiki/Dmitry_Golod_Russian_pyramids_measurements_claims"}
+{"kind": "page", "n_claims": 1, "n_evidence": 1, "n_verified": 1, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-18 10:06:37", "url": "https://en.wikipedia.org/wiki/Pyramid_power"}
+{"error": "robots: robots.txt unreachable -- skipped (fail closed)", "kind": "page", "ok": 0, "qkey": "golod pyramids russian", "t": "2026-12-18 10:06:47", "url": "http://www.pyramids.ru/english.html"}
