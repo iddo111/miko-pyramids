@@ -1,14 +1,14 @@
 QUESTION: pyramid energy pyramid power experiments history and criticism
-run 20261218-183407-pyramid-energy-pyramid-power-experiments -- 11 page(s) read (budget 80 / 25.0 min), depth 3, 46.6s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 14.734 (verified 9, unverified 1, rejected 0, new domains 3, primary 0, contradictions resolved 0, dead ends 5, fetch fails 0, time -0.47, evidence value 6.9)
-SMART: 0 paper(s) read as their own source (0 more judged off the question, 189 recalled from memory), 3 paper page(s) opened at their own address; 0 web page(s) judged off the question, 16 skipped from memory (off the question: 13, dead road: 3); 7 evidence sentence(s) verified of which 4 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+38 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1185 fact(s) from 659 source(s), 1 new this run; asked the libraries with names learned from the papers: pyramidal structure, potential power; asked the title lists with a name from one measured paper: pyramidal structures, maximizing power
+run 20261218-183749-pyramid-energy-pyramid-power-experiments -- 10 page(s) read (budget 80 / 25.0 min), depth 3, 61.6s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD 12.784 (verified 8, unverified 1, rejected 0, new domains 2, primary 0, contradictions resolved 0, dead ends 5, fetch fails 0, time -0.62, evidence value 6.6)
+SMART: 0 paper(s) read as their own source (0 more judged off the question, 189 recalled from memory), 3 paper page(s) opened at their own address; 0 web page(s) judged off the question, 13 skipped from memory (off the question: 10, dead road: 3); 6 evidence sentence(s) verified of which 4 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+38 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1185 fact(s) from 659 source(s), 1 new this run; asked the libraries with names learned from the papers: pyramidal structure, potential power; asked the title lists with a name from one measured paper: pyramidal structures, maximizing power
 OPENALEX: 0 ask(s) this run, limit 20, own key yes
 ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): crossref:titles 3 / 2.0 / 0.08; the lesson moved an ask ahead of the plan's order 22 time(s)
-DAVID: Daat (the JEPA) has lived 21777 moment(s), 24370 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.50 over 11; Hod turned back from 2 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 84 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.94, the vanilla twin 0.59, over 400 paper(s))
+DAVID: Daat (the JEPA) has lived 21805 moment(s), 24370 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.53 over 10; Hod turned back from 1 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 84 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.94, the vanilla twin 0.59, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 122 sentence(s) from 43 source(s), 26 independent group(s): 73 for, 8 against, 41 with no direction; strongest grade: controlled
-- said, not measured: 57 sentence(s)
+- said, not measured: 56 sentence(s)
 - BELIEF that the claimed effect is real: 0.97 (start 0.50; 8 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on physics is real: 0.88 (start 0.50; 2 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on biosensor is real: 0.80 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
@@ -116,7 +116,7 @@ S8 מימרא: H. H. Otto 2020 [uncontrolled | says there is an effect]
 מחלוקת: S4 Beverly Rubik 2016 [controlled] says there is an effect; S3 Pyramid power - Wikipedia (nobody is named) [controlled] says there is none. Not settled.
 לא קשיא: S1 measured biosensor, S14 measured physics: they do not meet
 לא קשיא: S4 measured growth, S14 measured physics: they do not meet
-(+10 more claim(s) in the knowledge base)
+(+9 more claim(s) in the knowledge base)
 המוציא מחברו עליו הראיה: no claim of an effect stands here yet; what is missing: a same-volume control of another shape; the same result from an independent group; a blank / empty control run; a control measured beside it
 
 MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against):
@@ -149,13 +149,13 @@ KNOWLEDGE BASE: 1185 fact(s) from 659 source(s) kept between runs (1 new this ru
 -- top pages this run --
 1. Pyramid power - Wikipedia -- https://en.wikipedia.org/wiki/Pyramid_power [seed: extra-seed, depth 0, 4 claim(s), 4 verified, guard suspicious]
 2. Giza pyramid complex - Wikipedia -- https://en.wikipedia.org/wiki/Giza_pyramid_complex [guided pick from https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza, depth 1, 2 claim(s), 1 verified, guard suspicious]
-3. Surveys of the Great Pyramid | NatureClose bannerClose banner -- https://www.nature.com/articles/118226b0?error=cookies_not_supported&code=64261b83-35d6-470f-b3a1-81a2e2ffa2df [paper page (an index knows it by title only), depth 0, 1 claim(s), 1 verified, guard suspicious]
+3. Surveys of the Great Pyramid | NatureClose bannerClose banner -- https://www.nature.com/articles/118226b0?error=cookies_not_supported&code=1052d613-3a6f-4d4b-bbe2-4c5e7426245e [paper page (an index knows it by title only), depth 0, 1 claim(s), 1 verified, guard suspicious]
 4. Pyramid Power (game) - Wikipedia -- https://en.wikipedia.org/wiki/Pyramid_Power_%28game%29 [guided pick from https://en.wikipedia.org/wiki/Pyramid_power, depth 1, 1 claim(s), 1 verified, guard suspicious]
-5. Egyptian pyramids - Wikipedia -- https://en.wikipedia.org/wiki/Egyptian_pyramids [guided pick from https://en.wikipedia.org/wiki/Pyramid_power, depth 1, 1 claim(s), 1 verified, guard suspicious]
-6. Pyramid of Khafre - Wikipedia -- https://en.wikipedia.org/wiki/Pyramid_of_Khafre [guided pick from https://en.wikipedia.org/wiki/Pyramid, depth 3, 1 claim(s), 1 verified, guard suspicious]
-7. Great Pyramid of Giza - Wikipedia -- https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
-8. Mr. Petrie on the Great Pyramid | Scientific American -- https://www.scientificamerican.com/article/mr-petrie-on-the-great-pyramid/ [paper page (an index knows it by title only), depth 0, 0 claim(s), 0 verified, guard suspicious]
-9. An Ascent of the Great Pyramid | Scientific American -- https://www.scientificamerican.com/article/an-ascent-of-the-great-pyramid/ [paper page (an index knows it by title only), depth 0, 0 claim(s), 0 verified, guard suspicious]
-10. Pyramid - Wikipedia -- https://en.wikipedia.org/wiki/Pyramid [guided pick from https://en.wikipedia.org/wiki/Egyptian_pyramids, depth 2, 0 claim(s), 0 verified, guard suspicious]
+5. Pyramid of Khafre - Wikipedia -- https://en.wikipedia.org/wiki/Pyramid_of_Khafre [guided pick from https://en.wikipedia.org/wiki/Giza_pyramid_complex, depth 2, 1 claim(s), 1 verified, guard suspicious]
+6. Great Pyramid of Giza - Wikipedia -- https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
+7. Mr. Petrie on the Great Pyramid | Scientific American -- https://www.scientificamerican.com/article/mr-petrie-on-the-great-pyramid/ [paper page (an index knows it by title only), depth 0, 0 claim(s), 0 verified, guard suspicious]
+8. An Ascent of the Great Pyramid | Scientific American -- https://www.scientificamerican.com/article/an-ascent-of-the-great-pyramid/ [paper page (an index knows it by title only), depth 0, 0 claim(s), 0 verified, guard suspicious]
+9. Pyramid (geometry) - Wikipedia -- https://en.wikipedia.org/wiki/Pyramid_%28geometry%29 [guided pick from https://en.wikipedia.org/wiki/Pyramid_of_Khafre, depth 3, 0 claim(s), 0 verified, guard suspicious]
+10. Great Pyramid of Giza - Wikipedia -- https://en.wikipedia.org/wiki/Pyramid_of_Khufu [guided pick from https://en.wikipedia.org/wiki/Pyramid_of_Khafre, depth 3, 0 claim(s), 0 verified, guard suspicious]
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261218-183407-pyramid-energy-pyramid-power-experiments/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261218-183749-pyramid-energy-pyramid-power-experiments/journal.jsonl
