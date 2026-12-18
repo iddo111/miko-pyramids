@@ -5051,3 +5051,13 @@
 {"arm": "openalex:seed-file", "n": 2, "qkey": "energy pyramid", "sum": 9.6, "t": "2026-12-18 07:01:14"}
 {"arm": "crossref:experiment", "n": 3, "qkey": "golod pyramids russian", "sum": 0.0, "t": "2026-12-18 07:01:46"}
 {"arm": "crossref:titles", "n": 1, "qkey": "energy power pyramid", "sum": 0.0, "t": "2026-12-18 07:02:52"}
+{"arm": "crossref:titles", "n": 1, "qkey": "energy power pyramid", "sum": 0.0, "t": "2026-12-18 07:07:27"}
+{"arm": "epmc:plain", "n": 1, "qkey": "energy power pyramid", "sum": 0.0, "t": "2026-12-18 07:07:27"}
+{"arm": "openalex:blind", "n": 7, "qkey": "energy power pyramid", "sum": 0.3, "t": "2026-12-18 07:07:27"}
+{"arm": "openalex:controlled", "n": 5, "qkey": "energy power pyramid", "sum": 0.3, "t": "2026-12-18 07:07:27"}
+{"arm": "openalex:experiment", "n": 3, "qkey": "energy power pyramid", "sum": 2.0, "t": "2026-12-18 07:07:27"}
+{"arm": "openalex:measurement", "n": 2, "qkey": "energy power pyramid", "sum": 2.0, "t": "2026-12-18 07:07:27"}
+{"arm": "openalex:no effect", "n": 1, "qkey": "energy power pyramid", "sum": 0.0, "t": "2026-12-18 07:07:27"}
+{"arm": "openalex:plain", "n": 2, "qkey": "energy power pyramid", "sum": 0.0, "t": "2026-12-18 07:07:27"}
+{"arm": "openalex:replication", "n": 4, "qkey": "energy power pyramid", "sum": 0.6, "t": "2026-12-18 07:07:27"}
+{"arm": "openalex:review", "n": 2, "qkey": "energy power pyramid", "sum": 0.0, "t": "2026-12-18 07:07:27"}
