@@ -1,14 +1,14 @@
 QUESTION: pyramid energy pyramid power experiments history and criticism
-run 20261218-105049-pyramid-energy-pyramid-power-experiments -- 10 page(s) read (budget 80 / 25.0 min), depth 2, 95.3s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 5.947 (verified 6, unverified 0, rejected 0, new domains 3, primary 0, contradictions resolved 0, dead ends 7, fetch fails 0, time -0.95, evidence value 2.9)
-SMART: 0 paper(s) read as their own source (0 more judged off the question, 190 recalled from memory), 1 paper page(s) opened at their own address; 3 web page(s) judged off the question, 13 skipped from memory (off the question: 9, dead road: 4); 4 evidence sentence(s) verified of which 1 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+38 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1186 fact(s) from 660 source(s), 0 new this run; asked the libraries with names learned from the papers: pyramidal structure, potential power; asked the title lists with a name from one measured paper: pyramidal structures, maximizing power
+run 20261218-105937-pyramid-energy-pyramid-power-experiments -- 7 page(s) read (budget 80 / 25.0 min), depth 2, 53.7s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD 6.063 (verified 5, unverified 0, rejected 0, new domains 3, primary 0, contradictions resolved 0, dead ends 5, fetch fails 0, time -0.54, evidence value 2.6)
+SMART: 0 paper(s) read as their own source (0 more judged off the question, 190 recalled from memory), 1 paper page(s) opened at their own address; 1 web page(s) judged off the question, 14 skipped from memory (off the question: 10, dead road: 4); 3 evidence sentence(s) verified of which 1 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+38 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1187 fact(s) from 661 source(s), 0 new this run; asked the libraries with names learned from the papers: pyramidal structure, potential power; asked the title lists with a name from one measured paper: pyramidal structures, maximizing power
 OPENALEX: 0 ask(s) this run, limit 20, own key yes
 ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): crossref:titles 1 / 0.0 / 0.00; the lesson moved an ask ahead of the plan's order 23 time(s)
-DAVID: Daat (the JEPA) has lived 20755 moment(s), 24258 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.73 over 10; Hod turned back from 6 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 110 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.97, the vanilla twin 0.54, over 400 paper(s))
+DAVID: Daat (the JEPA) has lived 20798 moment(s), 24258 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.69 over 7; Hod turned back from 6 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 108 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.97, the vanilla twin 0.54, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 120 sentence(s) from 41 source(s), 24 independent group(s): 72 for, 8 against, 40 with no direction; strongest grade: controlled
-- said, not measured: 57 sentence(s)
+- said, not measured: 56 sentence(s)
 - BELIEF that the claimed effect is real: 0.97 (start 0.50; 8 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on biosensor is real: 0.80 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on growth is real: 0.75 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
@@ -115,7 +115,7 @@ S8 מימרא: Mostafa Sajedi Nia et al. 2024 [uncontrolled | says there is an e
 מחלוקת: S4 Beverly Rubik 2016 [controlled] says there is an effect; S3 Pyramid power - Wikipedia (nobody is named) [controlled] says there is none. Not settled.
 לא קשיא: S1 measured biosensor, S13 measured physics: they do not meet
 לא קשיא: S4 measured growth, S13 measured physics: they do not meet
-(+9 more claim(s) in the knowledge base)
+(+8 more claim(s) in the knowledge base)
 המוציא מחברו עליו הראיה: no claim of an effect stands here yet; what is missing: a same-volume control of another shape; the same result from an independent group; a blank / empty control run; a control measured beside it
 
 MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against):
@@ -140,18 +140,15 @@ Verified (passed the logic checks):
 - Pyramid power is the pseudoscientific belief that the pyramids of ancient Egypt and objects of similar shape can confer a variety of benefits. [https://en.wikipedia.org/wiki/Pyramid_power]
 - Pyramid Power is a tile game, where the goal is to score points by placing triangle-shaped tiles next to other triangle-shaped tiles so that the colors on the touching faces match. [https://en.wikipedia.org/wiki/Pyramid_Power_%28game%29]
 
-KNOWLEDGE BASE: 1186 fact(s) from 660 source(s) kept between runs (0 new this run, 0 written to the file); 190 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 1187 fact(s) from 661 source(s) kept between runs (0 new this run, 0 written to the file); 190 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
 1. Pyramid power - Wikipedia -- https://en.wikipedia.org/wiki/Pyramid_power [seed: extra-seed, depth 0, 4 claim(s), 4 verified, guard suspicious]
 2. Pyramid Power (game) - Wikipedia -- https://en.wikipedia.org/wiki/Pyramid_Power_%28game%29 [guided pick from https://en.wikipedia.org/wiki/Pyramid_power, depth 1, 1 claim(s), 1 verified, guard suspicious]
-3. Egyptian pyramids - Wikipedia -- https://en.wikipedia.org/wiki/Egyptian_pyramids [guided pick from https://en.wikipedia.org/wiki/Pyramid_power, depth 1, 1 claim(s), 1 verified, guard suspicious]
-4. Great Pyramid of Giza - Wikipedia -- https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
-5. Pyramid power, people power | NatureClose bannerClose banner -- https://www.nature.com/articles/383218a0?error=cookies_not_supported&code=987d4c5a-e6b4-4d3b-95e2-ae78fd8141cf [paper page (an index knows it by title only), depth 0, 0 claim(s), 0 verified, guard suspicious]
-6. Pyramid - Wikipedia -- https://en.wikipedia.org/wiki/Pyramid [guided pick from https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza, depth 1, 0 claim(s), 0 verified, guard suspicious]
+3. Great Pyramid of Giza - Wikipedia -- https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
+4. Pyramid power, people power | NatureClose bannerClose banner -- https://www.nature.com/articles/383218a0?error=cookies_not_supported&code=7e376f55-39ee-44bd-a9b8-a7508055379d [paper page (an index knows it by title only), depth 0, 0 claim(s), 0 verified, guard suspicious]
+5. Pyramid - Wikipedia -- https://en.wikipedia.org/wiki/Pyramid [guided pick from https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza, depth 1, 0 claim(s), 0 verified, guard suspicious]
+6. Sejlflod Municipality - Wikipedia -- https://en.wikipedia.org/wiki/Sejlflod [guided pick from https://en.wikipedia.org/wiki/Pyramid_power, depth 1, 0 claim(s), 0 verified, guard suspicious]
 7. Pyramids – Travel guide at Wikivoyage -- https://en.wikivoyage.org/wiki/Pyramids [guided pick from https://en.wikipedia.org/wiki/Pyramid, depth 2, 0 claim(s), 0 verified, guard suspicious]
-8. Shepseskaf - Wikipedia -- https://en.wikipedia.org/wiki/Shepseskaf [evidence link from https://en.wikipedia.org/wiki/Egyptian_pyramids, depth 2, 0 claim(s), 0 verified, guard suspicious]
-9. Fifth Dynasty of Egypt - Wikipedia -- https://en.wikipedia.org/wiki/5th_Dynasty [evidence link from https://en.wikipedia.org/wiki/Egyptian_pyramids, depth 2, 0 claim(s), 0 verified, guard suspicious]
-10. Fourth Dynasty of Egypt - Wikipedia -- https://en.wikipedia.org/wiki/4th_Dynasty [guided pick from https://en.wikipedia.org/wiki/Egyptian_pyramids, depth 2, 0 claim(s), 0 verified, guard suspicious]
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261218-105049-pyramid-energy-pyramid-power-experiments/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261218-105937-pyramid-energy-pyramid-power-experiments/journal.jsonl
