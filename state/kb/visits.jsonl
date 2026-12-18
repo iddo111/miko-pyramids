@@ -29957,3 +29957,9 @@
 {"error": "HTTP 404", "kind": "page", "ok": 0, "qkey": "golod pyramids russian", "t": "2026-12-18 10:15:10", "url": "https://en.wikipedia.org/wiki/Dmitry_Golod_Russian_pyramids_measurements_claims"}
 {"kind": "page", "n_claims": 1, "n_evidence": 1, "n_verified": 1, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-18 10:15:14", "url": "https://en.wikipedia.org/wiki/Pyramid_power"}
 {"error": "robots: robots.txt unreachable -- skipped (fail closed)", "kind": "page", "ok": 0, "qkey": "golod pyramids russian", "t": "2026-12-18 10:15:25", "url": "http://www.pyramids.ru/english.html"}
+{"error": "HTTP 404", "kind": "page", "ok": 0, "qkey": "golden mean pyramid shape torsion", "t": "2026-12-18 10:15:47", "url": "https://en.wikipedia.org/wiki/pyramid_shape_golden_mean_torsion_claims_and_evidence"}
+{"kind": "page", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "golden mean pyramid shape torsion", "relevant": 1, "t": "2026-12-18 10:16:21", "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"}
+{"kind": "page", "n_claims": 2, "n_evidence": 1, "n_verified": 2, "ok": 1, "qkey": "golden mean pyramid shape torsion", "relevant": 1, "t": "2026-12-18 10:16:56", "url": "https://en.wikipedia.org/wiki/Pyramid_power"}
+{"kind": "page", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "golden mean pyramid shape torsion", "relevant": 1, "t": "2026-12-18 10:17:03", "url": "https://www.scientificamerican.com/article/mr-petrie-on-the-great-pyramid/"}
+{"error": "model: NO", "kind": "page", "ok": 1, "qkey": "golden mean pyramid shape torsion", "relevant": 0, "t": "2026-12-18 10:17:07", "url": "https://doi.org/10.1038/scientificamerican05221880-3652asupp"}
+{"error": "model: NO", "kind": "page", "ok": 1, "qkey": "golden mean pyramid shape torsion", "relevant": 0, "t": "2026-12-18 10:17:07", "url": "https://www.scientificamerican.com/article/an-ascent-of-the-great-pyramid/"}
