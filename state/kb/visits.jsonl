@@ -29872,3 +29872,31 @@
 {"error": "HTTP 404", "kind": "page", "ok": 0, "qkey": "golod pyramids russian", "t": "2026-12-18 10:04:31", "url": "https://en.wikipedia.org/wiki/Golod_experiments_Russian_pyramids_claims_and_evidence"}
 {"kind": "page", "n_claims": 1, "n_evidence": 1, "n_verified": 1, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-18 10:04:37", "url": "https://en.wikipedia.org/wiki/Pyramid_power"}
 {"error": "robots: robots.txt unreachable -- skipped (fail closed)", "kind": "page", "ok": 0, "qkey": "golod pyramids russian", "t": "2026-12-18 10:04:48", "url": "http://www.abo.ru/english.html"}
+{"kind": "page", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-18 10:05:04", "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"}
+{"kind": "page", "n_claims": 1, "n_evidence": 1, "n_verified": 1, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-18 10:05:06", "url": "https://en.wikipedia.org/wiki/Pyramid_power"}
+{"kind": "page", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-18 10:05:23", "url": "https://en.wikipedia.org/wiki/Pyramid_Power_%28game%29"}
+{"error": "robots: robots.txt unreachable -- skipped (fail closed)", "kind": "page", "ok": 0, "qkey": "energy pyramid", "t": "2026-12-18 10:05:24", "url": "http://www.boardgamegeek.com/boardgame/37581"}
+{"error": "words: neither its title nor its opening names the question's subject", "kind": "page", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-18 10:05:24", "url": "https://wikimediafoundation.org/"}
+{"error": "words: neither its title nor its opening names the question's subject", "kind": "page", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-18 10:05:24", "url": "https://developer.wikimedia.org"}
+{"error": "words: neither its title nor its opening names the question's subject", "kind": "page", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-18 10:05:36", "url": "https://stats.wikimedia.org/#%2Fen.wikipedia.org"}
+{"error": "words: neither its title nor its opening names the question's subject", "kind": "page", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-18 10:05:36", "url": "https://stats.wikimedia.org/#/en.wikipedia.org"}
+{"error": "words: neither its title nor its opening names the question's subject", "kind": "page", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-18 10:05:37", "url": "https://www.wikimedia.org/"}
+{"error": "words: neither its title nor its opening names the question's subject", "kind": "page", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-18 10:05:39", "url": "https://en.wikipedia.org/wiki/Timeline_of_historic_inventions"}
+{"error": "words: neither its title nor its opening names the question's subject", "kind": "page", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-18 10:05:41", "url": "https://en.wikipedia.org/wiki/History_of_radar"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-18 10:05:45", "url": "https://doi.org/10.1017/cbo9781139176545"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-18 10:05:47", "url": "https://doi.org/10.1093/9780191897337.003.0006"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-18 10:05:50", "url": "https://doi.org/10.2139/ssrn.7507698"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-18 10:05:52", "url": "https://doi.org/10.31219/osf.io/vu59x_v1"}
+{"error": "title: model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-18 10:05:53", "url": "https://doi.org/10.1038/004303a0"}
+{"error": "title: model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-18 10:05:55", "url": "https://doi.org/10.31988/scitrends.4722"}
+{"error": "title: model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-18 10:05:56", "url": "https://doi.org/10.1378/chest.66.6.627"}
+{"kind": "page", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-18 10:06:09", "url": "https://www.scientificamerican.com/article/an-ascent-of-the-great-pyramid/"}
+{"error": "HTTP 403", "kind": "page", "ok": 0, "qkey": "energy pyramid", "t": "2026-12-18 10:06:10", "url": "https://doi.org/10.1126/science.ns-2.40.625"}
+{"error": "title: model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-18 10:06:11", "url": "https://doi.org/10.1038/scientificamerican10241885-8182bsupp"}
+{"error": "title: model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-18 10:06:12", "url": "https://doi.org/10.2307/3621905"}
+{"error": "title: model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-18 10:06:12", "url": "https://doi.org/10.1038/nature.2017.22939"}
+{"error": "title: model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-18 10:06:13", "url": "https://doi.org/10.1038/scientificamerican12081877-352a"}
+{"error": "title: model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-18 10:06:14", "url": "https://doi.org/10.1038/118226b0"}
+{"error": "title: model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-18 10:06:14", "url": "https://doi.org/10.1016/s0262-4079(14)60466-8"}
+{"error": "title: model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-18 10:06:15", "url": "https://doi.org/10.1038/118226a0"}
+{"error": "title: model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-18 10:06:16", "url": "https://doi.org/10.1038/nmiddleeast.2017.155"}
