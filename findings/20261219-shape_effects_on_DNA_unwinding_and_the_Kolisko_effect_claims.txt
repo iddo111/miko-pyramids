@@ -1,10 +1,10 @@
 QUESTION: shape effects on DNA unwinding and the Kolisko effect claims
-run 20261219-004454-shape-effects-on-dna-unwinding-and-the-k -- 60 page(s) read (budget 80 / 25.0 min), depth 0, 425.2s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 154.448 (verified 41, unverified 148, rejected 20, new domains 2, primary 59, contradictions resolved 0, dead ends 10, fetch fails 0, time -4.25, evidence value 24.3)
-SMART: 59 paper(s) read as their own source (0 more judged off the question, 363 recalled from memory), 1 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 0, dead road: 1); 31 evidence sentence(s) verified of which 20 measured; 0 number check(s) recomputed (0 did not fit); 12 ask(s) to the paper indexes (+37 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1166 fact(s) from 647 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna origami; 3 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
+run 20261219-010702-shape-effects-on-dna-unwinding-and-the-k -- 80 page(s) read (budget 80 / 25.0 min), depth 0, 542.4s, stopped by budget [brain=miko logic=True]
+REWARD 202.076 (verified 42, unverified 185, rejected 36, new domains 1, primary 77, contradictions resolved 0, dead ends 19, fetch fails 1, time -5.42, evidence value 53.3)
+SMART: 77 paper(s) read as their own source (1 more judged off the question, 265 recalled from memory), 3 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 0, dead road: 1); 33 evidence sentence(s) verified of which 22 measured; 0 number check(s) recomputed (0 did not fit); 12 ask(s) to the paper indexes (+23 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1166 fact(s) from 647 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna origami; 7 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
 OPENALEX: 12 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:cites 47 / 20.1 / 0.63; openalex:blind 11 / 4.2 / 0.22; openalex:experiment 1 / 0.0 / 0.22; openalex:plain 1 / 0.0 / 0.30; the lesson moved an ask ahead of the plan's order 19 time(s)
-DAVID: Daat (the JEPA) has lived 21609 moment(s), 25011 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.89 over 1, papers 0.25 over 59; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 259 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.94, the vanilla twin 0.63, over 400 paper(s))
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:cites 61 / 41.3 / 0.63; openalex:replication 20 / 12.0 / 0.23; the lesson moved an ask ahead of the plan's order 12 time(s)
+DAVID: Daat (the JEPA) has lived 21726 moment(s), 25090 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.95 over 3, papers 0.30 over 78; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 182 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.94, the vanilla twin 0.61, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 454 sentence(s) from 299 source(s), 51 independent group(s): 155 for, 39 against, 260 with no direction; strongest grade: replicated
@@ -289,29 +289,30 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 
 BACKGROUND (true to the page; no experiment in the sentence):
 Verified (passed the logic checks):
-- Here we report the development of a set of differentially shaped, highly hybridizable self-assembled DNA origami nanostructures serving as shape IDs for magnified nanomechanical imaging of single-nucleotide polymorphisms. [https://doi.org/10.1038/ncomms14738]
-- We use cryo-electron microscopy to compare 3D shapes of 158 bp long DNA minicircles that differ only in the sequence within an 18 bp block containing either a TATA box or a catabolite activator protein binding site. [https://doi.org/10.1093/nar/gkl675]
+- Each cell division requires the unwinding of millions of DNA base pairs to allow chromosome duplication and gene transcription. [https://doi.org/10.1093/nar/gkv704]
 
 From the pages, not yet verified:
-- Therefore, in this work, we investigate the interaction of the drug methylene blue (MB) with different DNA origami nanostructures under conditions that result in minor groove binding. [https://doi.org/10.1021/acsomega.8b00934]
-- We observe a noticeable effect of DNA origami superstructure on the binding affinity of MB. [https://doi.org/10.1021/acsomega.8b00934]
-- DNA stores our genetic information and is ubiquitous in applications, where it interacts with binding partners ranging from small molecules to large macromolecular complexes. [https://doi.org/10.1093/nar/gkad1055]
-- Frequently, DNA occurs in closed topological forms where topology and supercoiling add a global constraint to the interplay of binding-induced deformations and strain-modulated binding. [https://doi.org/10.1093/nar/gkad1055]
-- METHODS: We used a micronucleus assay to measure chromosomal damage and alkali denaturation analysis to test host-cell DNA integrity in cells infected with HTLV, BLV, or simian T-lymphotropic virus or in cells transfected with the tax gene of HTLV or BLV. [https://doi.org/10.1093/jnci/91.11.933]
-- We have gained considerable insight into the mechanisms which recognize and repair DNA damage, but how they adapt to extreme environmental challenges remains poorly understood. [https://doi.org/10.1371/journal.pgen.1009356]
+- We report studies testing the importance of Watson-Crick hydrogen bonding, base-pair geometry, and steric effects during DNA replication in living bacterial cells. [https://doi.org/10.1073/pnas.0837277100]
+- The genome of simian virus 40 (SV40) consists of a covalently closed, double-helical DNA of 3.2 × 106 daltons (Crawford and Black, 1964). [https://doi.org/10.1101/sqb.1974.038.01.029]
+- A new approach to the study of DNA/protein interactions has been opened through the recent advances in the manipulation of single DNA molecules. [https://doi.org/10.1073/pnas.97.22.12002]
+- The marked difference between the elasticity of single- and double-stranded DNA allows for the monitoring of replication in real time. [https://doi.org/10.1073/pnas.97.22.12002]
+- At every cell cycle, faithful inheritance of metazoan genomes requires the concerted activation of thousands of DNA replication origins. [https://doi.org/10.1016/j.celrep.2015.03.070]
 
-KNOWLEDGE BASE: 1166 fact(s) from 647 source(s) kept between runs (0 new this run, 0 written to the file); 363 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 1166 fact(s) from 647 source(s) kept between runs (0 new this run, 0 written to the file); 265 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Nanochannel-Confined TAMRA-Polypyrrole Stained DNA Stretching by Varying the Ionic Strength from Micromolar to Millimolar Concentrations -- https://www.mdpi.com/2073-4360/11/1/15 [paper page (the full text of a paper judged on the question), depth 0, 6 claim(s), 4 verified, guard suspicious]
-2. Superstructure-Dependent Loading of DNA Origami Nanostructures with a Groove-Binding Drug -- https://doi.org/10.1021/acsomega.8b00934 [paper (openalex: shape dna unwinding blind), depth 0, 5 claim(s), 2 verified, guard suspicious]
-3. Supercoiling-dependent DNA binding: quantitative modeling and applications to bulk and single-molecule experiments -- https://doi.org/10.1093/nar/gkad1055 [paper (openalex: shape dna unwinding blind), depth 0, 5 claim(s), 0 verified, guard suspicious]
-4. Defective DNA Repair in Cells With Human T-Cell Leukemia/Bovine Leukemia Viruses: Role of tax Gene -- https://doi.org/10.1093/jnci/91.11.933 [paper (openalex: shape dna unwinding blind), depth 0, 5 claim(s), 1 verified, guard suspicious]
-5. Regulation of ddb2 expression in blind cavefish and zebrafish reveals plasticity in the control of sunlight-induced DNA damage repair -- https://doi.org/10.1371/journal.pgen.1009356 [paper (openalex: shape dna blind), depth 0, 5 claim(s), 1 verified, guard suspicious]
-6. Taxonomic Blind Spots: A Limitation of Environmental DNA Metabarcoding‐Based Detection for Canadian Freshwater Fishes -- https://doi.org/10.1002/edn3.70054 [paper (openalex: shape dna blind), depth 0, 5 claim(s), 2 verified, guard clean]
-7. Tubulin acetylation regulates nuclear shape fluctuations and DNA repair -- https://doi.org/10.1038/s41556-026-02096-3 [paper (openalex: shape dna blind), depth 0, 5 claim(s), 0 verified, guard suspicious]
-8. Analysis of Fish Diversity and Invasive Species in the Cuijiang River Based on Environmental DNA Metabarcoding -- https://doi.org/10.3390/biology15151276 [paper (openalex: who cites Kevin C. Morey), depth 0, 5 claim(s), 0 verified, guard suspicious]
-9. Structural interplay between DNA-shape protein recognition and supercoiling: The case of IHF -- https://doi.org/10.1016/j.csbj.2022.09.020 [paper (openalex: who cites Arnaud Amzallag), depth 0, 5 claim(s), 1 verified, guard suspicious]
-10. Intercalation-Based Single-Molecule Fluorescence Assay To Study DNA Supercoil Dynamics -- https://doi.org/10.1021/acs.nanolett.6b02213 [paper (openalex: who cites Arnaud Amzallag), depth 0, 5 claim(s), 1 verified, guard suspicious]
+1. Crystal Structures of Escherichia coli Topoisomerase IV ParE Subunit (24 and 43 Kilodaltons): a Single Residue Dictates Differences in Novobiocin Potency against Topoisomerase IV and DNA Gyrase -- https://doi.org/10.1128/aac.48.5.1856-1864.2004 [paper (openalex: who cites Nancy J. Crisona), depth 0, 6 claim(s), 4 verified, guard suspicious]
+2. Activities of gyrase and topoisomerase IV on positively supercoiled DNA -- https://doi.org/10.1093/nar/gkx649 [paper (openalex: who cites Nancy J. Crisona), depth 0, 6 claim(s), 1 verified, guard clean]
+3. Shaping the landscape of the Escherichia coli chromosome: replication-transcription encounters in cells with an ectopic replication origin -- https://doi.org/10.1093/nar/gkv704 [paper (openalex: shape dna unwinding replication), depth 0, 5 claim(s), 1 verified, guard suspicious]
+4. The Escherichia coli SMC Complex, MukBEF, Shapes Nucleoid Organization Independently of DNA Replication -- https://doi.org/10.1128/jb.00957-12 [paper (openalex: shape dna replication), depth 0, 5 claim(s), 1 verified, guard suspicious]
+5. Replication by a single DNA polymerase of a stretched single-stranded DNA -- https://doi.org/10.1073/pnas.97.22.12002 [paper (openalex: shape dna replication), depth 0, 5 claim(s), 1 verified, guard suspicious]
+6. High-Resolution Profiling of Drosophila Replication Start Sites Reveals a DNA Shape and Chromatin Signature of Metazoan Origins -- https://doi.org/10.1016/j.celrep.2015.03.070 [paper (openalex: shape dna replication), depth 0, 5 claim(s), 1 verified, guard suspicious]
+7. High-fidelity in vivo replication of DNA base shape mimics without Watson–Crick hydrogen bonds -- https://doi.org/10.1073/pnas.0837277100 [paper (openalex: shape dna replication), depth 0, 5 claim(s), 1 verified, guard suspicious]
+8. Replication-uncoupled MET1/DNMT1 activity shapes inheritance of DNA methylation -- https://doi.org/10.1016/j.celrep.2026.117702 [paper (openalex: shape dna replication), depth 0, 5 claim(s), 0 verified, guard suspicious]
+9. UV-exposure, endogenous DNA damage, and DNA replication errors shape the spectra of genome changes in human skin -- https://doi.org/10.1371/journal.pgen.1009302 [paper (openalex: shape dna replication), depth 0, 5 claim(s), 0 verified, guard suspicious]
+10. DNA Replication Fidelity -- https://doi.org/10.1074/jbc.r400006200 [paper (openalex: shape dna replication), depth 0, 5 claim(s), 1 verified, guard clean]
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261219-004454-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
+-- could not open (1) --
+- https://doi.org/10.1128/jb.00957-12 -- HTTP 403 (paper page (the full text of a paper judged on the question))
+
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261219-010702-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
