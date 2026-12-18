@@ -1,10 +1,10 @@
 QUESTION: pyramid geometry great pyramid resonance electromagnetic studies Balezin 2018 Physical Review
-run 20261218-185134-pyramid-geometry-great-pyramid-resonance -- 3 page(s) read (budget 80 / 25.0 min), depth 0, 23.1s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 5.269 (verified 3, unverified 0, rejected 0, new domains 2, primary 0, contradictions resolved 0, dead ends 1, fetch fails 0, time -0.23, evidence value 2.0)
+run 20261218-185502-pyramid-geometry-great-pyramid-resonance -- 3 page(s) read (budget 80 / 25.0 min), depth 0, 23.5s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD 5.265 (verified 3, unverified 0, rejected 0, new domains 2, primary 0, contradictions resolved 0, dead ends 1, fetch fails 0, time -0.23, evidence value 2.0)
 SMART: 0 paper(s) read as their own source (0 more judged off the question, 67 recalled from memory), 1 paper page(s) opened at their own address; 0 web page(s) judged off the question, 6 skipped from memory (off the question: 6, dead road: 0); 1 evidence sentence(s) verified of which 1 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+31 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1183 fact(s) from 657 source(s), 0 new this run; asked the title lists with a name from one measured paper: pyramid interior, published geometry
 OPENALEX: 0 ask(s) this run, limit 20, own key yes
 ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): crossref:titles 1 / 0.0 / 0.08; the lesson moved an ask ahead of the plan's order 17 time(s)
-DAVID: Daat (the JEPA) has lived 21914 moment(s), 24375 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.69 over 3; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 74 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.93, the vanilla twin 0.58, over 400 paper(s))
+DAVID: Daat (the JEPA) has lived 21940 moment(s), 24375 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.69 over 3; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 74 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.93, the vanilla twin 0.58, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 49 sentence(s) from 24 source(s), 23 independent group(s): 26 for, 3 against, 20 with no direction; strongest grade: controlled
@@ -149,6 +149,6 @@ KNOWLEDGE BASE: 1183 fact(s) from 657 source(s) kept between runs (0 new this ru
 -- top pages this run --
 1. Great Pyramid of Giza - Wikipedia -- https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza [seed: extra-seed, depth 0, 2 claim(s), 2 verified, guard suspicious]
 2. Pyramid power - Wikipedia -- https://en.wikipedia.org/wiki/Pyramid_power [seed: extra-seed, depth 0, 1 claim(s), 1 verified, guard suspicious]
-3. Papers on the Great Pyramid The Great Pyramid of Fizeh: the Plan and Object of its Construction | NatureClose bannerClose banner -- https://www.nature.com/articles/004303a0?error=cookies_not_supported&code=533225d5-257a-426a-8c6c-20fdc88c4315 [paper page (an index knows it by title only), depth 0, 0 claim(s), 0 verified, guard suspicious]
+3. Papers on the Great Pyramid The Great Pyramid of Fizeh: the Plan and Object of its Construction | NatureClose bannerClose banner -- https://www.nature.com/articles/004303a0?error=cookies_not_supported&code=3590c91a-fb62-4e22-93c3-c8646c49347d [paper page (an index knows it by title only), depth 0, 0 claim(s), 0 verified, guard suspicious]
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261218-185134-pyramid-geometry-great-pyramid-resonance/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261218-185502-pyramid-geometry-great-pyramid-resonance/journal.jsonl
