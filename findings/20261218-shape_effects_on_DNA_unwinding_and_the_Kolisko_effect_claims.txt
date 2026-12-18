@@ -1,10 +1,9 @@
 QUESTION: shape effects on DNA unwinding and the Kolisko effect claims
-run 20261218-044147-shape-effects-on-dna-unwinding-and-the-k -- 80 page(s) read (budget 80 / 25.0 min), depth 0, 564.9s, stopped by budget [brain=miko logic=True]
-REWARD 217.451 (verified 54, unverified 195, rejected 27, new domains 1, primary 79, contradictions resolved 0, dead ends 13, fetch fails 2, time -5.65, evidence value 46.7)
-SMART: 79 paper(s) read as their own source (1 more judged off the question, 283 recalled from memory), 1 paper page(s) opened at their own address; 0 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 40 evidence sentence(s) verified of which 31 measured; 0 number check(s) recomputed (0 did not fit); 14 ask(s) to the paper indexes (+25 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1187 fact(s) from 662 source(s), 1 new this run; asked the libraries with names learned from the papers: dna folding, dna origami; 5 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
-OPENALEX: 14 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:cites 55 / 31.4 / 0.62; openalex:replication 18 / 12.0 / 0.22; openalex:blind 8 / 3.3 / 0.22; the lesson moved an ask ahead of the plan's order 16 time(s)
-DAVID: Daat (the JEPA) has lived 20557 moment(s), 23491 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.90 over 1, papers 0.26 over 80; Hod turned back from 1 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 199 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.96, the vanilla twin 0.62, over 400 paper(s))
+run 20261218-045301-shape-effects-on-dna-unwinding-and-the-k -- 0 page(s) read (budget 80 / 25.0 min), depth 0, 6.5s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD -0.065 (verified 0, unverified 0, rejected 0, new domains 0, primary 0, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.07)
+SMART: 0 paper(s) read as their own source (0 more judged off the question, 378 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 0 skipped from memory (off the question: 0, dead road: 0); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+37 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1187 fact(s) from 662 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna origami
+OPENALEX: 0 ask(s) this run, limit 20, own key yes
+DAVID: Daat (the JEPA) has lived 20558 moment(s), 23491 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): none sensed; Hod turned back from 1 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 274 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.96, the vanilla twin 0.62, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 453 sentence(s) from 298 source(s), 51 independent group(s): 155 for, 39 against, 259 with no direction; strongest grade: replicated
@@ -16,7 +15,7 @@ EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote
 - BELIEF that the claimed effect on enzyme is real: 0.69 (start 0.50; 2 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on growth is real: 0.60 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - replication (for): 36 independent groups measured it: Tracy M. Bryan; Olga Nováková; William C. Drosopoulos; Ye Eun Rebecca Jeong
-- replication (for, on physics): 12 independent groups measured it: Soumya Chandrasekhar; Tamer El-Sayed; Min An; Simon P. Jones
+- replication (for, on physics): 13 independent groups measured it: Soumya Chandrasekhar; Tamer El-Sayed; Min An; Simon P. Jones
 - replication (for, on health): 7 independent groups measured it: Ikenna R. Obi; Hazal B Kose; Joost P.M. Melis; Philip Nelson
 - replication (for, on enzyme): 4 independent groups measured it: Martin Bartas; Bindu Nanduri; Libing Zhang; Mark Simon Dillingham
 - replication (for, on preservation): 4 independent groups measured it: Henry J. Kriegstein; Nina Vesel; Khondakar Sayef Ahammed; Cui Feng
@@ -287,35 +286,9 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - We propose that interactions between hexamers, mediated through the DNA binding domain and the N-terminal phosphorylated region of T antigen, play a role in double-hexamer assembly and origin DNA unwinding. [theory | Klaus Weißhart et al. 1999, Vanderbilt University, funder: National Science Foundation] [https://doi.org/10.1128/jvi.73.3.2201-2211.1999]
   (+37 more in the knowledge base)
 
-BACKGROUND (true to the page; no experiment in the sentence):
-Verified (passed the logic checks):
-- Here we report the development of a set of differentially shaped, highly hybridizable self-assembled DNA origami nanostructures serving as shape IDs for magnified nanomechanical imaging of single-nucleotide polymorphisms. [https://doi.org/10.1038/ncomms14738]
-- We use cryo-electron microscopy to compare 3D shapes of 158 bp long DNA minicircles that differ only in the sequence within an 18 bp block containing either a TATA box or a catabolite activator protein binding site. [https://doi.org/10.1093/nar/gkl675]
-
-From the pages, not yet verified:
-- We have gained considerable insight into the mechanisms which recognize and repair DNA damage, but how they adapt to extreme environmental challenges remains poorly understood. [https://doi.org/10.1371/journal.pgen.1009356]
-- Variations on DNA sequences profoundly affect how we develop diseases and respond to pathogens and drugs. [https://doi.org/10.1038/ncomms14738]
-- Most living systems rely on double-stranded DNA (dsDNA) to store their genetic information and perpetuate themselves. [https://doi.org/10.48550/arxiv.1905.00621]
-- Nanopore sequencing has the potential to become a direct, fast, and inexpensive DNA sequencing technology. [https://doi.org/10.1073/pnas.1001831107]
-- The simplest form of nanopore DNA sequencing utilizes the hypothesis that individual nucleotides of single-stranded DNA passing through a nanopore will uniquely modulate an ionic current flowing through the pore, allowing the record of the current to yield the DNA sequence. [https://doi.org/10.1073/pnas.1001831107]
-- Genome stability depends on the accurate repair of DNA double-strand breaks (DSBs). [https://doi.org/10.1038/s41556-026-02096-3]
-
-KNOWLEDGE BASE: 1187 fact(s) from 662 source(s) kept between runs (1 new this run, 1 written to the file); 283 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 1187 fact(s) from 662 source(s) kept between runs (0 new this run, 0 written to the file); 378 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Nanochannel-Confined TAMRA-Polypyrrole Stained DNA Stretching by Varying the Ionic Strength from Micromolar to Millimolar Concentrations -- https://www.mdpi.com/2073-4360/11/1/15 [paper page (the full text of a paper judged on the question), depth 0, 6 claim(s), 4 verified, guard suspicious]
-2. Crystal Structures of Escherichia coli Topoisomerase IV ParE Subunit (24 and 43 Kilodaltons): a Single Residue Dictates Differences in Novobiocin Potency against Topoisomerase IV and DNA Gyrase -- https://doi.org/10.1128/aac.48.5.1856-1864.2004 [paper (openalex: who cites Nancy J. Crisona), depth 0, 6 claim(s), 4 verified, guard suspicious]
-3. Regulation of ddb2 expression in blind cavefish and zebrafish reveals plasticity in the control of sunlight-induced DNA damage repair -- https://doi.org/10.1371/journal.pgen.1009356 [paper (openalex: shape dna blind), depth 0, 5 claim(s), 1 verified, guard suspicious]
-4. Taxonomic Blind Spots: A Limitation of Environmental DNA Metabarcoding‐Based Detection for Canadian Freshwater Fishes -- https://doi.org/10.1002/edn3.70054 [paper (openalex: shape dna blind), depth 0, 5 claim(s), 2 verified, guard clean]
-5. Tubulin acetylation regulates nuclear shape fluctuations and DNA repair -- https://doi.org/10.1038/s41556-026-02096-3 [paper (openalex: shape dna blind), depth 0, 5 claim(s), 0 verified, guard suspicious]
-6. Analysis of Fish Diversity and Invasive Species in the Cuijiang River Based on Environmental DNA Metabarcoding -- https://doi.org/10.3390/biology15151276 [paper (openalex: who cites Kevin C. Morey), depth 0, 5 claim(s), 0 verified, guard suspicious]
-7. Intercalation-Based Single-Molecule Fluorescence Assay To Study DNA Supercoil Dynamics -- https://doi.org/10.1021/acs.nanolett.6b02213 [paper (openalex: who cites Arnaud Amzallag), depth 0, 5 claim(s), 1 verified, guard suspicious]
-8. Cryo-EM structure of a 95-base-pair double-stranded DNA minicircle at 5.3 Å resolution -- https://doi.org/10.1093/nar/gkag885 [paper (openalex: who cites Arnaud Amzallag), depth 0, 5 claim(s), 0 verified, guard suspicious]
-9. DNA Bending through Large Angles Is Aided by Ionic Screening -- https://doi.org/10.1021/ct300177r [paper (openalex: who cites Guillaume Witz), depth 0, 5 claim(s), 1 verified, guard suspicious]
-10. Numerical Study of Linear and Circular Model DNA Chains Confined in a Slit: Metric and Topological Properties -- https://doi.org/10.1021/ma202503k [paper (openalex: who cites Guillaume Witz), depth 0, 5 claim(s), 1 verified, guard suspicious]
+(no page was successfully read)
 
--- could not open (2) --
-- https://doi.org/10.1093/nar/gkl675 -- HTTP 403 (paper page (the full text of a paper judged on the question))
-- https://doi.org/10.1063/1.5040458 -- HTTP 403 (paper page (the full text of a paper judged on the question))
-
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261218-044147-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261218-045301-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
