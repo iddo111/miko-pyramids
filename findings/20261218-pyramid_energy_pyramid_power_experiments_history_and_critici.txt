@@ -1,14 +1,14 @@
 QUESTION: pyramid energy pyramid power experiments history and criticism
-run 20261218-151807-pyramid-energy-pyramid-power-experiments -- 12 page(s) read (budget 80 / 25.0 min), depth 3, 50.1s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 14.199 (verified 9, unverified 1, rejected 0, new domains 3, primary 0, contradictions resolved 0, dead ends 6, fetch fails 0, time -0.50, evidence value 6.9)
-SMART: 0 paper(s) read as their own source (0 more judged off the question, 189 recalled from memory), 3 paper page(s) opened at their own address; 0 web page(s) judged off the question, 13 skipped from memory (off the question: 10, dead road: 3); 7 evidence sentence(s) verified of which 4 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+38 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1187 fact(s) from 661 source(s), 0 new this run; asked the libraries with names learned from the papers: pyramidal structure, potential power; asked the title lists with a name from one measured paper: pyramidal structures, maximizing power
+run 20261218-152338-pyramid-energy-pyramid-power-experiments -- 8 page(s) read (budget 80 / 25.0 min), depth 1, 65.5s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD 11.245 (verified 7, unverified 1, rejected 0, new domains 2, primary 0, contradictions resolved 0, dead ends 4, fetch fails 0, time -0.66, evidence value 5.6)
+SMART: 0 paper(s) read as their own source (0 more judged off the question, 189 recalled from memory), 3 paper page(s) opened at their own address; 0 web page(s) judged off the question, 15 skipped from memory (off the question: 12, dead road: 3); 5 evidence sentence(s) verified of which 3 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+38 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1187 fact(s) from 661 source(s), 0 new this run; asked the libraries with names learned from the papers: pyramidal structure, potential power; asked the title lists with a name from one measured paper: pyramidal structures, maximizing power
 OPENALEX: 0 ask(s) this run, limit 20, own key yes
 ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): crossref:titles 3 / 2.0 / 0.03; the lesson moved an ask ahead of the plan's order 22 time(s)
-DAVID: Daat (the JEPA) has lived 20331 moment(s), 24357 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.52 over 12; Hod turned back from 2 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 93 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.94, the vanilla twin 0.57, over 400 paper(s))
+DAVID: Daat (the JEPA) has lived 20363 moment(s), 24357 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.55 over 8; Hod turned back from 1 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 96 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.94, the vanilla twin 0.57, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
-- measured: 122 sentence(s) from 43 source(s), 26 independent group(s): 73 for, 8 against, 41 with no direction; strongest grade: controlled
-- said, not measured: 57 sentence(s)
+- measured: 121 sentence(s) from 42 source(s), 25 independent group(s): 73 for, 8 against, 40 with no direction; strongest grade: controlled
+- said, not measured: 56 sentence(s)
 - BELIEF that the claimed effect is real: 0.99 (start 0.50; 9 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on biosensor is real: 0.80 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on growth is real: 0.75 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
@@ -114,7 +114,7 @@ S8 מימרא: H. H. Otto 2020 [uncontrolled | says there is an effect]
 מחלוקת: S4 Beverly Rubik 2016 [controlled] says there is an effect; S3 Pyramid power - Wikipedia (nobody is named) [controlled] says there is none. Not settled.
 לא קשיא: S1 measured biosensor, S14 measured physics: they do not meet
 לא קשיא: S4 measured growth, S14 measured physics: they do not meet
-(+10 more claim(s) in the knowledge base)
+(+9 more claim(s) in the knowledge base)
 המוציא מחברו עליו הראיה: no claim of an effect stands here yet; what is missing: a same-volume control of another shape; the same result from an independent group; a blank / empty control run; a control measured beside it
 
 MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against):
@@ -124,7 +124,7 @@ MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against)
 - These results indicated that compared to the control, the pyramid power and the Bio-Entanglement reversed the magnitude of the correlation coefficient of gas concentration between the lower and upper layers. [controlled | effect: correlation coefficient | Osamu Takagi et al. 2023] [https://doi.org/10.4236/ns.2023.151003]
 - The experiments have been conducted by placing the biosensors at the same time for 30 minutes at the PS apex and the calibration control point 8 m away from the PS, and then measuring the concentration of the volatile components released from the biosensors. [controlled | Osamu Takagi et al. 2022] [https://doi.org/10.4236/ns.2022.146025]
 - In the experiment, GE1 and GE2 were placed on the PS apex in two layers, and GC1, GC2, GE3, GE4, GC3, and GC4 were placed on the calibration control point 8 m away from the PS in two layers (the right side of the Figure 1(b)). [controlled | Osamu Takagi et al. 2022] [https://doi.org/10.4236/ns.2022.146025]
-  (+35 more in the knowledge base)
+  (+34 more in the knowledge base)
 
 COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - This paper presents a limited framework using Hierarchical Decision Making model with STEEP perspectives to assist in site selection for an environmentally focused waste energy conversion project. [theory | Yaser Al-Nasari et al. 2017] [https://pdxscholar.library.pdx.edu/etm_studentprojects/125]
@@ -147,13 +147,11 @@ KNOWLEDGE BASE: 1187 fact(s) from 661 source(s) kept between runs (0 new this ru
 -- top pages this run --
 1. Pyramid power - Wikipedia -- https://en.wikipedia.org/wiki/Pyramid_power [seed: extra-seed, depth 0, 4 claim(s), 4 verified, guard suspicious]
 2. Giza pyramid complex - Wikipedia -- https://en.wikipedia.org/wiki/Giza_pyramid_complex [guided pick from https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza, depth 1, 2 claim(s), 1 verified, guard suspicious]
-3. Surveys of the Great Pyramid | NatureClose bannerClose banner -- https://www.nature.com/articles/118226b0?error=cookies_not_supported&code=5a69c5b5-0ea2-45d2-8e21-072e78f777e2 [paper page (an index knows it by title only), depth 0, 1 claim(s), 1 verified, guard suspicious]
+3. Surveys of the Great Pyramid | NatureClose bannerClose banner -- https://www.nature.com/articles/118226b0?error=cookies_not_supported&code=0cfbe662-d0f0-484c-9176-4413e5a2c3ff [paper page (an index knows it by title only), depth 0, 1 claim(s), 1 verified, guard suspicious]
 4. Pyramid Power (game) - Wikipedia -- https://en.wikipedia.org/wiki/Pyramid_Power_%28game%29 [guided pick from https://en.wikipedia.org/wiki/Pyramid_power, depth 1, 1 claim(s), 1 verified, guard suspicious]
-5. Egyptian pyramids - Wikipedia -- https://en.wikipedia.org/wiki/Egyptian_pyramids [guided pick from https://en.wikipedia.org/wiki/Pyramid_power, depth 1, 1 claim(s), 1 verified, guard suspicious]
-6. Pyramid of Khafre - Wikipedia -- https://en.wikipedia.org/wiki/Pyramid_of_Khafre [guided pick from https://en.wikipedia.org/wiki/Pyramid, depth 3, 1 claim(s), 1 verified, guard suspicious]
-7. Great Pyramid of Giza - Wikipedia -- https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
-8. Mr. Petrie on the Great Pyramid | Scientific American -- https://www.scientificamerican.com/article/mr-petrie-on-the-great-pyramid/ [paper page (an index knows it by title only), depth 0, 0 claim(s), 0 verified, guard suspicious]
-9. An Ascent of the Great Pyramid | Scientific American -- https://www.scientificamerican.com/article/an-ascent-of-the-great-pyramid/ [paper page (an index knows it by title only), depth 0, 0 claim(s), 0 verified, guard suspicious]
-10. Pyramid - Wikipedia -- https://en.wikipedia.org/wiki/Pyramid [guided pick from https://en.wikipedia.org/wiki/Egyptian_pyramids, depth 2, 0 claim(s), 0 verified, guard suspicious]
+5. Great Pyramid of Giza - Wikipedia -- https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
+6. Mr. Petrie on the Great Pyramid | Scientific American -- https://www.scientificamerican.com/article/mr-petrie-on-the-great-pyramid/ [paper page (an index knows it by title only), depth 0, 0 claim(s), 0 verified, guard suspicious]
+7. An Ascent of the Great Pyramid | Scientific American -- https://www.scientificamerican.com/article/an-ascent-of-the-great-pyramid/ [paper page (an index knows it by title only), depth 0, 0 claim(s), 0 verified, guard suspicious]
+8. Red Pyramid - Wikipedia -- https://en.wikipedia.org/wiki/Red_Pyramid [guided pick from https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza, depth 1, 0 claim(s), 0 verified, guard suspicious]
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261218-151807-pyramid-energy-pyramid-power-experiments/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261218-152338-pyramid-energy-pyramid-power-experiments/journal.jsonl
