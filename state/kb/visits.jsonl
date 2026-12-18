@@ -30898,3 +30898,6 @@
 {"kind": "page", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-18 14:55:04", "url": "https://en.wikipedia.org/wiki/Pyramid_Power_%28game%29"}
 {"kind": "page", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-18 14:55:25", "url": "https://en.wikipedia.org/wiki/Red_Pyramid"}
 {"kind": "page", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-18 14:55:47", "url": "https://en.wikipedia.org/wiki/Bent_Pyramid"}
+{"kind": "page", "n_claims": 5, "n_evidence": 3, "n_verified": 5, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-18 14:56:13", "url": "https://en.wikipedia.org/wiki/Alexander_Golod"}
+{"kind": "page", "n_claims": 1, "n_evidence": 1, "n_verified": 1, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-18 14:56:15", "url": "https://en.wikipedia.org/wiki/Pyramid_power"}
+{"error": "words: neither its title nor its opening names the question's subject", "kind": "page", "ok": 1, "qkey": "golod pyramids russian", "relevant": 0, "t": "2026-12-18 14:56:15", "url": "https://en.wikipedia.org/wiki/Mayanism"}
