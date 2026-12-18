@@ -1,10 +1,10 @@
 QUESTION: pyramid shape effects measurements controlled studies razor blade food preservation plants
-run 20261218-023344-pyramid-shape-effects-measurements-contr -- 1 page(s) read (budget 80 / 25.0 min), depth 0, 15.3s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 14.247 (verified 6, unverified 0, rejected 0, new domains 1, primary 1, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.15, evidence value 6.9)
-SMART: 1 paper(s) read as their own source (0 more judged off the question, 36 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 1, dead road: 0); 6 evidence sentence(s) verified of which 3 measured; 0 number check(s) recomputed (0 did not fit); 12 ask(s) to the paper indexes (+15 answered from today's cache, 5 skipped: the index was out of budget); knowledge base: 1186 fact(s) from 661 source(s), 0 new this run; asked the libraries with names learned from the papers: pyramidal structure; asked the title lists with a name from one measured paper: pyramidal structures, pyramid exposure; 1 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
-OPENALEX: 8 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): epmc:plain 1 / 6.9 / 0.26; the lesson moved an ask ahead of the plan's order 18 time(s)
-DAVID: Daat (the JEPA) has lived 20012 moment(s), 23005 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): papers 0.13 over 1; Hod turned back from 2 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 98 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.95, the vanilla twin 0.61, over 400 paper(s))
+run 20261218-024641-pyramid-shape-effects-measurements-contr -- 1 page(s) read (budget 80 / 25.0 min), depth 0, 13.8s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD 4.562 (verified 1, unverified 4, rejected 0, new domains 1, primary 1, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.14, evidence value 1.0)
+SMART: 1 paper(s) read as their own source (0 more judged off the question, 37 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 1, dead road: 0); 1 evidence sentence(s) verified of which 1 measured; 0 number check(s) recomputed (0 did not fit); 2 ask(s) to the paper indexes (+30 answered from today's cache, 2 skipped: the index was out of budget); knowledge base: 1186 fact(s) from 661 source(s), 0 new this run; asked the libraries with names learned from the papers: pyramidal structure; asked the title lists with a name from one measured paper: pyramidal structures, pyramid exposure
+OPENALEX: 1 ask(s) this run, limit 20, own key yes
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:controlled 1 / 1.0 / 0.40; the lesson moved an ask ahead of the plan's order 19 time(s)
+DAVID: Daat (the JEPA) has lived 20097 moment(s), 23086 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): papers 0.30 over 1; Hod turned back from 2 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 119 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.96, the vanilla twin 0.66, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 51 sentence(s) from 24 source(s), 17 independent group(s): 27 for, 6 against, 18 with no direction; strongest grade: controlled
@@ -135,9 +135,13 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - This paper proposes a new scheme for the lensed fiber employing a quadrangular-pyramid-shaped fiber endface (QPSFE) for coupling between the high-power 980-nm laser diodes and the single-mode fibers (SMFs). [theory | S.-M. Yeh et al. 2004, National Sun Yat-sen University, funder: National Sun Yat-sen University] [https://doi.org/10.1109/jlt.2004.825343]
   (+6 more in the knowledge base)
 
-KNOWLEDGE BASE: 1186 fact(s) from 661 source(s) kept between runs (0 new this run, 0 written to the file); 36 paper(s) were already read for this question and were recalled, not read again.
+BACKGROUND (true to the page; no experiment in the sentence):
+No sentence I read passed the logic checks -- from the pages, NOT verified:
+- Previous studies, including our own research, have shown that specific interneuron subtypes are closely associated with particular pyramidal neuron types, forming stereotyped local inhibitory microcircuits. [https://doi.org/10.1038/s41586-025-09996-8]
+
+KNOWLEDGE BASE: 1186 fact(s) from 661 source(s) kept between runs (0 new this run, 0 written to the file); 37 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Effect of varying durations of pyramid exposure - an indication towards a possibility of overexposure -- https://doi.org/10.1007/s12291-009-0077-z [paper (epmc: pyramid power), depth 0, 6 claim(s), 6 verified, guard suspicious]
+1. Pyramidal neurons proportionately alter cortical interneuron subtypes -- https://doi.org/10.1038/s41586-025-09996-8 [paper (openalex: pyramid shape razor controlled), depth 0, 5 claim(s), 1 verified, guard suspicious]
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261218-023344-pyramid-shape-effects-measurements-contr/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261218-024641-pyramid-shape-effects-measurements-contr/journal.jsonl
