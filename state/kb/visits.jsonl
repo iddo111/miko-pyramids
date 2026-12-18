@@ -32102,3 +32102,6 @@
 {"error": "robots: disallowed by robots.txt", "kind": "page", "ok": 0, "qkey": "energy pyramid", "t": "2026-12-18 17:40:04", "url": "https://kmlexport.toolforge.org/?project=commons&article=Great+Pyramid+of+Giza"}
 {"kind": "page", "n_claims": 5, "n_evidence": 3, "n_verified": 5, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-18 17:40:18", "url": "https://en.wikipedia.org/wiki/Alexander_Golod"}
 {"kind": "page", "n_claims": 1, "n_evidence": 1, "n_verified": 1, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-18 17:40:21", "url": "https://en.wikipedia.org/wiki/Pyramid_power"}
+{"error": "HTTP 404", "kind": "page", "ok": 0, "qkey": "golden mean pyramid shape torsion", "t": "2026-12-18 17:40:39", "url": "https://en.wikipedia.org/wiki/golden_ratio_in_pyramid_architecture"}
+{"error": "HTTP 404", "kind": "page", "ok": 0, "qkey": "golden mean pyramid shape torsion", "t": "2026-12-18 17:40:41", "url": "https://en.wikipedia.org/wiki/marcus_w._cox_golden_ratio_research_center"}
+{"kind": "page", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "golden mean pyramid shape torsion", "relevant": 1, "t": "2026-12-18 17:40:43", "url": "https://www.scientificamerican.com/article/mr-petrie-on-the-great-pyramid/"}
