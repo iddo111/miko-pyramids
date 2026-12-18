@@ -30264,3 +30264,7 @@
 {"kind": "page", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-18 11:08:31", "url": "https://en.wikipedia.org/wiki/Red_Pyramid"}
 {"kind": "page", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-18 11:08:33", "url": "https://en.wikipedia.org/wiki/Pyramid"}
 {"kind": "page", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-18 11:08:47", "url": "https://en.wikivoyage.org/wiki/Pyramids"}
+{"kind": "page", "n_claims": 4, "n_evidence": 2, "n_verified": 4, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-18 11:09:03", "url": "https://en.wikipedia.org/wiki/Alexander_Golod"}
+{"kind": "page", "n_claims": 1, "n_evidence": 1, "n_verified": 1, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-18 11:09:06", "url": "https://en.wikipedia.org/wiki/Pyramid_power"}
+{"error": "words: neither its title nor its opening names the question's subject", "kind": "page", "ok": 1, "qkey": "golod pyramids russian", "relevant": 0, "t": "2026-12-18 11:09:06", "url": "https://en.wikipedia.org/wiki/Breathwork_%28New_Age%29"}
+{"error": "words: neither its title nor its opening names the question's subject", "kind": "page", "ok": 1, "qkey": "golod pyramids russian", "relevant": 0, "t": "2026-12-18 11:09:06", "url": "https://en.wikipedia.org/wiki/Breathwork_(New_Age)"}
