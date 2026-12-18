@@ -1,13 +1,14 @@
 QUESTION: pyramid energy practical use building a test pyramid controlled blinded measurement
-run 20261218-082649-pyramid-energy-practical-use-building-a -- 0 page(s) read (budget 80 / 25.0 min), depth 0, 31.2s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD -0.312 (verified 0, unverified 0, rejected 0, new domains 0, primary 0, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.31)
-SMART: 0 paper(s) read as their own source (0 more judged off the question, 117 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 2 skipped from memory (off the question: 2, dead road: 0); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 11 ask(s) to the paper indexes (+27 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1186 fact(s) from 661 source(s), 0 new this run; asked the libraries with names learned from the papers: pyramid solar, triangular pyramid; asked the title lists with a name from one measured paper: square pyramid
-OPENALEX: 2 ask(s) this run, limit 20, own key yes
-DAVID: Daat (the JEPA) has lived 20000 moment(s), 23835 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): none sensed; Hod turned back from 4 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 142 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.94, the vanilla twin 0.52, over 400 paper(s))
+run 20261218-085124-pyramid-energy-practical-use-building-a -- 68 page(s) read (budget 80 / 25.0 min), depth 0, 605.0s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD 203.350 (verified 62, unverified 168, rejected 35, new domains 2, primary 57, contradictions resolved 0, dead ends 11, fetch fails 0, time -6.05, evidence value 55.0)
+SMART: 64 paper(s) read as their own source (0 more judged off the question, 71 recalled from memory), 4 paper page(s) opened at their own address; 0 web page(s) judged off the question, 2 skipped from memory (off the question: 2, dead road: 0); 53 evidence sentence(s) verified of which 43 measured; 0 number check(s) recomputed (0 did not fit); 20 ask(s) to the paper indexes (+39 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1188 fact(s) from 661 source(s), 0 new this run; asked the libraries with names learned from the papers: pyramid solar, triangular pyramid; asked the title lists with a name from one measured paper: square pyramid; 13 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
+OPENALEX: 20 ask(s) this run, limit 20, own key yes
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:learned 30 / 35.6 / 0.55; openalex:cites 14 / 16.2 / 0.62; openalex:blind 3 / 2.0 / 0.22; openalex:replication 6 / 0.9 / 0.22; openalex:measurement 4 / 0.3 / 0.21; openalex:controlled 1 / 0.0 / 0.41; openalex:experiment 3 / 0.0 / 0.23; openalex:no effect 5 / 0.0 / 0.24; the lesson moved an ask ahead of the plan's order 23 time(s)
+DAVID: Daat (the JEPA) has lived 20202 moment(s), 24023 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.76 over 4, papers 0.14 over 64; Hod turned back from 4 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 241 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.97, the vanilla twin 0.50, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 136 sentence(s) from 66 source(s), 30 independent group(s): 44 for, 5 against, 87 with no direction; strongest grade: controlled
-- said, not measured: 27 sentence(s)
+- said, not measured: 28 sentence(s)
 - BELIEF that the claimed effect is real: 0.99 (start 0.50; 9 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on physics is real: 0.75 (start 0.50; 3 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on biosensor is real: 0.80 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
@@ -147,9 +148,28 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - I am an independent researcher and this is my proposal for an experiment based on my theory that the Great Pyramid was constructed to function as an energy harvesting system during the Laschamp Geomagnetic Excursion approximately 42,000 years ago. [theory | a plan, not run | Andrea Brooks 2025] [https://doi.org/10.5281/zenodo.20019615]
   (+10 more in the knowledge base)
 
-KNOWLEDGE BASE: 1186 fact(s) from 661 source(s) kept between runs (0 new this run, 0 written to the file); 117 paper(s) were already read for this question and were recalled, not read again.
+BACKGROUND (true to the page; no experiment in the sentence):
+Verified (passed the logic checks):
+- The objective of this research study is to examine the impact of integrating rotational motion into pyramidal solar stills on various processes: water distillation, evaporation, condensation, heat transfer, and energy waste reduction, shadow effects, and low water temperature in saline environments. [https://www.techscience.com/fhmt/v22n3/57278]
+
+From the pages, not yet verified:
+- This article introduces the ESS Pyramid, a hierarchical framework combining conceptual insights with quantitative metrics to assess supply security. [https://doi.org/10.1016/j.isci.2025.112407]
+- The ESS Pyramid has five levels, including foundational elements, such as Self-Production and Autonomy, and higher-order requirements, such as System Adequacy, Self-Sufficiency, and Autarky. [https://doi.org/10.1016/j.isci.2025.112407]
+- In the present article a pyramidal solar still (P designed and fabricated and its performance has been compared with a fabricated conventional solar still (CSS). [https://doi.org/10.31142/ijtsrd7073]
+- In this paper, the performance of the pyramid solar still was investigated when using various types of wick materials to increase its productivity. [https://doi.org/10.5004/dwt.2023.29226]
+
+KNOWLEDGE BASE: 1188 fact(s) from 661 source(s) kept between runs (0 new this run, 0 written to the file); 71 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-(no page was successfully read)
+1. Improving the performance of a pyramid solar still using different wick materials and reflectors in Iraq -- https://doi.org/10.5004/dwt.2023.29226 [paper (openalex: pyramid solar), depth 0, 6 claim(s), 1 verified, guard suspicious]
+2. Experimental Study on Improving Performance and Productivity of Pyramid Solar Still Using Rotation Technique -- https://doi.org/10.32604/fhmt.2024.051532 [paper (openalex: pyramid solar), depth 0, 6 claim(s), 3 verified, guard suspicious]
+3. Performance enhancement and economic analysis of pyramid solar still with corrugated absorber plate and conventional solar still: A case study -- https://doi.org/10.1016/j.csite.2022.101966 [paper (openalex: pyramid solar), depth 0, 6 claim(s), 3 verified, guard suspicious]
+4. Enhancement of Pyramid Solar Still Productivity Through Wick Material and Reflective Applications in Iraqi Conditions -- https://doi.org/10.18280/mmep.100506 [paper (openalex: pyramid solar), depth 0, 6 claim(s), 3 verified, guard suspicious]
+5. Exergy, energy, and economic analyses of pyramid solar still integrated with solar water heater -- https://doi.org/10.1080/15567036.2023.2205358 [paper (openalex: pyramid solar), depth 0, 6 claim(s), 1 verified, guard suspicious]
+6. DEVELOPMENT AND THERMAL PERFORMANCE ANALYSIS EVALUATION OF A TRUNCATED PYRAMID SOLAR COOKER -- https://doi.org/10.21608/ajs.2018.34155 [paper (openalex: pyramid solar), depth 0, 6 claim(s), 1 verified, guard suspicious]
+7. Enhancing freshwater production of pyramid distiller with sun tracking, triangle additional absorber, reflectors, and Nano-enhanced PCM -- https://doi.org/10.1016/j.rineng.2025.104933 [paper (openalex: who cites Emad Ismat Ghandourah), depth 0, 6 claim(s), 2 verified, guard suspicious]
+8. Multifunctional passive enhancement of solar desalination using natural materials in an inverted Pyramid Basin: Thermal and 4E performance analysis -- https://doi.org/10.1016/j.applthermaleng.2025.129649 [paper (openalex: who cites Emad Ismat Ghandourah), depth 0, 6 claim(s), 5 verified, guard suspicious]
+9. Pyramid type solar still coupled with evacuated tubes -- https://doi.org/10.1109/pestse.2016.7516524 [paper (openalex: who cites Huda R. Algaim), depth 0, 6 claim(s), 1 verified, guard suspicious]
+10. Experimental study of pyramid solar still and absorber using a frusto-conical reflector for hot air applications -- https://doi.org/10.1080/15567036.2025.2473638 [paper (openalex: who cites Ganesh A), depth 0, 6 claim(s), 1 verified, guard suspicious]
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261218-082649-pyramid-energy-practical-use-building-a/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261218-085124-pyramid-energy-practical-use-building-a/journal.jsonl
