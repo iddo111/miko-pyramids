@@ -1,11 +1,10 @@
-[GUARD] ⚠ injection suspected in https://en.wikipedia.org/wiki/World_Heritage_Committee (score 0.62: reveal(+2.0),register shift 2.3 bits/char above the text's own average) - fenced as data
 QUESTION: pyramid energy pyramid power experiments history and criticism
-run 20261218-231504-pyramid-energy-pyramid-power-experiments -- 12 page(s) read (budget 80 / 25.0 min), depth 3, 252.3s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 10.677 (verified 8, unverified 1, rejected 0, new domains 3, primary 0, contradictions resolved 0, dead ends 7, fetch fails 0, time -2.52, evidence value 6.9)
-SMART: 0 paper(s) read as their own source (0 more judged off the question, 150 recalled from memory), 3 paper page(s) opened at their own address; 2 web page(s) judged off the question, 7 skipped from memory (off the question: 6, dead road: 1); 7 evidence sentence(s) verified of which 4 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+38 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1166 fact(s) from 647 source(s), 1 new this run; asked the libraries with names learned from the papers: pyramidal structure, potential power; asked the title lists with a name from one measured paper: maximizing power, power output
+run 20261218-233904-pyramid-energy-pyramid-power-experiments -- 10 page(s) read (budget 80 / 25.0 min), depth 3, 233.5s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD 11.865 (verified 8, unverified 1, rejected 0, new domains 3, primary 0, contradictions resolved 0, dead ends 5, fetch fails 0, time -2.33, evidence value 6.9)
+SMART: 0 paper(s) read as their own source (0 more judged off the question, 150 recalled from memory), 3 paper page(s) opened at their own address; 0 web page(s) judged off the question, 10 skipped from memory (off the question: 9, dead road: 1); 7 evidence sentence(s) verified of which 4 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+38 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1166 fact(s) from 647 source(s), 1 new this run; asked the libraries with names learned from the papers: pyramidal structure, potential power; asked the title lists with a name from one measured paper: maximizing power, power output
 OPENALEX: 0 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): crossref:titles 3 / 2.0 / 0.09; the lesson moved an ask ahead of the plan's order 22 time(s)
-DAVID: Daat (the JEPA) has lived 21129 moment(s), 24741 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.59 over 12; Hod turned back from 2 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 69 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.95, the vanilla twin 0.71, over 400 paper(s))
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): crossref:titles 3 / 2.0 / 0.09; the lesson moved an ask ahead of the plan's order 20 time(s)
+DAVID: Daat (the JEPA) has lived 21239 moment(s), 24819 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.52 over 10; Hod turned back from 2 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 65 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.95, the vanilla twin 0.66, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 119 sentence(s) from 40 source(s), 23 independent group(s): 72 for, 8 against, 39 with no direction; strongest grade: controlled
@@ -147,8 +146,8 @@ KNOWLEDGE BASE: 1166 fact(s) from 647 source(s) kept between runs (1 new this ru
 
 -- top pages this run --
 1. Pyramid power - Wikipedia -- https://en.wikipedia.org/wiki/Pyramid_power [seed: extra-seed, depth 0, 4 claim(s), 4 verified, guard suspicious]
-2. Giza pyramid complex - Wikipedia -- https://en.wikipedia.org/wiki/Giza_pyramid_complex [guided pick from https://en.wikipedia.org/wiki/Egyptian_pyramids, depth 2, 2 claim(s), 1 verified, guard suspicious]
-3. Surveys of the Great Pyramid | NatureClose bannerClose banner -- https://www.nature.com/articles/118226b0?error=cookies_not_supported&code=986e7afe-d66a-4e41-84d0-ab2f3c2b93ab [paper page (an index knows it by title only), depth 0, 1 claim(s), 1 verified, guard suspicious]
+2. Giza pyramid complex - Wikipedia -- https://en.wikipedia.org/wiki/Giza_pyramid_complex [guided pick from https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza, depth 1, 2 claim(s), 1 verified, guard suspicious]
+3. Surveys of the Great Pyramid | NatureClose bannerClose banner -- https://www.nature.com/articles/118226b0?error=cookies_not_supported&code=683d38ce-6375-41a4-8366-b032f6050a26 [paper page (an index knows it by title only), depth 0, 1 claim(s), 1 verified, guard suspicious]
 4. Egyptian pyramids - Wikipedia -- https://en.wikipedia.org/wiki/Egyptian_pyramids [guided pick from https://en.wikipedia.org/wiki/Pyramid_power, depth 1, 1 claim(s), 1 verified, guard suspicious]
 5. Pyramid of Khafre - Wikipedia -- https://en.wikipedia.org/wiki/Pyramid_of_Khafre [guided pick from https://en.wikipedia.org/wiki/Pyramid, depth 3, 1 claim(s), 1 verified, guard suspicious]
 6. Great Pyramid of Giza - Wikipedia -- https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
@@ -157,4 +156,4 @@ KNOWLEDGE BASE: 1166 fact(s) from 647 source(s) kept between runs (1 new this ru
 9. Pyramid - Wikipedia -- https://en.wikipedia.org/wiki/Pyramid [guided pick from https://en.wikipedia.org/wiki/Egyptian_pyramids, depth 2, 0 claim(s), 0 verified, guard suspicious]
 10. Pyramids – Travel guide at Wikivoyage -- https://en.wikivoyage.org/wiki/Pyramids [guided pick from https://en.wikipedia.org/wiki/Pyramid, depth 3, 0 claim(s), 0 verified, guard suspicious]
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261218-231504-pyramid-energy-pyramid-power-experiments/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261218-233904-pyramid-energy-pyramid-power-experiments/journal.jsonl
