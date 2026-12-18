@@ -29868,3 +29868,7 @@
 {"error": "HTTP 403", "kind": "page", "ok": 0, "qkey": "2018 balezin electromagnetic geometry great physical pyramid resonance", "t": "2026-12-18 10:03:50", "url": "https://doi.org/10.1126/science.ns-2.40.625"}
 {"kind": "page", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "2018 balezin electromagnetic geometry great physical pyramid resonance", "relevant": 1, "t": "2026-12-18 10:04:11", "url": "https://www.nature.com/articles/004303a0?error=cookies_not_supported&code=b3cb88f4-8ca6-480d-a913-426bc70e3adb"}
 {"error": "HTTP 404", "kind": "page", "ok": 0, "qkey": "2018 balezin electromagnetic geometry great physical pyramid resonance", "t": "2026-12-18 10:04:13", "url": "https://doi.org/10.31988/scitrends.4722"}
+{"kind": "page", "n_claims": 2, "n_evidence": 0, "n_verified": 2, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-18 10:04:30", "url": "https://en.wikipedia.org/wiki/Alexander_Golod"}
+{"error": "HTTP 404", "kind": "page", "ok": 0, "qkey": "golod pyramids russian", "t": "2026-12-18 10:04:31", "url": "https://en.wikipedia.org/wiki/Golod_experiments_Russian_pyramids_claims_and_evidence"}
+{"kind": "page", "n_claims": 1, "n_evidence": 1, "n_verified": 1, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-18 10:04:37", "url": "https://en.wikipedia.org/wiki/Pyramid_power"}
+{"error": "robots: robots.txt unreachable -- skipped (fail closed)", "kind": "page", "ok": 0, "qkey": "golod pyramids russian", "t": "2026-12-18 10:04:48", "url": "http://www.abo.ru/english.html"}
