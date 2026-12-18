@@ -30819,3 +30819,8 @@
 {"kind": "page", "n_claims": 6, "n_evidence": 6, "n_verified": 6, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-18 14:40:33", "url": "https://www.mdpi.com/2311-7524/10/4/326"}
 {"kind": "work", "n_claims": 4, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-18 14:40:38", "url": "https://doi.org/10.34660/inf.2021.96.58.017"}
 {"kind": "work", "n_claims": 4, "n_evidence": 2, "n_verified": 2, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-18 14:40:42", "url": "https://doi.org/10.5195/cbp.2006.130"}
+{"kind": "page", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-18 14:40:55", "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"}
+{"kind": "page", "n_claims": 1, "n_evidence": 1, "n_verified": 1, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-18 14:40:59", "url": "https://en.wikipedia.org/wiki/Pyramid_power"}
+{"kind": "page", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-18 14:41:04", "url": "https://en.wikipedia.org/wiki/Memphis_and_its_Necropolis_%E2%80%93_the_Pyramid_Fields_from_Giza_to_Dahshur"}
+{"error": "model: NO", "kind": "page", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-18 14:41:07", "url": "https://en.wikipedia.org/wiki/Pyramid_fields_from_Giza_to_Dahshur"}
+{"error": "words: neither its title nor its opening names the question's subject", "kind": "page", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-18 14:41:08", "url": "https://en.wikipedia.org/wiki/World_Heritage_Site"}
