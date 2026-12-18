@@ -1,14 +1,13 @@
 QUESTION: pyramid geometry great pyramid resonance electromagnetic studies Balezin 2018 Physical Review
-run 20261218-065204-pyramid-geometry-great-pyramid-resonance -- 14 page(s) read (budget 80 / 25.0 min), depth 0, 121.3s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 40.987 (verified 20, unverified 31, rejected 1, new domains 1, primary 12, contradictions resolved 0, dead ends 1, fetch fails 0, time -1.21, evidence value 1.2)
-SMART: 14 paper(s) read as their own source (0 more judged off the question, 51 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 1, dead road: 0); 4 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+32 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1187 fact(s) from 662 source(s), 0 new this run; asked the title lists with a name from one measured paper: pyramid interior, published geometry
+run 20261218-065931-pyramid-geometry-great-pyramid-resonance -- 0 page(s) read (budget 80 / 25.0 min), depth 0, 12.1s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD -0.121 (verified 0, unverified 0, rejected 0, new domains 0, primary 0, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.12)
+SMART: 0 paper(s) read as their own source (0 more judged off the question, 65 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 1, dead road: 0); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+32 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1187 fact(s) from 662 source(s), 0 new this run; asked the title lists with a name from one measured paper: pyramid interior, published geometry
 OPENALEX: 0 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:measurement 4 / 0.6 / 0.21; openalex:replication 4 / 0.6 / 0.22; openalex:blind 1 / 0.0 / 0.22; openalex:controlled 1 / 0.0 / 0.41; openalex:experiment 2 / 0.0 / 0.23; openalex:plain 1 / 0.0 / 0.29; openalex:seed-file 1 / 0.0 / 1.26; the lesson moved an ask ahead of the plan's order 18 time(s)
-DAVID: Daat (the JEPA) has lived 20813 moment(s), 23688 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): papers 0.08 over 14; Hod turned back from 2 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 120 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.94, the vanilla twin 0.57, over 400 paper(s))
+DAVID: Daat (the JEPA) has lived 20836 moment(s), 23707 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): none sensed; Hod turned back from 2 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 160 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.94, the vanilla twin 0.57, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 47 sentence(s) from 23 source(s), 22 independent group(s): 25 for, 2 against, 20 with no direction; strongest grade: controlled
-- said, not measured: 36 sentence(s)
+- said, not measured: 34 sentence(s)
 - BELIEF that the claimed effect is real: 0.91 (start 0.50; 5 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on physics is real: 0.75 (start 0.50; 2 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on health is real: 0.80 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
@@ -121,31 +120,9 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - I am an independent researcher and this is my proposal for an experiment based on my theory that the Great Pyramid was constructed to function as an energy harvesting system during the Laschamp Geomagnetic Excursion approximately 42,000 years ago. [theory | a plan, not run | Andrea Brooks 2025] [https://doi.org/10.5281/zenodo.20019615]
   (+22 more in the knowledge base)
 
-BACKGROUND (true to the page; no experiment in the sentence):
-Verified (passed the logic checks):
-- This paper presents a unified model for Old Kingdom pyramid construction that integrates astronomical observation, ritual metrology, and practical geometry into a single system of sacred engineering. [https://doi.org/10.5281/zenodo.17566313]
-- It integrates metrology, mechanical engineering, archaeoastronomy, ritual phasing, and archaeometallurgy into a single unified model for the construction of the Great Pyramid of Giza. [https://doi.org/10.5281/zenodo.17642108]
-- The Cross in the Pyramid investigates whether the geometry associated with the cross can provide a practical key to understanding aspects of the Great Pyramid's design and astronomical orientation. [https://doi.org/10.5281/zenodo.24974897]
-- This paper presents a testable instrumental explanation for the Great Pyramid’s 51.84° face slope, arguing that the angle originates from a direct stellar altitude measurement rather than geometric abstraction or symbolic numerology. [https://doi.org/10.5281/zenodo.22080263]
-- This paper confirms that the Great Pyramids of Giza are aligned using Thuban as the pole star and oriented at 51.5 degrees to produce a tri ray geometric convergence at 310 kilometers altitude. [https://doi.org/10.5281/zenodo.18065082]
-
-From the pages, not yet verified:
-- The spatial distribution of the intensity and structure of the shape field of the pyramid was determined by the method of scattering of laser radiation by studying its effect on the structural properties of water. [https://doi.org/10.6084/m9.figshare.5697496]
-- An inhomogeneous distribution of the structure of the internal shape field of a pyramid without a base was found, which is due to the presence of a variable in height degree of mutual compensation of the intensity of torsion fields of opposite faces [https://doi.org/10.6084/m9.figshare.5697496]
-- The study brings together geometry, celestial observation, ancient measurement and experimental reconstruction. [https://doi.org/10.5281/zenodo.24974897]
-
-KNOWLEDGE BASE: 1187 fact(s) from 662 source(s) kept between runs (0 new this run, 0 written to the file); 51 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 1187 fact(s) from 662 source(s) kept between runs (0 new this run, 0 written to the file); 65 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. THE CROSS IN THE PYRAMID -- https://doi.org/10.5281/zenodo.24974897 [paper (openalex: great pyramid experiment), depth 0, 5 claim(s), 2 verified, guard suspicious]
-2. A TESTABLE INSTRUMENTAL ORIGIN FOR THE 51.84° PYRAMID SLOPE -- https://doi.org/10.5281/zenodo.22080263 [paper (openalex: great pyramid replication), depth 0, 5 claim(s), 3 verified, guard suspicious]
-3. Математика пирамид Гизы ~ The Mathematics of the Giza Pyramids -- https://doi.org/10.5281/zenodo.19701969 [paper (openalex: great pyramid replication), depth 0, 5 claim(s), 0 verified, guard suspicious]
-4. The Great Pyramid of Giza as a Scaled Geodetic-Celestial Model of the Awash River System (Revised Edition) -- https://doi.org/10.5281/zenodo.17665900 [paper (openalex: great pyramid blind), depth 0, 5 claim(s), 1 verified, guard suspicious]
-5. Geometric Analysis of the Great Pyramid: Jelitto's Model Revisited -- https://doi.org/10.6084/m9.figshare.30973153 [paper (openalex: great pyramid measurement), depth 0, 5 claim(s), 2 verified, guard suspicious]
-6. Sacred Engineering: How Astronomical Observation, Ritual Metrology, and Practical Geometry Unified Egyptian Pyramid Construction -- https://doi.org/10.5281/zenodo.17566313 [paper (openalex: great pyramid controlled), depth 0, 4 claim(s), 3 verified, guard suspicious]
-7. Great Pyramid Geometry Encodes Pi and Phi Ratios — E8 Intelligence Research -- https://doi.org/10.5281/zenodo.23490553 [paper (openalex: great pyramid measurement), depth 0, 4 claim(s), 1 verified, guard suspicious]
-8. The EQUATION Earth Gravity & the Great Pyramid of Giza -- https://vixra.org/pdf/2109.0009v1.pdf [paper (openalex: great pyramid measurement), depth 0, 4 claim(s), 2 verified, guard suspicious]
-9. The Speed of Light Numbers Revealed by the Length in Meters of the Great Pyramid Chambers and Passage Systems -- https://doi.org/10.4236/ad.2024.122008 [paper (openalex: great pyramid measurement), depth 0, 4 claim(s), 2 verified, guard suspicious]
-10. Sacred engineering of the great pyramid capstone paper -- https://doi.org/10.5281/zenodo.17642108 [paper (openalex: great pyramid), depth 0, 3 claim(s), 1 verified, guard suspicious]
+(no page was successfully read)
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261218-065204-pyramid-geometry-great-pyramid-resonance/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261218-065931-pyramid-geometry-great-pyramid-resonance/journal.jsonl
