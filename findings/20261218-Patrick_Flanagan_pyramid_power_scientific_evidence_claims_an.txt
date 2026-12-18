@@ -1,9 +1,9 @@
 QUESTION: Patrick Flanagan pyramid power scientific evidence claims and replications
-run 20261218-142439-patrick-flanagan-pyramid-power-scientifi -- 1 page(s) read (budget 80 / 25.0 min), depth 0, 44.5s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 2.055 (verified 2, unverified 0, rejected 0, new domains 1, primary 0, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.45)
-SMART: 0 paper(s) read as their own source (0 more judged off the question, 1 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 6 skipped from memory (off the question: 5, dead road: 1); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 22 ask(s) to the paper indexes (+3 answered from today's cache, 2 skipped: the index was out of budget); knowledge base: 1187 fact(s) from 661 source(s), 0 new this run
-OPENALEX: 16 ask(s) this run, limit 20, own key yes
-DAVID: Daat (the JEPA) has lived 20018 moment(s), 24325 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.56 over 1; Hod turned back from 1 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 34 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.96, the vanilla twin 0.56, over 400 paper(s))
+run 20261218-143551-patrick-flanagan-pyramid-power-scientifi -- 1 page(s) read (budget 80 / 25.0 min), depth 0, 10.6s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD 3.394 (verified 3, unverified 0, rejected 0, new domains 1, primary 0, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.11)
+SMART: 0 paper(s) read as their own source (0 more judged off the question, 1 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 6 skipped from memory (off the question: 5, dead road: 1); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 3 ask(s) to the paper indexes (+25 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1187 fact(s) from 661 source(s), 0 new this run
+OPENALEX: 0 ask(s) this run, limit 20, own key yes
+DAVID: Daat (the JEPA) has lived 20062 moment(s), 24333 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.62 over 1; Hod turned back from 1 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 35 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.95, the vanilla twin 0.56, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 89 sentence(s) from 18 source(s), 10 independent group(s): 65 for, 7 against, 17 with no direction; strongest grade: controlled
@@ -120,11 +120,11 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 BACKGROUND (true to the page; no experiment in the sentence):
 Verified (passed the logic checks):
 - Patrick Flanagan (October 11, 1944 – December 19, 2019) was an American New Age author and inventor. [https://en.wikipedia.org/wiki/Patrick_Flanagan]
-- Pyramid Power II: Scientific Evidence. [https://en.wikipedia.org/wiki/Patrick_Flanagan]
+- During the 1970s, Flanagan was a proponent of pyramid power. [https://en.wikipedia.org/wiki/Patrick_Flanagan]
 
 KNOWLEDGE BASE: 1187 fact(s) from 661 source(s) kept between runs (0 new this run, 0 written to the file); 1 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Patrick Flanagan - Wikipedia -- https://en.wikipedia.org/wiki/Patrick_Flanagan [seed: wiki-search, depth 0, 2 claim(s), 2 verified, guard suspicious]
+1. Patrick Flanagan - Wikipedia -- https://en.wikipedia.org/wiki/Patrick_Flanagan [seed: wiki-search, depth 0, 3 claim(s), 3 verified, guard suspicious]
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261218-142439-patrick-flanagan-pyramid-power-scientifi/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261218-143551-patrick-flanagan-pyramid-power-scientifi/journal.jsonl
