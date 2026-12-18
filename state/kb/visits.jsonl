@@ -30824,3 +30824,6 @@
 {"kind": "page", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-18 14:41:04", "url": "https://en.wikipedia.org/wiki/Memphis_and_its_Necropolis_%E2%80%93_the_Pyramid_Fields_from_Giza_to_Dahshur"}
 {"error": "model: NO", "kind": "page", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-18 14:41:07", "url": "https://en.wikipedia.org/wiki/Pyramid_fields_from_Giza_to_Dahshur"}
 {"error": "words: neither its title nor its opening names the question's subject", "kind": "page", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-18 14:41:08", "url": "https://en.wikipedia.org/wiki/World_Heritage_Site"}
+{"error": "HTTP 404", "kind": "page", "ok": 0, "qkey": "golod pyramids russian", "t": "2026-12-18 14:41:29", "url": "https://en.wikipedia.org/wiki/pyramids_russia_golod_effects_measurements"}
+{"kind": "page", "n_claims": 5, "n_evidence": 3, "n_verified": 5, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-18 14:41:35", "url": "https://en.wikipedia.org/wiki/Alexander_Golod"}
+{"kind": "page", "n_claims": 1, "n_evidence": 1, "n_verified": 1, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-18 14:41:38", "url": "https://en.wikipedia.org/wiki/Pyramid_power"}
