@@ -6035,3 +6035,7 @@
 {"arm": "epmc:learned", "n": 1, "qkey": "energy pyramid", "sum": 0.0, "t": "2026-12-19 12:15:52"}
 {"arm": "openalex:no effect", "n": 15, "qkey": "energy pyramid", "sum": 0.0, "t": "2026-12-19 12:15:52"}
 {"arm": "crossref:experiment", "n": 1, "qkey": "biogeometry energy ibrahim karim shape", "sum": 0.0, "t": "2026-12-19 12:16:16"}
+{"arm": "crossref:titles", "n": 1, "qkey": "golden mean pyramid shape torsion", "sum": 0.0, "t": "2026-12-19 12:18:24"}
+{"arm": "epmc:learned", "n": 8, "qkey": "golden mean pyramid shape torsion", "sum": 0.0, "t": "2026-12-19 12:18:24"}
+{"arm": "openalex:learned", "n": 29, "qkey": "golden mean pyramid shape torsion", "sum": 0.0, "t": "2026-12-19 12:18:24"}
+{"arm": "openalex:seed-file", "n": 57, "qkey": "golden mean pyramid shape torsion", "sum": 4.3, "t": "2026-12-19 12:18:24"}
