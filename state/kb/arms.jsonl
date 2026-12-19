@@ -6130,3 +6130,17 @@
 {"arm": "openalex:review", "n": 1, "qkey": "energy pyramid", "sum": 0.0, "t": "2026-12-19 14:39:10"}
 {"arm": "openalex:seed-file", "n": 1, "qkey": "energy pyramid", "sum": 0.0, "t": "2026-12-19 14:39:10"}
 {"arm": "pubmed:plain", "n": 1, "qkey": "energy pyramid", "sum": 0.0, "t": "2026-12-19 14:39:10"}
+{"arm": "crossref:experiment", "n": 1, "qkey": "golden mean pyramid shape torsion", "sum": 0.0, "t": "2026-12-19 14:47:33"}
+{"arm": "crossref:titles", "n": 1, "qkey": "golden mean pyramid shape torsion", "sum": 0.0, "t": "2026-12-19 14:47:33"}
+{"arm": "epmc:plain", "n": 6, "qkey": "golden mean pyramid shape torsion", "sum": 0.0, "t": "2026-12-19 14:47:33"}
+{"arm": "openalex:blind", "n": 31, "qkey": "golden mean pyramid shape torsion", "sum": 0.0, "t": "2026-12-19 14:47:33"}
+{"arm": "openalex:cites", "n": 13, "qkey": "golden mean pyramid shape torsion", "sum": 9.3, "t": "2026-12-19 14:47:33"}
+{"arm": "openalex:controlled", "n": 37, "qkey": "golden mean pyramid shape torsion", "sum": 0.0, "t": "2026-12-19 14:47:33"}
+{"arm": "openalex:experiment", "n": 30, "qkey": "golden mean pyramid shape torsion", "sum": 0.0, "t": "2026-12-19 14:47:33"}
+{"arm": "openalex:measurement", "n": 20, "qkey": "golden mean pyramid shape torsion", "sum": 0.0, "t": "2026-12-19 14:47:33"}
+{"arm": "openalex:no effect", "n": 28, "qkey": "golden mean pyramid shape torsion", "sum": 0.0, "t": "2026-12-19 14:47:33"}
+{"arm": "openalex:plain", "n": 10, "qkey": "golden mean pyramid shape torsion", "sum": 0.0, "t": "2026-12-19 14:47:33"}
+{"arm": "openalex:replication", "n": 32, "qkey": "golden mean pyramid shape torsion", "sum": 0.0, "t": "2026-12-19 14:47:33"}
+{"arm": "openalex:review", "n": 20, "qkey": "golden mean pyramid shape torsion", "sum": 2.0, "t": "2026-12-19 14:47:33"}
+{"arm": "openalex:seed-file", "n": 1, "qkey": "golden mean pyramid shape torsion", "sum": 0.0, "t": "2026-12-19 14:47:33"}
+{"arm": "pubmed:plain", "n": 22, "qkey": "golden mean pyramid shape torsion", "sum": 0.0, "t": "2026-12-19 14:47:33"}
