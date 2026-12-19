@@ -42875,3 +42875,10 @@
 {"kind": "page", "n_claims": 4, "n_evidence": 2, "n_verified": 4, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-19 20:33:55", "url": "https://en.wikipedia.org/wiki/Alexander_Golod"}
 {"error": "HTTP 404", "kind": "page", "ok": 0, "qkey": "golod pyramids russian", "t": "2026-12-19 20:33:56", "url": "https://en.wikipedia.org/wiki/Golod_pyramids_measurements_claims_effects_Russian"}
 {"kind": "page", "n_claims": 1, "n_evidence": 1, "n_verified": 1, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-19 20:34:46", "url": "https://en.wikipedia.org/wiki/Pyramid_power"}
+{"kind": "page", "n_claims": 2, "n_evidence": 1, "n_verified": 2, "ok": 1, "qkey": "golden mean pyramid shape torsion", "relevant": 1, "t": "2026-12-19 20:36:08", "url": "https://en.wikipedia.org/wiki/Pyramid_power"}
+{"kind": "work", "n_claims": 5, "n_evidence": 1, "n_verified": 1, "ok": 1, "qkey": "golden mean pyramid shape torsion", "relevant": 1, "t": "2026-12-19 20:36:19", "url": "https://doi.org/10.18483/ijsci.1038"}
+{"error": "<urlopen error [Errno -2] Name or service not known>", "kind": "page", "ok": 0, "qkey": "golden mean pyramid shape torsion", "t": "2026-12-19 20:36:19", "url": "https://doi.org/10.18483/ijsci.1038"}
+{"kind": "work", "n_claims": 5, "n_evidence": 4, "n_verified": 4, "ok": 1, "qkey": "golden mean pyramid shape torsion", "relevant": 1, "t": "2026-12-19 20:36:28", "url": "https://doi.org/10.18936/islis.35.2_133"}
+{"kind": "page", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "golden mean pyramid shape torsion", "relevant": 1, "t": "2026-12-19 20:36:30", "url": "https://www.jstage.jst.go.jp/article/islis/35/2/35_133/_article/-char/ja"}
+{"kind": "work", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "golden mean pyramid shape torsion", "relevant": 1, "t": "2026-12-19 20:36:41", "url": "https://doi.org/10.5281/zenodo.25107145"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "golden mean pyramid shape torsion", "relevant": 0, "t": "2026-12-19 20:36:44", "url": "https://doi.org/10.1016/j.compbiomed.2020.103823"}

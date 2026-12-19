@@ -6360,3 +6360,7 @@
 {"arm": "openalex:learned", "n": 1, "qkey": "blade food plants preservation pyramid razor shape", "sum": 0.0, "t": "2026-12-19 20:25:55"}
 {"arm": "openalex:blind", "n": 1, "qkey": "energy pyramid", "sum": 0.0, "t": "2026-12-19 20:33:17"}
 {"arm": "openalex:learned", "n": 1, "qkey": "energy pyramid", "sum": 0.0, "t": "2026-12-19 20:33:17"}
+{"arm": "openalex:blind", "n": 1, "qkey": "golden mean pyramid shape torsion", "sum": 0.0, "t": "2026-12-19 20:36:44"}
+{"arm": "openalex:cites", "n": 2, "qkey": "golden mean pyramid shape torsion", "sum": 3.3, "t": "2026-12-19 20:36:44"}
+{"arm": "openalex:learned", "n": 1, "qkey": "golden mean pyramid shape torsion", "sum": 1.0, "t": "2026-12-19 20:36:44"}
+{"arm": "pubmed:plain", "n": 1, "qkey": "golden mean pyramid shape torsion", "sum": 0.0, "t": "2026-12-19 20:36:44"}
