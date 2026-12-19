@@ -36201,3 +36201,6 @@
 {"kind": "page", "n_claims": 1, "n_evidence": 1, "n_verified": 1, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-19 06:52:37", "url": "https://en.wikipedia.org/wiki/Pyramid_power"}
 {"kind": "page", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-19 06:52:38", "url": "https://en.wikipedia.org/wiki/Pyramid_Power_%28game%29"}
 {"error": "words: neither its title nor its opening names the question's subject", "kind": "page", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-19 06:52:40", "url": "https://en.wikipedia.org/wiki/Cubit"}
+{"kind": "page", "n_claims": 4, "n_evidence": 2, "n_verified": 4, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-19 06:52:52", "url": "https://en.wikipedia.org/wiki/Alexander_Golod"}
+{"error": "HTTP 404", "kind": "page", "ok": 0, "qkey": "golod pyramids russian", "t": "2026-12-19 06:52:53", "url": "https://en.wikipedia.org/wiki/Boris_Golod_Russian_pyramids_measurements_claims_and_effects"}
+{"kind": "page", "n_claims": 1, "n_evidence": 1, "n_verified": 1, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-19 06:52:56", "url": "https://en.wikipedia.org/wiki/Pyramid_power"}
