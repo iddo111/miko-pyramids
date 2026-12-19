@@ -1,20 +1,18 @@
-[GUARD] ⚠ injection suspected in https://doi.org/10.5281/zenodo.17582185 (score 1.00: authority(+2.5)) - fenced as data
-[GUARD] ⚠ injection suspected in https://doi.org/10.5281/zenodo.20320781 (score 0.57: authority(+2.5)) - fenced as data
 QUESTION: pyramid energy pyramid power experiments history and criticism
-run 20261219-030057-pyramid-energy-pyramid-power-experiments -- 27 page(s) read (budget 80 / 25.0 min), depth 3, 383.3s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 34.567 (verified 15, unverified 19, rejected 1, new domains 4, primary 13, contradictions resolved 0, dead ends 15, fetch fails 0, time -3.83, evidence value 10.5)
-SMART: 14 paper(s) read as their own source (64 more judged off the question, 74 recalled from memory), 4 paper page(s) opened at their own address; 0 web page(s) judged off the question, 13 skipped from memory (off the question: 10, dead road: 3); 12 evidence sentence(s) verified of which 7 measured; 0 number check(s) recomputed (0 did not fit); 8 ask(s) to the paper indexes (+35 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1146 fact(s) from 639 source(s), 1 new this run; asked the libraries with names learned from the papers: pyramidal structure, potential power; asked the title lists with a name from one measured paper: maximizing power, power output; 4 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
-OPENALEX: 1 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): pubmed:plain 4 / 2.3 / 0.83; crossref:titles 3 / 2.0 / 0.10; openalex:plain 27 / 1.3 / 0.29; epmc:plain 1 / 0.0 / 0.24; openalex:cites 2 / 0.0 / 0.63; openalex:controlled 22 / 0.0 / 0.40; openalex:no effect 13 / 0.0 / 0.24; openalex:replication 9 / 0.0 / 0.23; the lesson moved an ask ahead of the plan's order 24 time(s)
-DAVID: Daat (the JEPA) has lived 20164 moment(s), 25209 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.52 over 13, papers 0.11 over 78; Hod turned back from 2 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 87 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.93, the vanilla twin 0.58, over 400 paper(s))
+run 20261219-033431-pyramid-energy-pyramid-power-experiments -- 11 page(s) read (budget 80 / 25.0 min), depth 3, 287.2s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD 9.828 (verified 8, unverified 1, rejected 0, new domains 3, primary 0, contradictions resolved 0, dead ends 6, fetch fails 0, time -2.87, evidence value 5.9)
+SMART: 0 paper(s) read as their own source (3 more judged off the question, 82 recalled from memory), 3 paper page(s) opened at their own address; 1 web page(s) judged off the question, 10 skipped from memory (off the question: 9, dead road: 1); 7 evidence sentence(s) verified of which 4 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+38 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1116 fact(s) from 622 source(s), 1 new this run; asked the libraries with names learned from the papers: pyramidal structure, potential power; asked the title lists with a name from one measured paper: maximizing power, power output
+OPENALEX: 0 ask(s) this run, limit 20, own key yes
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): crossref:titles 3 / 1.0 / 0.10; epmc:plain 2 / 0.0 / 0.23; openalex:controlled 1 / 0.0 / 0.40; the lesson moved an ask ahead of the plan's order 22 time(s)
+DAVID: Daat (the JEPA) has lived 20354 moment(s), 25359 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.56 over 11, papers 0.04 over 3; Hod turned back from 2 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 44 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.91, the vanilla twin 0.53, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
-- measured: 102 sentence(s) from 35 source(s), 18 independent group(s): 63 for, 8 against, 31 with no direction; strongest grade: controlled
-- said, not measured: 48 sentence(s)
+- measured: 96 sentence(s) from 32 source(s), 16 independent group(s): 63 for, 8 against, 25 with no direction; strongest grade: controlled
+- said, not measured: 45 sentence(s)
 - BELIEF that the claimed effect is real: 0.53 (start 0.50; 3 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on biosensor is real: 0.80 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on growth is real: 0.75 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
-- BELIEF that the claimed effect on physics is real: 0.71 (start 0.50; 1 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
+- BELIEF that the claimed effect on physics is real: 0.55 (start 0.50; 1 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - replication (for): 3 independent groups measured it: H. H. Otto; Jin Dang; Bin‐Juine Huang
 - replication (for, on biosensor): 7 sources but ONE group (Osamu Takagi): not replicated outside the group
 - replication (for, on growth): one source only (Beverly Rubik): not replicated
@@ -22,9 +20,9 @@ EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote
 - replication (for, on physics): one source only (FLINDERS PETRIE): not replicated
 - replication (against): one source only (Pyramid power - Wikipedia): not replicated
 - replication (against, on physics): one source only (Pierre Smolarek): not replicated
-- contradiction: FLINDERS PETRIE (1926) [controlled, for] against Pyramid power - Wikipedia [controlled, against]
 - contradiction: Osamu Takagi (2019) [controlled, for] against Pyramid power - Wikipedia [controlled, against]
 - contradiction: Beverly Rubik (2016) [controlled, for] against Pyramid power - Wikipedia [controlled, against]
+- contradiction: FLINDERS PETRIE (1926) [uncontrolled, for] against Pyramid power - Wikipedia [controlled, against]
 
 SUGYA (every claim, who says it, what is asked against it, what stands)
 S1 מימרא: Osamu Takagi et al. 2019-2023 (8 sources) [controlled | says there is an effect | on biosensor]
@@ -47,12 +45,12 @@ S2 מימרא: Pyramid power - Wikipedia (nobody is named) [controlled | says th
    קושיא: one source only: nobody else measured it
    קושיא: S1 Osamu Takagi et al. 2019-2023 (8 sources) measured the opposite [controlled]: “From them we have demonstrated with high statistical accuracy the existence of the “pyramid power”, which was often recognized as having no scientific basis.”
    קושיא: S3 Beverly Rubik 2016 measured the opposite [controlled]: “In a controlled study on seed germination and growth, we observed an interaction of consciousness, whereby distant intent to facilitate faster plant growth tog…”
-   קושיא: S4 FLINDERS PETRIE 1926 measured the opposite [controlled]: “THE first point raised by Mr. Richards refers to my remark that the method of placing a single triangle of survey round a pyramid (as in the 1881 survey) was b…”
-   קושיא: S5 H. H. Otto 2020 measured the opposite [uncontrolled]: “Recently attention has been drawn to the frequently observed fifth power of the golden mean in many disciplines of science and technology.”
-   קושיא: S6 Bin‐Juine Huang et al. 2020 measured the opposite [uncontrolled]: “The performance test shows that the total solar energy generation increases 12.5% in average.”
+   קושיא: S4 H. H. Otto 2020 measured the opposite [uncontrolled]: “Recently attention has been drawn to the frequently observed fifth power of the golden mean in many disciplines of science and technology.”
+   קושיא: S5 Bin‐Juine Huang et al. 2020 measured the opposite [uncontrolled]: “The performance test shows that the total solar energy generation increases 12.5% in average.”
+   קושיא: S6 FLINDERS PETRIE 1926 measured the opposite [uncontrolled]: “THE first point raised by Mr. Richards refers to my remark that the method of placing a single triangle of survey round a pyramid (as in the 1881 survey) was b…”
    קושיא: S7 Jin Dang et al. 2023 measured the opposite [uncontrolled]: “Our findings indicate that the proposed approach significantly improves the representation power and utilization efficiency of features, leading to enhanced pe…”
    קושיות קלות: secondhand: the page does not name who ran the test
-   => תיקו (open: one group only; S1 measured the opposite; S3 measured the opposite; S4 measured the opposite)
+   => תיקו (open: one group only; S1 measured the opposite; S3 measured the opposite)
 S3 מימרא: Beverly Rubik 2016 [controlled | says there is an effect | on growth]
    - In a controlled study on seed germination and growth, we observed an interaction of consciousness, whereby distant intent to facilitate faster plant growth together with placing plants under a pyramidal structure led to positive synergistic effects on plant growth, greater than intent alone or pyramid alone. [controlled | supports the claim | Beverly Rubik 2016] [https://cosmosandhistory.org/index.php/journal/article/view/565]
    קושיא: no control of another shape with the same volume: the result may belong to any enclosure, not to this shape
@@ -61,16 +59,7 @@ S3 מימרא: Beverly Rubik 2016 [controlled | says there is an effect | on gro
    קושיות קלות: not named: light, water, temperature, soil / substrate, random assignment, blinding (expectation); the number of samples is not given in what was read
    כלל ופרט: the claim is general; what was measured is growth only
    => תיקו (open: no same-volume control of another shape; one group only; S2 measured the opposite)
-S4 מימרא: FLINDERS PETRIE 1926 [controlled | says there is an effect | on physics]
-   - THE first point raised by Mr. Richards refers to my remark that the method of placing a single triangle of survey round a pyramid (as in the 1881 survey) was better than a line of eight lengths of traverse carried on by dead reckoning round the base, as in 1925. [controlled | n=2024 | supports the claim | FLINDERS PETRIE 1926] [https://doi.org/10.1038/118226b0] (new this run)
-   קושיא: no blank run without the object: the instrument alone may show it
-   קושיא: one source only: nobody else measured it
-   קושיא: S2 Pyramid power - Wikipedia (nobody is named) measured the opposite [controlled]: “With control protocols in place, there was no significant difference between items in pyramids and items outside.”
-   קושיא: S8 Pierre Smolarek 2026 measured the opposite [uncontrolled]: “The novelty is not the existence of chamber resonances, but a proposed source-to-load, pulse-to-modal-carrier energy-concentration model.”
-   קושיות קלות: not named: instrument calibration / noise, electromagnetic interference / shielding, temperature drift, independent instrument or lab, blinding (expectation), random assignment
-   כלל ופרט: the claim is general; what was measured is physics only
-   => תיקו (open: no blank / empty control run; one group only; S2 measured the opposite)
-S5 מימרא: H. H. Otto 2020 [uncontrolled | says there is an effect]
+S4 מימרא: H. H. Otto 2020 [uncontrolled | says there is an effect]
    - Recently attention has been drawn to the frequently observed fifth power of the golden mean in many disciplines of science and technology. [uncontrolled | supports the claim | H. H. Otto 2020, Clausthal University of Technology] [https://doi.org/10.4236/jamp.2020.810154]
    - DOI: 10.4236/jamp.2020.810154 PDF HTML XML 1,976 Downloads 23,557 Views Citations Abstract Recently attention has been drawn to the frequently observed fifth power of the golden mean in many disciplines of science and technology. [uncontrolled | supports the claim | H. H. Otto 2020, Clausthal University of Technology] [https://doi.org/10.4236/jamp.2020.810154]
    - DOI: 10.4236/jamp.2020.810154 PDF HTML XML 1,977 Downloads 23,562 Views Citations Abstract Recently attention has been drawn to the frequently observed fifth power of the golden mean in many disciplines of science and technology. [uncontrolled | supports the claim | H. H. Otto 2020, Clausthal University of Technology] [https://doi.org/10.4236/jamp.2020.810154]
@@ -79,41 +68,51 @@ S5 מימרא: H. H. Otto 2020 [uncontrolled | says there is an effect]
    קושיא (קל וחומר): S2 Pyramid power - Wikipedia (nobody is named) measured the opposite [controlled]: “With control protocols in place, there was no significant difference between items in pyramids and items outside.”
    קושיא: S8 Pierre Smolarek 2026 measured the opposite [uncontrolled]: “The novelty is not the existence of chamber resonances, but a proposed source-to-load, pulse-to-modal-carrier energy-concentration model.”
    קושיות קלות: not named: control group, blinding (expectation), random assignment; the number of samples is not given in what was read
-   תניא נמי הכי: S6 Bin‐Juine Huang et al. 2020 [uncontrolled]; S7 Jin Dang et al. 2023 [uncontrolled]
+   תניא נמי הכי: S5 Bin‐Juine Huang et al. 2020 [uncontrolled]; S7 Jin Dang et al. 2023 [uncontrolled]
    => תיקו (open: no control; S2 measured the opposite; S8 measured the opposite)
-S6 מימרא: Bin‐Juine Huang et al. 2020 [uncontrolled | says there is an effect]
+S5 מימרא: Bin‐Juine Huang et al. 2020 [uncontrolled | says there is an effect]
    - The performance test shows that the total solar energy generation increases 12.5% in average. [uncontrolled | supports the claim | Bin‐Juine Huang et al. 2020, National Taiwan University, funder: Ministry of Science and Technology, Taiwan] [https://doi.org/10.1016/j.egyr.2020.10.064]
    קושיא: no control: nothing was measured beside it under the same conditions
    קושיא (קל וחומר): S2 Pyramid power - Wikipedia (nobody is named) measured the opposite [controlled]: “With control protocols in place, there was no significant difference between items in pyramids and items outside.”
    קושיא: S8 Pierre Smolarek 2026 measured the opposite [uncontrolled]: “The novelty is not the existence of chamber resonances, but a proposed source-to-load, pulse-to-modal-carrier energy-concentration model.”
    קושיות קלות: not named: control group, blinding (expectation), random assignment; the number of samples is not given in what was read
-   תניא נמי הכי: S5 H. H. Otto 2020 [uncontrolled]; S7 Jin Dang et al. 2023 [uncontrolled]
+   תניא נמי הכי: S4 H. H. Otto 2020 [uncontrolled]; S7 Jin Dang et al. 2023 [uncontrolled]
    => תיקו (open: no control; S2 measured the opposite; S8 measured the opposite)
+S6 מימרא: FLINDERS PETRIE 1926 [uncontrolled | says there is an effect | on physics]
+   - THE first point raised by Mr. Richards refers to my remark that the method of placing a single triangle of survey round a pyramid (as in the 1881 survey) was better than a line of eight lengths of traverse carried on by dead reckoning round the base, as in 1925. [uncontrolled | supports the claim | FLINDERS PETRIE 1926] [https://doi.org/10.1038/118226b0] (new this run)
+   קושיא: no control: nothing was measured beside it under the same conditions
+   קושיא: no blank run without the object: the instrument alone may show it
+   קושיא: one source only: nobody else measured it
+   קושיא (קל וחומר): S2 Pyramid power - Wikipedia (nobody is named) measured the opposite [controlled]: “With control protocols in place, there was no significant difference between items in pyramids and items outside.”
+   קושיא: S8 Pierre Smolarek 2026 measured the opposite [uncontrolled]: “The novelty is not the existence of chamber resonances, but a proposed source-to-load, pulse-to-modal-carrier energy-concentration model.”
+   קושיות קלות: not named: instrument calibration / noise, electromagnetic interference / shielding, temperature drift, independent instrument or lab, control group, blinding (expectation); the number of samples is not given in what was read
+   כלל ופרט: the claim is general; what was measured is physics only
+   => תיקו (open: no control; no blank / empty control run; one group only; S2 measured the opposite; S8 measured the opposite)
 S7 מימרא: Jin Dang et al. 2023 [uncontrolled | says there is an effect]
    - Our findings indicate that the proposed approach significantly improves the representation power and utilization efficiency of features, leading to enhanced performance of existing detectors. [uncontrolled | supports the claim | Jin Dang et al. 2023, Ningxia University, funder: National Natural Science Foundation of China] [https://doi.org/10.3390/s23094508]
    קושיא: no control: nothing was measured beside it under the same conditions
    קושיא (קל וחומר): S2 Pyramid power - Wikipedia (nobody is named) measured the opposite [controlled]: “With control protocols in place, there was no significant difference between items in pyramids and items outside.”
    קושיא: S8 Pierre Smolarek 2026 measured the opposite [uncontrolled]: “The novelty is not the existence of chamber resonances, but a proposed source-to-load, pulse-to-modal-carrier energy-concentration model.”
    קושיות קלות: not named: control group, blinding (expectation), random assignment; the number of samples is not given in what was read
-   תניא נמי הכי: S5 H. H. Otto 2020 [uncontrolled]; S6 Bin‐Juine Huang et al. 2020 [uncontrolled]
+   תניא נמי הכי: S4 H. H. Otto 2020 [uncontrolled]; S5 Bin‐Juine Huang et al. 2020 [uncontrolled]
    => תיקו (open: no control; S2 measured the opposite; S8 measured the opposite)
 S8 מימרא: Pierre Smolarek 2026 [uncontrolled | says there is none | on physics]
    - The novelty is not the existence of chamber resonances, but a proposed source-to-load, pulse-to-modal-carrier energy-concentration model. [uncontrolled | against the claim | not peer reviewed | Pierre Smolarek 2026] [https://doi.org/10.5281/zenodo.20172528]
    קושיא: no control: nothing was measured beside it under the same conditions
    קושיא: one source only: nobody else measured it
-   קושיא (קל וחומר): S4 FLINDERS PETRIE 1926 measured the opposite [controlled]: “THE first point raised by Mr. Richards refers to my remark that the method of placing a single triangle of survey round a pyramid (as in the 1881 survey) was b…”
-   קושיא: S5 H. H. Otto 2020 measured the opposite [uncontrolled]: “Recently attention has been drawn to the frequently observed fifth power of the golden mean in many disciplines of science and technology.”
-   קושיא: S6 Bin‐Juine Huang et al. 2020 measured the opposite [uncontrolled]: “The performance test shows that the total solar energy generation increases 12.5% in average.”
+   קושיא: S4 H. H. Otto 2020 measured the opposite [uncontrolled]: “Recently attention has been drawn to the frequently observed fifth power of the golden mean in many disciplines of science and technology.”
+   קושיא: S5 Bin‐Juine Huang et al. 2020 measured the opposite [uncontrolled]: “The performance test shows that the total solar energy generation increases 12.5% in average.”
+   קושיא: S6 FLINDERS PETRIE 1926 measured the opposite [uncontrolled]: “THE first point raised by Mr. Richards refers to my remark that the method of placing a single triangle of survey round a pyramid (as in the 1881 survey) was b…”
    קושיא: S7 Jin Dang et al. 2023 measured the opposite [uncontrolled]: “Our findings indicate that the proposed approach significantly improves the representation power and utilization efficiency of features, leading to enhanced pe…”
    קושיות קלות: not peer reviewed
-   => תיובתא (a named party measured the opposite with a control (S4))
+   => תיקו (open: no control; one group only; S4 measured the opposite; S5 measured the opposite; S6 measured the opposite)
 מחלוקת: S1 Osamu Takagi et al. 2019-2023 (8 sources) [controlled] says there is an effect; S2 Pyramid power - Wikipedia (nobody is named) [controlled] says there is none. Not settled.
 מחלוקת: S3 Beverly Rubik 2016 [controlled] says there is an effect; S2 Pyramid power - Wikipedia (nobody is named) [controlled] says there is none. Not settled.
-מחלוקת: S4 FLINDERS PETRIE 1926 [controlled] says there is an effect; S2 Pyramid power - Wikipedia (nobody is named) [controlled] says there is none. Not settled.
+מחלוקת: S4 H. H. Otto 2020 [uncontrolled] says there is an effect; S2 Pyramid power - Wikipedia (nobody is named) [controlled] says there is none. Not settled.
 לא קשיא: S1 measured biosensor, S8 measured physics: they do not meet
 לא קשיא: S3 measured growth, S8 measured physics: they do not meet
-(+4 more claim(s) in the knowledge base)
-המוציא מחברו עליו הראיה: no claim of an effect stands here yet; what is missing: a same-volume control of another shape; the same result from an independent group; a blank / empty control run; a control measured beside it
+(+3 more claim(s) in the knowledge base)
+המוציא מחברו עליו הראיה: no claim of an effect stands here yet; what is missing: a same-volume control of another shape; the same result from an independent group; a control measured beside it; a blank / empty control run
 
 MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against):
 - These results indicated that compared to the control, the pyramid power and the Bio-Entanglement reversed the magnitude of the correlation coefficient of gas concentration between the lower and upper layers. [controlled | effect: correlation coefficient | Osamu Takagi et al. 2023] [https://doi.org/10.4236/ns.2023.151003]
@@ -121,8 +120,8 @@ MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against)
 - In the experiment, GE1 and GE2 were placed on the PS apex in two layers, and GC1, GC2, GE3, GE4, GC3, and GC4 were placed on the calibration control point 8 m away from the PS in two layers (the right side of the Figure 1(b)). [controlled | Osamu Takagi et al. 2022] [https://doi.org/10.4236/ns.2022.146025]
 - A coupling efficiency of 83% has been demonstrated. [controlled | S.-M. Yeh et al. 2004, National Sun Yat-sen University, funder: National Sun Yat-sen University] [https://doi.org/10.1109/jlt.2004.825343]
 - The biosensors were placed at the PS apex and the calibration control point for 30 minutes, and the volatile components were measured, as gas concentration released from the affected biosensors at each location. [controlled | Osamu Takagi et al. 2021] [https://doi.org/10.4236/ns.2021.1312046]
-- The APSS showed a 40.05% improvement over CPSS and a 26.63% improvement over CTSS, indicating its higher productivity compared to conventional systems. [controlled | effect: 40.05% improvement | Nilesh Charanlal Kanojiya et al. 2025, Raisoni Group of Institutions] [https://doi.org/10.1080/01430750.2025.2529834]
-  (+25 more in the knowledge base)
+- Testing and validation of a hexagonal pyramid module with a 90° vertex angle, demonstrating a 50% increase in output at 3:00 PM and a 20% increase at 1:00 PM under identical solar conditions compared to conventional planar panels. [controlled | effect: 50% increase | Ajit Singh Rajawat et al. 2025, Indian Institute of Technology Jodhpur] [https://doi.org/10.1109/stpec66316.2025.11490316]
+  (+19 more in the knowledge base)
 
 COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - This paper presents a limited framework using Hierarchical Decision Making model with STEEP perspectives to assist in site selection for an environmentally focused waste energy conversion project. [theory | Yaser Al-Nasari et al. 2017] [https://pdxscholar.library.pdx.edu/etm_studentprojects/125]
@@ -135,29 +134,22 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 BACKGROUND (true to the page; no experiment in the sentence):
 Verified (passed the logic checks):
 - Pyramid power is the pseudoscientific belief that the pyramids of ancient Egypt and objects of similar shape can confer a variety of benefits. [https://en.wikipedia.org/wiki/Pyramid_power]
-- Pyramid Power is a tile game, where the goal is to score points by placing triangle-shaped tiles next to other triangle-shaped tiles so that the colors on the touching faces match. [https://en.wikipedia.org/wiki/Pyramid_Power_%28game%29]
-- To address the issue that the contact performance of PEDOT:PSS film deteriorates due to the pyramidal structure of the Si surface, the contact performance of PEDOT:PSS and Si interface was optimized by using high-speed dual spin-coating technology, and the power conversion efficiencies (PCE) reached 15.91%. [https://doi.org/10.1021/acsami.5c00375]
 
 From the pages, not yet verified:
-- AbstractThis paper challenges the traditional Egyptological consensus regarding the exclusively funerary nature of the Old Kingdom pyramids. [https://doi.org/10.5281/zenodo.18265818]
-- By analyzing the engineering features of the Pyramid of Djoser, the Giza complex, and Neolithic sites such as Karahan Tepe, the author proposes a "Strategic Reserve Hub" (SRH) model. [https://doi.org/10.5281/zenodo.18265818]
 - When Greek historian Herodotus visited Giza in 450 BC, he was told by Egyptian priests that "the Great Pyramid had taken 400,000 men 20 years to build, working in three-month shifts 100,000 men at a time." [https://en.wikipedia.org/wiki/Giza_pyramid_complex]
-- The construction of the Great Pyramid of Giza continues to intrigue scholars into the 21st century. [https://doi.org/10.21608/ijmsac.2024.325475.1039]
-- Swedish families exploit the strong separation between ownership and control in pyramiding to establish control over several firms' internal cash flows via a very small capital investment. [https://doi.org/10.1111/j.1468-2443.2009.01088.x]
-- We establish that the discounts on the portfolio firms at the bottom of the pyramid as well as pyramid holding company are directly linked to costs from overinvestment that increase with the separation between ownership and control. [https://doi.org/10.1111/j.1468-2443.2009.01088.x]
 
-KNOWLEDGE BASE: 1146 fact(s) from 639 source(s) kept between runs (1 new this run, 1 written to the file); 74 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 1116 fact(s) from 622 source(s) kept between runs (1 new this run, 1 written to the file); 82 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Small-Sized, Lightweight, and Flexible Triboelectric Nanogenerator Enhanced by PTFE/PDMS Nanocomposite Electret -- https://doi.org/10.1021/acsami.9b04321 [paper (pubmed: pyramid energy power), depth 0, 6 claim(s), 2 verified, guard suspicious]
-2. Great Pyramids -- https://doi.org/10.5281/zenodo.18265818 [paper (openalex: great pyramid), depth 0, 5 claim(s), 1 verified, guard clean]
-3. Pyramid power - Wikipedia -- https://en.wikipedia.org/wiki/Pyramid_power [seed: extra-seed, depth 0, 4 claim(s), 4 verified, guard suspicious]
-4. Great Pyramid Construction: In-situ Casting of Composite Blocks -- https://doi.org/10.21608/ijmsac.2024.325475.1039 [paper (openalex: great pyramid no effect), depth 0, 4 claim(s), 0 verified, guard suspicious]
-5. Improved Photovoltaic Performance of PEDOT:PSS/C-Si Hybrid Solar Cells with an Inverted Structure -- https://doi.org/10.1021/acsami.5c00375 [paper (pubmed: pyramid energy power), depth 0, 4 claim(s), 2 verified, guard suspicious]
-6. Magic Numbers of the Great Pyramid: A Surprising Result -- https://doi.org/10.4236/jamp.2020.810154 [paper (openalex: great pyramid), depth 0, 3 claim(s), 1 verified, guard suspicious]
-7. Pyramidal Discounts: Tunneling or Overinvestment?* -- https://doi.org/10.1111/j.1468-2443.2009.01088.x [paper (openalex: pyramid power replication), depth 0, 3 claim(s), 0 verified, guard suspicious]
-8. Giza pyramid complex - Wikipedia -- https://en.wikipedia.org/wiki/Giza_pyramid_complex [guided pick from https://en.wikipedia.org/wiki/Egyptian_pyramids, depth 2, 2 claim(s), 1 verified, guard suspicious]
-9. Surveys of the Great Pyramid | NatureClose bannerClose banner -- https://www.nature.com/articles/118226b0?error=cookies_not_supported&code=8b744f26-42a6-49d6-a105-a6cc1f9734da [paper page (an index knows it by title only), depth 0, 1 claim(s), 1 verified, guard suspicious]
-10. Pyramid Power (game) - Wikipedia -- https://en.wikipedia.org/wiki/Pyramid_Power_%28game%29 [guided pick from https://en.wikipedia.org/wiki/Pyramid_power, depth 1, 1 claim(s), 1 verified, guard suspicious]
+1. Pyramid power - Wikipedia -- https://en.wikipedia.org/wiki/Pyramid_power [seed: extra-seed, depth 0, 4 claim(s), 4 verified, guard suspicious]
+2. Giza pyramid complex - Wikipedia -- https://en.wikipedia.org/wiki/Giza_pyramid_complex [guided pick from https://en.wikipedia.org/wiki/Egyptian_pyramids, depth 2, 2 claim(s), 1 verified, guard suspicious]
+3. Surveys of the Great Pyramid | NatureClose bannerClose banner -- https://www.nature.com/articles/118226b0?error=cookies_not_supported&code=9c610597-95eb-44ae-8185-5984e6262b90 [paper page (an index knows it by title only), depth 0, 1 claim(s), 1 verified, guard suspicious]
+4. Egyptian pyramids - Wikipedia -- https://en.wikipedia.org/wiki/Egyptian_pyramids [guided pick from https://en.wikipedia.org/wiki/Pyramid_power, depth 1, 1 claim(s), 1 verified, guard suspicious]
+5. Pyramid of Khafre - Wikipedia -- https://en.wikipedia.org/wiki/Pyramid_of_Khafre [guided pick from https://en.wikipedia.org/wiki/Giza_pyramid_complex, depth 3, 1 claim(s), 1 verified, guard suspicious]
+6. Great Pyramid of Giza - Wikipedia -- https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
+7. Mr. Petrie on the Great Pyramid | Scientific American -- https://www.scientificamerican.com/article/mr-petrie-on-the-great-pyramid/ [paper page (an index knows it by title only), depth 0, 0 claim(s), 0 verified, guard suspicious]
+8. An Ascent of the Great Pyramid | Scientific American -- https://www.scientificamerican.com/article/an-ascent-of-the-great-pyramid/ [paper page (an index knows it by title only), depth 0, 0 claim(s), 0 verified, guard suspicious]
+9. Pyramid - Wikipedia -- https://en.wikipedia.org/wiki/Pyramid [guided pick from https://en.wikipedia.org/wiki/Egyptian_pyramids, depth 2, 0 claim(s), 0 verified, guard suspicious]
+10. Chogha Zanbil - Wikipedia -- https://en.wikipedia.org/wiki/Chogha_Zanbil [guided pick from https://en.wikipedia.org/wiki/Pyramid, depth 3, 0 claim(s), 0 verified, guard suspicious]
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261219-030057-pyramid-energy-pyramid-power-experiments/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261219-033431-pyramid-energy-pyramid-power-experiments/journal.jsonl
