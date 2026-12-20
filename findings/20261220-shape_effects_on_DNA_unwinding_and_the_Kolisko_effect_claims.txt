@@ -1,10 +1,10 @@
 QUESTION: shape effects on DNA unwinding and the Kolisko effect claims
-run 20261220-031436-shape-effects-on-dna-unwinding-and-the-k -- 37 page(s) read (budget 80 / 25.0 min), depth 0, 275.6s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 93.044 (verified 43, unverified 67, rejected 20, new domains 3, primary 34, contradictions resolved 0, dead ends 8, fetch fails 0, time -2.76, evidence value 7.2)
-SMART: 34 paper(s) read as their own source (13 more judged off the question, 326 recalled from memory), 3 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 0, dead road: 1); 9 evidence sentence(s) verified of which 5 measured; 0 number check(s) recomputed (0 did not fit); 29 ask(s) to the paper indexes (+7 answered from today's cache, 4 skipped: the index was out of budget); knowledge base: 1227 fact(s) from 688 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna origami; asked the title lists with a name from one measured paper: tetrahedral dna; 6 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
-OPENALEX: 20 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:experiment 27 / 3.6 / 0.18; openalex:review 9 / 2.3 / 0.14; pubmed:plain 4 / 1.0 / 0.77; openalex:cites 9 / 0.3 / 0.63; openalex:plain 1 / 0.0 / 0.27; the lesson moved an ask ahead of the plan's order 24 time(s)
-DAVID: Daat (the JEPA) has lived 20277 moment(s), 30184 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.83 over 3, papers 0.41 over 47; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 215 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.91, the vanilla twin 0.57, over 400 paper(s))
+run 20261220-032331-shape-effects-on-dna-unwinding-and-the-k -- 19 page(s) read (budget 80 / 25.0 min), depth 0, 126.9s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD 24.431 (verified 5, unverified 24, rejected 7, new domains 1, primary 18, contradictions resolved 0, dead ends 9, fetch fails 0, time -1.27, evidence value 1.6)
+SMART: 19 paper(s) read as their own source (15 more judged off the question, 354 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 0, dead road: 1); 3 evidence sentence(s) verified of which 1 measured; 0 number check(s) recomputed (0 did not fit); 2 ask(s) to the paper indexes (+30 answered from today's cache, 4 skipped: the index was out of budget); knowledge base: 1227 fact(s) from 688 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna origami; asked the title lists with a name from one measured paper: tetrahedral dna; 3 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
+OPENALEX: 2 ask(s) this run, limit 20, own key yes
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:review 24 / 1.0 / 0.14; openalex:cites 10 / 0.6 / 0.63; the lesson moved an ask ahead of the plan's order 23 time(s)
+DAVID: Daat (the JEPA) has lived 20338 moment(s), 30218 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): papers 0.53 over 34; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 151 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.91, the vanilla twin 0.59, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 515 sentence(s) from 343 source(s), 52 independent group(s): 179 for, 45 against, 291 with no direction; strongest grade: replicated
@@ -309,34 +309,26 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
   (+37 more in the knowledge base)
 
 BACKGROUND (true to the page; no experiment in the sentence):
-Verified (passed the logic checks):
-- In the case of Dda, the average DNA unwinding velocity was 257±42 bp/s, and the average translocation velocity was 267±15 nt/s. [https://doi.org/10.1016/j.jmb.2012.04.007]
-- The four possible nucleotides have slightly different geometries, and their sequence along the DNA molecule are thought to influence the shape and the stiffness of the double helix on a scale of few tens to a few hundred base pairs, and thereby its biological activity. [https://doi.org/10.5075/epfl-thesis-3995]
-- Its minimal energy shape and its energy of formation depend on the sequence of base pairs, and can be efficiently computed by polymer and rod models, if shape and stiffness parameters of DNA are provided as inputs. [https://doi.org/10.5075/epfl-thesis-3995]
-- The resulting torsional and bending strain allows DNA to adopt a surprisingly wide variety of 3-D shapes. [https://doi.org/10.1093/nar/gkad183]
-- DNA shape information also plays a role in revealing the underlying logic of gene expression, yet current methods ignore the influence of DNA shape features when distinguishing coding and non-coding regions. [https://doi.org/10.1016/j.nbt.2023.12.006]
-- We propose a method to predict protein-coding regions using the CNNS-BRNN model, which incorporates DNA shape features and improves the model's ability to distinguish between intronic and exonic features. [https://doi.org/10.1016/j.nbt.2023.12.006]
-- DNA shape adds specificity to sequence motifs but has not been explored systematically outside this context. [https://doi.org/10.1016/j.cels.2018.12.001]
-- We hypothesized that DNA-binding proteins (DBPs) preferentially occupy DNA with specific structures ("shape motifs") regardless of whether or not these correspond to high information content sequence motifs. [https://doi.org/10.1016/j.cels.2018.12.001]
-- In previous work (Slattery et al., 2011; Joshi et al., 2007), we described the importance of the 3-D structure of the DNA double helix – DNA shape – in the recognition of DNA binding sites by the Hox family of transcription factors. [https://doi.org/10.1080/07391102.2013.786502]
+No sentence I read passed the logic checks -- from the pages, NOT verified:
+- The peptidyl-prolyl cis/trans isomerase Pin1 acts as a molecular timer in proline-directed Ser/Thr kinase signaling and shapes cellular responses based on recognition of phosphorylation marks and implementing conformational changes in its substrates. [https://doi.org/10.3389/fonc.2014.00148]
+- Specific interactions between proteins and DNA are fundamental to many biological processes. [https://doi.org/10.1146/annurev-biochem-060408-091030]
+- In this review, we provide a revised view of protein-DNA interactions that emphasizes the importance of the three-dimensional structures of both macromolecules. [https://doi.org/10.1146/annurev-biochem-060408-091030]
+- In addition, Pin1 plays a pivotal role in DNA damage-triggered cell fate decisions. [https://doi.org/10.3389/fonc.2014.00148]
+- It is well known that transcription can induce torsional stress in DNA, affecting the activity of nearby genes or even inducing structural transitions in the DNA duplex. [https://doi.org/10.1073/pnas.96.25.14342]
+- It has long been assumed that the generation of significant torsional stress requires the DNA to be anchored, forming a limited topological domain, because otherwise it would spin almost freely about its axis. [https://doi.org/10.1073/pnas.96.25.14342]
 
-From the pages, not yet verified:
-- Helicases utilize the energy of ATP hydrolysis to unwind double-stranded DNA while translocating on the DNA. [https://doi.org/10.1016/j.jmb.2012.04.007]
-- To understand the consequences of negative supercoiling and curvature on the hydrodynamic properties of DNA, we submitted 336 bp and 672 bp DNA minicircles to analytical ultracentrifugation (AUC). [https://doi.org/10.1093/nar/gkad183]
-- In particular, we found that local minima in the width of the DNA minor groove create electronegative pockets that are binding sites for amino acids with positively-charged side chains such as arginine. [https://doi.org/10.1080/07391102.2013.786502]
-
-KNOWLEDGE BASE: 1227 fact(s) from 688 source(s) kept between runs (0 new this run, 0 written to the file); 326 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 1227 fact(s) from 688 source(s) kept between runs (0 new this run, 0 written to the file); 354 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Shape readout of AT‐rich DNA by carbohydrates -- https://doi.org/10.1002/bip.22448 [paper (openalex: shape dna experiment), depth 0, 7 claim(s), 3 verified, guard suspicious]
-2. Dda Helicase Tightly Couples Translocation on Single-Stranded DNA to Unwinding of Duplex DNA: Dda Is an Optimally Active Helicase -- https://doi.org/10.1016/j.jmb.2012.04.007 [paper (openalex: shape dna unwinding), depth 0, 6 claim(s), 3 verified, guard suspicious]
-3. An NIR light-responsive "on-off-on" photoelectrochemical aptasensor for carcinoembryonic antigen assay based on Y-shaped DNA -- https://doi.org/10.1016/j.bios.2023.115241 [paper (pubmed: shape dna), depth 0, 6 claim(s), 2 verified, guard suspicious]
-4. Functional characterization of Pura in vivo and in vitro - Pura knock-out mice and Pura DNA unwinding activity -- https://doi.org/10.5282/edoc.216 [paper (openalex: shape dna unwinding review), depth 0, 6 claim(s), 1 verified, guard suspicious]
-5. Effects of base-pair sequence, nicks and gaps on DNA minicircle shapes : analysis and experiment -- https://doi.org/10.5075/epfl-thesis-3995 [paper (openalex: shape dna experiment), depth 0, 5 claim(s), 2 verified, guard suspicious]
-6. DNA supercoiling-induced shapes alter minicircle hydrodynamic properties -- https://doi.org/10.1093/nar/gkad183 [paper (openalex: shape dna experiment), depth 0, 5 claim(s), 2 verified, guard suspicious]
-7. Protein coding regions prediction by fusing DNA shape features -- https://doi.org/10.1016/j.nbt.2023.12.006 [paper (openalex: shape dna experiment), depth 0, 5 claim(s), 4 verified, guard suspicious]
-8. A De Novo Shape Motif Discovery Algorithm Reveals Preferences of Transcription Factors for DNA Shape Beyond Sequence Motifs -- https://doi.org/10.1016/j.cels.2018.12.001 [paper (openalex: shape dna experiment), depth 0, 5 claim(s), 2 verified, guard suspicious]
-9. Deconvoluting the recognition of DNA shape from DNA sequence -- https://doi.org/10.1080/07391102.2013.786502 [paper (openalex: shape dna experiment), depth 0, 5 claim(s), 2 verified, guard suspicious]
-10. Predicting in-vitro Transcription Factor Binding Sites Using DNA Sequence + Shape -- https://doi.org/10.1109/tcbb.2019.2947461 [paper (openalex: shape dna experiment), depth 0, 5 claim(s), 4 verified, guard suspicious]
+1. Origins of Specificity in Protein-DNA Recognition -- https://doi.org/10.1146/annurev-biochem-060408-091030 [paper (openalex: shape dna review), depth 0, 5 claim(s), 2 verified, guard suspicious]
+2. Abrupt Buckling Transition Observed during the Plectoneme Formation of Individual DNA Molecules -- https://doi.org/10.1103/physrevlett.100.148301 [paper (openalex: who cites Philip Nelson), depth 0, 5 claim(s), 0 verified, guard suspicious]
+3. A Triplex-forming Sequence from the Human c-MYC Promoter Interferes with DNA Transcription -- https://doi.org/10.1074/jbc.m704618200 [paper (openalex: who cites Philip Nelson), depth 0, 5 claim(s), 0 verified, guard suspicious]
+4. Effects of DNA supercoiling on chromatin architecture -- https://doi.org/10.1007/s12551-016-0210-1 [paper (openalex: who cites Philip Nelson), depth 0, 5 claim(s), 0 verified, guard suspicious]
+5. ShaPINg Cell Fate Upon DNA Damage: Role of Pin1 Isomerase in DNA Damage-Induced Cell Death and Repair -- https://doi.org/10.3389/fonc.2014.00148 [paper (openalex: shape dna review), depth 0, 3 claim(s), 0 verified, guard suspicious]
+6. Transport of torsional stress in DNA -- https://doi.org/10.1073/pnas.96.25.14342 [paper (openalex: shape dna review), depth 0, 3 claim(s), 1 verified, guard suspicious]
+7. Dynamics of DNA Supercoils -- https://doi.org/10.1126/science.1225810 [paper (openalex: who cites Philip Nelson), depth 0, 3 claim(s), 1 verified, guard suspicious]
+8. Supercoiling in DNA and chromatin -- https://doi.org/10.1016/j.gde.2013.10.013 [paper (openalex: who cites Philip Nelson), depth 0, 3 claim(s), 1 verified, guard suspicious]
+9. Enzyme-Mediated DNA Looping -- https://doi.org/10.1146/annurev.biophys.33.110502.132711 [paper (openalex: who cites Philip Nelson), depth 0, 3 claim(s), 0 verified, guard suspicious]
+10. Childhood maltreatment and DNA methylation: A systematic review -- https://doi.org/10.1016/j.neubiorev.2020.02.019 [paper (openalex: shape dna review), depth 0, 1 claim(s), 0 verified, guard suspicious]
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261220-031436-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261220-032331-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
