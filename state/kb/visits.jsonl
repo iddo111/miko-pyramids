@@ -55077,3 +55077,13 @@
 {"kind": "page", "n_claims": 2, "n_evidence": 0, "n_verified": 2, "ok": 1, "qkey": "flanagan patrick power pyramid", "relevant": 1, "t": "2026-12-21 17:28:45", "url": "https://en.wikipedia.org/wiki/Patrick_Flanagan"}
 {"kind": "page", "n_claims": 1, "n_evidence": 1, "n_verified": 1, "ok": 1, "qkey": "2018 balezin electromagnetic geometry great physical pyramid resonance", "relevant": 1, "t": "2026-12-21 17:28:57", "url": "https://en.wikipedia.org/wiki/Pyramid_power"}
 {"kind": "page", "n_claims": 2, "n_evidence": 0, "n_verified": 2, "ok": 1, "qkey": "2018 balezin electromagnetic geometry great physical pyramid resonance", "relevant": 1, "t": "2026-12-21 17:28:59", "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"}
+{"error": "HTTP 404", "kind": "page", "ok": 0, "qkey": "golod pyramids russian", "t": "2026-12-21 17:29:11", "url": "https://en.wikipedia.org/wiki/Russian_Pyramids_Research_Archive"}
+{"kind": "page", "n_claims": 2, "n_evidence": 0, "n_verified": 2, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-21 17:29:15", "url": "https://en.wikipedia.org/wiki/Alexander_Golod"}
+{"error": "HTTP 404", "kind": "page", "ok": 0, "qkey": "golod pyramids russian", "t": "2026-12-21 17:29:15", "url": "https://en.wikipedia.org/wiki/Saratov_State_University_Russian_Pyramids_Studies_Project"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "golod pyramids russian", "relevant": 0, "t": "2026-12-21 17:29:18", "url": "https://doi.org/10.1145/3007669.3007723"}
+{"kind": "work", "n_claims": 6, "n_evidence": 1, "n_verified": 1, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-21 17:29:29", "url": "https://doi.org/10.37871/jbres2106"}
+{"kind": "work", "n_claims": 6, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-21 17:29:34", "url": "https://doi.org/10.4236/ijg.2026.172007"}
+{"kind": "work", "n_claims": 7, "n_evidence": 2, "n_verified": 2, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-21 17:29:42", "url": "https://doi.org/10.3390/horticulturae10040326"}
+{"kind": "page", "n_claims": 6, "n_evidence": 6, "n_verified": 6, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-21 17:30:03", "url": "https://www.mdpi.com/2311-7524/10/4/326"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "golod pyramids russian", "relevant": 0, "t": "2026-12-21 17:30:04", "url": "https://dspace.spbu.ru/bitstream/11701/8669/1/abstract_s_book_gsom_em_conference_2016.pdf"}
+{"kind": "work", "n_claims": 5, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-21 17:30:16", "url": "https://doi.org/10.64559/tasetv1i1a004"}
