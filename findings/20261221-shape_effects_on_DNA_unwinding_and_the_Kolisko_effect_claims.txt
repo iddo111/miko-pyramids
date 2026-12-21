@@ -1,14 +1,14 @@
 QUESTION: shape effects on DNA unwinding and the Kolisko effect claims
-run 20261221-145303-shape-effects-on-dna-unwinding-and-the-k -- 80 page(s) read (budget 80 / 25.0 min), depth 0, 316.8s, stopped by budget [brain=miko logic=True]
-REWARD 202.032 (verified 66, unverified 146, rejected 25, new domains 2, primary 78, contradictions resolved 0, dead ends 19, fetch fails 0, time -3.17, evidence value 33.4)
-SMART: 79 paper(s) read as their own source (3 more judged off the question, 216 recalled from memory), 1 paper page(s) opened at their own address; 0 web page(s) judged off the question, 2 skipped from memory (off the question: 2, dead road: 0); 38 evidence sentence(s) verified of which 20 measured; 0 number check(s) recomputed (0 did not fit); 14 ask(s) to the paper indexes (+13 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1312 fact(s) from 740 source(s), 0 new this run; asked the libraries with names learned from the papers: dna origami, dna folding; asked the title lists with a name from one measured paper: tetrahedral dna; 25 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
-OPENALEX: 11 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:no effect 18 / 12.9 / 0.23; openalex:controlled 25 / 10.8 / 0.36; openalex:cites 35 / 9.7 / 0.63; openalex:replication 5 / 0.0 / 0.21; the lesson moved an ask ahead of the plan's order 13 time(s)
-DAVID: Daat (the JEPA) has lived 20229 moment(s), 32855 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.90 over 1, papers 0.38 over 82; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 44 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.89, the vanilla twin 0.71, over 400 paper(s))
+run 20261221-150634-shape-effects-on-dna-unwinding-and-the-k -- 80 page(s) read (budget 80 / 25.0 min), depth 0, 347.1s, stopped by budget [brain=miko logic=True]
+REWARD 226.129 (verified 46, unverified 213, rejected 38, new domains 2, primary 79, contradictions resolved 0, dead ends 13, fetch fails 2, time -3.47, evidence value 58.6)
+SMART: 79 paper(s) read as their own source (14 more judged off the question, 269 recalled from memory), 1 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 0, dead road: 1); 37 evidence sentence(s) verified of which 25 measured; 0 number check(s) recomputed (0 did not fit); 13 ask(s) to the paper indexes (+20 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1315 fact(s) from 742 source(s), 3 new this run; asked the libraries with names learned from the papers: dna origami, dna folding; asked the title lists with a name from one measured paper: tetrahedral dna; 14 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
+OPENALEX: 13 ask(s) this run, limit 20, own key yes
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:cites 80 / 49.6 / 0.63; openalex:replication 14 / 9.0 / 0.22; the lesson moved an ask ahead of the plan's order 14 time(s)
+DAVID: Daat (the JEPA) has lived 20353 moment(s), 32950 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.93 over 1, papers 0.47 over 93; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 95 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.85, the vanilla twin 0.64, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
-- measured: 569 sentence(s) from 378 source(s), 49 independent group(s): 198 for, 50 against, 321 with no direction; strongest grade: replicated
-- said, not measured: 271 sentence(s)
+- measured: 571 sentence(s) from 380 source(s), 49 independent group(s): 199 for, 50 against, 322 with no direction; strongest grade: replicated
+- said, not measured: 272 sentence(s)
 - BELIEF that the claimed effect is real: 1.00 (start 0.50; 26 independent group(s) for, 11 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on physics is real: 0.49 (start 0.50; 4 independent group(s) for, 4 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on health is real: 0.30 (start 0.50; 5 independent group(s) for, 3 against; hand-set weights, a rule of thumb, not a meta-analysis)
@@ -34,11 +34,11 @@ EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote
 - contradiction: Haritha Vallabhaneni (2018) [replicated, for] against Katie N. Myers (2009) [replicated, against]
 
 SUGYA (every claim, who says it, what is asked against it, what stands)
-S1 מימרא: Ye Eun Rebecca Jeong et al. 1974-2026 (103 sources) [replicated | says there is an effect | on physics]
+S1 מימרא: Ye Eun Rebecca Jeong et al. 1974-2026 (104 sources) [replicated | says there is an effect | on physics]
    - Overall, this work uncovers the significant effect of bulky moiety size and linker type, as well as the lesser impact of aryl group shape, on adducted DNA structure, which suggests differential replication and repair outcomes, and thereby represents an important step toward rationalizing connections between the structure and biological consequences of diverse DNA adducts. [replicated | significant | supports the claim | hedged | Ye Eun Rebecca Jeong et al. 2023, University of Lethbridge, funder: University of Lethbridge] [https://doi.org/10.1021/acs.jpcb.3c04864]
    - The observation that unwinding rates are reduced when CMG uncouples from the leading-strand synthesis26,27 indicates that pol ε increases replication fork rates. [replicated | supports the claim | Hazal B Kose et al. 2020, Single Molecule Imaging of Genome Duplication and Maintenance Laboratory, funder: Wellcome Trust] [https://doi.org/10.1038/s41467-020-17443-7]
    - Moreover, replication track analysis of individual, stretched DNA fibers showed that WRN depletion significantly reduced the speed at which replication forks elongated in vivo after MMS or HU treatment. [replicated | significant | supports the claim | Julia M. Sidorova et al. 2008, University of Washington, funder: U.S. Public Health Service] [https://doi.org/10.4161/cc.7.6.5566]
-     (+128 more sentence(s) of this side in the knowledge base)
+     (+129 more sentence(s) of this side in the knowledge base)
    קושיא: no blank run without the object: the instrument alone may show it
      תירוץ: its source names one: “Expression of both markers fell to baseline in operators after 24 hours (P<0.003 for both).”
    קושיא (בנין אב): a source gives an ordinary cause for this kind of result (temperature): “In addition, due to the strong hole acceptor ability of MBI, the pyroelectric effect of CdS-2MBI nanocomposites is enhanced, which generates highly pyroelectro…”
@@ -239,13 +239,13 @@ S7 מימרא: David Löf et al. 2004-2025 (10 sources) [controlled | says there
    קושיא: S48 Nandanuri M. S. Reddy et al. 1992 measured the opposite [uncontrolled]: “Their data indicate that: (a) trypsin did not influence cell killing by ionizing radiation (i.e., the radiation sensitivity of round cells in spheroids with an…”
    קושיא: S52 Pauline Lascaux et al. 2024 measured the opposite [uncontrolled]: “Although autophagy helps maintain genome stability, there is no evidence of its direct role in the repair of DNA lesions.”
    קושיות קלות: not named: instrument calibration / noise, independent instrument or lab, blinding (expectation), random assignment, temperature, container material / contamination; the number of samples is not given in what was read
-   תניא נמי הכי: S1 Ye Eun Rebecca Jeong et al. 1974-2026 (103 sources) [replicated]; S9 Fikri Emrah Alemdaroglu et al. 2008-2026 (2 sources) [controlled]; S53 Peggy L. Olive et al. 1992 [uncontrolled]
+   תניא נמי הכי: S1 Ye Eun Rebecca Jeong et al. 1974-2026 (104 sources) [replicated]; S9 Fikri Emrah Alemdaroglu et al. 2008-2026 (2 sources) [controlled]; S53 Peggy L. Olive et al. 1992 [uncontrolled]
    כלל ופרט: the claim is general; what was measured is physics only
    => תיקו (open: no blank / empty control run; S2 measured the opposite; S10 measured the opposite; S12 measured the opposite)
 S8 מימרא: Anna Margareta Carnerup et al. 2005-2011 (2 sources) [controlled | says there is none | on physics]
    - For the higher generation 6 dendrimers, the size of the condensed DNA aggregates does not change, however, an alteration in morphology is seen at high salt concentration, as more rod-like aggregates are observed. [controlled | against the claim | Anna Margareta Carnerup et al. 2011, Lund University, funder: Vetenskapsrådet] [https://doi.org/10.1039/c0sm00644k]
    - In contrast, further increase in the number of charges above 9 did not increase the apparent binding affinity as judged from the EtBr displacement assay. [uncontrolled | against the claim | Sabina P. Strand et al. 2005, Norwegian University of Science and Technology] [https://doi.org/10.1021/bm0503726]
-   קושיא (קל וחומר): S1 Ye Eun Rebecca Jeong et al. 1974-2026 (103 sources) measured the opposite [replicated]: “Overall, this work uncovers the significant effect of bulky moiety size and linker type, as well as the lesser impact of aryl group shape, on adducted DNA stru…”
+   קושיא (קל וחומר): S1 Ye Eun Rebecca Jeong et al. 1974-2026 (104 sources) measured the opposite [replicated]: “Overall, this work uncovers the significant effect of bulky moiety size and linker type, as well as the lesser impact of aryl group shape, on adducted DNA stru…”
    קושיא (קל וחומר): S4 Tracy M. Bryan 2019 measured the opposite [replicated]: “The ability of PrimPol to bypass replicative lesions is not limited to G-quadruplexes; it also counteracts epigenetic instability caused by replication across…”
    קושיא (קל וחומר): S6 Olga Nováková et al. 2010 measured the opposite [replicated]: “Moreover, affinity of replication protein A to the DNA duplex containing adduct of 1 was pronouncedly lower than to the adduct of 2.”
    קושיא: S9 Fikri Emrah Alemdaroglu et al. 2008-2026 (2 sources) measured the opposite [controlled]: “Furthermore, it was observed that internalization of all the micelle systems was more efficient than the pristine DNA controls.”
@@ -274,9 +274,9 @@ S8 מימרא: Anna Margareta Carnerup et al. 2005-2011 (2 sources) [controlled 
    קושיא: S60 William C. Drosopoulos et al. 2015 measured the opposite [uncontrolled]: “Using a G4-specific antibody, we found that deficiency of BLM, or another G4-unwinding helicase, the Werner syndrome-associated helicase WRN, resulted in incre…”
    תניא נמי הכי: S2 Jun Xi et al. 2001-2024 (18 sources) [replicated]; S12 Jac A. Nickoloff et al. 2020 [controlled]; S20 Melissa E. Hays et al. 2007-2008 (2 sources) [uncontrolled]
    => תיקו (open: S1 measured the opposite; S4 measured the opposite; S6 measured the opposite; S9 measured the opposite; S11 measured the opposite)
-מחלוקת: S1 Ye Eun Rebecca Jeong et al. 1974-2026 (103 sources) [replicated] says there is an effect; S8 Anna Margareta Carnerup et al. 2005-2011 (2 sources) [controlled] says there is none. Not settled.
-מחלוקת: S1 Ye Eun Rebecca Jeong et al. 1974-2026 (103 sources) [replicated] says there is an effect; S10 Gábor M. Harami et al. 2015 [controlled] says there is none. Not settled.
-מחלוקת: S1 Ye Eun Rebecca Jeong et al. 1974-2026 (103 sources) [replicated] says there is an effect; S12 Jac A. Nickoloff et al. 2020 [controlled] says there is none. Not settled.
+מחלוקת: S1 Ye Eun Rebecca Jeong et al. 1974-2026 (104 sources) [replicated] says there is an effect; S8 Anna Margareta Carnerup et al. 2005-2011 (2 sources) [controlled] says there is none. Not settled.
+מחלוקת: S1 Ye Eun Rebecca Jeong et al. 1974-2026 (104 sources) [replicated] says there is an effect; S10 Gábor M. Harami et al. 2015 [controlled] says there is none. Not settled.
+מחלוקת: S1 Ye Eun Rebecca Jeong et al. 1974-2026 (104 sources) [replicated] says there is an effect; S12 Jac A. Nickoloff et al. 2020 [controlled] says there is none. Not settled.
 לא קשיא: S1 measured physics, S3 measured health: they do not meet
 לא קשיא: S1 measured physics, S5 measured health: they do not meet
 לא קשיא: S1 measured physics, S44 measured health: they do not meet
@@ -289,7 +289,7 @@ MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against)
 - We further show that while CMG is capable of limited duplex unwinding on its own, the extent of unwinding is greatly and rapidly stimulated by addition of the multifunctional CMG-binding protein Mcm10 that is critical for productive initiation of DNA replication in vivo. [replicated | Lance D Langston et al. 2023, The Rockefeller University, funder: NIGMS NIH HHS] [https://doi.org/10.1073/pnas.2316466120]
 - Replicative helicases generally unwind duplex DNA an order of magnitude slower compared to their in vivo replication fork rates. [replicated | Hazal B Kose et al. 2020, Single Molecule Imaging of Genome Duplication and Maintenance Laboratory, funder: Wellcome Trust] [https://doi.org/10.1038/s41467-020-17443-7]
 - Our results reveal that replication origins can be grouped into three main classes with distinct organization, chromatin environment, and sequence motifs. [replicated | Christelle Cayrou et al. 2015, Centre National de la Recherche Scientifique, funder: European Commission] [https://doi.org/10.1101/gr.192799.115]
-  (+315 more in the knowledge base)
+  (+316 more in the knowledge base)
 
 COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - The ring-shaped helicase of bacteriophage T7 (gp4), the product of gene 4, has basic beta-hairpin loops lining its central core where they are postulated to be the major sites of DNA interaction. [theory | Ajit K. Satapathy et al. 2010, Harvard University, funder: National Institutes of Health] [https://doi.org/10.1073/pnas.1002734107]
@@ -301,29 +301,32 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 
 BACKGROUND (true to the page; no experiment in the sentence):
 Verified (passed the logic checks):
-- Within a group of structurally related compounds that differ in transfection capacity, we have investigated the role of the shape and structure of the pyridinium molecule on the stability of bilayers formed from a given SAINT and dioleoylphosphatidylethanolamine (DOPE) and on the polymorphism of SAINT/DOPE-DNA complexes. [https://doi.org/10.1074/jbc.m106199200]
-- In multicellular cyanobacteria such as Anabaena sp., we found that a chromosomally encoded ParMR system has evolved into a cytoskeletal system named CorMR with a function in cell shape control rather than DNA segregation. [https://doi.org/10.1126/science.aea6343]
+- Nonpolar DNA base shape mimics of thymine and adenine (abbreviated F and Q, respectively) were introduced into Escherichia coli by insertion into a phage genome followed by transfection of the vector into bacteria. [https://doi.org/10.1073/pnas.0837277100]
 
 From the pages, not yet verified:
-- Pyridinium amphiphiles, abbreviated as SAINT, are highly efficient vectors for delivery of DNA into cells. [https://doi.org/10.1074/jbc.m106199200]
-- We introduce a new concept that allows the synthesis of inorganic nanoparticles with programmable shape. [https://doi.org/10.1021/nl503441v]
-- Three-dimensional DNA origami nanostructures harboring an internal cavity are used as molds. [https://doi.org/10.1021/nl503441v]
-- We report the rational design and fabrication of unusual low-dimensional DNA nanostructures through programmable and sequence-specific peptide interactions. [https://doi.org/10.1021/acsnano.9b09312]
-- Unlike prototypical DNA block copolymers, which typically form simple spherical micelles, DNA-b-poly(amino acid) assemble into various low-dimensional structures such as nanofibers, ribbons, and sheets through controllable amino acid interactions. [https://doi.org/10.1021/acsnano.9b09312]
-- The abundant Fis nucleoid protein selectively binds poorly related DNA sequences with high affinities to regulate diverse DNA reactions. [https://doi.org/10.1371/journal.pone.0150189]
+- We report studies testing the importance of Watson-Crick hydrogen bonding, base-pair geometry, and steric effects during DNA replication in living bacterial cells. [https://doi.org/10.1073/pnas.0837277100]
+- Using live-cell sensors developed in this study to track CG methylation (mCG) dynamics, we uncovered that mCG maintenance extends far beyond DNA replication in the model plant Arabidopsis, with the major CG methyltransferase 1 (MET1) remaining associated with chromatin from S phase till G2 phase. [https://doi.org/10.1016/j.celrep.2026.117702]
+- Mutagenesis in human skin cells can be also caused by endogenous DNA damage and by DNA replication errors. [https://doi.org/10.1371/journal.pgen.1009302]
+- When describing the structure of the DNA double helix, Watson and Crick (1Watson J.D. Crick F.H.C. Nature. [https://doi.org/10.1074/jbc.r400006200]
+- Fifty years later, interest in the fidelity of DNA copying mechanisms remains high because the balance between correct and incorrect DNA synthesis is relevant to a great deal of biology. [https://doi.org/10.1074/jbc.r400006200]
+- A new approach to the study of DNA/protein interactions has been opened through the recent advances in the manipulation of single DNA molecules. [https://doi.org/10.1073/pnas.97.22.12002]
 
-KNOWLEDGE BASE: 1312 fact(s) from 740 source(s) kept between runs (0 new this run, 0 written to the file); 216 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 1315 fact(s) from 742 source(s) kept between runs (3 new this run, 3 written to the file); 269 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Resolving DNA origami structural integrity and pharmacokinetics in vivo | Nature NanotechnologyClose bannerClose banner -- https://www.nature.com/articles/s41565-025-02091-z?error=cookies_not_supported&code=7ddacb1b-d3ad-45c4-9a39-c8a270da9925 [paper page (the full text of a paper judged on the question), depth 0, 7 claim(s), 5 verified, guard suspicious]
-2. Effect of Guanine Adduct Size, Shape, and Linker Type on the Conformation of Adducted DNA: A DFT and Molecular Dynamics Study -- https://doi.org/10.1021/acs.jpcb.3c04864 [paper (openalex: shape dna no effect), depth 0, 6 claim(s), 3 verified, guard suspicious]
-3. DNA Origami Nanoparticles for Cell Delivery: The Effect of Shape and Surface Functionalization on Cell Internalization -- http://dissertations.umi.com/gsas.harvard:10259 [paper (openalex: shape dna no effect), depth 0, 6 claim(s), 2 verified, guard suspicious]
-4. Molecular Shape of the Cationic Lipid Controls the Structure of Cationic Lipid/Dioleylphosphatidylethanolamine-DNA Complexes and the Efficiency of Gene Delivery -- https://doi.org/10.1074/jbc.m106199200 [paper (openalex: shape dna controlled), depth 0, 5 claim(s), 2 verified, guard suspicious]
-5. DNA Sequence Determinants Controlling Affinity, Stability and Shape of DNA Complexes Bound by the Nucleoid Protein Fis -- https://doi.org/10.1371/journal.pone.0150189 [paper (openalex: shape dna controlled), depth 0, 5 claim(s), 0 verified, guard clean]
-6. Controlling the Shape of a Double DNA-like Helix as an Element of Metamaterials -- https://doi.org/10.3390/photonics11090788 [paper (openalex: shape dna controlled), depth 0, 5 claim(s), 0 verified, guard suspicious]
-7. Shape-controlled Growth of Two-dimensional Colloidal Crystals through DNA-mediated Nanoparticle Capping -- https://doi.org/10.1021/acsanm.6c00097 [paper (openalex: shape dna controlled), depth 0, 5 claim(s), 1 verified, guard suspicious]
-8. Disparity in anomalous diffusion of proteins searching for their target DNA sites in a crowded medium is controlled by the size, shape and mobility of macromolecular crowders -- https://doi.org/10.1039/c8sm01933a [paper (openalex: shape dna controlled), depth 0, 5 claim(s), 4 verified, guard suspicious]
-9. Developmental Control of DNA Damage Responses in α- and β-Cells Shapes the Selective β-Cell Susceptibility in Diabetes -- https://doi.org/10.2337/db25-1027 [paper (openalex: shape dna controlled), depth 0, 5 claim(s), 1 verified, guard suspicious]
-10. Toward the Rational Design of Lipid Gene Vectors: Shape Coupling between Lipoplex and Anionic Cellular Lipids Controls the Phase Evolution of Lipoplexes and the Efficiency of DNA Release -- https://doi.org/10.1021/am900406b [paper (openalex: shape dna controlled), depth 0, 5 claim(s), 1 verified, guard clean]
+1. Activities of gyrase and topoisomerase IV on positively supercoiled DNA -- https://doi.org/10.1093/nar/gkx649 [paper (openalex: who cites Nancy J. Crisona), depth 0, 6 claim(s), 1 verified, guard clean]
+2. Crystal Structures of Escherichia coli Topoisomerase IV ParE Subunit (24 and 43 Kilodaltons): a Single Residue Dictates Differences in Novobiocin Potency against Topoisomerase IV and DNA Gyrase -- https://doi.org/10.1128/aac.48.5.1856-1864.2004 [paper (openalex: who cites Nancy J. Crisona), depth 0, 6 claim(s), 4 verified, guard suspicious]
+3. GCDH Acetylation Orchestrates DNA Damage Response and Autophagy via Mitochondrial ROS to Suppress Hepatocellular Carcinoma Progression -- https://doi.org/10.34133/research.0862 [paper (openalex: who cites Pauline Lascaux), depth 0, 6 claim(s), 2 verified, guard clean]
+4. The Human RecQ Helicases, BLM and RECQ1, Display Distinct DNA Substrate Specificities -- https://doi.org/10.1074/jbc.m709749200 [paper (openalex: who cites Amrita Machwe), depth 0, 6 claim(s), 0 verified, guard suspicious]
+5. The Escherichia coli SMC Complex, MukBEF, Shapes Nucleoid Organization Independently of DNA Replication -- https://doi.org/10.1128/jb.00957-12 [paper (openalex: shape dna replication), depth 0, 5 claim(s), 1 verified, guard suspicious]
+6. High-fidelity in vivo replication of DNA base shape mimics without Watson–Crick hydrogen bonds -- https://doi.org/10.1073/pnas.0837277100 [paper (openalex: shape dna replication), depth 0, 5 claim(s), 1 verified, guard suspicious]
+7. Replication-uncoupled MET1/DNMT1 activity shapes inheritance of DNA methylation -- https://doi.org/10.1016/j.celrep.2026.117702 [paper (openalex: shape dna replication), depth 0, 5 claim(s), 0 verified, guard suspicious]
+8. UV-exposure, endogenous DNA damage, and DNA replication errors shape the spectra of genome changes in human skin -- https://doi.org/10.1371/journal.pgen.1009302 [paper (openalex: shape dna replication), depth 0, 5 claim(s), 0 verified, guard suspicious]
+9. DNA Replication Fidelity -- https://doi.org/10.1074/jbc.r400006200 [paper (openalex: shape dna replication), depth 0, 5 claim(s), 1 verified, guard clean]
+10. Replication by a single DNA polymerase of a stretched single-stranded DNA -- https://doi.org/10.1073/pnas.97.22.12002 [paper (openalex: shape dna replication), depth 0, 5 claim(s), 1 verified, guard suspicious]
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261221-145303-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
+-- could not open (2) --
+- https://doi.org/10.1073/pnas.0401595101 -- HTTP 403 (paper page (the full text of a paper judged on the question))
+- https://doi.org/10.1083/jcb.201104003 -- HTTP 403 (paper page (the full text of a paper judged on the question))
+
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261221-150634-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
