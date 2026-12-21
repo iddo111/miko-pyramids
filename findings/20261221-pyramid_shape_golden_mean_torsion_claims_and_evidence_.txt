@@ -1,13 +1,13 @@
 QUESTION: pyramid shape golden mean torsion claims and evidence
-run 20261221-131446-pyramid-shape-golden-mean-torsion-claims -- 4 page(s) read (budget 80 / 25.0 min), depth 1, 157.8s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 5.922 (verified 4, unverified 0, rejected 0, new domains 2, primary 0, contradictions resolved 0, dead ends 1, fetch fails 0, time -1.58, evidence value 3.0)
-SMART: 0 paper(s) read as their own source (0 more judged off the question, 78 recalled from memory), 1 paper page(s) opened at their own address; 0 web page(s) judged off the question, 13 skipped from memory (off the question: 8, dead road: 5); 2 evidence sentence(s) verified of which 2 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+34 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1312 fact(s) from 740 source(s), 0 new this run; asked the libraries with names learned from the papers: pyramidal structure; asked the title lists with a name from one measured paper: pyramid exposure
+run 20261221-143559-pyramid-shape-golden-mean-torsion-claims -- 3 page(s) read (budget 80 / 25.0 min), depth 1, 46.3s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD 5.037 (verified 3, unverified 0, rejected 0, new domains 2, primary 0, contradictions resolved 0, dead ends 1, fetch fails 0, time -0.46, evidence value 2.0)
+SMART: 0 paper(s) read as their own source (3 more judged off the question, 78 recalled from memory), 1 paper page(s) opened at their own address; 0 web page(s) judged off the question, 12 skipped from memory (off the question: 7, dead road: 5); 1 evidence sentence(s) verified of which 1 measured; 0 number check(s) recomputed (0 did not fit); 2 ask(s) to the paper indexes (+32 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1312 fact(s) from 740 source(s), 0 new this run; asked the libraries with names learned from the papers: pyramidal structure; asked the title lists with a name from one measured paper: pyramid exposure
 OPENALEX: 0 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): crossref:titles 1 / 0.0 / 0.20; the lesson moved an ask ahead of the plan's order 24 time(s)
-DAVID: Daat (the JEPA) has lived 21135 moment(s), 32668 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.44 over 4; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 26 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.92, the vanilla twin 0.67, over 400 paper(s))
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): crossref:titles 1 / 0.0 / 0.19; openalex:controlled 1 / 0.0 / 0.35; openalex:seed-file 2 / 0.0 / 1.18; the lesson moved an ask ahead of the plan's order 24 time(s)
+DAVID: Daat (the JEPA) has lived 20042 moment(s), 32696 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.48 over 3, papers 0.16 over 3; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 22 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.92, the vanilla twin 0.64, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
-- measured: 51 sentence(s) from 23 source(s), 16 independent group(s): 33 for, 5 against, 13 with no direction; strongest grade: controlled
+- measured: 50 sentence(s) from 22 source(s), 15 independent group(s): 33 for, 5 against, 12 with no direction; strongest grade: controlled
 - said, not measured: 14 sentence(s)
 - BELIEF that the claimed effect is real: 0.33 (start 0.50; 2 independent group(s) for, 2 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on health is real: 0.72 (start 0.50; 1 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
@@ -137,7 +137,7 @@ MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against)
 - In experiments involving temperature change little change in the Y shape was observed between sigma=-0.027 (-13 superhelical turns, 14.9 degrees C) and sigma=-0.021 (-10 superhelical turns, 53.4 degrees C) as evidenced by the root-mean-square radius and the particle-scattering factor P(theta). [uncontrolled | Ailsa M. Campbell et al. 1973, University of Glasgow, funder: Medical Research Council] [https://doi.org/10.1042/bj1330209]
 - Geophysical measurements detect consistent emissions in the 28–30 kHz range and unusual electromagnetic behavior, especially during lunar events. [uncontrolled | Sam Osmanagich 2025] [https://doi.org/10.37871/jbres2106]
 - Additionally, the mean error for water yield was reduced by 43 %, energy efficiency by 66 %, and exergy efficiency by 68 % in the ANFIS-PSO model, demonstrating its superior accuracy. [uncontrolled | effect: by 43 % | Ammar Hamed Elsheikh et al. 2025, Tanta University] [https://doi.org/10.1016/j.seppur.2025.134492]
-  (+7 more in the knowledge base)
+  (+6 more in the knowledge base)
 
 COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - Furthermore, the fifth power of the golden mean could be identified with the maximum of Hardy’s quantum probability of two particles [13] [14], and later it is found again in Suleiman’s scale-free Information Relativity Theory (IRT) as maximum of the matter energy density ( e M ) max indicating a phase transition of cosmic scale [theory | H. H. Otto 2020, Clausthal University of Technology] [https://doi.org/10.4236/jamp.2020.810154]
@@ -156,7 +156,6 @@ KNOWLEDGE BASE: 1312 fact(s) from 740 source(s) kept between runs (0 new this ru
 -- top pages this run --
 1. Pyramid power - Wikipedia -- https://en.wikipedia.org/wiki/Pyramid_power [seed: extra-seed, depth 0, 2 claim(s), 2 verified, guard suspicious]
 2. Pyramid Power (game) - Wikipedia -- https://en.wikipedia.org/wiki/Pyramid_Power_%28game%29 [guided pick from https://en.wikipedia.org/wiki/Pyramid_power, depth 1, 1 claim(s), 1 verified, guard suspicious]
-3. Pyramidology - Wikipedia -- https://en.wikipedia.org/wiki/Pyramidology [guided pick from https://en.wikipedia.org/wiki/Pyramid_power, depth 1, 1 claim(s), 1 verified, guard suspicious]
-4. Pyramid power, people power | NatureClose bannerClose banner -- https://www.nature.com/articles/383218a0?error=cookies_not_supported&code=5c128f59-68b1-4a10-a5b0-f6252a3983de [paper page (an index knows it by title only), depth 0, 0 claim(s), 0 verified, guard suspicious]
+3. Pyramid power, people power | NatureClose bannerClose banner -- https://www.nature.com/articles/383218a0?error=cookies_not_supported&code=1d5eaa92-3e59-4bfb-bb5c-da5eb836406a [paper page (an index knows it by title only), depth 0, 0 claim(s), 0 verified, guard suspicious]
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261221-131446-pyramid-shape-golden-mean-torsion-claims/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261221-143559-pyramid-shape-golden-mean-torsion-claims/journal.jsonl
