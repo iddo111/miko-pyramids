@@ -1,13 +1,13 @@
 QUESTION: pyramid energy practical use building a test pyramid controlled blinded measurement
-run 20261222-040517-pyramid-energy-practical-use-building-a -- 4 page(s) read (budget 80 / 25.0 min), depth 0, 21.4s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 11.886 (verified 4, unverified 5, rejected 3, new domains 2, primary 2, contradictions resolved 0, dead ends 1, fetch fails 0, time -0.21, evidence value 5.0)
-SMART: 2 paper(s) read as their own source (7 more judged off the question, 62 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 8 skipped from memory (off the question: 8, dead road: 0); 4 evidence sentence(s) verified of which 4 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+37 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1315 fact(s) from 736 source(s), 0 new this run; asked the libraries with names learned from the papers: pyramid solar, inverted pyramid; asked the title lists with a name from one measured paper: pyramid basin; 2 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
+run 20261222-040909-pyramid-energy-practical-use-building-a -- 3 page(s) read (budget 80 / 25.0 min), depth 0, 14.1s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD 5.859 (verified 1, unverified 5, rejected 0, new domains 2, primary 1, contradictions resolved 0, dead ends 1, fetch fails 0, time -0.14, evidence value 2.0)
+SMART: 1 paper(s) read as their own source (2 more judged off the question, 64 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 8 skipped from memory (off the question: 8, dead road: 0); 1 evidence sentence(s) verified of which 1 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+37 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1315 fact(s) from 736 source(s), 0 new this run; asked the libraries with names learned from the papers: pyramid solar, inverted pyramid; asked the title lists with a name from one measured paper: pyramid basin; 1 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
 OPENALEX: 0 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): epmc:learned 7 / 3.0 / 0.92; openalex:learned 2 / 0.0 / 0.53; the lesson moved an ask ahead of the plan's order 26 time(s)
-DAVID: Daat (the JEPA) has lived 20734 moment(s), 33838 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.64 over 2, papers 0.41 over 9; Hod turned back from 1 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 45 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.92, the vanilla twin 0.49, over 400 paper(s))
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:learned 3 / 0.0 / 0.53; the lesson moved an ask ahead of the plan's order 26 time(s)
+DAVID: Daat (the JEPA) has lived 20768 moment(s), 33841 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.64 over 2, papers 0.38 over 3; Hod turned back from 1 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 38 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.92, the vanilla twin 0.49, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
-- measured: 103 sentence(s) from 47 source(s), 24 independent group(s): 34 for, 4 against, 65 with no direction; strongest grade: controlled
+- measured: 100 sentence(s) from 46 source(s), 24 independent group(s): 34 for, 4 against, 62 with no direction; strongest grade: controlled
 - said, not measured: 18 sentence(s)
 - BELIEF that the claimed effect is real: 0.92 (start 0.50; 7 independent group(s) for, 2 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on physics is real: 0.78 (start 0.50; 4 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
@@ -153,7 +153,7 @@ MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against)
 - The 4E analysis further revealed a 29.1% reduction in embodied energy and a marked improvement in energy payback time. [uncontrolled | effect: 29.1% reduction | Mohamed Egiza et al. 2026, Kafrelsheikh University] [https://doi.org/10.1016/j.applthermaleng.2025.129649]
 - Three configurations with four, six, and eight absorbers (FAPSS‑4A, FAPSS‑6A, FAPSS‑8A) are evaluated, and the optimal FAPSS‑6A design is further enhanced by external mirrors to amplify incident radiation, an electric fan for vapor extraction, and a silver‑nanoparticle‑enhanced phase change material (Ag‑nano‑PCM) for thermal energy storage. [uncontrolled | Habib Ben Bacha et al. 2026, Prince Sattam Bin Abdulaziz University, funder: Prince Sattam bin Abdulaziz University] [https://doi.org/10.1080/08916152.2026.2666794]
 - After the training period, although no difference was observed for the magnitude of the changes between NPR and WPR, significant group by time interactions indicated benefits with RT compared to CON for reducing body fat (mainly android body fat; -7%) and improving glucose, HDL-C, LDL-C and C-reactive protein (p < 0.05). [controlled | n=20 | p<0.05 | randomised | Leandro Dos Santos et al. 2020, and Exercise Laboratory] [https://doi.org/10.3390/ijerph17176115]
-  (+59 more in the knowledge base)
+  (+56 more in the knowledge base)
 
 COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - Many different theories explain the relationship between the subtle energies and the built form, but the scientific evidence, which proves this, is minimal. [theory | Smruti Raghani et al. 2025, Aligarh Muslim University] [https://doi.org/10.13189/cea.2025.130233]
@@ -165,15 +165,13 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 
 BACKGROUND (true to the page; no experiment in the sentence):
 No sentence I read passed the logic checks -- from the pages, NOT verified:
-- This work investigated the influence of various amendments on a pyramid solar still with rotating cylinders (RCPSS) and rotating corrugated cylinders (RCCPSS). [https://doi.org/10.1371/journal.pone.0330070]
-- The current study investigates the effect of heat sinks in passive pyramid solar still under two water depths (11 and 30 mm) on the hourly yield, accumulated yield, and efficiency of the distiller. [https://doi.org/10.1007/s11356-022-23779-y]
+- The present work introduces formulating a mathematical modeling to predict the thermal performance of pyramid solar distiller (PSD) using the technique of response surface methodology (RSM) to be applied in solar distillers under different environmental parameters and nanoparticle types and concentrations. [https://doi.org/10.1016/j.csite.2022.101984]
 
-KNOWLEDGE BASE: 1315 fact(s) from 736 source(s) kept between runs (0 new this run, 0 written to the file); 62 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 1315 fact(s) from 736 source(s) kept between runs (0 new this run, 0 written to the file); 64 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Experimental investigation of shape-enhanced rotating cylinders with electric heaters and solar panels for augmented pyramid solar still performance -- https://doi.org/10.1371/journal.pone.0330070 [paper (epmc: pyramid solar), depth 0, 7 claim(s), 3 verified, guard suspicious]
-2. Application of heat sinks inside the pyramid solar distiller: experimental study on distiller performance under various operating conditions -- https://doi.org/10.1007/s11356-022-23779-y [paper (epmc: pyramid solar), depth 0, 4 claim(s), 0 verified, guard suspicious]
-3. Pyramid power - Wikipedia -- https://en.wikipedia.org/wiki/Pyramid_power [seed: extra-seed, depth 0, 1 claim(s), 1 verified, guard suspicious]
-4. Great Pyramid of Giza - Wikipedia -- https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
+1. Modeling and optimization of working conditions of pyramid solar still with different nanoparticles using response surface methodology -- https://doi.org/10.1016/j.csite.2022.101984 [paper (openalex: pyramid solar), depth 0, 5 claim(s), 0 verified, guard suspicious]
+2. Pyramid power - Wikipedia -- https://en.wikipedia.org/wiki/Pyramid_power [seed: extra-seed, depth 0, 1 claim(s), 1 verified, guard suspicious]
+3. Great Pyramid of Giza - Wikipedia -- https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261222-040517-pyramid-energy-practical-use-building-a/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261222-040909-pyramid-energy-practical-use-building-a/journal.jsonl
