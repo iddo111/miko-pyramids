@@ -8469,3 +8469,8 @@
 {"arm": "openalex:controlled", "n": 1, "qkey": "golden mean pyramid shape torsion", "sum": 0.0, "t": "2026-12-22 22:56:40"}
 {"arm": "openalex:plain", "n": 1, "qkey": "golden mean pyramid shape torsion", "sum": 0.0, "t": "2026-12-22 22:56:40"}
 {"arm": "openalex:seed-file", "n": 2, "qkey": "golden mean pyramid shape torsion", "sum": 2.3, "t": "2026-12-22 22:56:40"}
+{"arm": "openalex:cites", "n": 7, "qkey": "dna kolisko shape unwinding", "sum": 4.6, "t": "2026-12-22 22:58:18"}
+{"arm": "openalex:no effect", "n": 2, "qkey": "dna kolisko shape unwinding", "sum": 4.0, "t": "2026-12-22 22:58:18"}
+{"arm": "openalex:plain", "n": 1, "qkey": "dna kolisko shape unwinding", "sum": 0.0, "t": "2026-12-22 22:58:18"}
+{"arm": "openalex:seed-file", "n": 2, "qkey": "dna kolisko shape unwinding", "sum": 0.3, "t": "2026-12-22 22:58:18"}
+{"arm": "pubmed:plain", "n": 1, "qkey": "dna kolisko shape unwinding", "sum": 0.0, "t": "2026-12-22 22:58:18"}
