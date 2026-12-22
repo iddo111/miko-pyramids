@@ -62325,3 +62325,5 @@
 {"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-22 14:39:07", "url": "https://doi.org/10.1109/cvpr.2017.660"}
 {"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-22 14:39:10", "url": "https://doi.org/10.1109/cvpr.2019.00770"}
 {"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-22 14:39:12", "url": "https://doi.org/10.1109/cvpr.2019.00154"}
+{"kind": "page", "n_claims": 4, "n_evidence": 2, "n_verified": 4, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-22 14:39:55", "url": "https://en.wikipedia.org/wiki/Alexander_Golod"}
+{"kind": "page", "n_claims": 1, "n_evidence": 1, "n_verified": 1, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-22 14:40:37", "url": "https://en.wikipedia.org/wiki/Pyramid_power"}
