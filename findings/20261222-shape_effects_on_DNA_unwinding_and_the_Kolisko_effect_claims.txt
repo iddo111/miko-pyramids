@@ -1,10 +1,11 @@
+[GUARD] ⚠ injection suspected in https://doi.org/10.3791/68080 (score 0.69: role(+2.0),urgency(+1.0)) - fenced as data
 QUESTION: shape effects on DNA unwinding and the Kolisko effect claims
-run 20261222-070741-shape-effects-on-dna-unwinding-and-the-k -- 8 page(s) read (budget 80 / 25.0 min), depth 0, 45.8s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 7.842 (verified 0, unverified 13, rejected 2, new domains 1, primary 7, contradictions resolved 0, dead ends 5, fetch fails 0, time -0.46)
-SMART: 8 paper(s) read as their own source (0 more judged off the question, 396 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 0, dead road: 1); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+37 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1307 fact(s) from 732 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna origami; asked the title lists with a name from one measured paper: tetrahedral dna
-OPENALEX: 0 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:learned 8 / 0.0 / 0.52; the lesson moved an ask ahead of the plan's order 25 time(s)
-DAVID: Daat (the JEPA) has lived 22383 moment(s), 34043 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): papers 0.28 over 8; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 82 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.93, the vanilla twin 0.49, over 400 paper(s))
+run 20261222-071138-shape-effects-on-dna-unwinding-and-the-k -- 80 page(s) read (budget 80 / 25.0 min), depth 0, 365.0s, stopped by budget [brain=miko logic=True]
+REWARD 239.350 (verified 83, unverified 228, rejected 34, new domains 2, primary 76, contradictions resolved 0, dead ends 8, fetch fails 1, time -3.65, evidence value 29.3)
+SMART: 77 paper(s) read as their own source (1 more judged off the question, 124 recalled from memory), 3 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 0, dead road: 1); 33 evidence sentence(s) verified of which 22 measured; 0 number check(s) recomputed (0 did not fit); 6 ask(s) to the paper indexes (+11 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1307 fact(s) from 732 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna origami; asked the title lists with a name from one measured paper: tetrahedral dna; 16 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
+OPENALEX: 6 ask(s) this run, limit 20, own key yes
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:cites 58 / 23.5 / 0.63; openalex:plain 18 / 5.2 / 0.26; pubmed:plain 5 / 0.6 / 0.85; the lesson moved an ask ahead of the plan's order 6 time(s)
+DAVID: Daat (the JEPA) has lived 22492 moment(s), 34121 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.90 over 3, papers 0.40 over 78; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 74 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.90, the vanilla twin 0.57, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 577 sentence(s) from 385 source(s), 49 independent group(s): 203 for, 49 against, 325 with no direction; strongest grade: replicated
@@ -296,22 +297,31 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
   (+39 more in the knowledge base)
 
 BACKGROUND (true to the page; no experiment in the sentence):
-No sentence I read passed the logic checks -- from the pages, NOT verified:
-- DNA can adopt many structures beyond the Watson-Crick duplex. [https://doi.org/10.1021/jacs.8b10153]
-- Here, we describe the 1.05 Å resolution crystal structure of a DNA oligonucleotide that self-associates to form a non-G-quadruplex fold-back structure. [https://doi.org/10.1021/jacs.8b10153]
-- DNA can form diverse higher-order structures, whose details are greatly dependent on nucleotide sequence. [https://doi.org/10.1038/ncomms6831]
-- Here we show that DNA sequences with GGGAGCG repeats found in the regulatory region of the PLEKHG3 gene are capable of forming tetrahelical DNA structures that are distinct from G-quadruplexes. [https://doi.org/10.1038/ncomms6831]
+Verified (passed the logic checks):
+- To address these challenges, this study developed a tumor-specific, dumbbell-shaped DNA structure (DDS) engineered for precise activation of the cGAS-STING pathway. [https://doi.org/10.1016/j.ijbiomac.2025.148421]
+- In this work we convert an experimentally deduced qualitive model of target interrogation to a linear ODE model and demonstrate that the mismatch tolerance patterns observed in experiments do not need to be caused by differences in energetic penalties of mismatches but rather are emergent effects of the timing and coordination of target DNA unwinding and Cas9 conformational changes. [https://doi.org/10.1101/2021.09.28.462201]
 
-KNOWLEDGE BASE: 1307 fact(s) from 732 source(s) kept between runs (0 new this run, 0 written to the file); 396 paper(s) were already read for this question and were recalled, not read again.
+From the pages, not yet verified:
+- In the Myc:Max bHLH-LZ transcription factor complex, both monomers possess diverse terminal tails that confer an overall net negative charge, stronger in one monomer than the other, a feature proposed to influence DNA binding. [https://doi.org/10.1016/j.jmb.2026.169891]
+- It is thus expected that DB911, but not DB921, should be an effective minor groove binder, but we find that DB921 not only binds in the groove but also has an unusually high binding constant in SPR experiments (2.9 x 10(8) M(-)(1), vs 2.1 x 10(7) M(-)(1) for DB911). [https://doi.org/10.1021/bi051791q]
+- 5hmC both acts as an independent epigenetic mark and promotes replication-dependent DNA demethylation by antagonizing maintenance DNA methylation. [https://doi.org/10.1093/nar/gkag956]
+- CRISPR-Cas9 off-target effects interfere with the ability to accurately perform genetic edits. [https://doi.org/10.1101/2021.09.28.462201]
+
+KNOWLEDGE BASE: 1307 fact(s) from 732 source(s) kept between runs (0 new this run, 0 written to the file); 124 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Crystal Structure of a Tetrameric DNA Fold-Back Quadruplex -- https://doi.org/10.1021/jacs.8b10153 [paper (openalex: dna folding), depth 0, 5 claim(s), 0 verified, guard suspicious]
-2. A tetrahelical DNA fold adopted by tandem repeats of alternating GGG and GCG tracts -- https://doi.org/10.1038/ncomms6831 [paper (openalex: dna folding), depth 0, 5 claim(s), 0 verified, guard suspicious]
-3. Programmable i-motif DNA folding topology for a pH-switched reversible molecular sensing device -- https://doi.org/10.1093/nar/gkx202 [paper (openalex: dna folding), depth 0, 5 claim(s), 0 verified, guard suspicious]
-4. Internal Structure of the Nucleosome: DNA Folding in the Conserved 140-Base-pair Core Particle -- https://doi.org/10.1101/sqb.1978.042.01.009 [paper (openalex: dna folding), depth 0, 0 claim(s), 0 verified, guard suspicious]
-5. DNA packaging in isolated bacterial nucleoids : (chromosomes, DNA tertiary structure, nucleoids, DNA folding, DNA supercoiling, nascent RNA, membrane-DNA) -- https://hdl.handle.net/10355/66584 [paper (openalex: dna folding), depth 0, 0 claim(s), 0 verified, guard suspicious]
-6. Crystal structure of a tetrameric DNA fold-back quadruplex -- https://doi.org/10.2210/pdb6mc4/pdb [paper (openalex: dna folding), depth 0, 0 claim(s), 0 verified, guard suspicious]
-7. Targeting the G‐Triplex Intermediate in G‐Quadruplex DNA Folding for Potential Chemoprevention Applications -- https://doi.org/10.1096/fasebj.2018.32.1_supplement.647.7 [paper (openalex: dna folding), depth 0, 0 claim(s), 0 verified, guard suspicious]
-8. Geometric Formalism for DNA Quadruplex Folding -- https://doi.org/10.1002/chem.200701255 [paper (openalex: dna folding), depth 0, 0 claim(s), 0 verified, guard suspicious]
+1. G-quadruplexes Significantly Stimulate Pif1 Helicase-catalyzed Duplex DNA Unwinding -- https://doi.org/10.1074/jbc.m114.628008 [paper (openalex: shape dna unwinding), depth 0, 6 claim(s), 1 verified, guard suspicious]
+2. DNA Unwinding by Helicases Investigated on the Single Molecule Level -- http://tud.qucosa.de/id/qucosa%3A26170 [paper (openalex: shape dna unwinding), depth 0, 6 claim(s), 3 verified, guard suspicious]
+3. Role of the Bacteriophage T7 and T4 Single-stranded DNA-binding Proteins in the Formation of Joint Molecules and DNA Helicase-catalyzed Polar Branch Migration -- https://doi.org/10.1074/jbc.272.13.8380 [paper (openalex: who cites Kevin D. Raney), depth 0, 6 claim(s), 2 verified, guard suspicious]
+4. Drosophila DNA polymerase theta utilizes both helicase-like and polymerase domains during microhomology-mediated end joining and interstrand crosslink repair -- https://doi.org/10.1371/journal.pgen.1006813 [paper (openalex: who cites Alicia K. Byrd), depth 0, 6 claim(s), 1 verified, guard clean]
+5. Inversions and adaptation to the plant toxin ouabain shape DNA sequence variation within and between chromosomal inversions of Drosophila subobscura -- https://doi.org/10.1038/srep23754 [paper (pubmed: shape dna), depth 0, 5 claim(s), 1 verified, guard suspicious]
+6. Disordered Tails Shape DNA Specificity of Myc:Max via Transient Competition -- https://doi.org/10.1016/j.jmb.2026.169891 [paper (pubmed: shape dna), depth 0, 5 claim(s), 0 verified, guard suspicious]
+7. Genomic sequence context differentially impacts stepwise oxidation by TET enzymes to shape DNA hydroxymethylation landscapes -- https://doi.org/10.1093/nar/gkag956 [paper (pubmed: shape dna), depth 0, 5 claim(s), 0 verified, guard suspicious]
+8. A Motor that Makes Its Own Track: Helicase Unwinding of DNA -- https://doi.org/10.1103/physrevlett.91.258103 [paper (openalex: shape dna unwinding), depth 0, 5 claim(s), 1 verified, guard suspicious]
+9. Radiation-Induced DNA Unwinding Is Influenced by Cell Shape and Trypsin -- https://doi.org/10.2307/3578282 [paper (openalex: shape dna unwinding), depth 0, 5 claim(s), 4 verified, guard suspicious]
+10. Comments on "Radiation-Induced DNA Unwinding Is Influenced by Cell Shape and Trypsin" -- https://doi.org/10.2307/3578344 [paper (openalex: shape dna unwinding), depth 0, 5 claim(s), 2 verified, guard clean]
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261222-070741-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
+-- could not open (1) --
+- https://doi.org/10.1093/nar/gkl369 -- HTTP 403 (paper page (the full text of a paper judged on the question))
+
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261222-071138-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
