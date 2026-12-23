@@ -8836,3 +8836,5 @@
 {"arm": "openalex:review", "n": 3, "qkey": "energy power pyramid", "sum": 1.0, "t": "2026-12-23 19:07:32"}
 {"arm": "openalex:review", "n": 2, "qkey": "blade food plants preservation pyramid razor shape", "sum": 2.0, "t": "2026-12-23 19:09:39"}
 {"arm": "pubmed:plain", "n": 2, "qkey": "blade food plants preservation pyramid razor shape", "sum": 1.0, "t": "2026-12-23 19:09:39"}
+{"arm": "epmc:learned", "n": 2, "qkey": "energy pyramid", "sum": 3.0, "t": "2026-12-23 20:33:24"}
+{"arm": "openalex:learned", "n": 1, "qkey": "energy pyramid", "sum": 0.0, "t": "2026-12-23 20:33:24"}
