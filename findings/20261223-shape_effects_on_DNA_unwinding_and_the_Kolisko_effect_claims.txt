@@ -1,14 +1,14 @@
 QUESTION: shape effects on DNA unwinding and the Kolisko effect claims
-run 20261223-043809-shape-effects-on-dna-unwinding-and-the-k -- 80 page(s) read (budget 80 / 25.0 min), depth 0, 1080.3s, stopped by budget [brain=miko logic=True]
-REWARD 269.497 (verified 89, unverified 213, rejected 28, new domains 1, primary 77, contradictions resolved 0, dead ends 9, fetch fails 2, time -10.80, evidence value 63.8)
-SMART: 78 paper(s) read as their own source (36 more judged off the question, 117 recalled from memory), 2 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 0, dead road: 1); 50 evidence sentence(s) verified of which 24 measured; 0 number check(s) recomputed (0 did not fit); 11 ask(s) to the paper indexes (+10 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1332 fact(s) from 743 source(s), 13 new this run; asked the libraries with names learned from the papers: dna folding, dna origami; asked the title lists with a name from one measured paper: tetrahedral dna; 12 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
-OPENALEX: 11 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:cites 94 / 54.3 / 0.64; openalex:plain 21 / 9.5 / 0.27; pubmed:plain 1 / 0.0 / 0.88; the lesson moved an ask ahead of the plan's order 6 time(s)
-DAVID: Daat (the JEPA) has lived 20602 moment(s), 35679 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.91 over 2, papers 0.48 over 114; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 64 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.90, the vanilla twin 0.57, over 400 paper(s))
+run 20261223-051745-shape-effects-on-dna-unwinding-and-the-k -- 80 page(s) read (budget 80 / 25.0 min), depth 0, 920.9s, stopped by budget [brain=miko logic=True]
+REWARD 243.391 (verified 68, unverified 198, rejected 32, new domains 2, primary 76, contradictions resolved 0, dead ends 12, fetch fails 1, time -9.21, evidence value 64.3)
+SMART: 77 paper(s) read as their own source (0 more judged off the question, 135 recalled from memory), 3 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 0, dead road: 1); 57 evidence sentence(s) verified of which 46 measured; 0 number check(s) recomputed (0 did not fit); 19 ask(s) to the paper indexes (+11 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1333 fact(s) from 744 source(s), 1 new this run; asked the libraries with names learned from the papers: dna folding, dna origami; asked the title lists with a name from one measured paper: tetrahedral dna; 29 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
+OPENALEX: 19 ask(s) this run, limit 20, own key yes
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:cites 48 / 39.1 / 0.64; openalex:plain 32 / 25.2 / 0.27; the lesson moved an ask ahead of the plan's order 6 time(s)
+DAVID: Daat (the JEPA) has lived 20713 moment(s), 35759 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.75 over 3, papers 0.42 over 77; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 51 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.86, the vanilla twin 0.57, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 592 sentence(s) from 397 source(s), 51 independent group(s): 209 for, 53 against, 330 with no direction; strongest grade: replicated
-- said, not measured: 289 sentence(s)
+- said, not measured: 290 sentence(s)
 - BELIEF that the claimed effect is real: 1.00 (start 0.50; 27 independent group(s) for, 11 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on physics is real: 0.07 (start 0.50; 4 independent group(s) for, 5 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on health is real: 0.30 (start 0.50; 5 independent group(s) for, 3 against; hand-set weights, a rule of thumb, not a meta-analysis)
@@ -66,7 +66,7 @@ S1 מימרא: Ye Eun Rebecca Jeong et al. 1974-2026 (110 sources) [replicated |
    => מסקנא (an effect on physics stands)
 S2 מימרא: Jun Xi et al. 2001-2024 (20 sources) [replicated | says there is none | on physics]
    - Functional assays of leading- and lagging-strand synthesis on an active replication fork show that the absence of gp59 has no effect on the coupling of leading- and lagging-strand synthesis or on the size of the Okazaki DNA fragments. [replicated | against the claim | Jun Xi et al. 2005, Pennsylvania State University, funder: National Institute of General Medical Sciences] [https://doi.org/10.1021/bi047296w]
-   - Specifically, dnaB:mut strains present with increased mutational frequencies without significantly inducing SOS, consistent with leaving single-strand gaps in the genome during replication that are subsequently filled with lower fidelity. [replicated | not significant | against the claim | Megan S. Behrmann et al. 2021, Baylor University, funder: National Science Foundation] [https://doi.org/10.1371/journal.pgen.1009886] (new this run)
+   - Specifically, dnaB:mut strains present with increased mutational frequencies without significantly inducing SOS, consistent with leaving single-strand gaps in the genome during replication that are subsequently filled with lower fidelity. [replicated | not significant | against the claim | Megan S. Behrmann et al. 2021, Baylor University, funder: National Science Foundation] [https://doi.org/10.1371/journal.pgen.1009886]
    - They were not observed in control experiments where the ectopic ssb-SPA was replaced with a wild type ssb allele (lane 2). [controlled | against the claim | Audrey Costes et al. 2010, Centre National de la Recherche Scientifique, funder: Agence Nationale de la Recherche] [https://doi.org/10.1371/journal.pgen.1001238]
      (+18 more sentence(s) of this side in the knowledge base)
    קושיא: S5 Tracy M. Bryan 2019 measured the opposite [replicated]: “The ability of PrimPol to bypass replicative lesions is not limited to G-quadruplexes; it also counteracts epigenetic instability caused by replication across…”
@@ -100,9 +100,9 @@ S2 מימרא: Jun Xi et al. 2001-2024 (20 sources) [replicated | says there is 
    תניא נמי הכי: S9 Anna Margareta Carnerup et al. 2005-2011 (2 sources) [controlled]; S13 Jac A. Nickoloff et al. 2020 [controlled]; S21 Melissa E. Hays et al. 2007-2008 (2 sources) [uncontrolled]
    => תיקו (open: S5 measured the opposite; S7 measured the opposite)
 S3 מימרא: Marta A. Garbacz et al. 2010-2025 (8 sources) [replicated | says there is an effect | on health]
-   - The analysis of the mutation rates in the dpb2-100 mutant indicated an increased participation of the error-prone DNA polymerase zeta in replication. [replicated | supports the claim | Marta A. Garbacz et al. 2015, Institute of Biochemistry and Biophysics, Polish Academy of Sciences, funder: European Commission] [https://doi.org/10.1016/j.dnarep.2015.02.007] (new this run)
-   - In vivo, we observed increased rates of L612M Pol δ-specific mutations during replication of the leading DNA strand in psf1-1 cells. [replicated | supports the claim | Michał Dmowski et al. 2022, Institute of Biochemistry and Biophysics, Polish Academy of Sciences, funder: Cancerfonden] [https://doi.org/10.1016/j.dnarep.2022.103272] (new this run)
-   - Using a temperature-sensitive dpb2-100 mutant previously isolated in our laboratory, and a genetic system which takes advantage of a distinct mutational signature of the Pol δ-L612M variant which allows detection of the involvement of Pol… [replicated | significant | supports the claim | Michał Dmowski et al. 2023, Institute of Biochemistry and Biophysics, Polish Academy of Sciences, funder: Cancerfonden] [https://doi.org/10.1016/j.dnarep.2023.103541] (new this run)
+   - The analysis of the mutation rates in the dpb2-100 mutant indicated an increased participation of the error-prone DNA polymerase zeta in replication. [replicated | supports the claim | Marta A. Garbacz et al. 2015, Institute of Biochemistry and Biophysics, Polish Academy of Sciences, funder: European Commission] [https://doi.org/10.1016/j.dnarep.2015.02.007]
+   - In vivo, we observed increased rates of L612M Pol δ-specific mutations during replication of the leading DNA strand in psf1-1 cells. [replicated | supports the claim | Michał Dmowski et al. 2022, Institute of Biochemistry and Biophysics, Polish Academy of Sciences, funder: Cancerfonden] [https://doi.org/10.1016/j.dnarep.2022.103272]
+   - Using a temperature-sensitive dpb2-100 mutant previously isolated in our laboratory, and a genetic system which takes advantage of a distinct mutational signature of the Pol δ-L612M variant which allows detection of the involvement of Pol… [replicated | significant | supports the claim | Michał Dmowski et al. 2023, Institute of Biochemistry and Biophysics, Polish Academy of Sciences, funder: Cancerfonden] [https://doi.org/10.1016/j.dnarep.2023.103541]
      (+6 more sentence(s) of this side in the knowledge base)
    קושיא: no placebo or sham: expectation alone may give this result
    קושיא: S4 Katie N. Myers et al. 2009-2012 (2 sources) measured the opposite [replicated]: “Furthermore, early events occurring after the disruption of DNA replication (accumulation of RPA foci and RPA34 hyperphosphorylation) in ATR- or Chk1-depleted…”
@@ -295,36 +295,29 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
   (+39 more in the knowledge base)
 
 BACKGROUND (true to the page; no experiment in the sentence):
-Verified (passed the logic checks):
-- Our structural data also improve our understanding of the molecular mechanisms that regulate DNA unwinding by Superfamily 1A (SF1A) helicases. [https://doi.org/10.1371/journal.pone.0077364]
-- The pre-sensor 1 (PS1) hairpin is found in ring-shaped helicases of the AAA+ family (ATPases associated with a variety of cellular activities) of proteins and is implicated in DNA translocation during DNA unwinding of archaeal mini-chromosome maintenance (MCM) and superfamily 3 viral replicative helicases. [https://doi.org/10.1371/journal.pone.0082177]
-- Fluorescein mercuric acetate causes the unwinding of DNA and binds to the separated bases. [https://doi.org/10.1002/bip.1980.360190505]
-- The type IB enzyme from variola virus (vTopo) has proven to be useful in addressing mechanistic questions about topoisomerase function because it forms a reversible 3'-phosphotyrosyl adduct with the DNA backbone at a specific target sequence (5'-CCCTT-3') from which DNA unwinding can proceed. [https://doi.org/10.1021/bi500571q]
+No sentence I read passed the logic checks -- from the pages, NOT verified:
+- Rh(phen)_2phi^(3+) and Rh(phi)_2bpy^(3+) (phi = 9,10-phenanthrenequinone diimine, phen = 1, 10-phenanthroline, bpy = 2,2’-bipyridyl) bind double helical DNA avidly (K ≥ 10^7 M^(-1)) by intercalation and with photoactivation promote strand cleavage. [https://doi.org/10.1021/ja00033a003]
+- Rh(phen)_2phi^(3+) and Rh(phi)_2bpy^(3+) unwind double helical DNA by 21° and 18°, respectively, per bound complex. [https://doi.org/10.1021/ja00033a003]
+- Previous studies suggested that EtBr lengthens and unwinds double-stranded DNA (dsDNA). [https://doi.org/10.1093/nar/gkm529]
+- After the addition and removal of EtBr, the bead revolved in opposite directions that corresponded to the unwinding and rewinding of a dsDNA, respectively. [https://doi.org/10.1093/nar/gkm529]
+- It has been shown previously that supercoiled [unk]X174 bacteriophage intracellular DNA (mol.wt. [https://doi.org/10.1042/bj1330209]
+- 3.2x10(6)) with superhelix density, sigma=-0.025 (-12 superhelical turns) at 25 degrees C is best represented as a Y shape. [https://doi.org/10.1042/bj1330209]
 
-From the pages, not yet verified:
-- All cellular single-stranded (ss) DNA is rapidly bound and stabilized by single stranded DNA-binding proteins (SSBs). [https://doi.org/10.1093/nar/gkq067]
-- Replication protein A, the main eukaryotic SSB, is able to unwind double-stranded (ds) DNA by binding and stabilizing transiently forming bubbles of ssDNA. [https://doi.org/10.1093/nar/gkq067]
-- Our biochemical data reveal that drUvrD is a DNA-stimulated ATPase, can translocate along ssDNA in the 3'-5' direction and shows ATP-dependent 3'-5', and surprisingly also, 5'-3' helicase activity. [https://doi.org/10.1371/journal.pone.0077364]
-- This unwinding process can be followed by measuring absorption changes of this reagent. [https://doi.org/10.1002/bip.1980.360190505]
-- Type IB topoisomerases unwind positive and negative DNA supercoils and play a key role in removing supercoils that would otherwise accumulate at replication and transcription forks. [https://doi.org/10.1021/bi500571q]
-- Both enantiomers cause a reversible unwinding by the formation of noncovalent intercalative complexes. [https://doi.org/10.1093/nar/20.23.6167]
-
-KNOWLEDGE BASE: 1332 fact(s) from 743 source(s) kept between runs (13 new this run, 13 written to the file); 117 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 1333 fact(s) from 744 source(s) kept between runs (1 new this run, 1 written to the file); 135 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. The DNA unwinding reaction catalyzed by Rep protein is facilitated by an RHSP - DNA interaction -- https://doi.org/10.1093/nar/19.14.3943 [paper (openalex: shape dna unwinding), depth 0, 6 claim(s), 4 verified, guard suspicious]
-2. Bacterial DnaB helicase interacts with the excluded strand to regulate unwinding -- https://doi.org/10.1074/jbc.m117.814178 [paper (openalex: who cites Hao Huang), depth 0, 6 claim(s), 5 verified, guard suspicious]
-3. Targeted chromosomal Escherichia coli:dnaB exterior surface residues regulate DNA helicase behavior to maintain genomic stability and organismal fitness -- https://doi.org/10.1371/journal.pgen.1009886 [paper (openalex: who cites Hao Huang), depth 0, 6 claim(s), 3 verified, guard suspicious]
-4. Control of Hexamerization, Assembly, and Excluded Strand Specificity for the Sulfolobus solfataricus MCM Helicase -- https://doi.org/10.1021/acs.biochem.8b00766 [paper (openalex: who cites Sean M. Carney), depth 0, 6 claim(s), 5 verified, guard suspicious]
-5. Atomic Force Microscopy Investigation of the Interactions between the MCM Helicase and DNA -- https://doi.org/10.3390/ma14030687 [paper (openalex: who cites Brian W. Graham), depth 0, 6 claim(s), 0 verified, guard suspicious]
-6. Characterization of the Global Transcriptional Responses to Different Types of DNA Damage and Disruption of Replication in Bacillus subtilis -- https://doi.org/10.1128/jb.00342-06 [paper (openalex: who cites Emmanuelle Le Chatelier), depth 0, 6 claim(s), 3 verified, guard suspicious]
-7. Functional interplay of DnaE polymerase, DnaG primase and DnaC helicase within a ternary complex, and primase to polymerase hand-off during lagging strand DNA replication in Bacillus subtilis -- https://doi.org/10.1093/nar/gkt207 [paper (openalex: who cites Emmanuelle Le Chatelier), depth 0, 6 claim(s), 2 verified, guard suspicious]
-8. Fidelity consequences of the impaired interaction between DNA polymerase epsilon and the GINS complex -- https://doi.org/10.1016/j.dnarep.2015.02.007 [paper (openalex: who cites Olivier Rannou), depth 0, 6 claim(s), 2 verified, guard suspicious]
-9. Torsional regulation of hRPA-induced unwinding of double-stranded DNA -- https://doi.org/10.1093/nar/gkq067 [paper (openalex: shape dna unwinding), depth 0, 5 claim(s), 1 verified, guard suspicious]
-10. Structural and Mechanistic Insight into DNA Unwinding by Deinococcus radiodurans UvrD -- https://doi.org/10.1371/journal.pone.0077364 [paper (openalex: shape dna unwinding), depth 0, 5 claim(s), 1 verified, guard clean]
+1. Linear interaction between replication and transcription shapes DNA break dynamics at recurrent DNA break Clusters | Nature CommunicationsClose bannerClose banner -- https://www.nature.com/articles/s41467-024-47934-w?error=cookies_not_supported&code=20871852-00dd-43a8-beea-38ba4acbe31d [paper page (the full text of a paper judged on the question), depth 0, 8 claim(s), 7 verified, guard suspicious]
+2. DNA Condensation by Polyamines: A Laser Light Scattering Study of Structural Effects -- https://doi.org/10.1021/bi010993t [paper (openalex: who cites Patricia G. Arscott), depth 0, 7 claim(s), 4 verified, guard suspicious]
+3. Light-scattering studies on supercoil unwinding -- https://doi.org/10.1042/bj1330209 [paper (openalex: shape dna unwinding), depth 0, 6 claim(s), 3 verified, guard suspicious]
+4. Condensation of DNA by trivalent cations. 1. Effects of DNA length and topology on the size and shape of condensed particles -- https://doi.org/10.1002/bip.360300514 [paper (openalex: shape dna), depth 0, 6 claim(s), 2 verified, guard suspicious]
+5. New Insights into Chitosan−DNA Interactions Using Isothermal Titration Microcalorimetry -- https://doi.org/10.1021/bm900097s [paper (openalex: who cites Signe Danielsen), depth 0, 6 claim(s), 1 verified, guard clean]
+6. Enhanced Gene Delivery Mediated by Low Molecular Weight Chitosan/DNA Complexes: Effect of pH and Serum | Molecular Biotechnology | Springer Nature Link -- https://link.springer.com/article/10.1007/s12033-010-9286-1?error=cookies_not_supported&code=b1942ab2-7550-4789-b0f7-7aaad95bcaad [paper page (the full text of a paper judged on the question), depth 0, 6 claim(s), 4 verified, guard suspicious]
+7. Lactosylated Chitosan for DNA Delivery into Hepatocytes: The Effect of Lactosylation on the Physicochemical Properties and Intracellular Trafficking of pDNA/Chitosan Complexes -- https://doi.org/10.1021/bc050228h [paper (openalex: who cites Roxana Golan), depth 0, 6 claim(s), 1 verified, guard suspicious]
+8. Controlling Nuclease Degradation of Wireframe DNA Origami with Minor Groove Binders -- https://doi.org/10.1021/acsnano.1c11575 [paper (openalex: who cites Yasaman Ahmadi), depth 0, 6 claim(s), 1 verified, guard suspicious]
+9. DNA photocleavage by phenanthrenequinone diimine complexes of rhodium(III): shape-selective recognition and reaction -- https://doi.org/10.1021/ja00033a003 [paper (openalex: shape dna unwinding), depth 0, 5 claim(s), 0 verified, guard suspicious]
+10. Direct observation of the reversible unwinding of a single DNA molecule caused by the intercalation of ethidium bromide -- https://doi.org/10.1093/nar/gkm529 [paper (openalex: shape dna unwinding), depth 0, 5 claim(s), 0 verified, guard suspicious]
 
--- could not open (2) --
-- https://doi.org/10.1093/nar/20.23.6167 -- HTTP 403 (paper page (the full text of a paper judged on the question))
-- https://doi.org/10.1128/jvi.01330-18 -- HTTP 403 (paper page (the full text of a paper judged on the question))
+-- could not open (1) --
+- https://doi.org/10.1080/17458080.2011.602120 -- HTTP 403 (paper page (the full text of a paper judged on the question))
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261223-043809-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261223-051745-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
