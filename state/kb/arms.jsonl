@@ -8612,3 +8612,6 @@
 {"arm": "openalex:controlled", "n": 26, "qkey": "dna kolisko shape unwinding", "sum": 11.1, "t": "2026-12-23 07:31:44"}
 {"arm": "openalex:no effect", "n": 15, "qkey": "dna kolisko shape unwinding", "sum": 10.3, "t": "2026-12-23 07:31:44"}
 {"arm": "openalex:replication", "n": 5, "qkey": "dna kolisko shape unwinding", "sum": 0.0, "t": "2026-12-23 07:31:44"}
+{"arm": "epmc:plain", "n": 1, "qkey": "energy power pyramid", "sum": 0.0, "t": "2026-12-23 08:29:06"}
+{"arm": "openalex:no effect", "n": 1, "qkey": "energy power pyramid", "sum": 0.0, "t": "2026-12-23 08:29:06"}
+{"arm": "openalex:plain", "n": 7, "qkey": "energy power pyramid", "sum": 1.0, "t": "2026-12-23 08:29:06"}
