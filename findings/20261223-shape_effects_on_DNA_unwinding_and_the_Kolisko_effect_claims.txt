@@ -1,30 +1,31 @@
+[GUARD] ⚠ injection suspected in https://www.nature.com/articles/s41598-021-81178-8?error=cookies_not_supported&code=935b20c8-8e8e-4bd1-a374-ce3e7aec1e84 (score 0.92: role(+2.0),exfil(+2.0),register shift 2.6 bits/char above the text's own average) - fenced as data
 QUESTION: shape effects on DNA unwinding and the Kolisko effect claims
-run 20261223-104615-shape-effects-on-dna-unwinding-and-the-k -- 33 page(s) read (budget 80 / 25.0 min), depth 0, 240.7s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 91.593 (verified 18, unverified 95, rejected 8, new domains 1, primary 33, contradictions resolved 0, dead ends 5, fetch fails 0, time -2.41, evidence value 18.9)
-SMART: 33 paper(s) read as their own source (0 more judged off the question, 398 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 0, dead road: 1); 16 evidence sentence(s) verified of which 13 measured; 0 number check(s) recomputed (0 did not fit); 9 ask(s) to the paper indexes (+37 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1335 fact(s) from 745 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna origami; asked the title lists with a name from one measured paper: tetrahedral dna; 31 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
-OPENALEX: 9 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:cites 26 / 16.6 / 0.64; openalex:no effect 1 / 2.0 / 0.25; openalex:controlled 4 / 0.3 / 0.36; epmc:plain 1 / 0.0 / 0.20; openalex:blind 1 / 0.0 / 0.22; the lesson moved an ask ahead of the plan's order 27 time(s)
-DAVID: Daat (the JEPA) has lived 20540 moment(s), 36235 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): papers 0.30 over 33; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 229 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.87, the vanilla twin 0.52, over 400 paper(s))
+run 20261223-111907-shape-effects-on-dna-unwinding-and-the-k -- 80 page(s) read (budget 80 / 25.0 min), depth 0, 1037.0s, stopped by budget [brain=miko logic=True]
+REWARD 230.130 (verified 67, unverified 221, rejected 23, new domains 2, primary 77, contradictions resolved 0, dead ends 9, fetch fails 1, time -10.37, evidence value 41.1)
+SMART: 77 paper(s) read as their own source (19 more judged off the question, 315 recalled from memory), 3 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 0, dead road: 1); 43 evidence sentence(s) verified of which 36 measured; 0 number check(s) recomputed (0 did not fit); 11 ask(s) to the paper indexes (+25 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1357 fact(s) from 759 source(s), 18 new this run; asked the libraries with names learned from the papers: dna folding, dna origami; asked the title lists with a name from one measured paper: tetrahedral dna; 11 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
+OPENALEX: 11 ask(s) this run, limit 20, own key yes
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:cites 70 / 24.5 / 0.63; openalex:measurement 28 / 16.6 / 0.23; openalex:blind 1 / 0.0 / 0.22; the lesson moved an ask ahead of the plan's order 18 time(s)
+DAVID: Daat (the JEPA) has lived 20732 moment(s), 36388 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.69 over 3, papers 0.55 over 96; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 178 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.85, the vanilla twin 0.50, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
-- measured: 593 sentence(s) from 398 source(s), 51 independent group(s): 209 for, 53 against, 331 with no direction; strongest grade: replicated
-- said, not measured: 291 sentence(s)
-- BELIEF that the claimed effect is real: 1.00 (start 0.50; 27 independent group(s) for, 11 against; hand-set weights, a rule of thumb, not a meta-analysis)
+- measured: 607 sentence(s) from 407 source(s), 52 independent group(s): 215 for, 55 against, 337 with no direction; strongest grade: replicated
+- said, not measured: 295 sentence(s)
+- BELIEF that the claimed effect is real: 1.00 (start 0.50; 29 independent group(s) for, 12 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on physics is real: 0.07 (start 0.50; 4 independent group(s) for, 5 against; hand-set weights, a rule of thumb, not a meta-analysis)
-- BELIEF that the claimed effect on health is real: 0.30 (start 0.50; 5 independent group(s) for, 3 against; hand-set weights, a rule of thumb, not a meta-analysis)
+- BELIEF that the claimed effect on health is real: 0.39 (start 0.50; 6 independent group(s) for, 3 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on preservation is real: 0.75 (start 0.50; 2 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on enzyme is real: 0.69 (start 0.50; 2 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on growth is real: 0.60 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
-- replication (for): 40 independent groups measured it: Tracy M. Bryan; Olga Nováková; William C. Drosopoulos; Ye Eun Rebecca Jeong
-- replication (for, on physics): 15 independent groups measured it: Leo Sala; Soumya Chandrasekhar; David Grantz; Tamer El-Sayed
-- replication (for, on health): 7 independent groups measured it: Ikenna R. Obi; Patrick Joseph Grohar; Joost P.M. Melis; Philip Nelson
+- replication (for): 42 independent groups measured it: Tracy M. Bryan; Olga Nováková; William C. Drosopoulos; Ye Eun Rebecca Jeong
+- replication (for, on physics): 16 independent groups measured it: Leo Sala; Soumya Chandrasekhar; Michael Keller; David Grantz
+- replication (for, on health): 8 independent groups measured it: Ikenna R. Obi; Kenneth A. Marx; Patrick Joseph Grohar; Joost P.M. Melis
 - replication (for, on enzyme): 4 independent groups measured it: Martin Bartas; Bindu Nanduri; Libing Zhang; Mark Simon Dillingham
 - replication (for, on preservation): 4 independent groups measured it: Henry J. Kriegstein; Nina Vesel; Khondakar Sayef Ahammed; Cui Feng
 - replication (for, on biosensor): 2 independent groups measured it: Jana Blaškovičová; Jiaoli Wang
 - replication (for, on water): 2 independent groups measured it: Surendra Nimesh; Qingxiang Wang
 - replication (for, on growth): one source only (Carlos M Morales-Vázquez): not replicated
 - replication (for, on sharpness): one source only (Douwe Jan Bonthuis): not replicated
-- replication (against): 17 independent groups measured it: Min Jing Zheng; Gábor M. Harami; Anna Margareta Carnerup; Rubén Torres
+- replication (against): 19 independent groups measured it: Min Jing Zheng; Gábor M. Harami; Anna Margareta Carnerup; Roland Marquet
 - replication (against, on physics): 10 independent groups measured it: Megan S. Behrmann; Jac A. Nickoloff; Kaitlin M. Pugliese; Pei Lian Ma
 - replication (against, on preservation): 4 independent groups measured it: Jun Xi; Audrey Costes; Peter E. Burby; Jaime Andrés Garcia-Diosa
 - replication (against, on health): 3 independent groups measured it: Katie N. Myers; Klaus Weißhart; Kate M. Sleeth
@@ -34,11 +35,11 @@ EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote
 - contradiction: Michał Dmowski (2023) [replicated, for] against Joëlle A. Desmarais (2012) [replicated, against]
 
 SUGYA (every claim, who says it, what is asked against it, what stands)
-S1 מימרא: Ye Eun Rebecca Jeong et al. 1974-2026 (110 sources) [replicated | says there is an effect | on physics]
+S1 מימרא: Ye Eun Rebecca Jeong et al. 1974-2026 (112 sources) [replicated | says there is an effect | on physics]
    - Overall, this work uncovers the significant effect of bulky moiety size and linker type, as well as the lesser impact of aryl group shape, on adducted DNA structure, which suggests differential replication and repair outcomes, and thereby represents an important step toward rationalizing connections between the structure and biological consequences of diverse DNA adducts. [replicated | significant | supports the claim | hedged | Ye Eun Rebecca Jeong et al. 2023, University of Lethbridge, funder: University of Lethbridge] [https://doi.org/10.1021/acs.jpcb.3c04864]
    - The observation that unwinding rates are reduced when CMG uncouples from the leading-strand synthesis26,27 indicates that pol ε increases replication fork rates. [replicated | supports the claim | Hazal B Kose et al. 2020, Single Molecule Imaging of Genome Duplication and Maintenance Laboratory, funder: Wellcome Trust] [https://doi.org/10.1038/s41467-020-17443-7]
    - Moreover, replication track analysis of individual, stretched DNA fibers showed that WRN depletion significantly reduced the speed at which replication forks elongated in vivo after MMS or HU treatment. [replicated | significant | supports the claim | Julia M. Sidorova et al. 2008, University of Washington, funder: U.S. Public Health Service] [https://doi.org/10.4161/cc.7.6.5566]
-     (+135 more sentence(s) of this side in the knowledge base)
+     (+138 more sentence(s) of this side in the knowledge base)
    קושיא: no blank run without the object: the instrument alone may show it
      תירוץ: its source names one: “Expression of both markers fell to baseline in operators after 24 hours (P<0.003 for both).”
    קושיא (בנין אב): a source gives an ordinary cause for this kind of result (temperature): “In addition, due to the strong hole acceptor ability of MBI, the pyroelectric effect of CdS-2MBI nanocomposites is enhanced, which generates highly pyroelectro…”
@@ -56,19 +57,20 @@ S1 מימרא: Ye Eun Rebecca Jeong et al. 1974-2026 (110 sources) [replicated |
    קושיא: S32 Cyril M. Sanders 2010 measured the opposite [uncontrolled]: “G4 DNA unwinding, but not binding, required an extended (&gt;10 nucleotide) 5′ ssDNA tail, and in competition assays, G4 DNA was an ineffective suppressor of h…”
    קושיא: S34 Dmytro Gryn et al. 2021 measured the opposite [uncontrolled]: “Three important features fixed: the shape of fluorescence and phosphorescence spectra of the DNA do not change in presence of Ni, but their intensity depends o…”
    קושיא: S38 Hiroshi Hiasa et al. 1994 measured the opposite [uncontrolled]: “A similar effect could not be observed in the oriC system, because the addition of salt inhibited DNA synthesis.”
-   קושיא: S44 Kaitlin M. Pugliese et al. 2015 measured the opposite [uncontrolled]: “Accordingly, the average rates of dNTP analog incorporation were largely determined by durations with no change in current defined by τopen, which includes mol…”
-   קושיא: S46 Kevin C. Morey et al. 2024 measured the opposite [uncontrolled]: “These blind spots result from gaps in reference sequence libraries, issues with taxonomic resolution, inefficient binding of universal primers to the DNA of ce…”
-   קושיא: S49 Nandanuri M. S. Reddy et al. 1992 measured the opposite [uncontrolled]: “Their data indicate that: (a) trypsin did not influence cell killing by ionizing radiation (i.e., the radiation sensitivity of round cells in spheroids with an…”
-   קושיא: S52 Pauline Lascaux et al. 2024 measured the opposite [uncontrolled]: “Although autophagy helps maintain genome stability, there is no evidence of its direct role in the repair of DNA lesions.”
+   קושיא: S45 Kaitlin M. Pugliese et al. 2015 measured the opposite [uncontrolled]: “Accordingly, the average rates of dNTP analog incorporation were largely determined by durations with no change in current defined by τopen, which includes mol…”
+   קושיא: S48 Kevin C. Morey et al. 2024 measured the opposite [uncontrolled]: “These blind spots result from gaps in reference sequence libraries, issues with taxonomic resolution, inefficient binding of universal primers to the DNA of ce…”
+   קושיא: S51 Nandanuri M. S. Reddy et al. 1992 measured the opposite [uncontrolled]: “Their data indicate that: (a) trypsin did not influence cell killing by ionizing radiation (i.e., the radiation sensitivity of round cells in spheroids with an…”
+   קושיא: S54 Pauline Lascaux et al. 2024 measured the opposite [uncontrolled]: “Although autophagy helps maintain genome stability, there is no evidence of its direct role in the repair of DNA lesions.”
+   קושיא: S59 Roland Marquet et al. 1988 measured the opposite [uncontrolled]: “No influence of spermine on the orientation mechanism of this polynucleotide was detected for Sp/P values ranging from zero to 0.35.”
    קושיות קלות: not named: blinding (expectation), random assignment, natural course / regression to the mean, same preparation of every sample, a control sample away from the object, blind analysis
-   תניא נמי הכי: S8 David Löf et al. 2004-2025 (10 sources) [controlled]; S10 Fikri Emrah Alemdaroglu et al. 2008-2026 (2 sources) [controlled]; S53 Peggy L. Olive et al. 1992 [uncontrolled]
+   תניא נמי הכי: S8 David Löf et al. 2004-2025 (10 sources) [controlled]; S10 Fikri Emrah Alemdaroglu et al. 2008-2026 (2 sources) [controlled]; S55 Peggy L. Olive et al. 1992 [uncontrolled]
    כלל ופרט: the claim is general; what was measured is physics only
    => מסקנא (an effect on physics stands)
-S2 מימרא: Jun Xi et al. 2001-2024 (21 sources) [replicated | says there is none | on physics]
+S2 מימרא: Jun Xi et al. 1992-2024 (22 sources) [replicated | says there is none | on physics]
    - Functional assays of leading- and lagging-strand synthesis on an active replication fork show that the absence of gp59 has no effect on the coupling of leading- and lagging-strand synthesis or on the size of the Okazaki DNA fragments. [replicated | against the claim | Jun Xi et al. 2005, Pennsylvania State University, funder: National Institute of General Medical Sciences] [https://doi.org/10.1021/bi047296w]
    - Specifically, dnaB:mut strains present with increased mutational frequencies without significantly inducing SOS, consistent with leaving single-strand gaps in the genome during replication that are subsequently filled with lower fidelity. [replicated | not significant | against the claim | Megan S. Behrmann et al. 2021, Baylor University, funder: National Science Foundation] [https://doi.org/10.1371/journal.pgen.1009886]
    - They were not observed in control experiments where the ectopic ssb-SPA was replaced with a wild type ssb allele (lane 2). [controlled | against the claim | Audrey Costes et al. 2010, Centre National de la Recherche Scientifique, funder: Agence Nationale de la Recherche] [https://doi.org/10.1371/journal.pgen.1001238]
-     (+19 more sentence(s) of this side in the knowledge base)
+     (+20 more sentence(s) of this side in the knowledge base)
    קושיא: S5 Tracy M. Bryan 2019 measured the opposite [replicated]: “The ability of PrimPol to bypass replicative lesions is not limited to G-quadruplexes; it also counteracts epigenetic instability caused by replication across…”
    קושיא: S7 Olga Nováková et al. 2010 measured the opposite [replicated]: “Moreover, affinity of replication protein A to the DNA duplex containing adduct of 1 was pronouncedly lower than to the adduct of 2.”
    קושיא: S8 David Löf et al. 2004-2025 (10 sources) measured the opposite [controlled]: “With help of these two methods we present a model explaining the reason for the observed decrease in the scattering intensity accompanying DNA ejection from ph…”
@@ -84,19 +86,22 @@ S2 מימרא: Jun Xi et al. 2001-2024 (21 sources) [replicated | says there is 
    קושיא: S35 Fernanda Raiqueo et al. 2025 measured the opposite [uncontrolled]: “RESULTS: We found that sequence changes at these positions deeply affect binding strength, particularly dwell time, and the ability to hinder ISW1a's sliding a…”
    קושיא: S36 Francesca Ferrero et al. 2026 measured the opposite [uncontrolled]: “By employing nested logistic regression models to compare shape-augmented predictions against the state-of-the-art sequence-based tool (3plex), we demonstrate…”
    קושיא: S37 Hiromu Akai et al. 2024 measured the opposite [uncontrolled]: “Moreover, analysis results of the open/close signals at each ATP concentration showed a linearly increased close probability (37.0 ± 28.2, 45.0 ± 10.5, and 68.…”
-   קושיא: S39 Ichiro Fujihara et al. 2022 measured the opposite [uncontrolled]: “Recent evidence indicated that the significant fidelity difference existed between the leading and lagging-strand.”
-   קושיא: S40 Janet E. Yancey-Wrona et al. 1991 measured the opposite [uncontrolled]: “RHSP was shown to increase the rate as well as the extent of the unwinding reaction catalyzed by Rep protein.”
-   קושיא: S42 Jeff M. Zimmerman et al. 2003 measured the opposite [uncontrolled]: “X-ray structures of three different E2 DNA binding sites revealed differences in intrinsic curvature.”
-   קושיא: S48 Mayu Hashimoto et al. 2006 measured the opposite [uncontrolled]: “Inhibitor of endocytosis such as bafilomycin A1 and nocodazole significantly reduced the transfection efficiency of the pDNA/lac-chitosan complex.”
-   קושיא: S51 Paul J. Hagerman 1981 measured the opposite [uncontrolled]: “For ionic strengths significantly lower than 1 mM, electrostatic contributions to the stiffness of DNA become significant.”
-   קושיא: S53 Peggy L. Olive et al. 1992 measured the opposite [uncontrolled]: “Our studies over the last 20 or so years have repeatedly shown an absence of trypsin effects on V79 cell clonogenicity after irradiation.”
-   קושיא: S56 Rani Zananiri et al. 2019 measured the opposite [uncontrolled]: “We show that RecBCD and its subunits are able to generate forces up to 25–40 pN without a significant effect on their velocity.”
-   קושיא: S57 S.F. Bellon et al. 2004 measured the opposite [uncontrolled]: “These data offer an explanation for the observation that novobiocin is significantly less potent against topoisomerase IV than against DNA gyrase.”
-   קושיא: S58 Soledad Bollo et al. 2007 measured the opposite [uncontrolled]: “The treatment with sodium hydroxide demonstrated to be not effective since the resulting films were less stable and the guanine oxidation signal was ten times…”
-   קושיא: S59 Sunil Kumar et al. 2014 measured the opposite [uncontrolled]: “Ligand 1 displayed a significantly higher affinity towards AT-tract DNA over sequences containing GC inserts, and binding experiments revealed the order of bin…”
-   קושיא: S60 Veena Vijayanathan et al. 2001 measured the opposite [uncontrolled]: “Determination of the relative binding affinity of polyamines to DNA using an ethidium bromide displacement assay showed that homologues with n = 2 and 3 as wel…”
-   קושיא: S61 William C. Drosopoulos et al. 2015 measured the opposite [uncontrolled]: “Using a G4-specific antibody, we found that deficiency of BLM, or another G4-unwinding helicase, the Werner syndrome-associated helicase WRN, resulted in incre…”
-   קושיא: S62 Yasaman Ahmadi et al. 2018 measured the opposite [uncontrolled]: “DNA origami nanostructures kept in growth media were significantly more resistant towards low-salt denaturation, DNase I and serum-mediated digestion than when…”
+   קושיא: S39 Ian S. Haworth et al. 1991 measured the opposite [uncontrolled]: “The structural details of the complexes formed with d(GCGCGCGCGC)2 and d(ATATATATAT)2 decamers allowed a rationalization of the observed experimental differenc…”
+   קושיא: S40 Ichiro Fujihara et al. 2022 measured the opposite [uncontrolled]: “Recent evidence indicated that the significant fidelity difference existed between the leading and lagging-strand.”
+   קושיא: S41 Janet E. Yancey-Wrona et al. 1991 measured the opposite [uncontrolled]: “RHSP was shown to increase the rate as well as the extent of the unwinding reaction catalyzed by Rep protein.”
+   קושיא: S43 Jeff M. Zimmerman et al. 2003 measured the opposite [uncontrolled]: “X-ray structures of three different E2 DNA binding sites revealed differences in intrinsic curvature.”
+   קושיא: S47 Kenneth A. Marx et al. 1986 measured the opposite [uncontrolled]: “Observed differences in the torus dimension distributions from circular phi X-174 DNA and linear phi X-174 DNA may be related to the different topological cons…”
+   קושיא: S50 Mayu Hashimoto et al. 2006 measured the opposite [uncontrolled]: “Inhibitor of endocytosis such as bafilomycin A1 and nocodazole significantly reduced the transfection efficiency of the pDNA/lac-chitosan complex.”
+   קושיא: S53 Paul J. Hagerman 1981 measured the opposite [uncontrolled]: “For ionic strengths significantly lower than 1 mM, electrostatic contributions to the stiffness of DNA become significant.”
+   קושיא: S55 Peggy L. Olive et al. 1992 measured the opposite [uncontrolled]: “Our studies over the last 20 or so years have repeatedly shown an absence of trypsin effects on V79 cell clonogenicity after irradiation.”
+   קושיא: S58 Rani Zananiri et al. 2019 measured the opposite [uncontrolled]: “We show that RecBCD and its subunits are able to generate forces up to 25–40 pN without a significant effect on their velocity.”
+   קושיא: S60 S.F. Bellon et al. 2004 measured the opposite [uncontrolled]: “These data offer an explanation for the observation that novobiocin is significantly less potent against topoisomerase IV than against DNA gyrase.”
+   קושיא: S61 Soledad Bollo et al. 2007 measured the opposite [uncontrolled]: “The treatment with sodium hydroxide demonstrated to be not effective since the resulting films were less stable and the guanine oxidation signal was ten times…”
+   קושיא: S62 Sunil Kumar et al. 2014 measured the opposite [uncontrolled]: “Ligand 1 displayed a significantly higher affinity towards AT-tract DNA over sequences containing GC inserts, and binding experiments revealed the order of bin…”
+   קושיא: S63 Veena Vijayanathan et al. 2001 measured the opposite [uncontrolled]: “Determination of the relative binding affinity of polyamines to DNA using an ethidium bromide displacement assay showed that homologues with n = 2 and 3 as wel…”
+   קושיא: S64 William C. Drosopoulos et al. 2015 measured the opposite [uncontrolled]: “Using a G4-specific antibody, we found that deficiency of BLM, or another G4-unwinding helicase, the Werner syndrome-associated helicase WRN, resulted in incre…”
+   קושיא: S65 Yasaman Ahmadi et al. 2018 measured the opposite [uncontrolled]: “DNA origami nanostructures kept in growth media were significantly more resistant towards low-salt denaturation, DNase I and serum-mediated digestion than when…”
+   קושיא: S66 Ziv Reich et al. 1992 measured the opposite [uncontrolled]: “Repetition of longer A-tracts (where N greater than 3), in which the distinct structural features that characterize this motif are fully expressed, results in…”
    תניא נמי הכי: S9 Anna Margareta Carnerup et al. 2005-2011 (2 sources) [controlled]; S13 Jac A. Nickoloff et al. 2020 [controlled]; S21 Melissa E. Hays et al. 2007-2008 (2 sources) [uncontrolled]
    => תיקו (open: S5 measured the opposite; S7 measured the opposite)
 S3 מימרא: Marta A. Garbacz et al. 2010-2025 (8 sources) [replicated | says there is an effect | on health]
@@ -114,11 +119,12 @@ S3 מימרא: Marta A. Garbacz et al. 2010-2025 (8 sources) [replicated | says 
    קושיא: S32 Cyril M. Sanders 2010 measured the opposite [uncontrolled]: “G4 DNA unwinding, but not binding, required an extended (&gt;10 nucleotide) 5′ ssDNA tail, and in competition assays, G4 DNA was an ineffective suppressor of h…”
    קושיא: S34 Dmytro Gryn et al. 2021 measured the opposite [uncontrolled]: “Three important features fixed: the shape of fluorescence and phosphorescence spectra of the DNA do not change in presence of Ni, but their intensity depends o…”
    קושיא: S38 Hiroshi Hiasa et al. 1994 measured the opposite [uncontrolled]: “A similar effect could not be observed in the oriC system, because the addition of salt inhibited DNA synthesis.”
-   קושיא: S45 Kate M. Sleeth et al. 2004 measured the opposite [uncontrolled]: “We find that immunodepletion of DNA ligase I did not affect the short-patch repair pathway but blocked long-patch repair, suggesting that DNA ligase IIIalpha i…”
-   קושיא: S46 Kevin C. Morey et al. 2024 measured the opposite [uncontrolled]: “These blind spots result from gaps in reference sequence libraries, issues with taxonomic resolution, inefficient binding of universal primers to the DNA of ce…”
-   קושיא: S52 Pauline Lascaux et al. 2024 measured the opposite [uncontrolled]: “Although autophagy helps maintain genome stability, there is no evidence of its direct role in the repair of DNA lesions.”
+   קושיא: S46 Kate M. Sleeth et al. 2004 measured the opposite [uncontrolled]: “We find that immunodepletion of DNA ligase I did not affect the short-patch repair pathway but blocked long-patch repair, suggesting that DNA ligase IIIalpha i…”
+   קושיא: S48 Kevin C. Morey et al. 2024 measured the opposite [uncontrolled]: “These blind spots result from gaps in reference sequence libraries, issues with taxonomic resolution, inefficient binding of universal primers to the DNA of ce…”
+   קושיא: S54 Pauline Lascaux et al. 2024 measured the opposite [uncontrolled]: “Although autophagy helps maintain genome stability, there is no evidence of its direct role in the repair of DNA lesions.”
+   קושיא: S59 Roland Marquet et al. 1988 measured the opposite [uncontrolled]: “No influence of spermine on the orientation mechanism of this polynucleotide was detected for Sp/P values ranging from zero to 0.35.”
    קושיות קלות: not named: control group, blinding (expectation), random assignment, natural course / regression to the mean; the number of samples is not given in what was read
-   תניא נמי הכי: S27 Carlos M Morales-Vázquez et al. 2025 [uncontrolled]; S41 Janid A. Ali et al. 1997 [uncontrolled]; S43 Joost P.M. Melis et al. 2013 [uncontrolled]
+   תניא נמי הכי: S27 Carlos M Morales-Vázquez et al. 2025 [uncontrolled]; S42 Janid A. Ali et al. 1997 [uncontrolled]; S44 Joost P.M. Melis et al. 2013 [uncontrolled]
    כלל ופרט: the claim is general; what was measured is health only
    => תיקו (open: no placebo / sham control; S4 measured the opposite; S6 measured the opposite)
 S4 מימרא: Katie N. Myers et al. 2009-2012 (2 sources) [replicated | says there is none | on health]
@@ -140,28 +146,31 @@ S4 מימרא: Katie N. Myers et al. 2009-2012 (2 sources) [replicated | says th
    קושיא: S35 Fernanda Raiqueo et al. 2025 measured the opposite [uncontrolled]: “RESULTS: We found that sequence changes at these positions deeply affect binding strength, particularly dwell time, and the ability to hinder ISW1a's sliding a…”
    קושיא: S36 Francesca Ferrero et al. 2026 measured the opposite [uncontrolled]: “By employing nested logistic regression models to compare shape-augmented predictions against the state-of-the-art sequence-based tool (3plex), we demonstrate…”
    קושיא: S37 Hiromu Akai et al. 2024 measured the opposite [uncontrolled]: “Moreover, analysis results of the open/close signals at each ATP concentration showed a linearly increased close probability (37.0 ± 28.2, 45.0 ± 10.5, and 68.…”
-   קושיא: S39 Ichiro Fujihara et al. 2022 measured the opposite [uncontrolled]: “Recent evidence indicated that the significant fidelity difference existed between the leading and lagging-strand.”
-   קושיא: S40 Janet E. Yancey-Wrona et al. 1991 measured the opposite [uncontrolled]: “RHSP was shown to increase the rate as well as the extent of the unwinding reaction catalyzed by Rep protein.”
-   קושיא: S41 Janid A. Ali et al. 1997 measured the opposite [uncontrolled]: “Single-turnover unwinding experiments showed distinct lag phases that increased with duplex length because partially unwound DNA intermediate states are highly…”
-   קושיא: S42 Jeff M. Zimmerman et al. 2003 measured the opposite [uncontrolled]: “X-ray structures of three different E2 DNA binding sites revealed differences in intrinsic curvature.”
-   קושיא: S43 Joost P.M. Melis et al. 2013 measured the opposite [uncontrolled]: “SIGNIFICANCE: Oxidative DNA damage is repaired by multiple, overlapping DNA repair pathways.”
-   קושיא: S48 Mayu Hashimoto et al. 2006 measured the opposite [uncontrolled]: “Inhibitor of endocytosis such as bafilomycin A1 and nocodazole significantly reduced the transfection efficiency of the pDNA/lac-chitosan complex.”
-   קושיא: S50 Patrick Joseph Grohar et al. 2014 measured the opposite [uncontrolled]: “We show that trabectedin and SN38 are synergistic, demonstrate an increase in DNA double-strand breaks, an accumulation of cells in S-phase and a low picomolar…”
-   קושיא: S51 Paul J. Hagerman 1981 measured the opposite [uncontrolled]: “For ionic strengths significantly lower than 1 mM, electrostatic contributions to the stiffness of DNA become significant.”
-   קושיא: S55 Philip Nelson 1999 measured the opposite [uncontrolled]: “We show how these bends can increase the drag several thousandfold relative to prior estimates, allowing significant torsional stress even in linear unanchored…”
-   קושיא: S56 Rani Zananiri et al. 2019 measured the opposite [uncontrolled]: “We show that RecBCD and its subunits are able to generate forces up to 25–40 pN without a significant effect on their velocity.”
-   קושיא: S57 S.F. Bellon et al. 2004 measured the opposite [uncontrolled]: “These data offer an explanation for the observation that novobiocin is significantly less potent against topoisomerase IV than against DNA gyrase.”
-   קושיא: S58 Soledad Bollo et al. 2007 measured the opposite [uncontrolled]: “The treatment with sodium hydroxide demonstrated to be not effective since the resulting films were less stable and the guanine oxidation signal was ten times…”
-   קושיא: S59 Sunil Kumar et al. 2014 measured the opposite [uncontrolled]: “Ligand 1 displayed a significantly higher affinity towards AT-tract DNA over sequences containing GC inserts, and binding experiments revealed the order of bin…”
-   קושיא: S61 William C. Drosopoulos et al. 2015 measured the opposite [uncontrolled]: “Using a G4-specific antibody, we found that deficiency of BLM, or another G4-unwinding helicase, the Werner syndrome-associated helicase WRN, resulted in incre…”
-   קושיא: S62 Yasaman Ahmadi et al. 2018 measured the opposite [uncontrolled]: “DNA origami nanostructures kept in growth media were significantly more resistant towards low-salt denaturation, DNase I and serum-mediated digestion than when…”
-   תניא נמי הכי: S6 Klaus Weißhart et al. 1998 [replicated]; S45 Kate M. Sleeth et al. 2004 [uncontrolled]
+   קושיא: S39 Ian S. Haworth et al. 1991 measured the opposite [uncontrolled]: “The structural details of the complexes formed with d(GCGCGCGCGC)2 and d(ATATATATAT)2 decamers allowed a rationalization of the observed experimental differenc…”
+   קושיא: S40 Ichiro Fujihara et al. 2022 measured the opposite [uncontrolled]: “Recent evidence indicated that the significant fidelity difference existed between the leading and lagging-strand.”
+   קושיא: S41 Janet E. Yancey-Wrona et al. 1991 measured the opposite [uncontrolled]: “RHSP was shown to increase the rate as well as the extent of the unwinding reaction catalyzed by Rep protein.”
+   קושיא: S42 Janid A. Ali et al. 1997 measured the opposite [uncontrolled]: “Single-turnover unwinding experiments showed distinct lag phases that increased with duplex length because partially unwound DNA intermediate states are highly…”
+   קושיא: S43 Jeff M. Zimmerman et al. 2003 measured the opposite [uncontrolled]: “X-ray structures of three different E2 DNA binding sites revealed differences in intrinsic curvature.”
+   קושיא: S44 Joost P.M. Melis et al. 2013 measured the opposite [uncontrolled]: “SIGNIFICANCE: Oxidative DNA damage is repaired by multiple, overlapping DNA repair pathways.”
+   קושיא: S47 Kenneth A. Marx et al. 1986 measured the opposite [uncontrolled]: “Observed differences in the torus dimension distributions from circular phi X-174 DNA and linear phi X-174 DNA may be related to the different topological cons…”
+   קושיא: S50 Mayu Hashimoto et al. 2006 measured the opposite [uncontrolled]: “Inhibitor of endocytosis such as bafilomycin A1 and nocodazole significantly reduced the transfection efficiency of the pDNA/lac-chitosan complex.”
+   קושיא: S52 Patrick Joseph Grohar et al. 2014 measured the opposite [uncontrolled]: “We show that trabectedin and SN38 are synergistic, demonstrate an increase in DNA double-strand breaks, an accumulation of cells in S-phase and a low picomolar…”
+   קושיא: S53 Paul J. Hagerman 1981 measured the opposite [uncontrolled]: “For ionic strengths significantly lower than 1 mM, electrostatic contributions to the stiffness of DNA become significant.”
+   קושיא: S57 Philip Nelson 1999 measured the opposite [uncontrolled]: “We show how these bends can increase the drag several thousandfold relative to prior estimates, allowing significant torsional stress even in linear unanchored…”
+   קושיא: S58 Rani Zananiri et al. 2019 measured the opposite [uncontrolled]: “We show that RecBCD and its subunits are able to generate forces up to 25–40 pN without a significant effect on their velocity.”
+   קושיא: S60 S.F. Bellon et al. 2004 measured the opposite [uncontrolled]: “These data offer an explanation for the observation that novobiocin is significantly less potent against topoisomerase IV than against DNA gyrase.”
+   קושיא: S61 Soledad Bollo et al. 2007 measured the opposite [uncontrolled]: “The treatment with sodium hydroxide demonstrated to be not effective since the resulting films were less stable and the guanine oxidation signal was ten times…”
+   קושיא: S62 Sunil Kumar et al. 2014 measured the opposite [uncontrolled]: “Ligand 1 displayed a significantly higher affinity towards AT-tract DNA over sequences containing GC inserts, and binding experiments revealed the order of bin…”
+   קושיא: S64 William C. Drosopoulos et al. 2015 measured the opposite [uncontrolled]: “Using a G4-specific antibody, we found that deficiency of BLM, or another G4-unwinding helicase, the Werner syndrome-associated helicase WRN, resulted in incre…”
+   קושיא: S65 Yasaman Ahmadi et al. 2018 measured the opposite [uncontrolled]: “DNA origami nanostructures kept in growth media were significantly more resistant towards low-salt denaturation, DNase I and serum-mediated digestion than when…”
+   קושיא: S66 Ziv Reich et al. 1992 measured the opposite [uncontrolled]: “Repetition of longer A-tracts (where N greater than 3), in which the distinct structural features that characterize this motif are fully expressed, results in…”
+   תניא נמי הכי: S6 Klaus Weißhart et al. 1998 [replicated]; S46 Kate M. Sleeth et al. 2004 [uncontrolled]
    => תיקו (open: S3 measured the opposite; S5 measured the opposite; S7 measured the opposite)
 S5 מימרא: Tracy M. Bryan 2019 [replicated | says there is an effect]
    - The ability of PrimPol to bypass replicative lesions is not limited to G-quadruplexes; it also counteracts epigenetic instability caused by replication across a (GAA)n repeat, which is known to form triplex DNA [87]. [replicated | supports the claim | Tracy M. Bryan 2019, The University of Sydney] [https://doi.org/10.3390/molecules24193439]
    - The effect of losing PrimPol on epigenetic defects caused by G4 or (GAA)n was counteracted by the overexpression of RNase H; this suggests that the formation of RNA–DNA hybrids, or R-loops, on the strand opposite the obstruction can increa… [replicated | supports the claim | hedged | Tracy M. Bryan 2019, The University of Sydney] [https://doi.org/10.3390/molecules24193439]
    - An involvement of ATRX in replication progression was suggested by the increased susceptibility of ATRX-deficient mouse and human cells to the replication blockers hydroxyurea and aphidicolin [50,51,52], and it has also been observed that… [replicated | supports the claim | Tracy M. Bryan 2019, The University of Sydney] [https://doi.org/10.3390/molecules24193439]
-   קושיא: S2 Jun Xi et al. 2001-2024 (21 sources) measured the opposite [replicated]: “Functional assays of leading- and lagging-strand synthesis on an active replication fork show that the absence of gp59 has no effect on the coupling of leading…”
+   קושיא: S2 Jun Xi et al. 1992-2024 (22 sources) measured the opposite [replicated]: “Functional assays of leading- and lagging-strand synthesis on an active replication fork show that the absence of gp59 has no effect on the coupling of leading…”
    קושיא: S4 Katie N. Myers et al. 2009-2012 (2 sources) measured the opposite [replicated]: “Furthermore, early events occurring after the disruption of DNA replication (accumulation of RPA foci and RPA34 hyperphosphorylation) in ATR- or Chk1-depleted…”
    קושיא: S6 Klaus Weißhart et al. 1998 measured the opposite [replicated]: “Two monoclonal antibodies whose epitopes map within this region specifically interfered with RPA binding to T antigen but did not affect T-antigen binding to o…”
    קושיא: S9 Anna Margareta Carnerup et al. 2005-2011 (2 sources) measured the opposite [controlled]: “For the higher generation 6 dendrimers, the size of the condensed DNA aggregates does not change, however, an alteration in morphology is seen at high salt con…”
@@ -175,12 +184,13 @@ S5 מימרא: Tracy M. Bryan 2019 [replicated | says there is an effect]
    קושיא: S32 Cyril M. Sanders 2010 measured the opposite [uncontrolled]: “G4 DNA unwinding, but not binding, required an extended (&gt;10 nucleotide) 5′ ssDNA tail, and in competition assays, G4 DNA was an ineffective suppressor of h…”
    קושיא: S34 Dmytro Gryn et al. 2021 measured the opposite [uncontrolled]: “Three important features fixed: the shape of fluorescence and phosphorescence spectra of the DNA do not change in presence of Ni, but their intensity depends o…”
    קושיא: S38 Hiroshi Hiasa et al. 1994 measured the opposite [uncontrolled]: “A similar effect could not be observed in the oriC system, because the addition of salt inhibited DNA synthesis.”
-   קושיא: S44 Kaitlin M. Pugliese et al. 2015 measured the opposite [uncontrolled]: “Accordingly, the average rates of dNTP analog incorporation were largely determined by durations with no change in current defined by τopen, which includes mol…”
-   קושיא: S45 Kate M. Sleeth et al. 2004 measured the opposite [uncontrolled]: “We find that immunodepletion of DNA ligase I did not affect the short-patch repair pathway but blocked long-patch repair, suggesting that DNA ligase IIIalpha i…”
-   קושיא: S46 Kevin C. Morey et al. 2024 measured the opposite [uncontrolled]: “These blind spots result from gaps in reference sequence libraries, issues with taxonomic resolution, inefficient binding of universal primers to the DNA of ce…”
-   קושיא: S49 Nandanuri M. S. Reddy et al. 1992 measured the opposite [uncontrolled]: “Their data indicate that: (a) trypsin did not influence cell killing by ionizing radiation (i.e., the radiation sensitivity of round cells in spheroids with an…”
-   קושיא: S52 Pauline Lascaux et al. 2024 measured the opposite [uncontrolled]: “Although autophagy helps maintain genome stability, there is no evidence of its direct role in the repair of DNA lesions.”
-   קושיא: S54 Peter E. Burby et al. 2018 measured the opposite [uncontrolled]: “We determined that MrfAB failed to unhook interstrand cross-links in vivo, suggesting that MrfAB are specific to the monoadduct or the intrastrand cross-link.”
+   קושיא: S45 Kaitlin M. Pugliese et al. 2015 measured the opposite [uncontrolled]: “Accordingly, the average rates of dNTP analog incorporation were largely determined by durations with no change in current defined by τopen, which includes mol…”
+   קושיא: S46 Kate M. Sleeth et al. 2004 measured the opposite [uncontrolled]: “We find that immunodepletion of DNA ligase I did not affect the short-patch repair pathway but blocked long-patch repair, suggesting that DNA ligase IIIalpha i…”
+   קושיא: S48 Kevin C. Morey et al. 2024 measured the opposite [uncontrolled]: “These blind spots result from gaps in reference sequence libraries, issues with taxonomic resolution, inefficient binding of universal primers to the DNA of ce…”
+   קושיא: S51 Nandanuri M. S. Reddy et al. 1992 measured the opposite [uncontrolled]: “Their data indicate that: (a) trypsin did not influence cell killing by ionizing radiation (i.e., the radiation sensitivity of round cells in spheroids with an…”
+   קושיא: S54 Pauline Lascaux et al. 2024 measured the opposite [uncontrolled]: “Although autophagy helps maintain genome stability, there is no evidence of its direct role in the repair of DNA lesions.”
+   קושיא: S56 Peter E. Burby et al. 2018 measured the opposite [uncontrolled]: “We determined that MrfAB failed to unhook interstrand cross-links in vivo, suggesting that MrfAB are specific to the monoadduct or the intrastrand cross-link.”
+   קושיא: S59 Roland Marquet et al. 1988 measured the opposite [uncontrolled]: “No influence of spermine on the orientation mechanism of this polynucleotide was detected for Sp/P values ranging from zero to 0.35.”
    קושיות קלות: not named: blinding (expectation), random assignment, natural course / regression to the mean, objective outcome measure, control group; the number of samples is not given in what was read
    תניא נמי הכי: S7 Olga Nováková et al. 2010 [replicated]; S12 Shima Danaeimoghaddam et al. 2026 (2 sources) [controlled]; S14 Lance D. Langston et al. 2019 [controlled]
    => תיקו (open: S2 measured the opposite; S4 measured the opposite; S6 measured the opposite)
@@ -201,25 +211,28 @@ S6 מימרא: Klaus Weißhart et al. 1998 [replicated | says there is none | on
    קושיא: S35 Fernanda Raiqueo et al. 2025 measured the opposite [uncontrolled]: “RESULTS: We found that sequence changes at these positions deeply affect binding strength, particularly dwell time, and the ability to hinder ISW1a's sliding a…”
    קושיא: S36 Francesca Ferrero et al. 2026 measured the opposite [uncontrolled]: “By employing nested logistic regression models to compare shape-augmented predictions against the state-of-the-art sequence-based tool (3plex), we demonstrate…”
    קושיא: S37 Hiromu Akai et al. 2024 measured the opposite [uncontrolled]: “Moreover, analysis results of the open/close signals at each ATP concentration showed a linearly increased close probability (37.0 ± 28.2, 45.0 ± 10.5, and 68.…”
-   קושיא: S39 Ichiro Fujihara et al. 2022 measured the opposite [uncontrolled]: “Recent evidence indicated that the significant fidelity difference existed between the leading and lagging-strand.”
-   קושיא: S40 Janet E. Yancey-Wrona et al. 1991 measured the opposite [uncontrolled]: “RHSP was shown to increase the rate as well as the extent of the unwinding reaction catalyzed by Rep protein.”
-   קושיא: S41 Janid A. Ali et al. 1997 measured the opposite [uncontrolled]: “Single-turnover unwinding experiments showed distinct lag phases that increased with duplex length because partially unwound DNA intermediate states are highly…”
-   קושיא: S42 Jeff M. Zimmerman et al. 2003 measured the opposite [uncontrolled]: “X-ray structures of three different E2 DNA binding sites revealed differences in intrinsic curvature.”
-   קושיא: S43 Joost P.M. Melis et al. 2013 measured the opposite [uncontrolled]: “SIGNIFICANCE: Oxidative DNA damage is repaired by multiple, overlapping DNA repair pathways.”
-   קושיא: S48 Mayu Hashimoto et al. 2006 measured the opposite [uncontrolled]: “Inhibitor of endocytosis such as bafilomycin A1 and nocodazole significantly reduced the transfection efficiency of the pDNA/lac-chitosan complex.”
-   קושיא: S51 Paul J. Hagerman 1981 measured the opposite [uncontrolled]: “For ionic strengths significantly lower than 1 mM, electrostatic contributions to the stiffness of DNA become significant.”
-   קושיא: S55 Philip Nelson 1999 measured the opposite [uncontrolled]: “We show how these bends can increase the drag several thousandfold relative to prior estimates, allowing significant torsional stress even in linear unanchored…”
-   קושיא: S56 Rani Zananiri et al. 2019 measured the opposite [uncontrolled]: “We show that RecBCD and its subunits are able to generate forces up to 25–40 pN without a significant effect on their velocity.”
-   קושיא: S57 S.F. Bellon et al. 2004 measured the opposite [uncontrolled]: “These data offer an explanation for the observation that novobiocin is significantly less potent against topoisomerase IV than against DNA gyrase.”
-   קושיא: S58 Soledad Bollo et al. 2007 measured the opposite [uncontrolled]: “The treatment with sodium hydroxide demonstrated to be not effective since the resulting films were less stable and the guanine oxidation signal was ten times…”
-   קושיא: S59 Sunil Kumar et al. 2014 measured the opposite [uncontrolled]: “Ligand 1 displayed a significantly higher affinity towards AT-tract DNA over sequences containing GC inserts, and binding experiments revealed the order of bin…”
-   קושיא: S61 William C. Drosopoulos et al. 2015 measured the opposite [uncontrolled]: “Using a G4-specific antibody, we found that deficiency of BLM, or another G4-unwinding helicase, the Werner syndrome-associated helicase WRN, resulted in incre…”
-   קושיא: S62 Yasaman Ahmadi et al. 2018 measured the opposite [uncontrolled]: “DNA origami nanostructures kept in growth media were significantly more resistant towards low-salt denaturation, DNase I and serum-mediated digestion than when…”
-   תניא נמי הכי: S4 Katie N. Myers et al. 2009-2012 (2 sources) [replicated]; S45 Kate M. Sleeth et al. 2004 [uncontrolled]
+   קושיא: S39 Ian S. Haworth et al. 1991 measured the opposite [uncontrolled]: “The structural details of the complexes formed with d(GCGCGCGCGC)2 and d(ATATATATAT)2 decamers allowed a rationalization of the observed experimental differenc…”
+   קושיא: S40 Ichiro Fujihara et al. 2022 measured the opposite [uncontrolled]: “Recent evidence indicated that the significant fidelity difference existed between the leading and lagging-strand.”
+   קושיא: S41 Janet E. Yancey-Wrona et al. 1991 measured the opposite [uncontrolled]: “RHSP was shown to increase the rate as well as the extent of the unwinding reaction catalyzed by Rep protein.”
+   קושיא: S42 Janid A. Ali et al. 1997 measured the opposite [uncontrolled]: “Single-turnover unwinding experiments showed distinct lag phases that increased with duplex length because partially unwound DNA intermediate states are highly…”
+   קושיא: S43 Jeff M. Zimmerman et al. 2003 measured the opposite [uncontrolled]: “X-ray structures of three different E2 DNA binding sites revealed differences in intrinsic curvature.”
+   קושיא: S44 Joost P.M. Melis et al. 2013 measured the opposite [uncontrolled]: “SIGNIFICANCE: Oxidative DNA damage is repaired by multiple, overlapping DNA repair pathways.”
+   קושיא: S47 Kenneth A. Marx et al. 1986 measured the opposite [uncontrolled]: “Observed differences in the torus dimension distributions from circular phi X-174 DNA and linear phi X-174 DNA may be related to the different topological cons…”
+   קושיא: S50 Mayu Hashimoto et al. 2006 measured the opposite [uncontrolled]: “Inhibitor of endocytosis such as bafilomycin A1 and nocodazole significantly reduced the transfection efficiency of the pDNA/lac-chitosan complex.”
+   קושיא: S53 Paul J. Hagerman 1981 measured the opposite [uncontrolled]: “For ionic strengths significantly lower than 1 mM, electrostatic contributions to the stiffness of DNA become significant.”
+   קושיא: S57 Philip Nelson 1999 measured the opposite [uncontrolled]: “We show how these bends can increase the drag several thousandfold relative to prior estimates, allowing significant torsional stress even in linear unanchored…”
+   קושיא: S58 Rani Zananiri et al. 2019 measured the opposite [uncontrolled]: “We show that RecBCD and its subunits are able to generate forces up to 25–40 pN without a significant effect on their velocity.”
+   קושיא: S60 S.F. Bellon et al. 2004 measured the opposite [uncontrolled]: “These data offer an explanation for the observation that novobiocin is significantly less potent against topoisomerase IV than against DNA gyrase.”
+   קושיא: S61 Soledad Bollo et al. 2007 measured the opposite [uncontrolled]: “The treatment with sodium hydroxide demonstrated to be not effective since the resulting films were less stable and the guanine oxidation signal was ten times…”
+   קושיא: S62 Sunil Kumar et al. 2014 measured the opposite [uncontrolled]: “Ligand 1 displayed a significantly higher affinity towards AT-tract DNA over sequences containing GC inserts, and binding experiments revealed the order of bin…”
+   קושיא: S64 William C. Drosopoulos et al. 2015 measured the opposite [uncontrolled]: “Using a G4-specific antibody, we found that deficiency of BLM, or another G4-unwinding helicase, the Werner syndrome-associated helicase WRN, resulted in incre…”
+   קושיא: S65 Yasaman Ahmadi et al. 2018 measured the opposite [uncontrolled]: “DNA origami nanostructures kept in growth media were significantly more resistant towards low-salt denaturation, DNase I and serum-mediated digestion than when…”
+   קושיא: S66 Ziv Reich et al. 1992 measured the opposite [uncontrolled]: “Repetition of longer A-tracts (where N greater than 3), in which the distinct structural features that characterize this motif are fully expressed, results in…”
+   תניא נמי הכי: S4 Katie N. Myers et al. 2009-2012 (2 sources) [replicated]; S46 Kate M. Sleeth et al. 2004 [uncontrolled]
    => תיקו (open: S3 measured the opposite; S5 measured the opposite; S7 measured the opposite)
 S7 מימרא: Olga Nováková et al. 2010 [replicated | says there is an effect]
    - Moreover, affinity of replication protein A to the DNA duplex containing adduct of 1 was pronouncedly lower than to the adduct of 2. [replicated | supports the claim | Olga Nováková et al. 2010, Czech Academy of Sciences, Institute of Biophysics, funder: Howard Hughes Medical Institute] [https://doi.org/10.1002/chem.200903078]
-   קושיא: S2 Jun Xi et al. 2001-2024 (21 sources) measured the opposite [replicated]: “Functional assays of leading- and lagging-strand synthesis on an active replication fork show that the absence of gp59 has no effect on the coupling of leading…”
+   קושיא: S2 Jun Xi et al. 1992-2024 (22 sources) measured the opposite [replicated]: “Functional assays of leading- and lagging-strand synthesis on an active replication fork show that the absence of gp59 has no effect on the coupling of leading…”
    קושיא: S4 Katie N. Myers et al. 2009-2012 (2 sources) measured the opposite [replicated]: “Furthermore, early events occurring after the disruption of DNA replication (accumulation of RPA foci and RPA34 hyperphosphorylation) in ATR- or Chk1-depleted…”
    קושיא: S6 Klaus Weißhart et al. 1998 measured the opposite [replicated]: “Two monoclonal antibodies whose epitopes map within this region specifically interfered with RPA binding to T antigen but did not affect T-antigen binding to o…”
    קושיא: S9 Anna Margareta Carnerup et al. 2005-2011 (2 sources) measured the opposite [controlled]: “For the higher generation 6 dendrimers, the size of the condensed DNA aggregates does not change, however, an alteration in morphology is seen at high salt con…”
@@ -233,12 +246,13 @@ S7 מימרא: Olga Nováková et al. 2010 [replicated | says there is an effect
    קושיא: S32 Cyril M. Sanders 2010 measured the opposite [uncontrolled]: “G4 DNA unwinding, but not binding, required an extended (&gt;10 nucleotide) 5′ ssDNA tail, and in competition assays, G4 DNA was an ineffective suppressor of h…”
    קושיא: S34 Dmytro Gryn et al. 2021 measured the opposite [uncontrolled]: “Three important features fixed: the shape of fluorescence and phosphorescence spectra of the DNA do not change in presence of Ni, but their intensity depends o…”
    קושיא: S38 Hiroshi Hiasa et al. 1994 measured the opposite [uncontrolled]: “A similar effect could not be observed in the oriC system, because the addition of salt inhibited DNA synthesis.”
-   קושיא: S44 Kaitlin M. Pugliese et al. 2015 measured the opposite [uncontrolled]: “Accordingly, the average rates of dNTP analog incorporation were largely determined by durations with no change in current defined by τopen, which includes mol…”
-   קושיא: S45 Kate M. Sleeth et al. 2004 measured the opposite [uncontrolled]: “We find that immunodepletion of DNA ligase I did not affect the short-patch repair pathway but blocked long-patch repair, suggesting that DNA ligase IIIalpha i…”
-   קושיא: S46 Kevin C. Morey et al. 2024 measured the opposite [uncontrolled]: “These blind spots result from gaps in reference sequence libraries, issues with taxonomic resolution, inefficient binding of universal primers to the DNA of ce…”
-   קושיא: S49 Nandanuri M. S. Reddy et al. 1992 measured the opposite [uncontrolled]: “Their data indicate that: (a) trypsin did not influence cell killing by ionizing radiation (i.e., the radiation sensitivity of round cells in spheroids with an…”
-   קושיא: S52 Pauline Lascaux et al. 2024 measured the opposite [uncontrolled]: “Although autophagy helps maintain genome stability, there is no evidence of its direct role in the repair of DNA lesions.”
-   קושיא: S54 Peter E. Burby et al. 2018 measured the opposite [uncontrolled]: “We determined that MrfAB failed to unhook interstrand cross-links in vivo, suggesting that MrfAB are specific to the monoadduct or the intrastrand cross-link.”
+   קושיא: S45 Kaitlin M. Pugliese et al. 2015 measured the opposite [uncontrolled]: “Accordingly, the average rates of dNTP analog incorporation were largely determined by durations with no change in current defined by τopen, which includes mol…”
+   קושיא: S46 Kate M. Sleeth et al. 2004 measured the opposite [uncontrolled]: “We find that immunodepletion of DNA ligase I did not affect the short-patch repair pathway but blocked long-patch repair, suggesting that DNA ligase IIIalpha i…”
+   קושיא: S48 Kevin C. Morey et al. 2024 measured the opposite [uncontrolled]: “These blind spots result from gaps in reference sequence libraries, issues with taxonomic resolution, inefficient binding of universal primers to the DNA of ce…”
+   קושיא: S51 Nandanuri M. S. Reddy et al. 1992 measured the opposite [uncontrolled]: “Their data indicate that: (a) trypsin did not influence cell killing by ionizing radiation (i.e., the radiation sensitivity of round cells in spheroids with an…”
+   קושיא: S54 Pauline Lascaux et al. 2024 measured the opposite [uncontrolled]: “Although autophagy helps maintain genome stability, there is no evidence of its direct role in the repair of DNA lesions.”
+   קושיא: S56 Peter E. Burby et al. 2018 measured the opposite [uncontrolled]: “We determined that MrfAB failed to unhook interstrand cross-links in vivo, suggesting that MrfAB are specific to the monoadduct or the intrastrand cross-link.”
+   קושיא: S59 Roland Marquet et al. 1988 measured the opposite [uncontrolled]: “No influence of spermine on the orientation mechanism of this polynucleotide was detected for Sp/P values ranging from zero to 0.35.”
    קושיות קלות: not named: control group, blinding (expectation), random assignment; the number of samples is not given in what was read
    תניא נמי הכי: S5 Tracy M. Bryan 2019 [replicated]; S12 Shima Danaeimoghaddam et al. 2026 (2 sources) [controlled]; S14 Lance D. Langston et al. 2019 [controlled]
    => תיקו (open: S2 measured the opposite; S4 measured the opposite; S6 measured the opposite)
@@ -248,7 +262,7 @@ S8 מימרא: David Löf et al. 2004-2025 (10 sources) [controlled | says there
    - Furthermore, our study shows that these effects are reversible and DNA can be released from the complexes. [uncontrolled | supports the claim | Marie-Louise Ainalem et al. 2014, Lund University, funder: Fundação para a Ciência e a Tecnologia] [https://doi.org/10.1371/journal.pone.0092692]
      (+11 more sentence(s) of this side in the knowledge base)
    קושיא: no blank run without the object: the instrument alone may show it
-   קושיא (קל וחומר): S2 Jun Xi et al. 2001-2024 (21 sources) measured the opposite [replicated]: “Functional assays of leading- and lagging-strand synthesis on an active replication fork show that the absence of gp59 has no effect on the coupling of leading…”
+   קושיא (קל וחומר): S2 Jun Xi et al. 1992-2024 (22 sources) measured the opposite [replicated]: “Functional assays of leading- and lagging-strand synthesis on an active replication fork show that the absence of gp59 has no effect on the coupling of leading…”
    קושיא: S11 Gábor M. Harami et al. 2015 measured the opposite [controlled]: “The HRDC domain does not affect either the processivity of ssDNA translocation or the tight coupling between the ATPase, translocation and unwinding activities.”
    קושיא: S13 Jac A. Nickoloff et al. 2020 measured the opposite [controlled]: “Nonetheless, it is fairly well-established that radiation-induced clustered DNA damage, including non-DSB and DSB clustered lesions, are poorly repaired or fai…”
    קושיא (בנין אב): a source gives an ordinary cause for this kind of result (temperature): “In addition, due to the strong hole acceptor ability of MBI, the pyroelectric effect of CdS-2MBI nanocomposites is enhanced, which generates highly pyroelectro…”
@@ -261,21 +275,22 @@ S8 מימרא: David Löf et al. 2004-2025 (10 sources) [controlled | says there
    קושיא: S32 Cyril M. Sanders 2010 measured the opposite [uncontrolled]: “G4 DNA unwinding, but not binding, required an extended (&gt;10 nucleotide) 5′ ssDNA tail, and in competition assays, G4 DNA was an ineffective suppressor of h…”
    קושיא: S34 Dmytro Gryn et al. 2021 measured the opposite [uncontrolled]: “Three important features fixed: the shape of fluorescence and phosphorescence spectra of the DNA do not change in presence of Ni, but their intensity depends o…”
    קושיא: S38 Hiroshi Hiasa et al. 1994 measured the opposite [uncontrolled]: “A similar effect could not be observed in the oriC system, because the addition of salt inhibited DNA synthesis.”
-   קושיא: S44 Kaitlin M. Pugliese et al. 2015 measured the opposite [uncontrolled]: “Accordingly, the average rates of dNTP analog incorporation were largely determined by durations with no change in current defined by τopen, which includes mol…”
-   קושיא: S46 Kevin C. Morey et al. 2024 measured the opposite [uncontrolled]: “These blind spots result from gaps in reference sequence libraries, issues with taxonomic resolution, inefficient binding of universal primers to the DNA of ce…”
-   קושיא: S49 Nandanuri M. S. Reddy et al. 1992 measured the opposite [uncontrolled]: “Their data indicate that: (a) trypsin did not influence cell killing by ionizing radiation (i.e., the radiation sensitivity of round cells in spheroids with an…”
-   קושיא: S52 Pauline Lascaux et al. 2024 measured the opposite [uncontrolled]: “Although autophagy helps maintain genome stability, there is no evidence of its direct role in the repair of DNA lesions.”
+   קושיא: S45 Kaitlin M. Pugliese et al. 2015 measured the opposite [uncontrolled]: “Accordingly, the average rates of dNTP analog incorporation were largely determined by durations with no change in current defined by τopen, which includes mol…”
+   קושיא: S48 Kevin C. Morey et al. 2024 measured the opposite [uncontrolled]: “These blind spots result from gaps in reference sequence libraries, issues with taxonomic resolution, inefficient binding of universal primers to the DNA of ce…”
+   קושיא: S51 Nandanuri M. S. Reddy et al. 1992 measured the opposite [uncontrolled]: “Their data indicate that: (a) trypsin did not influence cell killing by ionizing radiation (i.e., the radiation sensitivity of round cells in spheroids with an…”
+   קושיא: S54 Pauline Lascaux et al. 2024 measured the opposite [uncontrolled]: “Although autophagy helps maintain genome stability, there is no evidence of its direct role in the repair of DNA lesions.”
+   קושיא: S59 Roland Marquet et al. 1988 measured the opposite [uncontrolled]: “No influence of spermine on the orientation mechanism of this polynucleotide was detected for Sp/P values ranging from zero to 0.35.”
    קושיות קלות: not named: instrument calibration / noise, independent instrument or lab, blinding (expectation), random assignment, temperature, container material / contamination; the number of samples is not given in what was read
-   תניא נמי הכי: S1 Ye Eun Rebecca Jeong et al. 1974-2026 (110 sources) [replicated]; S10 Fikri Emrah Alemdaroglu et al. 2008-2026 (2 sources) [controlled]; S53 Peggy L. Olive et al. 1992 [uncontrolled]
+   תניא נמי הכי: S1 Ye Eun Rebecca Jeong et al. 1974-2026 (112 sources) [replicated]; S10 Fikri Emrah Alemdaroglu et al. 2008-2026 (2 sources) [controlled]; S55 Peggy L. Olive et al. 1992 [uncontrolled]
    כלל ופרט: the claim is general; what was measured is physics only
    => תיקו (open: no blank / empty control run; S2 measured the opposite; S11 measured the opposite; S13 measured the opposite)
-מחלוקת: S1 Ye Eun Rebecca Jeong et al. 1974-2026 (110 sources) [replicated] says there is an effect; S9 Anna Margareta Carnerup et al. 2005-2011 (2 sources) [controlled] says there is none. Not settled.
-מחלוקת: S1 Ye Eun Rebecca Jeong et al. 1974-2026 (110 sources) [replicated] says there is an effect; S11 Gábor M. Harami et al. 2015 [controlled] says there is none. Not settled.
-מחלוקת: S1 Ye Eun Rebecca Jeong et al. 1974-2026 (110 sources) [replicated] says there is an effect; S13 Jac A. Nickoloff et al. 2020 [controlled] says there is none. Not settled.
+מחלוקת: S1 Ye Eun Rebecca Jeong et al. 1974-2026 (112 sources) [replicated] says there is an effect; S9 Anna Margareta Carnerup et al. 2005-2011 (2 sources) [controlled] says there is none. Not settled.
+מחלוקת: S1 Ye Eun Rebecca Jeong et al. 1974-2026 (112 sources) [replicated] says there is an effect; S11 Gábor M. Harami et al. 2015 [controlled] says there is none. Not settled.
+מחלוקת: S1 Ye Eun Rebecca Jeong et al. 1974-2026 (112 sources) [replicated] says there is an effect; S13 Jac A. Nickoloff et al. 2020 [controlled] says there is none. Not settled.
 לא קשיא: S1 measured physics, S4 measured health: they do not meet
 לא קשיא: S1 measured physics, S6 measured health: they do not meet
-לא קשיא: S1 measured physics, S45 measured health: they do not meet
-(+59 more claim(s) in the knowledge base)
+לא קשיא: S1 measured physics, S46 measured health: they do not meet
+(+64 more claim(s) in the knowledge base)
 
 MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against):
 - The unwinding rate increased approximately 10-fold (approaching the ssDNA translocation rate) when a destabilizing force on the DNA fork junction was increased from 5 to 11 pN. [uncontrolled | effect: 10-fold | Daniel S Johnson et al. 2007, Laboratory of Atomic and Solid State Physics, funder: NIGMS NIH HHS] [https://doi.org/10.1016/j.cell.2007.04.038]
@@ -284,7 +299,7 @@ MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against)
 - We further show that while CMG is capable of limited duplex unwinding on its own, the extent of unwinding is greatly and rapidly stimulated by addition of the multifunctional CMG-binding protein Mcm10 that is critical for productive initiation of DNA replication in vivo. [replicated | Lance D Langston et al. 2023, The Rockefeller University, funder: NIGMS NIH HHS] [https://doi.org/10.1073/pnas.2316466120]
 - Replicative helicases generally unwind duplex DNA an order of magnitude slower compared to their in vivo replication fork rates. [replicated | Hazal B Kose et al. 2020, Single Molecule Imaging of Genome Duplication and Maintenance Laboratory, funder: Wellcome Trust] [https://doi.org/10.1038/s41467-020-17443-7]
 - Our results reveal that replication origins can be grouped into three main classes with distinct organization, chromatin environment, and sequence motifs. [replicated | Christelle Cayrou et al. 2015, Centre National de la Recherche Scientifique, funder: European Commission] [https://doi.org/10.1101/gr.192799.115]
-  (+325 more in the knowledge base)
+  (+331 more in the knowledge base)
 
 COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - The ring-shaped helicase of bacteriophage T7 (gp4), the product of gene 4, has basic beta-hairpin loops lining its central core where they are postulated to be the major sites of DNA interaction. [theory | Ajit K. Satapathy et al. 2010, Harvard University, funder: National Institutes of Health] [https://doi.org/10.1073/pnas.1002734107]
@@ -295,26 +310,35 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
   (+39 more in the knowledge base)
 
 BACKGROUND (true to the page; no experiment in the sentence):
-No sentence I read passed the logic checks -- from the pages, NOT verified:
-- In this study, we identify Ped1, a protein from Pseudomonas aeruginosa phage PaoP5, which suppresses bacterial growth through two mechanisms: degradation of genomic DNA and direct inhibition of the replication machinery. [https://doi.org/10.1038/s44318-026-00924-8]
-- Accumulation of DNA damage drives β-cell dysfunction, senescence, and death in Type 1 and Type 2 diabetes. [https://doi.org/10.2337/figshare.32771304]
-- Precise control over the morphologies of nanomaterials is of great importance in nanoscience, as the properties of nanomaterials are strongly dependent on their size, shape, and composition. [https://doi.org/10.1063/5.0025776]
-- Taking advantage of the strict base-pairing principle, DNA origami provides a simple way of fabricating complex architectures with nanoscale precision. [https://doi.org/10.1063/5.0025776]
-- A new class of stimuli-responsive DNA-based polyacrylamide hydrogels is described. [https://doi.org/10.1039/c8sc04292f]
-- They consist of glucosamine-boronate ester-crosslinked polyacrylamide chains being cooperatively bridged by stimuli-responsive nucleic acids. [https://doi.org/10.1039/c8sc04292f]
+Verified (passed the logic checks):
+- Here we report the development of a set of differentially shaped, highly hybridizable self-assembled DNA origami nanostructures serving as shape IDs for magnified nanomechanical imaging of single-nucleotide polymorphisms. [https://doi.org/10.1038/ncomms14738]
+- Our earlier crystal structure of the hexameric helicase from Geobacillus kaustophilus HTA426 (GkDnaC) in complex with single-stranded DNA (ssDNA) suggested several key residues responsible for DNA binding that likely play a role in DNA translocation during the unwinding process. [https://doi.org/10.1371/journal.pone.0029016]
+- We show that programmably shaped carbon nanostructures can be obtained by a shape-conserving carbonization of DNA nanostructures. [https://doi.org/10.1021/acsnano.5b05159]
+- Scaffolded DNA origami nanostructures enable the self-assembly of arbitrarily shaped objects with unprecedented accuracy. [https://doi.org/10.1021/acs.nanolett.6b01335]
+- Here, we report on high precision measurements of overall shape and interhelical distance of three prototypic DNA origami structures in solution using synchrotron small-angle X-ray scattering. [https://doi.org/10.1021/acs.nanolett.6b01335]
+- In this study, a three-dimensional DNA scaffold was designed to enable a dynamic shape transition from an open plate-like structure to its closed state of a hexagonal prism structure. [https://doi.org/10.3389/fchem.2021.697857]
 
-KNOWLEDGE BASE: 1335 fact(s) from 745 source(s) kept between runs (0 new this run, 0 written to the file); 398 paper(s) were already read for this question and were recalled, not read again.
+From the pages, not yet verified:
+- The BM of intact, initial fork-AC90 substrates is shown to be fitted into a single Gaussian curve, 9.90±2.18 nm (mean±standard deviation; N = 66, where N is the number of effective tethers; Figure 2C). [https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0029016]
+- Variations on DNA sequences profoundly affect how we develop diseases and respond to pathogens and drugs. [https://doi.org/10.1038/ncomms14738]
+- The structures show SutA pinches RNAP-β protrusion and facilitates promoter unwinding by wedging RNAP-β lobe open. [https://doi.org/10.1038/s41467-022-31871-7]
+- Structural programmability and accurate addressability of DNA nanostructures are ideal characteristics for the platform of arranging enzymes with the nanoscale precision. [https://doi.org/10.3389/fchem.2021.697857]
+
+KNOWLEDGE BASE: 1357 fact(s) from 759 source(s) kept between runs (18 new this run, 18 written to the file); 315 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. A dual-action bacteriophage protein Ped1 degrades DNA and blocks replication in Pseudomonas aeruginosa -- https://doi.org/10.1038/s44318-026-00924-8 [paper (epmc: shape dna unwinding), depth 0, 5 claim(s), 0 verified, guard suspicious]
-2. Developmental control of DNA damage responses in α- and β-cells shapes the selective β-cell susceptibility in diabetes -- https://doi.org/10.2337/figshare.32771304 [paper (openalex: shape dna controlled), depth 0, 5 claim(s), 1 verified, guard suspicious]
-3. DNA origami directed fabrication of shape-controllable nanomaterials -- https://doi.org/10.1063/5.0025776 [paper (openalex: shape dna controlled), depth 0, 5 claim(s), 2 verified, guard suspicious]
-4. Chemical and photochemical DNA “gears” reversibly control stiffness, shape-memory, self-healing and controlled release properties of polyacrylamide hydrogels -- https://doi.org/10.1039/c8sc04292f [paper (openalex: shape dna controlled), depth 0, 5 claim(s), 0 verified, guard suspicious]
-5. Superlarge, Rigidified DNA Tetrahedron with a Y-Shaped Backbone for Organizing Biomolecules Spatially and Maintaining Their Full Bioactivity -- https://doi.org/10.1021/acsnano.3c13189 [paper (openalex: who cites Neeshma Dave), depth 0, 5 claim(s), 3 verified, guard suspicious]
-6. DNA-Mediated Self-Organization of Polymeric Nanocompartments Leads to Interconnected Artificial Organelles -- https://doi.org/10.1021/acs.nanolett.6b03430 [paper (openalex: who cites Neeshma Dave), depth 0, 5 claim(s), 1 verified, guard suspicious]
-7. Versatile Self‐Assembly and Biosensing Applications of DNA and Carbon Quantum Dots Coordinated Cerium Ions -- https://doi.org/10.1002/chem.201701709 [paper (openalex: who cites Juan Liu), depth 0, 5 claim(s), 0 verified, guard suspicious]
-8. Segregated Nanocompartments Containing Therapeutic Enzymes and Imaging Compounds within DNA‐Zipped Polymersome Clusters for Advanced Nanotheranostic Platform -- https://doi.org/10.1002/smll.201906492 [paper (openalex: who cites Juan Liu), depth 0, 5 claim(s), 0 verified, guard suspicious]
-9. Spiraling-Based Structural DNA Nanotechnology to Regulate the Orientation of Sticky Ends for Intelligent Assembly of In Vivo Targeting DNA Nanostructures -- https://doi.org/10.1021/acs.analchem.5c03585 [paper (openalex: who cites Weijun Wang), depth 0, 5 claim(s), 2 verified, guard suspicious]
-10. Using Well-Defined DNA Nanostructures To Study the Influence of DNA Clustering and Presentation on SNA Cellular Uptake -- https://doi.org/10.1021/acs.nanolett.6c00961 [paper (openalex: who cites Weijun Wang), depth 0, 5 claim(s), 2 verified, guard suspicious]
+1. Mutations Altering the Interplay between GkDnaC Helicase and DNA Reveal an Insight into Helicase Unwinding | PLOS One -- https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0029016 [paper page (the full text of a paper judged on the question), depth 0, 7 claim(s), 6 verified, guard suspicious]
+2. Hydrophobically Modified Dendrons: Developing Structure−Activity Relationships for DNA Binding and Gene Transfection -- https://doi.org/10.1021/mp100260c [paper (openalex: who cites Giovanni Maria Pavan), depth 0, 7 claim(s), 3 verified, guard suspicious]
+3. Fabrication and temperature-dependent electrical characterization of a C-shape nanowire patterned by a DNA origami | Scientific ReportsClose bannerClose banner -- https://www.nature.com/articles/s41598-021-81178-8?error=cookies_not_supported&code=935b20c8-8e8e-4bd1-a374-ce3e7aec1e84 [paper page (the full text of a paper judged on the question), depth 0, 6 claim(s), 3 verified, guard injection]
+4. Aptamer-Modified DNA Origami Nanopore for ATP Measurement -- https://doi.org/10.1149/ma2024-02644258mtgabs [paper (openalex: shape dna measurement), depth 0, 6 claim(s), 2 verified, guard suspicious]
+5. Electron Microscopic Observations of the Effects of Anthraquinone Derivatives on Plasmid DNA -- https://doi.org/10.1080/07391102.1992.10507946 [paper (openalex: who cites Kenneth A. Marx), depth 0, 6 claim(s), 2 verified, guard suspicious]
+6. DNA structure control by polycationic species: Polyamine, cobalt ammines, and di-metallo transition metal chelates -- https://doi.org/10.1002/(sici)1520-636x(2000)12:4<221::aid-chir9>3.0.co;2-3 [paper (openalex: who cites Ian S. Haworth), depth 0, 6 claim(s), 0 verified, guard suspicious]
+7. Polyamine structural effects on the induction and stabilization of liquid crystalline DNA: potential applications to DNA packaging, gene therapy and polyamine therapeutics -- https://doi.org/10.1093/nar/gkf503 [paper (openalex: who cites Z Lin), depth 0, 6 claim(s), 0 verified, guard suspicious]
+8. Biophysical Characterization of the DNA Binding and Condensing Properties of Adenoviral Core Peptide μ (mu) -- https://doi.org/10.1021/bi0156299 [paper (openalex: who cites Z Lin), depth 0, 6 claim(s), 2 verified, guard suspicious]
+9. Mutations Altering the Interplay between GkDnaC Helicase and DNA Reveal an Insight into Helicase Unwinding -- https://doi.org/10.1371/journal.pone.0029016 [paper (openalex: shape dna unwinding measurement), depth 0, 5 claim(s), 2 verified, guard suspicious]
+10. Shape and Interhelical Spacing of DNA Origami Nanostructures Studied by Small-Angle X-ray Scattering -- https://doi.org/10.1021/acs.nanolett.6b01335 [paper (openalex: shape dna measurement), depth 0, 5 claim(s), 4 verified, guard suspicious]
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261223-104615-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
+-- could not open (1) --
+- https://doi.org/10.1093/nar/26.13.3228 -- HTTP 403 (paper page (the full text of a paper judged on the question))
+
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261223-111907-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
