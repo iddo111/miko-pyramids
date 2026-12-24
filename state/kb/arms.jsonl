@@ -9072,3 +9072,6 @@
 {"arm": "openalex:learned", "n": 10, "qkey": "energy pyramid", "sum": 21.3, "t": "2026-12-24 07:14:08"}
 {"arm": "openalex:no effect", "n": 2, "qkey": "energy pyramid", "sum": 0.0, "t": "2026-12-24 07:14:08"}
 {"arm": "openalex:replication", "n": 4, "qkey": "energy pyramid", "sum": 0.6, "t": "2026-12-24 07:14:08"}
+{"arm": "openalex:blind", "n": 4, "qkey": "energy pyramid", "sum": 2.0, "t": "2026-12-24 07:18:00"}
+{"arm": "openalex:measurement", "n": 1, "qkey": "energy pyramid", "sum": 0.3, "t": "2026-12-24 07:18:00"}
+{"arm": "openalex:replication", "n": 2, "qkey": "energy pyramid", "sum": 0.0, "t": "2026-12-24 07:18:00"}
