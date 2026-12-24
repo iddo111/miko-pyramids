@@ -9142,3 +9142,10 @@
 {"arm": "openalex:review", "n": 3, "qkey": "golod pyramids russian", "sum": 0.0, "t": "2026-12-24 10:38:58"}
 {"arm": "openalex:controlled", "n": 1, "qkey": "energy pyramid", "sum": 0.0, "t": "2026-12-24 10:39:17"}
 {"arm": "openalex:plain", "n": 1, "qkey": "energy pyramid", "sum": 0.0, "t": "2026-12-24 10:39:17"}
+{"arm": "openalex:blind", "n": 2, "qkey": "dna kolisko shape unwinding", "sum": 7.0, "t": "2026-12-24 10:45:43"}
+{"arm": "openalex:cites", "n": 2, "qkey": "dna kolisko shape unwinding", "sum": 0.3, "t": "2026-12-24 10:45:43"}
+{"arm": "openalex:controlled", "n": 1, "qkey": "dna kolisko shape unwinding", "sum": 0.0, "t": "2026-12-24 10:45:43"}
+{"arm": "openalex:no effect", "n": 1, "qkey": "dna kolisko shape unwinding", "sum": 1.0, "t": "2026-12-24 10:45:43"}
+{"arm": "openalex:plain", "n": 1, "qkey": "dna kolisko shape unwinding", "sum": 0.0, "t": "2026-12-24 10:45:43"}
+{"arm": "openalex:replication", "n": 2, "qkey": "dna kolisko shape unwinding", "sum": 0.0, "t": "2026-12-24 10:45:43"}
+{"arm": "openalex:review", "n": 16, "qkey": "dna kolisko shape unwinding", "sum": 2.3, "t": "2026-12-24 10:45:43"}
