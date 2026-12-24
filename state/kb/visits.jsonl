@@ -73890,3 +73890,7 @@
 {"error": "model: NO", "kind": "work", "ok": 1, "qkey": "golod pyramids russian", "relevant": 0, "t": "2026-12-24 10:38:49", "url": "https://doi.org/10.21638/spbu14.2019.413"}
 {"error": "model: NO", "kind": "work", "ok": 1, "qkey": "golod pyramids russian", "relevant": 0, "t": "2026-12-24 10:38:50", "url": "https://doi.org/10.17072/1995-4190-2023-59-47-72"}
 {"error": "model: NO", "kind": "work", "ok": 1, "qkey": "golod pyramids russian", "relevant": 0, "t": "2026-12-24 10:38:51", "url": "https://trepo.tuni.fi/handle/10024/95259"}
+{"kind": "page", "n_claims": 1, "n_evidence": 1, "n_verified": 1, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-24 10:39:12", "url": "https://en.wikipedia.org/wiki/Pyramid_power"}
+{"kind": "page", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-24 10:39:14", "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-24 10:39:15", "url": "https://eric.ed.gov/?id=EJ722146"}
+{"kind": "work", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-24 10:39:17", "url": "https://eric.ed.gov/?id=EJ543541"}
