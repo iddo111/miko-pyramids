@@ -1,10 +1,10 @@
 QUESTION: shape effects on DNA unwinding and the Kolisko effect claims
-run 20261224-104836-shape-effects-on-dna-unwinding-and-the-k -- 12 page(s) read (budget 80 / 25.0 min), depth 0, 53.3s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 21.067 (verified 3, unverified 27, rejected 6, new domains 1, primary 12, contradictions resolved 0, dead ends 3, fetch fails 0, time -0.53, evidence value 1.3)
-SMART: 12 paper(s) read as their own source (0 more judged off the question, 399 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 0, dead road: 1); 2 evidence sentence(s) verified of which 1 measured; 0 number check(s) recomputed (0 did not fit); 1 ask(s) to the paper indexes (+37 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1406 fact(s) from 785 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna origami; asked the title lists with a name from one measured paper: tetrahedral dna; 2 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
-OPENALEX: 1 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:review 5 / 1.0 / 0.19; openalex:cites 7 / 0.3 / 0.64; the lesson moved an ask ahead of the plan's order 27 time(s)
-DAVID: Daat (the JEPA) has lived 21017 moment(s), 38217 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): papers 0.37 over 12; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 233 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.91, the vanilla twin 0.65, over 400 paper(s))
+run 20261224-105232-shape-effects-on-dna-unwinding-and-the-k -- 17 page(s) read (budget 80 / 25.0 min), depth 0, 155.0s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD 66.950 (verified 37, unverified 31, rejected 9, new domains 2, primary 14, contradictions resolved 0, dead ends 2, fetch fails 0, time -1.55, evidence value 10.9)
+SMART: 14 paper(s) read as their own source (1 more judged off the question, 420 recalled from memory), 3 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 0, dead road: 1); 11 evidence sentence(s) verified of which 8 measured; 0 number check(s) recomputed (0 did not fit); 5 ask(s) to the paper indexes (+37 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1406 fact(s) from 785 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna origami; asked the title lists with a name from one measured paper: tetrahedral dna; 3 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
+OPENALEX: 2 ask(s) this run, limit 20, own key yes
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): crossref:controlled 6 / 8.6 / 0.15; openalex:experiment 12 / 2.3 / 0.18; the lesson moved an ask ahead of the plan's order 28 time(s)
+DAVID: Daat (the JEPA) has lived 21054 moment(s), 38232 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.75 over 3, papers 0.35 over 15; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 274 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.92, the vanilla twin 0.69, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 644 sentence(s) from 425 source(s), 51 independent group(s): 223 for, 59 against, 362 with no direction; strongest grade: replicated
@@ -307,26 +307,32 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
   (+39 more in the knowledge base)
 
 BACKGROUND (true to the page; no experiment in the sentence):
-No sentence I read passed the logic checks -- from the pages, NOT verified:
-- It is well known that transcription can induce torsional stress in DNA, affecting the activity of nearby genes or even inducing structural transitions in the DNA duplex. [https://doi.org/10.1073/pnas.96.25.14342]
-- It has long been assumed that the generation of significant torsional stress requires the DNA to be anchored, forming a limited topological domain, because otherwise it would spin almost freely about its axis. [https://doi.org/10.1073/pnas.96.25.14342]
-- In cancer, complex genome rearrangements and other structural alterations, including the amplification of oncogenes on circular extrachromosomal DNA (ecDNA) elements, drive the formation and progression of tumors. ecDNA is a particularly challenging structural alteration. [https://doi.org/10.1146/annurev-genom-120821-100535]
-- Mounting evidence supports a central role for transcription-dependent DNA supercoiling in disrupting chromatin structure at all scales. [https://doi.org/10.1007/s12551-016-0210-1]
-- This supercoiling changes the properties of the DNA helix in a manner that substantially alters the binding specificity of DNA binding proteins and complexes, including nucleosomes, polymerases, topoisomerases and transcription factors. [https://doi.org/10.1007/s12551-016-0210-1]
-- The response of single DNA molecules to externally applied forces and torques was directly measured using an angular optical trap. [https://doi.org/10.1103/physrevlett.100.148301]
+Verified (passed the logic checks):
+- For example, we have previously shown that the DNA repair helicase UvrD1 is activated for processive unwinding via redox-dependent dimerization. [https://doi.org/10.1101/2023.09.29.560180]
+- PriA-catalyzed duplex DNA unwinding was examined using 1 nM Fork 1 (15 bp lagging strand arm, diamonds), Fork 2 (25 bp lagging strand arm, triangles), Fork 3 (40 bp lagging strand arm, squares), or 3' Overhang (25 bp partial duplex, circles). [https://link.springer.com/article/10.1186/1471-2180-11-189?error=cookies_not_supported&code=ad574603-2029-4a8b-9639-5cc0dcb8559a]
+- Its minimal energy shape and its energy of formation depend on the sequence of base pairs, and can be efficiently computed by polymer and rod models, if shape and stiffness parameters of DNA are provided as inputs. [https://doi.org/10.5075/epfl-thesis-3995]
+- The resulting torsional and bending strain allows DNA to adopt a surprisingly wide variety of 3-D shapes. [https://doi.org/10.1093/nar/gkad183]
 
-KNOWLEDGE BASE: 1406 fact(s) from 785 source(s) kept between runs (0 new this run, 0 written to the file); 399 paper(s) were already read for this question and were recalled, not read again.
+From the pages, not yet verified:
+- Abstract Background Bacterial DNA replication restart pathways facilitate reinitiation of DNA replication following disruptive encounters of a replisome with DNA damage, thereby allowing complete and faithful duplication of the genome. [https://doi.org/10.1186/1471-2180-11-189]
+- In Neisseria gonorrhoeae , the primosome proteins that catalyze DNA replication restart differ from the well-studied primosome proteins of E. coli with respect to the number of proteins involved and the affinities of their physical interactions: the PriA:PriB interaction is weak in E. coli , but strong in N. gonorrhoeae , and the PriB:DNA interaction is strong in E. coli , but weak in N. gonorrhoeae . [https://doi.org/10.1186/1471-2180-11-189]
+- Abstract Controlling material shapes using information-bearing molecular signals is central to the creation of autonomous, reconfigurable soft devices. [https://doi.org/10.1101/2022.09.21.508918]
+- Here, we demonstrate gel automata— sub-millimeter, photopatterned, highly swellable DNA gels—whose parts grow or shrink in response to easily designed DNA activator sequences, allowing for precisely controlled device articulation. [https://doi.org/10.1101/2022.09.21.508918]
+- It is composed of nucleotides whose sequence carries the information of heredity. [https://doi.org/10.5075/epfl-thesis-3995]
+- To understand the consequences of negative supercoiling and curvature on the hydrodynamic properties of DNA, we submitted 336 bp and 672 bp DNA minicircles to analytical ultracentrifugation (AUC). [https://doi.org/10.1093/nar/gkad183]
+
+KNOWLEDGE BASE: 1406 fact(s) from 785 source(s) kept between runs (0 new this run, 0 written to the file); 420 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Effects of DNA supercoiling on chromatin architecture -- https://doi.org/10.1007/s12551-016-0210-1 [paper (openalex: who cites Philip Nelson), depth 0, 5 claim(s), 0 verified, guard suspicious]
-2. Dynamics of DNA Supercoils -- https://doi.org/10.1126/science.1225810 [paper (openalex: who cites Philip Nelson), depth 0, 5 claim(s), 1 verified, guard suspicious]
-3. Abrupt Buckling Transition Observed during the Plectoneme Formation of Individual DNA Molecules -- https://doi.org/10.1103/physrevlett.100.148301 [paper (openalex: who cites Philip Nelson), depth 0, 5 claim(s), 0 verified, guard suspicious]
-4. A Triplex-forming Sequence from the Human c-MYC Promoter Interferes with DNA Transcription -- https://doi.org/10.1074/jbc.m704618200 [paper (openalex: who cites Philip Nelson), depth 0, 5 claim(s), 0 verified, guard suspicious]
-5. DNA Mechanics -- https://doi.org/10.1146/annurev.bioeng.6.062403.132016 [paper (openalex: who cites Philip Nelson), depth 0, 5 claim(s), 0 verified, guard suspicious]
-6. Extrachromosomal DNA in Cancer -- https://doi.org/10.1146/annurev-genom-120821-100535 [paper (openalex: shape dna review), depth 0, 4 claim(s), 1 verified, guard suspicious]
-7. Transport of torsional stress in DNA -- https://doi.org/10.1073/pnas.96.25.14342 [paper (openalex: shape dna review), depth 0, 3 claim(s), 1 verified, guard suspicious]
-8. Enzyme-Mediated DNA Looping -- https://doi.org/10.1146/annurev.biophys.33.110502.132711 [paper (openalex: who cites Philip Nelson), depth 0, 3 claim(s), 0 verified, guard suspicious]
-9. Childhood maltreatment and DNA methylation: A systematic review -- https://doi.org/10.1016/j.neubiorev.2020.02.019 [paper (openalex: shape dna review), depth 0, 1 claim(s), 0 verified, guard suspicious]
-10. DNA nanostructure meets nanofabrication -- https://doi.org/10.1039/c2cs35302d [paper (openalex: shape dna review), depth 0, 0 claim(s), 0 verified, guard suspicious]
+1. A bacterial PriB with weak single-stranded DNA binding activity can stimulate the DNA unwinding activity of its cognate PriA helicase | BMC Microbiology | Springer Nature Link -- https://link.springer.com/article/10.1186/1471-2180-11-189?error=cookies_not_supported&code=ad574603-2029-4a8b-9639-5cc0dcb8559a [paper page (the full text of a paper judged on the question), depth 0, 10 claim(s), 8 verified, guard clean]
+2. Shape readout of AT‐rich DNA by carbohydrates -- https://doi.org/10.1002/bip.22448 [paper (openalex: shape dna experiment), depth 0, 7 claim(s), 3 verified, guard suspicious]
+3. Mycobacterium tuberculosis Ku stimulates multi-round DNA unwinding by UvrD1 monomers -- https://doi.org/10.1101/2023.09.29.560180 [paper (crossref: shape dna unwinding controlled), depth 0, 5 claim(s), 2 verified, guard suspicious]
+4. A bacterial PriB with weak single-stranded DNA binding activity can stimulate the DNA unwinding activity of its cognate PriA helicase -- https://doi.org/10.1186/1471-2180-11-189 [paper (crossref: shape dna unwinding controlled), depth 0, 5 claim(s), 2 verified, guard suspicious]
+5. Effects of base-pair sequence, nicks and gaps on DNA minicircle shapes : analysis and experiment -- https://doi.org/10.5075/epfl-thesis-3995 [paper (openalex: shape dna experiment), depth 0, 5 claim(s), 2 verified, guard suspicious]
+6. DNA supercoiling-induced shapes alter minicircle hydrodynamic properties -- https://doi.org/10.1093/nar/gkad183 [paper (openalex: shape dna experiment), depth 0, 5 claim(s), 2 verified, guard suspicious]
+7. Predicting in-vitro Transcription Factor Binding Sites Using DNA Sequence + Shape -- https://doi.org/10.1109/tcbb.2019.2947461 [paper (openalex: shape dna experiment), depth 0, 5 claim(s), 4 verified, guard suspicious]
+8. A De Novo Shape Motif Discovery Algorithm Reveals Preferences of Transcription Factors for DNA Shape Beyond Sequence Motifs -- https://doi.org/10.1016/j.cels.2018.12.001 [paper (openalex: shape dna experiment), depth 0, 5 claim(s), 2 verified, guard suspicious]
+9. TFBSshape: a motif database for DNA shape features of transcription factor binding sites -- https://doi.org/10.1093/nar/gkt1087 [paper (openalex: shape dna experiment), depth 0, 5 claim(s), 1 verified, guard suspicious]
+10. Deconvoluting the recognition of DNA shape from DNA sequence -- https://doi.org/10.1080/07391102.2013.786502 [paper (openalex: shape dna experiment), depth 0, 5 claim(s), 3 verified, guard suspicious]
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261224-104836-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261224-105232-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
