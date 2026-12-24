@@ -1,10 +1,9 @@
 QUESTION: shape effects on DNA unwinding and the Kolisko effect claims
-run 20261224-055245-shape-effects-on-dna-unwinding-and-the-k -- 20 page(s) read (budget 80 / 25.0 min), depth 0, 93.0s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 47.570 (verified 10, unverified 48, rejected 8, new domains 2, primary 18, contradictions resolved 0, dead ends 6, fetch fails 0, time -0.93, evidence value 10.5)
-SMART: 19 paper(s) read as their own source (0 more judged off the question, 404 recalled from memory), 1 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 0, dead road: 1); 10 evidence sentence(s) verified of which 5 measured; 0 number check(s) recomputed (0 did not fit); 4 ask(s) to the paper indexes (+37 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1402 fact(s) from 782 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna origami; asked the title lists with a name from one measured paper: tetrahedral dna; 2 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
-OPENALEX: 4 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:blind 14 / 9.2 / 0.23; openalex:cites 6 / 1.3 / 0.65; the lesson moved an ask ahead of the plan's order 27 time(s)
-DAVID: Daat (the JEPA) has lived 21567 moment(s), 37696 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.73 over 1, papers 0.32 over 19; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 191 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.86, the vanilla twin 0.52, over 400 paper(s))
+run 20261224-055714-shape-effects-on-dna-unwinding-and-the-k -- 0 page(s) read (budget 80 / 25.0 min), depth 0, 5.3s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD -0.053 (verified 0, unverified 0, rejected 0, new domains 0, primary 0, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.05)
+SMART: 0 paper(s) read as their own source (0 more judged off the question, 404 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 2 skipped from memory (off the question: 2, dead road: 0); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+37 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1402 fact(s) from 782 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna origami; asked the title lists with a name from one measured paper: tetrahedral dna
+OPENALEX: 0 ask(s) this run, limit 20, own key yes
+DAVID: Daat (the JEPA) has lived 21590 moment(s), 37696 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): none sensed; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 200 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.86, the vanilla twin 0.52, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 643 sentence(s) from 424 source(s), 51 independent group(s): 222 for, 59 against, 362 with no direction; strongest grade: replicated
@@ -306,27 +305,9 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - We propose that interactions between hexamers, mediated through the DNA binding domain and the N-terminal phosphorylated region of T antigen, play a role in double-hexamer assembly and origin DNA unwinding. [theory | Klaus Weißhart et al. 1999, Vanderbilt University, funder: National Science Foundation] [https://doi.org/10.1128/jvi.73.3.2201-2211.1999]
   (+39 more in the knowledge base)
 
-BACKGROUND (true to the page; no experiment in the sentence):
-No sentence I read passed the logic checks -- from the pages, NOT verified:
-- Intrinsic flexibility of DNA has hampered the development of efficient protein-DNA docking methods. [https://doi.org/10.1093/nar/gkl412]
-- 125, 1731-1737] to explicitly deal with DNA flexibility. [https://doi.org/10.1093/nar/gkl412]
-- Therefore, in this work, we investigate the interaction of the drug methylene blue (MB) with different DNA origami nanostructures under conditions that result in minor groove binding. [https://doi.org/10.1021/acsomega.8b00934]
-- We observe a noticeable effect of DNA origami superstructure on the binding affinity of MB. [https://doi.org/10.1021/acsomega.8b00934]
-- Although double-stranded DNA (dsDNA) mechanics have been dissected with exquisite precision, much less is known about dsRNA. [https://doi.org/10.1073/pnas.1407197111]
-- DNA stores our genetic information and is ubiquitous in applications, where it interacts with binding partners ranging from small molecules to large macromolecular complexes. [https://doi.org/10.1093/nar/gkad1055]
-
 KNOWLEDGE BASE: 1402 fact(s) from 782 source(s) kept between runs (0 new this run, 0 written to the file); 404 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Evidence for a bind-then-bend mechanism for architectural DNA binding protein yNhp6A -- https://doi.org/10.1093/nar/gkz022 [paper (openalex: who cites Yogambigai Velmurugu), depth 0, 6 claim(s), 1 verified, guard suspicious]
-2. Information-driven protein-DNA docking using HADDOCK: it is a matter of flexibility -- https://doi.org/10.1093/nar/gkl412 [paper (openalex: shape dna unwinding blind), depth 0, 5 claim(s), 0 verified, guard suspicious]
-3. Superstructure-Dependent Loading of DNA Origami Nanostructures with a Groove-Binding Drug -- https://doi.org/10.1021/acsomega.8b00934 [paper (openalex: shape dna unwinding blind), depth 0, 5 claim(s), 2 verified, guard suspicious]
-4. Supercoiling-dependent DNA binding: quantitative modeling and applications to bulk and single-molecule experiments -- https://doi.org/10.1093/nar/gkad1055 [paper (openalex: shape dna unwinding blind), depth 0, 5 claim(s), 0 verified, guard suspicious]
-5. Two-step interrogation then recognition of DNA binding site by Integration Host Factor: an architectural DNA-bending protein -- https://doi.org/10.1093/nar/gkx1215 [paper (openalex: shape dna unwinding blind), depth 0, 5 claim(s), 2 verified, guard suspicious]
-6. Condensin targets and reduces unwound DNA structures associated with transcription in mitotic chromosome condensation -- https://doi.org/10.1038/ncomms8815 [paper (openalex: shape dna unwinding blind), depth 0, 5 claim(s), 0 verified, guard suspicious]
-7. Human Adipose-Derived Stem Cells Expanded Under Ambient Oxygen Concentration Accumulate Oxidative DNA Lesions and Experience Procarcinogenic DNA Replication Stress -- https://doi.org/10.5966/sctm.2015-0401 [paper (openalex: shape dna unwinding blind), depth 0, 5 claim(s), 2 verified, guard suspicious]
-8. Defective DNA Repair in Cells With Human T-Cell Leukemia/Bovine Leukemia Viruses: Role of tax Gene -- https://doi.org/10.1093/jnci/91.11.933 [paper (openalex: shape dna unwinding blind), depth 0, 5 claim(s), 1 verified, guard suspicious]
-9. Structural interplay between DNA-shape protein recognition and supercoiling: The case of IHF -- https://doi.org/10.1016/j.csbj.2022.09.020 [paper (openalex: who cites Yogambigai Velmurugu), depth 0, 5 claim(s), 1 verified, guard suspicious]
-10. Sequence specificity, energetics and mechanism of mismatch recognition by DNA damage sensing protein Rad4/XPC -- https://doi.org/10.1093/nar/gkaa078 [paper (openalex: who cites Yogambigai Velmurugu), depth 0, 5 claim(s), 0 verified, guard suspicious]
+(no page was successfully read)
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261224-055245-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261224-055714-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
