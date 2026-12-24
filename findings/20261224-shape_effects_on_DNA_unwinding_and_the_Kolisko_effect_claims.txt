@@ -1,10 +1,9 @@
 QUESTION: shape effects on DNA unwinding and the Kolisko effect claims
-run 20261224-033214-shape-effects-on-dna-unwinding-and-the-k -- 80 page(s) read (budget 80 / 25.0 min), depth 0, 372.1s, stopped by budget [brain=miko logic=True]
-REWARD 235.579 (verified 61, unverified 240, rejected 23, new domains 2, primary 78, contradictions resolved 0, dead ends 8, fetch fails 1, time -3.72, evidence value 38.7)
-SMART: 79 paper(s) read as their own source (19 more judged off the question, 247 recalled from memory), 1 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 0, dead road: 1); 48 evidence sentence(s) verified of which 29 measured; 0 number check(s) recomputed (0 did not fit); 17 ask(s) to the paper indexes (+20 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1402 fact(s) from 782 source(s), 5 new this run; asked the libraries with names learned from the papers: dna folding, dna origami; asked the title lists with a name from one measured paper: tetrahedral dna; 36 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
-OPENALEX: 17 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:cites 85 / 31.8 / 0.64; openalex:no effect 14 / 6.9 / 0.25; the lesson moved an ask ahead of the plan's order 13 time(s)
-DAVID: Daat (the JEPA) has lived 20500 moment(s), 37455 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.98 over 1, papers 0.60 over 98; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 55 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.78, the vanilla twin 0.61, over 400 paper(s))
+run 20261224-034640-shape-effects-on-dna-unwinding-and-the-k -- 0 page(s) read (budget 80 / 25.0 min), depth 0, 5.0s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD -0.050 (verified 0, unverified 0, rejected 0, new domains 0, primary 0, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.05)
+SMART: 0 paper(s) read as their own source (0 more judged off the question, 404 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 0, dead road: 1); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+37 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1402 fact(s) from 782 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna origami; asked the title lists with a name from one measured paper: tetrahedral dna
+OPENALEX: 0 ask(s) this run, limit 20, own key yes
+DAVID: Daat (the JEPA) has lived 20524 moment(s), 37455 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): none sensed; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 32 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.78, the vanilla twin 0.61, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 643 sentence(s) from 424 source(s), 51 independent group(s): 222 for, 59 against, 362 with no direction; strongest grade: replicated
@@ -306,34 +305,9 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - We propose that interactions between hexamers, mediated through the DNA binding domain and the N-terminal phosphorylated region of T antigen, play a role in double-hexamer assembly and origin DNA unwinding. [theory | Klaus Weißhart et al. 1999, Vanderbilt University, funder: National Science Foundation] [https://doi.org/10.1128/jvi.73.3.2201-2211.1999]
   (+39 more in the knowledge base)
 
-BACKGROUND (true to the page; no experiment in the sentence):
-Verified (passed the logic checks):
-- The present work investigates the effects of the size and shape of the nitrogen-containing aromatic (NCA) skeleton on the structure of DNA damaged through adduct formation at C8 of 2'-deoxyguanosine (dG), a common DNA lesion associated with chemical carcinogenesis. [https://doi.org/10.1021/acs.jcim.8b00238]
-- We particularly quantify the effects of ethidium bromide (EtBr) intercalation on the geometry and mechanical properties of DNA base-pairs through molecular dynamics simulations and integrated them into finite-element-based structural analysis to predict the shape and properties of DNA objects. [https://doi.org/10.1038/s41467-024-50871-3]
-- Recently we have demonstrated successfully that DNA can be used as a ligand for shape control of gold and silver nanoparticles.2We have also expanded the scope of DNA mediated shape control into bimetallic nanoparticle systems. [https://doi.org/10.1149/ma2015-01/15/1182]
-
-From the pages, not yet verified:
-- DFT calculations reveal that the NCA moiety shape affects the structure at the nucleobase-carcinogen linkage. [https://doi.org/10.1021/acs.jcim.8b00238]
-- Chemo-mechanical deformation of structured DNA assemblies driven by DNA-binding ligands has offered promising avenues for biological and therapeutic applications. [https://doi.org/10.1038/s41467-024-50871-3]
-- Controlling the shape and size of noble metal nanoparticles such as Ag, Au, Pt, and Pd enables the fine tuning of their inherent physical and chemical properties. [https://doi.org/10.1149/ma2015-01/15/1182]
-- The appropriate translocation speed of a single-stranded DNA (ssDNA) through a solid-state nanopore is crucial for DNA sequencing technologies. [https://doi.org/10.1021/acs.jpcb.0c06934]
-- The DNA content of individual sperm from populations of acriflavine-stained cells was investigated by analysis of fluorescence frequency distributions obtained with high-resolution flow-systems instruments. [https://doi.org/10.1002/jcp.1040870312]
-
-KNOWLEDGE BASE: 1402 fact(s) from 782 source(s) kept between runs (5 new this run, 5 written to the file); 247 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 1402 fact(s) from 782 source(s) kept between runs (0 new this run, 0 written to the file); 404 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. DNA Origami Nanoparticles for Cell Delivery: The Effect of Shape and Surface Functionalization on Cell Internalization -- http://dissertations.umi.com/gsas.harvard:10259 [paper (openalex: shape dna no effect), depth 0, 6 claim(s), 2 verified, guard suspicious]
-2. Dynamic Light Scattering and Fluorescence Study of the Interaction between Double-Stranded DNA and Poly(amido amine) Dendrimers -- https://doi.org/10.1021/bm061194z [paper (openalex: who cites Marité Cárdenas), depth 0, 6 claim(s), 2 verified, guard suspicious]
-3. Photoreversible DNA Condensation Using Light-Responsive Surfactants -- https://doi.org/10.1021/ja0576738 [paper (openalex: who cites Marité Cárdenas), depth 0, 6 claim(s), 1 verified, guard suspicious]
-4. Characterization of the Nanostructure of Complexes Formed by a Redox-Active Cationic Lipid and DNA -- https://doi.org/10.1021/jp7103903 [paper (openalex: who cites Melissa E. Hays), depth 0, 6 claim(s), 3 verified, guard suspicious]
-5. Reversible DNA Compaction -- https://doi.org/10.2174/1568026614666140118221948 [paper (openalex: who cites Melissa E. Hays), depth 0, 6 claim(s), 0 verified, guard suspicious]
-6. Influence of Biological Media on the Structure and Behavior of Ferrocene-Containing Cationic Lipid/DNA Complexes Used for DNA Delivery -- https://doi.org/10.1021/la200450x [paper (openalex: who cites Claire L. Pizzey), depth 0, 6 claim(s), 1 verified, guard suspicious]
-7. Interaction between DNA and Cationic Surfactants: Effect of DNA Conformation and Surfactant Headgroup -- https://doi.org/10.1021/jp8027935 [paper (openalex: who cites Anne-Laure M. Le Ny), depth 0, 6 claim(s), 2 verified, guard clean]
-8. Mechanistic Investigation into the Effect of Different DNA Sequences on the Shape and Morphology of Nanoparticles -- https://doi.org/10.1149/ma2015-01/15/1182 [paper (openalex: shape dna no effect), depth 0, 5 claim(s), 3 verified, guard suspicious]
-9. Spontaneous Translocation of Single-Stranded DNA in Graphene–MoS2 Heterostructure Nanopores: Shape Effect -- https://doi.org/10.1021/acs.jpcb.0c06934 [paper (openalex: shape dna no effect), depth 0, 5 claim(s), 1 verified, guard suspicious]
-10. Flow microfluorometric analysis of sperm DNA content: Effect of cell shape on the fluorescence distribution -- https://doi.org/10.1002/jcp.1040870312 [paper (openalex: shape dna no effect), depth 0, 5 claim(s), 0 verified, guard suspicious]
+(no page was successfully read)
 
--- could not open (1) --
-- https://doi.org/10.1039/d6sc03808e -- HTTP 403 (paper page (the full text of a paper judged on the question))
-
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261224-033214-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261224-034640-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
