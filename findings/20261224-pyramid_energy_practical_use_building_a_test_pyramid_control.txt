@@ -1,26 +1,27 @@
+[GUARD] ⚠ injection suspected in https://www.mdpi.com/2071-1050/14/21/14116 (score 0.62: role(+2.0),register shift 3.5 bits/char above the text's own average) - fenced as data
 QUESTION: pyramid energy practical use building a test pyramid controlled blinded measurement
-run 20261224-045558-pyramid-energy-practical-use-building-a -- 16 page(s) read (budget 80 / 25.0 min), depth 0, 83.9s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 67.561 (verified 25, unverified 27, rejected 5, new domains 3, primary 10, contradictions resolved 0, dead ends 3, fetch fails 0, time -0.84, evidence value 26.8)
-SMART: 12 paper(s) read as their own source (0 more judged off the question, 50 recalled from memory), 2 paper page(s) opened at their own address; 0 web page(s) judged off the question, 9 skipped from memory (off the question: 9, dead road: 0); 25 evidence sentence(s) verified of which 19 measured; 0 number check(s) recomputed (0 did not fit); 2 ask(s) to the paper indexes (+40 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1402 fact(s) from 782 source(s), 0 new this run; asked the libraries with names learned from the papers: pyramid solar, thermal energy; asked the title lists with a name from one measured paper: energy systems; 3 paper(s) let in by the knowledge base, not the small model (their people measured this subject before); 3 paper(s) let in by a rule, not the small model (the title itself says the subject was the treatment of a test)
-OPENALEX: 2 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:seed-file 14 / 24.8 / 1.33; the lesson moved an ask ahead of the plan's order 28 time(s)
-DAVID: Daat (the JEPA) has lived 21068 moment(s), 37511 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.46 over 4, papers 0.12 over 12; Hod turned back from 1 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 40 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.82, the vanilla twin 0.62, over 400 paper(s))
+run 20261224-050017-pyramid-energy-practical-use-building-a -- 28 page(s) read (budget 80 / 25.0 min), depth 0, 116.0s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD 126.140 (verified 44, unverified 52, rejected 6, new domains 4, primary 18, contradictions resolved 0, dead ends 6, fetch fails 0, time -1.16, evidence value 52.5)
+SMART: 22 paper(s) read as their own source (0 more judged off the question, 51 recalled from memory), 4 paper page(s) opened at their own address; 0 web page(s) judged off the question, 8 skipped from memory (off the question: 8, dead road: 0); 41 evidence sentence(s) verified of which 36 measured; 0 number check(s) recomputed (0 did not fit); 13 ask(s) to the paper indexes (+37 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1402 fact(s) from 782 source(s), 0 new this run; asked the libraries with names learned from the papers: pyramid solar, thermal energy; asked the title lists with a name from one measured paper: energy systems; 12 paper(s) let in by the knowledge base, not the small model (their people measured this subject before); 1 paper(s) let in by a rule, not the small model (the title itself says the subject was the treatment of a test)
+OPENALEX: 11 ask(s) this run, limit 20, own key yes
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:cites 9 / 23.3 / 0.65; openalex:learned 4 / 12.0 / 0.55; pubmed:plain 5 / 10.9 / 0.89; openalex:controlled 4 / 2.3 / 0.36; openalex:replication 1 / 2.0 / 0.23; openalex:plain 2 / 0.0 / 0.28; openalex:seed-file 1 / 0.0 / 1.32; the lesson moved an ask ahead of the plan's order 28 time(s)
+DAVID: Daat (the JEPA) has lived 21121 moment(s), 37535 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.77 over 6, papers 0.14 over 22; Hod turned back from 1 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 60 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.84, the vanilla twin 0.60, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
-- measured: 117 sentence(s) from 51 source(s), 25 independent group(s): 43 for, 6 against, 68 with no direction; strongest grade: controlled
-- said, not measured: 24 sentence(s)
+- measured: 116 sentence(s) from 54 source(s), 26 independent group(s): 43 for, 5 against, 68 with no direction; strongest grade: controlled
+- said, not measured: 22 sentence(s)
 - BELIEF that the claimed effect is real: 0.92 (start 0.50; 7 independent group(s) for, 2 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on physics is real: 0.78 (start 0.50; 4 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
-- BELIEF that the claimed effect on growth is real: 0.90 (start 0.50; 2 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
+- BELIEF that the claimed effect on health is real: 0.90 (start 0.50; 3 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on biosensor is real: 0.80 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
-- BELIEF that the claimed effect on health is real: 0.60 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
+- BELIEF that the claimed effect on growth is real: 0.75 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on water is real: 0.75 (start 0.50; 1 independent group(s) for, 0 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - replication (for): 8 independent groups measured it: Leandro Dos Santos; Jin Dang; Ganesh A; Mayilsamy Yuvaperiyasamy
 - replication (for, on physics): 5 independent groups measured it: A. S.; D. Godwin Immanuel; Fadl Abdelmonem Essa; Ali Alshamrani
-- replication (for, on growth): 2 independent groups measured it: Itagi Ravi Kumar; Beverly Rubik
+- replication (for, on health): 3 independent groups measured it: Mayra Correia Martins Dantas; Surekha Bhat; Xuemei Bai
 - replication (for, on water): 2 independent groups measured it: Emad Ismat Ghandourah; Fadl Abdelmonem Essa
-- replication (for, on biosensor): 4 sources but ONE group (Osamu Takagi): not replicated outside the group
-- replication (for, on health): one source only (Mayra Correia Martins Dantas): not replicated
+- replication (for, on biosensor): 3 sources but ONE group (Osamu Takagi): not replicated outside the group
+- replication (for, on growth): one source only (Beverly Rubik): not replicated
 - replication (against): 2 independent groups measured it: Maria Aluchna; Pyramid power - Wikipedia
 - replication (against, on physics): one source only (Pierre Smolarek): not replicated
 - contradiction: Leandro Dos Santos (2020) [controlled, for] against Maria Aluchna (2018) [controlled, against]
@@ -28,22 +29,7 @@ EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote
 - contradiction: Fadl Abdelmonem Essa (2024) [controlled, for] against Maria Aluchna (2018) [controlled, against]
 
 SUGYA (every claim, who says it, what is asked against it, what stands)
-S1 מימרא: Osamu Takagi et al. 2019-2022 (4 sources) [controlled | says there is an effect | on biosensor]
-   - 1) The PS converted the unconsciousness of a human (the test subject) more than 6 km away to energy detectable by the biosensors (1% significance). [controlled | p<0.01 | supports the claim | Osamu Takagi et al. 2019] [https://doi.org/10.4236/ns.2019.118026]
-   - Then the PS converted the influence into the energy detectable by the biosensors (10-3% significance). [controlled | p<1e-05 | supports the claim | Osamu Takagi et al. 2019] [https://doi.org/10.4236/ns.2019.118026]
-   - The tendency for (GE3 + GE4)/2 < (GC3 + GC4)/2 in the experimental sample and the control sample placed at the calibration control point was reported before [8] and there was 5% statistical significance (p = 0.049, n = 1817). [controlled | n=1817 | p<0.049 | supports the claim | Osamu Takagi et al. 2021] [https://doi.org/10.4236/ns.2021.1312046]
-     (+8 more sentence(s) of this side in the knowledge base)
-   קושיא: no control of another shape with the same volume: the result may belong to any enclosure, not to this shape
-   קושיא: one group only: 4 sources, all from the same people; nobody outside measured it
-   קושיא: S7 Maria Aluchna et al. 2018 measured the opposite [controlled]: “This confirmed the venture and governance rationales, whereas we did not find evidence for the control leverage hypothesis.”
-   קושיא: S8 Pyramid power - Wikipedia (nobody is named) measured the opposite [controlled]: “With control protocols in place, there was no significant difference between items in pyramids and items outside.”
-   קושיא (בנין אב): a source gives an ordinary cause for this kind of result (temperature): “The experimental results revealed that the yield of PSSCAP is found higher than that of a CSS due to the corrugated absorber due to increment of water temperat…”
-   קושיא: 3 p-values in one source of this side (many tests): is the best one more than luck?
-     תירוץ: by code: the smallest, p = 0.0018, times 3 tests = 0.0054: it survives the correction
-   קושיות קלות: not named: temperature, humidity / airflow, blind analysis, blinding (expectation), random assignment
-   כלל ופרט: the claim is general; what was measured is biosensor only
-   => תיקו (open: no same-volume control of another shape; one group only; S7 measured the opposite; S8 measured the opposite; an ordinary cause is not ruled out (temperature))
-S2 מימרא: Fadl Abdelmonem Essa et al. 2022-2025 (6 sources) [controlled | says there is an effect | on water]
+S1 מימרא: Fadl Abdelmonem Essa et al. 2022-2025 (6 sources) [controlled | says there is an effect | on water]
    - The findings demonstrate that the modified pyramid still configuration with both vertically positioned wick still achieved the most significant improve-ments in desalination performance: The modified pyramid still alone achieved a 20% increase in daily freshwater production (6000 ml) compared to the conventional pyramid still (5000 ml). [controlled | effect: 20% increase | supports the claim | Fadl Abdelmonem Essa et al. 2024, Kafrelsheikh University] [https://doi.org/10.21608/jctae.2024.303054.1032]
    - The modified pyramid still with vertically positioned wick still offers significant improvements in productivity, efficiency, and cost-effectiveness compared to tradi-tional methods. [controlled | significant | supports the claim | Fadl Abdelmonem Essa et al. 2024, Kafrelsheikh University] [https://doi.org/10.21608/jctae.2024.303054.1032]
    - Various results have demonstrated the significance of modifications or improvements to pyramid SSs, such as utilizing storage materials, which can significantly increase productivity by approximately 35%. [uncontrolled | significant | supports the claim | Karrar Abed Hammoodi et al. 2023, University of Warith Al-Anbiyaa] [https://doi.org/10.1016/j.rineng.2023.101157]
@@ -53,38 +39,57 @@ S2 מימרא: Fadl Abdelmonem Essa et al. 2022-2025 (6 sources) [controlled | s
    קושיא (בנין אב): a source gives an ordinary cause for this kind of result (temperature): “The experimental results revealed that the yield of PSSCAP is found higher than that of a CSS due to the corrugated absorber due to increment of water temperat…”
      תירוץ: its source names temperature drift
    קושיות קלות: not named: blinding (expectation), random assignment, instrument calibration / noise, electromagnetic interference / shielding, independent instrument or lab, natural course / regression to the mean; the number of samples is not given in what was read
-   תניא נמי הכי: S3 Emad Ismat Ghandourah et al. 2022 [controlled]
+   תניא נמי הכי: S4 Emad Ismat Ghandourah et al. 2022 [controlled]
    כלל ופרט: the claim is general; what was measured is physics, water only
    => תיקו (open: S7 measured the opposite; S8 measured the opposite)
-S3 מימרא: Emad Ismat Ghandourah et al. 2022 [controlled | says there is an effect | on water]
+S2 מימרא: Osamu Takagi et al. 2019-2022 (3 sources) [controlled | says there is an effect | on biosensor]
+   - 1) The PS converted the unconsciousness of a human (the test subject) more than 6 km away to energy detectable by the biosensors (1% significance). [controlled | p<0.01 | supports the claim | Osamu Takagi et al. 2019] [https://doi.org/10.4236/ns.2019.118026]
+   - Then the PS converted the influence into the energy detectable by the biosensors (10-3% significance). [controlled | p<1e-05 | supports the claim | Osamu Takagi et al. 2019] [https://doi.org/10.4236/ns.2019.118026]
+   - (1) Several hours before the person entered the PS and meditated, the unexplained long-distance effect on the biosensors was detected with high statistical accuracy (p = 1.1×10-3). [controlled | p<0.0011 | supports the claim | Osamu Takagi et al. 2019] [https://doi.org/10.18936/islis.37.1_4]
+     (+4 more sentence(s) of this side in the knowledge base)
+   קושיא: no control of another shape with the same volume: the result may belong to any enclosure, not to this shape
+   קושיא: one group only: 3 sources, all from the same people; nobody outside measured it
+   קושיא: S7 Maria Aluchna et al. 2018 measured the opposite [controlled]: “This confirmed the venture and governance rationales, whereas we did not find evidence for the control leverage hypothesis.”
+   קושיא: S8 Pyramid power - Wikipedia (nobody is named) measured the opposite [controlled]: “With control protocols in place, there was no significant difference between items in pyramids and items outside.”
+   קושיא (בנין אב): a source gives an ordinary cause for this kind of result (temperature): “The experimental results revealed that the yield of PSSCAP is found higher than that of a CSS due to the corrugated absorber due to increment of water temperat…”
+   קושיא: 4 p-values in one source of this side (many tests): is the best one more than luck?
+     תירוץ: by code: the smallest, p = 3.1e-10, times 4 tests = 1.2e-09: it survives the correction
+   קושיות קלות: not named: temperature, humidity / airflow, blind analysis, blinding (expectation), random assignment; the number of samples is not given in what was read
+   כלל ופרט: the claim is general; what was measured is biosensor only
+   => תיקו (open: no same-volume control of another shape; one group only; S7 measured the opposite; S8 measured the opposite; an ordinary cause is not ruled out (temperature))
+S3 מימרא: B G Rao 1997-2003 (2 sources) [controlled | says there is an effect | on health]
+   - The Great pyramid of Egypt has evoked a keen interest, both for its architectural marvel and mystical significance. [controlled | n=12 | significant | supports the claim | B G Rao 1997, Kasturba Medical College] [https://pubmed.ncbi.nlm.nih.gov/10225034/]
+   - Erythrocyte malondialdehyde and plasma cortisol levels were significantly decreased in rats kept within the pyramid as compared to the normal control and those within the square box. [controlled | significant | supports the claim | Surekha Bhat et al. 2003, International Centre for Health Sciences] [https://pubmed.ncbi.nlm.nih.gov/15332499/]
+   - Erythrocyte reduced glutathione levels, erythrocyte glutathione peroxidase and superoxide dismutase activities were significantly increased in the rats kept in the pyramid as compared to the other two groups. [controlled | significant | supports the claim | Surekha Bhat et al. 2003, International Centre for Health Sciences] [https://pubmed.ncbi.nlm.nih.gov/15332499/]
+     (+2 more sentence(s) of this side in the knowledge base)
+   קושיא: S7 Maria Aluchna et al. 2018 measured the opposite [controlled]: “This confirmed the venture and governance rationales, whereas we did not find evidence for the control leverage hypothesis.”
+   קושיא: S8 Pyramid power - Wikipedia (nobody is named) measured the opposite [controlled]: “With control protocols in place, there was no significant difference between items in pyramids and items outside.”
+   קושיא (בנין אב): a source gives an ordinary cause for this kind of result (temperature): “The experimental results revealed that the yield of PSSCAP is found higher than that of a CSS due to the corrugated absorber due to increment of water temperat…”
+   קושיא: no placebo or sham: expectation alone may give this result
+     תירוץ: its source names one
+   קושיות קלות: not named: blinding (expectation), random assignment, natural course / regression to the mean
+   תניא נמי הכי: S17 Mayra Correia Martins Dantas et al. 2026 [uncontrolled]; S20 Xuemei Bai 2022 [uncontrolled]
+   כלל ופרט: the claim is general; what was measured is health only
+   => תיקו (open: S7 measured the opposite; S8 measured the opposite; an ordinary cause is not ruled out (temperature))
+S4 מימרא: Emad Ismat Ghandourah et al. 2022 [controlled | says there is an effect | on water]
    - The experimental results revealed that the yield of PSSCAP is found higher than that of a CSS due to the corrugated absorber due to increment of water temperature. [controlled | supports the claim | Emad Ismat Ghandourah et al. 2022, King Abdulaziz University, funder: King Abdulaziz University] [https://doi.org/10.1016/j.csite.2022.101966]
    - The present research article shows enhancement of the yield of the PSS by increasing the evaporation area by using corrugated plate. [controlled | supports the claim | Emad Ismat Ghandourah et al. 2022, King Abdulaziz University, funder: King Abdulaziz University] [https://doi.org/10.1016/j.csite.2022.101966]
    קושיא: S7 Maria Aluchna et al. 2018 measured the opposite [controlled]: “This confirmed the venture and governance rationales, whereas we did not find evidence for the control leverage hypothesis.”
    קושיא: S8 Pyramid power - Wikipedia (nobody is named) measured the opposite [controlled]: “With control protocols in place, there was no significant difference between items in pyramids and items outside.”
    קושיות קלות: not named: blinding (expectation), random assignment, natural course / regression to the mean, objective outcome measure, blind assessment, instrument calibration; the number of samples is not given in what was read
-   תניא נמי הכי: S2 Fadl Abdelmonem Essa et al. 2022-2025 (6 sources) [controlled]
+   תניא נמי הכי: S1 Fadl Abdelmonem Essa et al. 2022-2025 (6 sources) [controlled]
    כלל ופרט: the claim is general; what was measured is water only
    => תיקו (open: S7 measured the opposite; S8 measured the opposite)
-S4 מימרא: Beverly Rubik 2016 [controlled | says there is an effect | on growth]
+S5 מימרא: Beverly Rubik 2016 [controlled | says there is an effect | on growth]
    - In a controlled study on seed germination and growth, we observed an interaction of consciousness, whereby distant intent to facilitate faster plant growth together with placing plants under a pyramidal structure led to positive synergistic effects on plant growth, greater than intent alone or pyramid alone. [controlled | supports the claim | Beverly Rubik 2016] [https://cosmosandhistory.org/index.php/journal/article/view/565]
    קושיא: no control of another shape with the same volume: the result may belong to any enclosure, not to this shape
+   קושיא: one source only: nobody else measured it
    קושיא: S7 Maria Aluchna et al. 2018 measured the opposite [controlled]: “This confirmed the venture and governance rationales, whereas we did not find evidence for the control leverage hypothesis.”
    קושיא: S8 Pyramid power - Wikipedia (nobody is named) measured the opposite [controlled]: “With control protocols in place, there was no significant difference between items in pyramids and items outside.”
    קושיא (בנין אב): a source gives an ordinary cause for this kind of result (temperature): “The experimental results revealed that the yield of PSSCAP is found higher than that of a CSS due to the corrugated absorber due to increment of water temperat…”
    קושיות קלות: not named: light, water, temperature, soil / substrate, random assignment, blinding (expectation); the number of samples is not given in what was read
-   תניא נמי הכי: S5 Itagi Ravi Kumar 2011 [controlled]
    כלל ופרט: the claim is general; what was measured is growth only
-   => תיקו (open: no same-volume control of another shape; S7 measured the opposite; S8 measured the opposite; an ordinary cause is not ruled out (temperature))
-S5 מימרא: Itagi Ravi Kumar 2011 [controlled | says there is an effect | on growth]
-   - Results indicated that there is a positive influence of pyramid on the emergence, radical emergence in terms of length and seedling vigor in terms of length and square pyramid structure is more effective than octagonal pyramid structure. [controlled | supports the claim | Itagi Ravi Kumar 2011] [http://www.researchersworld.com/vol2/issue2/Paper_18.pdf]
-   קושיא: no control of another shape with the same volume: the result may belong to any enclosure, not to this shape
-   קושיא: S7 Maria Aluchna et al. 2018 measured the opposite [controlled]: “This confirmed the venture and governance rationales, whereas we did not find evidence for the control leverage hypothesis.”
-   קושיא: S8 Pyramid power - Wikipedia (nobody is named) measured the opposite [controlled]: “With control protocols in place, there was no significant difference between items in pyramids and items outside.”
-   קושיא (בנין אב): a source gives an ordinary cause for this kind of result (temperature): “The experimental results revealed that the yield of PSSCAP is found higher than that of a CSS due to the corrugated absorber due to increment of water temperat…”
-   קושיות קלות: not named: light, water, temperature, soil / substrate, position / orientation, random assignment; the number of samples is not given in what was read
-   תניא נמי הכי: S4 Beverly Rubik 2016 [controlled]
-   כלל ופרט: the claim is general; what was measured is growth only
-   => תיקו (open: no same-volume control of another shape; S7 measured the opposite; S8 measured the opposite; an ordinary cause is not ruled out (temperature))
+   => תיקו (open: no same-volume control of another shape; one group only; S7 measured the opposite; S8 measured the opposite; an ordinary cause is not ruled out (temperature))
 S6 מימרא: Leandro Dos Santos et al. 2020 [controlled | says there is an effect]
    - Significant interaction group by time (p < 0.001) demonstrated benefits with RT for HDL-C (p < 0.001; CON = −6.1%; NPR = +10.3%; WPR = +9.4%), LDL-C (p < 0.001; CON = +3.9%; NPR = −10.9%; WPR = −8.3%), and CRP (p < 0.001; CON = +2.3%; NPR = −16.7%; WPR = −14.7%), however with similar magnitudes between NPR and WPR groups. [controlled | n=20 | p<0.001 | supports the claim | randomised | Leandro Dos Santos et al. 2020, and Exercise Laboratory] [https://doi.org/10.3390/ijerph17176115]
    קושיא: S7 Maria Aluchna et al. 2018 measured the opposite [controlled]: “This confirmed the venture and governance rationales, whereas we did not find evidence for the control leverage hypothesis.”
@@ -95,11 +100,11 @@ S6 מימרא: Leandro Dos Santos et al. 2020 [controlled | says there is an eff
    => תיקו (open: S7 measured the opposite; S8 measured the opposite)
 S7 מימרא: Maria Aluchna et al. 2018 [controlled | says there is none]
    - This confirmed the venture and governance rationales, whereas we did not find evidence for the control leverage hypothesis. [controlled | against the claim | Maria Aluchna et al. 2018, SGH Warsaw School of Economics] [https://doi.org/10.4102/sajbm.v49i1.1]
-   קושיא: S1 Osamu Takagi et al. 2019-2022 (4 sources) measured the opposite [controlled]: “1) The PS converted the unconsciousness of a human (the test subject) more than 6 km away to energy detectable by the biosensors (1% significance).”
-   קושיא: S2 Fadl Abdelmonem Essa et al. 2022-2025 (6 sources) measured the opposite [controlled]: “The findings demonstrate that the modified pyramid still configuration with both vertically positioned wick still achieved the most significant improve-ments i…”
-   קושיא: S3 Emad Ismat Ghandourah et al. 2022 measured the opposite [controlled]: “The experimental results revealed that the yield of PSSCAP is found higher than that of a CSS due to the corrugated absorber due to increment of water temperat…”
-   קושיא: S4 Beverly Rubik 2016 measured the opposite [controlled]: “In a controlled study on seed germination and growth, we observed an interaction of consciousness, whereby distant intent to facilitate faster plant growth tog…”
-   קושיא: S5 Itagi Ravi Kumar 2011 measured the opposite [controlled]: “Results indicated that there is a positive influence of pyramid on the emergence, radical emergence in terms of length and seedling vigor in terms of length an…”
+   קושיא: S1 Fadl Abdelmonem Essa et al. 2022-2025 (6 sources) measured the opposite [controlled]: “The findings demonstrate that the modified pyramid still configuration with both vertically positioned wick still achieved the most significant improve-ments i…”
+   קושיא: S2 Osamu Takagi et al. 2019-2022 (3 sources) measured the opposite [controlled]: “1) The PS converted the unconsciousness of a human (the test subject) more than 6 km away to energy detectable by the biosensors (1% significance).”
+   קושיא: S3 B G Rao 1997-2003 (2 sources) measured the opposite [controlled]: “The Great pyramid of Egypt has evoked a keen interest, both for its architectural marvel and mystical significance.”
+   קושיא: S4 Emad Ismat Ghandourah et al. 2022 measured the opposite [controlled]: “The experimental results revealed that the yield of PSSCAP is found higher than that of a CSS due to the corrugated absorber due to increment of water temperat…”
+   קושיא: S5 Beverly Rubik 2016 measured the opposite [controlled]: “In a controlled study on seed germination and growth, we observed an interaction of consciousness, whereby distant intent to facilitate faster plant growth tog…”
    קושיא: S6 Leandro Dos Santos et al. 2020 measured the opposite [controlled]: “Significant interaction group by time (p < 0.001) demonstrated benefits with RT for HDL-C (p < 0.001; CON = −6.1%; NPR = +10.3%; WPR = +9.4%), LDL-C (p < 0.001…”
    קושיא: S9 Jun-Jie Xu et al. 2023-2025 (3 sources) measured the opposite [uncontrolled]: “Abstract The large-scale integration of renewable energy and power-electronic devices has led to increasingly complex power qualitydisturbances (PQDs), charact…”
    קושיא: S10 Mayilsamy Yuvaperiyasamy et al. 2023-2024 (2 sources) measured the opposite [uncontrolled]: “The highest significant difference, 38%, was recorded by changing the water level in the basin from 2 to 6 cm.”
@@ -111,15 +116,16 @@ S7 מימרא: Maria Aluchna et al. 2018 [controlled | says there is none]
    קושיא: S16 Jinhyuck Ahn et al. 2022 measured the opposite [uncontrolled]: “In this work, we demonstrated an effective strategy to produce a highly active three-dimensional (3D)-printed NiFe-layered double hydroxide (LDH) pyramid elect…”
    קושיא: S17 Mayra Correia Martins Dantas et al. 2026 measured the opposite [uncontrolled]: “The results showed that the incorporation of SiC increased distillate productivity by 14.26%, 31.63%, and 11.30% at water depths of 1, 2, and 3 cm, respectivel…”
    קושיא: S19 Shen Zhuang 1999 measured the opposite [uncontrolled]: “The results show that the effect of the quadrangular frustum of a pyramid is optimum, its yield about four as much as that of the universal quadrangular frustu…”
+   קושיא: S20 Xuemei Bai 2022 measured the opposite [uncontrolled]: “We found that PS have specific effects on mitochondria.”
    תניא נמי הכי: S8 Pyramid power - Wikipedia (nobody is named) [controlled]
    => תיקו (open: S1 measured the opposite; S2 measured the opposite; S3 measured the opposite; S4 measured the opposite; S5 measured the opposite)
 S8 מימרא: Pyramid power - Wikipedia (nobody is named) [controlled | says there is none]
    - With control protocols in place, there was no significant difference between items in pyramids and items outside. [controlled | not significant | against the claim] [https://en.wikipedia.org/wiki/Pyramid_power]
-   קושיא: S1 Osamu Takagi et al. 2019-2022 (4 sources) measured the opposite [controlled]: “1) The PS converted the unconsciousness of a human (the test subject) more than 6 km away to energy detectable by the biosensors (1% significance).”
-   קושיא: S2 Fadl Abdelmonem Essa et al. 2022-2025 (6 sources) measured the opposite [controlled]: “The findings demonstrate that the modified pyramid still configuration with both vertically positioned wick still achieved the most significant improve-ments i…”
-   קושיא: S3 Emad Ismat Ghandourah et al. 2022 measured the opposite [controlled]: “The experimental results revealed that the yield of PSSCAP is found higher than that of a CSS due to the corrugated absorber due to increment of water temperat…”
-   קושיא: S4 Beverly Rubik 2016 measured the opposite [controlled]: “In a controlled study on seed germination and growth, we observed an interaction of consciousness, whereby distant intent to facilitate faster plant growth tog…”
-   קושיא: S5 Itagi Ravi Kumar 2011 measured the opposite [controlled]: “Results indicated that there is a positive influence of pyramid on the emergence, radical emergence in terms of length and seedling vigor in terms of length an…”
+   קושיא: S1 Fadl Abdelmonem Essa et al. 2022-2025 (6 sources) measured the opposite [controlled]: “The findings demonstrate that the modified pyramid still configuration with both vertically positioned wick still achieved the most significant improve-ments i…”
+   קושיא: S2 Osamu Takagi et al. 2019-2022 (3 sources) measured the opposite [controlled]: “1) The PS converted the unconsciousness of a human (the test subject) more than 6 km away to energy detectable by the biosensors (1% significance).”
+   קושיא: S3 B G Rao 1997-2003 (2 sources) measured the opposite [controlled]: “The Great pyramid of Egypt has evoked a keen interest, both for its architectural marvel and mystical significance.”
+   קושיא: S4 Emad Ismat Ghandourah et al. 2022 measured the opposite [controlled]: “The experimental results revealed that the yield of PSSCAP is found higher than that of a CSS due to the corrugated absorber due to increment of water temperat…”
+   קושיא: S5 Beverly Rubik 2016 measured the opposite [controlled]: “In a controlled study on seed germination and growth, we observed an interaction of consciousness, whereby distant intent to facilitate faster plant growth tog…”
    קושיא: S6 Leandro Dos Santos et al. 2020 measured the opposite [controlled]: “Significant interaction group by time (p < 0.001) demonstrated benefits with RT for HDL-C (p < 0.001; CON = −6.1%; NPR = +10.3%; WPR = +9.4%), LDL-C (p < 0.001…”
    קושיא: S9 Jun-Jie Xu et al. 2023-2025 (3 sources) measured the opposite [uncontrolled]: “Abstract The large-scale integration of renewable energy and power-electronic devices has led to increasingly complex power qualitydisturbances (PQDs), charact…”
    קושיא: S10 Mayilsamy Yuvaperiyasamy et al. 2023-2024 (2 sources) measured the opposite [uncontrolled]: “The highest significant difference, 38%, was recorded by changing the water level in the basin from 2 to 6 cm.”
@@ -131,16 +137,17 @@ S8 מימרא: Pyramid power - Wikipedia (nobody is named) [controlled | says th
    קושיא: S16 Jinhyuck Ahn et al. 2022 measured the opposite [uncontrolled]: “In this work, we demonstrated an effective strategy to produce a highly active three-dimensional (3D)-printed NiFe-layered double hydroxide (LDH) pyramid elect…”
    קושיא: S17 Mayra Correia Martins Dantas et al. 2026 measured the opposite [uncontrolled]: “The results showed that the incorporation of SiC increased distillate productivity by 14.26%, 31.63%, and 11.30% at water depths of 1, 2, and 3 cm, respectivel…”
    קושיא: S19 Shen Zhuang 1999 measured the opposite [uncontrolled]: “The results show that the effect of the quadrangular frustum of a pyramid is optimum, its yield about four as much as that of the universal quadrangular frustu…”
+   קושיא: S20 Xuemei Bai 2022 measured the opposite [uncontrolled]: “We found that PS have specific effects on mitochondria.”
    קושיות קלות: secondhand: the page does not name who ran the test
    תניא נמי הכי: S7 Maria Aluchna et al. 2018 [controlled]
    => תיקו (open: S1 measured the opposite; S2 measured the opposite; S3 measured the opposite; S4 measured the opposite; S5 measured the opposite)
-מחלוקת: S1 Osamu Takagi et al. 2019-2022 (4 sources) [controlled] says there is an effect; S7 Maria Aluchna et al. 2018 [controlled] says there is none. Not settled.
-מחלוקת: S1 Osamu Takagi et al. 2019-2022 (4 sources) [controlled] says there is an effect; S8 Pyramid power - Wikipedia (nobody is named) [controlled] says there is none. Not settled.
-מחלוקת: S2 Fadl Abdelmonem Essa et al. 2022-2025 (6 sources) [controlled] says there is an effect; S7 Maria Aluchna et al. 2018 [controlled] says there is none. Not settled.
-לא קשיא: S1 measured biosensor, S18 measured physics: they do not meet
-לא קשיא: S2 measured water, S18 measured physics: they do not meet
-לא קשיא: S3 measured water, S18 measured physics: they do not meet
-(+13 more claim(s) in the knowledge base)
+מחלוקת: S1 Fadl Abdelmonem Essa et al. 2022-2025 (6 sources) [controlled] says there is an effect; S7 Maria Aluchna et al. 2018 [controlled] says there is none. Not settled.
+מחלוקת: S1 Fadl Abdelmonem Essa et al. 2022-2025 (6 sources) [controlled] says there is an effect; S8 Pyramid power - Wikipedia (nobody is named) [controlled] says there is none. Not settled.
+מחלוקת: S2 Osamu Takagi et al. 2019-2022 (3 sources) [controlled] says there is an effect; S7 Maria Aluchna et al. 2018 [controlled] says there is none. Not settled.
+לא קשיא: S1 measured water, S18 measured physics: they do not meet
+לא קשיא: S2 measured biosensor, S18 measured physics: they do not meet
+לא קשיא: S3 measured health, S18 measured physics: they do not meet
+(+14 more claim(s) in the knowledge base)
 המוציא מחברו עליו הראיה: no claim of an effect stands here yet; what is missing: a same-volume control of another shape; the same result from an independent group; ruling out the ordinary cause (temperature); a control measured beside it; a blank / empty control run
 
 MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against):
@@ -161,26 +168,28 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
   (+7 more in the knowledge base)
 
 BACKGROUND (true to the page; no experiment in the sentence):
-No sentence I read passed the logic checks -- from the pages, NOT verified:
-- Since October 2007, we have been conducting research to experimentally elucidate the unexplained phenomenon of a pyramid by using a pyramidal structure (PS). [https://doi.org/10.4236/ns.2022.146025]
-- There have been two main types of experiments: (i) an experiment to detect the pyramid effects that appear due to the potential power (pyramid power) that the PS inherently has; and (ii) an experiment to detect the pyramid effects that appear when a test subject meditates inside the PS. [https://doi.org/10.4236/ns.2022.146025]
-- The experiments use a pyramidal structure (PS). [https://doi.org/10.4236/ns.2021.1312046]
-- Since October 2007, we have been conducting rigorous scientific research on the unexplained “power” of a pyramidal structure (PS). [https://doi.org/10.4236/ns.2020.1212066]
-- As a result of dividing a year according to the four seasons of winter, spring, summer, and autumn and analyzing the pyramid effect of each period, the following points were found. [https://doi.org/10.4236/ns.2020.1212066]
-- The primary analysis uses a Linear Mixed Model (LMM) with fixed effects of Condition (pyramid vs. controls) and Time, with α = 0.025 (two‑tailed) and power ≥ 0.90 for a moderate effect (Cohen's d ≥ 0.20). [https://doi.org/10.5281/zenodo.21952846]
+Verified (passed the logic checks):
+- This research enhances the thermal efficiency of a pyramid solar distiller (PSD) through 4 E (energy, exergy, economic, and environmental) analysis. [https://doi.org/10.1016/j.csite.2024.105464]
 
-KNOWLEDGE BASE: 1402 fact(s) from 782 source(s) kept between runs (0 new this run, 0 written to the file); 50 paper(s) were already read for this question and were recalled, not read again.
+From the pages, not yet verified:
+- A construction methodology proposed by the author in 2003 to explain how the Great Pyramid was built suggested that workers used the angled faces of the pyramid as surfaces on which to transport block and sledge assemblies. [https://doi.org/10.1353/tech.2016.0111]
+- The most interesting themes worldwide are those relating to sustainable water and energy supplies. [https://doi.org/10.1016/j.rineng.2023.101157]
+- Eight thermocouples with a measurement accuracy of ±0.2 were inserted at different locations in the solar stills to measure the temperature of the brine in the distillation basin, glass, and outside perimeter. [https://www.mdpi.com/2071-1050/14/21/14116]
+- This work aims at enhancing the thermal efficiency of pyramid distiller solar still (PDSS). [https://doi.org/10.1016/j.csite.2024.105109]
+- Additionally, the MPDSS was equipped with external reflectors (MPDSS-R) designed to concentrate solar energy, thereby potentially increasing evaporation rates . [https://doi.org/10.1016/j.csite.2024.105109]
+
+KNOWLEDGE BASE: 1402 fact(s) from 782 source(s) kept between runs (0 new this run, 0 written to the file); 51 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Potential Power of the Pyramidal Structure VI: Pyramid Effects due to Potential Power and Pyramid Effects due to Bio-Entanglement -- https://www.scirp.org/journal/paperinformation?paperid=118145 [paper page (the full text of a paper judged on the question), depth 0, 7 claim(s), 7 verified, guard suspicious]
-2. Potential Power of the Pyramidal Structure V: Seasonal Changes in the Periodicity of Diurnal Variation of Biosensors Caused by Entanglement Due to Pyramid Effects -- https://www.scirp.org/journal/paperinformation?paperid=114190 [paper page (the full text of a paper judged on the question), depth 0, 6 claim(s), 6 verified, guard suspicious]
-3. Potential Power of the Pyramidal Structure VI: Pyramid Effects due to Potential Power and Pyramid Effects due to Bio-Entanglement -- https://doi.org/10.4236/ns.2022.146025 [paper (openalex: seed list), depth 0, 5 claim(s), 3 verified, guard suspicious]
-4. Potential Power of the Pyramidal Structure V: Seasonal Changes in the Periodicity of Diurnal Variation of Biosensors Caused by Entanglement Due to Pyramid Effects -- https://doi.org/10.4236/ns.2021.1312046 [paper (openalex: seed list), depth 0, 5 claim(s), 2 verified, guard suspicious]
-5. Potential Power of the Pyramidal Structure III: Discovery of Pyramid Effects with and without Seasonal Variation -- https://doi.org/10.4236/ns.2020.1212066 [paper (openalex: seed list), depth 0, 5 claim(s), 1 verified, guard suspicious]
-6. CLS-57: Ultra‑High‑Rigor Protocol for the "Pyramid Effect" on Blade Sharpness Retention -- https://doi.org/10.5281/zenodo.21923731 [paper (openalex: seed list), depth 0, 5 claim(s), 1 verified, guard suspicious]
-7. Investigation on Electromagnetic Wave Propagation inside the Great Pyramid -- https://doi.org/10.46620/ursigass26/cies5302 [paper (openalex: seed list), depth 0, 5 claim(s), 0 verified, guard suspicious]
-8. Pyramids and their Shapes Effect -- http://www.researchersworld.com/vol2/issue2/Paper_18.pdf [paper (openalex: seed list), depth 0, 5 claim(s), 1 verified, guard suspicious]
-9. A flexible and efficient approach to E‐beam proximity effect correction—PYRAMID -- https://doi.org/10.1002/sia.2110 [paper (openalex: seed list), depth 0, 5 claim(s), 1 verified, guard suspicious]
-10. BOT-73: Ultra‑High‑Rigor Protocol for Pyramid Effects on Food Preservation -- https://doi.org/10.5281/zenodo.21952846 [paper (openalex: seed list), depth 0, 4 claim(s), 1 verified, guard suspicious]
+1. Effect of housing rats within a pyramid on stress parameters -- https://pubmed.ncbi.nlm.nih.gov/15332499/ [paper (pubmed: great pyramid), depth 0, 7 claim(s), 5 verified, guard suspicious]
+2. Enhancing pyramid solar still performance using suspended v-steps, reflectors, Peltier cooling, forced condensation, and thermal storing materials -- https://doi.org/10.1016/j.csite.2024.105109 [paper (openalex: who cites Suha A. Mohammed), depth 0, 7 claim(s), 4 verified, guard suspicious]
+3. Discovery of an Unexplained Long-distance Effect Caused by the Association between a Pyramidal Structure and Human Unconsciousness -- https://doi.org/10.18936/islis.37.1_4 [paper (openalex: who cites Beverly Rubik), depth 0, 7 claim(s), 4 verified, guard suspicious]
+4. Biological phenomena within a pyramid model--a preliminary study on wound healing -- https://pubmed.ncbi.nlm.nih.gov/10225034/ [paper (pubmed: great pyramid), depth 0, 6 claim(s), 3 verified, guard suspicious]
+5. Pyramidal Solar Stills via Hollow Cylindrical Perforated Fins, Inclined Rectangular Perforated Fins, and Nanocomposites: An Experimental Investigation -- https://www.mdpi.com/2071-1050/14/21/14116 [paper page (the full text of a paper judged on the question), depth 0, 6 claim(s), 5 verified, guard injection]
+6. Optimizing cord pyramid solar distillers: A comprehensive study on square baffles, reflectors, and phase transition materials -- https://doi.org/10.1016/j.csite.2024.105304 [paper (openalex: who cites Suha A. Mohammed), depth 0, 6 claim(s), 2 verified, guard clean]
+7. Energy, Exergy, Economic, and Environmental Prospects of Solar Distiller with Three-Vertical Stages and Thermo-Storing Material -- https://doi.org/10.3390/pr11123337 [paper (openalex: who cites Suha A. Mohammed), depth 0, 6 claim(s), 0 verified, guard suspicious]
+8. Pyramidal structures: The evidence from Poland -- https://doi.org/10.4102/sajbm.v49i1.1 [paper (openalex: pyramid power controlled), depth 0, 6 claim(s), 1 verified, guard suspicious]
+9. Maximizing the power of comparing single cases against a control sample: An argument, a program for making comparisons, and a worked example from the Pyramids and Palm Trees Test -- https://doi.org/10.1080/02643290601181890 [paper (openalex: pyramid power controlled), depth 0, 6 claim(s), 0 verified, guard suspicious]
+10. Interactions of Pyramidal Structures with Energy and Consciousness -- https://cosmosandhistory.org/index.php/journal/article/view/565 [paper (openalex: pyramid power replication), depth 0, 6 claim(s), 3 verified, guard suspicious]
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261224-045558-pyramid-energy-practical-use-building-a/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261224-050017-pyramid-energy-practical-use-building-a/journal.jsonl
