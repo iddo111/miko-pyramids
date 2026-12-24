@@ -1,10 +1,10 @@
 QUESTION: shape effects on DNA unwinding and the Kolisko effect claims
-run 20261224-032110-shape-effects-on-dna-unwinding-and-the-k -- 24 page(s) read (budget 80 / 25.0 min), depth 0, 89.2s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 59.808 (verified 19, unverified 42, rejected 9, new domains 1, primary 24, contradictions resolved 0, dead ends 5, fetch fails 0, time -0.89, evidence value 9.8)
-SMART: 24 paper(s) read as their own source (0 more judged off the question, 404 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 0, dead road: 1); 11 evidence sentence(s) verified of which 5 measured; 0 number check(s) recomputed (0 did not fit); 4 ask(s) to the paper indexes (+37 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1398 fact(s) from 781 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna origami; asked the title lists with a name from one measured paper: tetrahedral dna; 4 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
-OPENALEX: 4 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:controlled 24 / 9.8 / 0.36; the lesson moved an ask ahead of the plan's order 27 time(s)
-DAVID: Daat (the JEPA) has lived 20324 moment(s), 37349 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): papers 0.32 over 24; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 37 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.83, the vanilla twin 0.63, over 400 paper(s))
+run 20261224-032535-shape-effects-on-dna-unwinding-and-the-k -- 1 page(s) read (budget 80 / 25.0 min), depth 0, 9.7s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD 5.003 (verified 2, unverified 2, rejected 0, new domains 1, primary 1, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.10, evidence value 1.0)
+SMART: 1 paper(s) read as their own source (0 more judged off the question, 403 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 0, dead road: 1); 1 evidence sentence(s) verified of which 1 measured; 0 number check(s) recomputed (0 did not fit); 1 ask(s) to the paper indexes (+37 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1398 fact(s) from 781 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna origami; asked the title lists with a name from one measured paper: tetrahedral dna
+OPENALEX: 1 ask(s) this run, limit 20, own key yes
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:controlled 1 / 1.0 / 0.36; the lesson moved an ask ahead of the plan's order 27 time(s)
+DAVID: Daat (the JEPA) has lived 20349 moment(s), 37350 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): papers 0.28 over 1; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 49 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.83, the vanilla twin 0.63, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 640 sentence(s) from 424 source(s), 52 independent group(s): 221 for, 60 against, 359 with no direction; strongest grade: replicated
@@ -312,30 +312,13 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
   (+39 more in the knowledge base)
 
 BACKGROUND (true to the page; no experiment in the sentence):
-Verified (passed the logic checks):
-- Within a group of structurally related compounds that differ in transfection capacity, we have investigated the role of the shape and structure of the pyridinium molecule on the stability of bilayers formed from a given SAINT and dioleoylphosphatidylethanolamine (DOPE) and on the polymorphism of SAINT/DOPE-DNA complexes. [https://doi.org/10.1074/jbc.m106199200]
-- In multicellular cyanobacteria such as Anabaena sp., we found that a chromosomally encoded ParMR system has evolved into a cytoskeletal system named CorMR with a function in cell shape control rather than DNA segregation. [https://doi.org/10.1126/science.aea6343]
+No sentence I read passed the logic checks -- from the pages, NOT verified:
+- Long non-coding RNAs (lncRNAs) regulate gene expression through various mechanisms, including the specific formation of RNA:DNA:DNA triple helices (triplexes) via Hoogsteen hydrogen bonding in the DNA major groove. [https://doi.org/10.1016/j.csbj.2026.01.007]
+- In this study, we investigated whether incorporating DNA 3D structural features - specifically Helix Twist, Minor Groove Width, Propeller Twist, and Roll - can enhance the identification of functional triplex-forming sites. [https://doi.org/10.1016/j.csbj.2026.01.007]
 
-From the pages, not yet verified:
-- We introduce a new concept that allows the synthesis of inorganic nanoparticles with programmable shape. [https://doi.org/10.1021/nl503441v]
-- Three-dimensional DNA origami nanostructures harboring an internal cavity are used as molds. [https://doi.org/10.1021/nl503441v]
-- We report the rational design and fabrication of unusual low-dimensional DNA nanostructures through programmable and sequence-specific peptide interactions. [https://doi.org/10.1021/acsnano.9b09312]
-- Unlike prototypical DNA block copolymers, which typically form simple spherical micelles, DNA-b-poly(amino acid) assemble into various low-dimensional structures such as nanofibers, ribbons, and sheets through controllable amino acid interactions. [https://doi.org/10.1021/acsnano.9b09312]
-- Pyridinium amphiphiles, abbreviated as SAINT, are highly efficient vectors for delivery of DNA into cells. [https://doi.org/10.1074/jbc.m106199200]
-- The abundant Fis nucleoid protein selectively binds poorly related DNA sequences with high affinities to regulate diverse DNA reactions. [https://doi.org/10.1371/journal.pone.0150189]
-
-KNOWLEDGE BASE: 1398 fact(s) from 781 source(s) kept between runs (0 new this run, 0 written to the file); 404 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 1398 fact(s) from 781 source(s) kept between runs (0 new this run, 0 written to the file); 403 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Molecular Shape of the Cationic Lipid Controls the Structure of Cationic Lipid/Dioleylphosphatidylethanolamine-DNA Complexes and the Efficiency of Gene Delivery -- https://doi.org/10.1074/jbc.m106199200 [paper (openalex: shape dna controlled), depth 0, 5 claim(s), 2 verified, guard suspicious]
-2. DNA Sequence Determinants Controlling Affinity, Stability and Shape of DNA Complexes Bound by the Nucleoid Protein Fis -- https://doi.org/10.1371/journal.pone.0150189 [paper (openalex: shape dna controlled), depth 0, 5 claim(s), 0 verified, guard clean]
-3. Controlling the Shape of a Double DNA-like Helix as an Element of Metamaterials -- https://doi.org/10.3390/photonics11090788 [paper (openalex: shape dna controlled), depth 0, 5 claim(s), 0 verified, guard suspicious]
-4. Shape-controlled Growth of Two-dimensional Colloidal Crystals through DNA-mediated Nanoparticle Capping -- https://doi.org/10.1021/acsanm.6c00097 [paper (openalex: shape dna controlled), depth 0, 5 claim(s), 1 verified, guard suspicious]
-5. Disparity in anomalous diffusion of proteins searching for their target DNA sites in a crowded medium is controlled by the size, shape and mobility of macromolecular crowders -- https://doi.org/10.1039/c8sm01933a [paper (openalex: shape dna controlled), depth 0, 5 claim(s), 4 verified, guard suspicious]
-6. Developmental Control of DNA Damage Responses in α- and β-Cells Shapes the Selective β-Cell Susceptibility in Diabetes -- https://doi.org/10.2337/db25-1027 [paper (openalex: shape dna controlled), depth 0, 5 claim(s), 1 verified, guard suspicious]
-7. Toward the Rational Design of Lipid Gene Vectors: Shape Coupling between Lipoplex and Anionic Cellular Lipids Controls the Phase Evolution of Lipoplexes and the Efficiency of DNA Release -- https://doi.org/10.1021/am900406b [paper (openalex: shape dna controlled), depth 0, 5 claim(s), 1 verified, guard clean]
-8. Modulation of the Cellular Uptake of DNA Origami through Control over Mass and Shape -- https://doi.org/10.1021/acs.nanolett.8b00660 [paper (openalex: shape dna controlled), depth 0, 4 claim(s), 2 verified, guard suspicious]
-9. Shape-Controlled Synthesis of Gold Nanostructures Using DNA Origami Molds -- https://doi.org/10.1021/nl503441v [paper (openalex: shape dna controlled), depth 0, 4 claim(s), 0 verified, guard suspicious]
-10. DNA-Mediated Control of Metal Nanoparticle Shape: One-Pot Synthesis and Cellular Uptake of Highly Stable and Functional Gold Nanoflowers -- https://doi.org/10.1021/nl100675p [paper (openalex: shape dna controlled), depth 0, 4 claim(s), 2 verified, guard suspicious]
+1. Relevance of DNA tridimensional shape in RNA:DNA:DNA triple helix formation -- https://doi.org/10.1016/j.csbj.2026.01.007 [paper (openalex: shape dna controlled), depth 0, 4 claim(s), 2 verified, guard suspicious]
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261224-032110-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261224-032535-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
