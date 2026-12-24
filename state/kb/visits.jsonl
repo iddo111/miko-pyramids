@@ -78610,3 +78610,5 @@
 {"error": "HTTP 403", "kind": "page", "ok": 0, "qkey": "golod pyramids russian", "t": "2026-12-25 00:46:14", "url": "https://doi.org/10.4236/ns.2021.137022"}
 {"kind": "work", "n_claims": 5, "n_evidence": 1, "n_verified": 1, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-25 00:46:18", "url": "https://doi.org/10.4236/ns.2020.1212066"}
 {"kind": "work", "n_claims": 5, "n_evidence": 2, "n_verified": 2, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-25 00:46:24", "url": "https://doi.org/10.4236/ns.2023.154013"}
+{"kind": "page", "n_claims": 1, "n_evidence": 1, "n_verified": 1, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-25 00:46:41", "url": "https://en.wikipedia.org/wiki/Pyramid_power"}
+{"kind": "page", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-25 00:46:43", "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"}
