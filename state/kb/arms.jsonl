@@ -9355,3 +9355,7 @@
 {"arm": "openalex:no effect", "n": 15, "qkey": "dna kolisko shape unwinding", "sum": 10.9, "t": "2026-12-24 23:44:19"}
 {"arm": "openalex:replication", "n": 5, "qkey": "dna kolisko shape unwinding", "sum": 0.0, "t": "2026-12-24 23:44:19"}
 {"arm": "crossref:controlled", "n": 1, "qkey": "dna kolisko shape unwinding", "sum": 0.0, "t": "2026-12-24 23:58:56"}
+{"arm": "epmc:plain", "n": 1, "qkey": "energy power pyramid", "sum": 0.0, "t": "2026-12-25 00:31:03"}
+{"arm": "openalex:no effect", "n": 1, "qkey": "energy power pyramid", "sum": 0.0, "t": "2026-12-25 00:31:03"}
+{"arm": "openalex:plain", "n": 7, "qkey": "energy power pyramid", "sum": 1.3, "t": "2026-12-25 00:31:03"}
+{"arm": "openalex:seed-file", "n": 1, "qkey": "energy power pyramid", "sum": 0.0, "t": "2026-12-25 00:31:03"}
