@@ -1,9 +1,10 @@
 QUESTION: shape effects on DNA unwinding and the Kolisko effect claims
-run 20261225-064051-shape-effects-on-dna-unwinding-and-the-k -- 0 page(s) read (budget 80 / 25.0 min), depth 0, 6.0s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD -0.060 (verified 0, unverified 0, rejected 0, new domains 0, primary 0, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.06)
-SMART: 0 paper(s) read as their own source (0 more judged off the question, 404 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 0, dead road: 1); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+37 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1420 fact(s) from 795 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna origami; asked the title lists with a name from one measured paper: tetrahedral dna
-OPENALEX: 0 ask(s) this run, limit 20, own key yes
-DAVID: Daat (the JEPA) has lived 21482 moment(s), 39602 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): none sensed; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 142 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.85, the vanilla twin 0.55, over 400 paper(s))
+run 20261225-064432-shape-effects-on-dna-unwinding-and-the-k -- 23 page(s) read (budget 80 / 25.0 min), depth 0, 141.0s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD 57.890 (verified 21, unverified 41, rejected 7, new domains 2, primary 21, contradictions resolved 0, dead ends 8, fetch fails 1, time -1.41, evidence value 10.6)
+SMART: 22 paper(s) read as their own source (0 more judged off the question, 384 recalled from memory), 1 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 0, dead road: 1); 11 evidence sentence(s) verified of which 9 measured; 0 number check(s) recomputed (0 did not fit); 3 ask(s) to the paper indexes (+37 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1420 fact(s) from 795 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna origami; asked the title lists with a name from one measured paper: tetrahedral dna; 7 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
+OPENALEX: 3 ask(s) this run, limit 20, own key yes
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:blind 2 / 7.0 / 0.24; openalex:review 15 / 2.3 / 0.19; openalex:no effect 1 / 1.0 / 0.26; openalex:cites 2 / 0.3 / 0.65; openalex:controlled 1 / 0.0 / 0.36; openalex:plain 1 / 0.0 / 0.27; openalex:replication 1 / 0.0 / 0.24; the lesson moved an ask ahead of the plan's order 27 time(s)
+DAVID: Daat (the JEPA) has lived 21531 moment(s), 39624 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.81 over 1, papers 0.31 over 22; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 158 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.86, the vanilla twin 0.56, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 652 sentence(s) from 431 source(s), 53 independent group(s): 226 for, 60 against, 366 with no direction; strongest grade: replicated
@@ -308,9 +309,34 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - We propose that interactions between hexamers, mediated through the DNA binding domain and the N-terminal phosphorylated region of T antigen, play a role in double-hexamer assembly and origin DNA unwinding. [theory | Klaus Weißhart et al. 1999, Vanderbilt University, funder: National Science Foundation] [https://doi.org/10.1128/jvi.73.3.2201-2211.1999]
   (+40 more in the knowledge base)
 
-KNOWLEDGE BASE: 1420 fact(s) from 795 source(s) kept between runs (0 new this run, 0 written to the file); 404 paper(s) were already read for this question and were recalled, not read again.
+BACKGROUND (true to the page; no experiment in the sentence):
+Verified (passed the logic checks):
+- In the case of Dda, the average DNA unwinding velocity was 257±42 bp/s, and the average translocation velocity was 267±15 nt/s. [https://doi.org/10.1016/j.jmb.2012.04.007]
+- In this study, fragmentation experiments of λ DNA were carried out in microfluidic chips with four different micro-funnel shapes, namely a sudden finish, a linear contraction, a constant acceleration, and an increasing extension rate funnel. [https://doi.org/10.1039/d1sm00984b]
+
+From the pages, not yet verified:
+- Helicases utilize the energy of ATP hydrolysis to unwind double-stranded DNA while translocating on the DNA. [https://doi.org/10.1016/j.jmb.2012.04.007]
+- The growth, elucidated through various analytical methods including UV-vis, SEM, TEM, zeta potential, fluorescence, and cyclic voltammetry, is found to occur in two stages: control of shape, followed by control of thickness. [https://doi.org/10.1021/jacs.5b09567]
+- Although shapes and surface characteristics of nanoparticles are known to play important roles in defining their properties, it remains challenging to fine-tune the morphologies systematically and predictably. [https://doi.org/10.1021/jacs.5b09567]
+- Micro-funnels have been widely applied to produce extensionally dominant flows for DNA manipulation, such as DNA extension for DNA mapping and DNA fragmentation for gene sequencing. [https://doi.org/10.1039/d1sm00984b]
+- Efficient on-chip DNA fragmentation protocols would be beneficial to process integration and open new opportunities for microfluidics in genetic applications. [https://doi.org/10.1039/d1lc00933h]
+- Here we present an acoustic microfluidic chip comprising an array of ultrasound-actuated microbubbles located at dedicated positions adjacent to a channel containing the DNA sample solution. [https://doi.org/10.1039/d1lc00933h]
+
+KNOWLEDGE BASE: 1420 fact(s) from 795 source(s) kept between runs (0 new this run, 0 written to the file); 384 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-(no page was successfully read)
+1. Ethanol and NaCl-Induced Gold Nanoparticle Aggregation Toxicity toward DNA Investigated with a DNA/GCE Biosensor -- https://www.mdpi.com/1424-8220/23/7/3425 [paper page (the full text of a paper judged on the question), depth 0, 6 claim(s), 5 verified, guard suspicious]
+2. Functional characterization of Pura in vivo and in vitro - Pura knock-out mice and Pura DNA unwinding activity -- https://doi.org/10.5282/edoc.216 [paper (openalex: shape dna unwinding review), depth 0, 6 claim(s), 1 verified, guard suspicious]
+3. Dda Helicase Tightly Couples Translocation on Single-Stranded DNA to Unwinding of Duplex DNA: Dda Is an Optimally Active Helicase -- https://doi.org/10.1016/j.jmb.2012.04.007 [paper (openalex: shape dna unwinding), depth 0, 5 claim(s), 2 verified, guard suspicious]
+4. Mechanistic Insight into DNA-Guided Control of Nanoparticle Morphologies -- https://doi.org/10.1021/jacs.5b09567 [paper (openalex: shape dna controlled), depth 0, 5 claim(s), 0 verified, guard suspicious]
+5. DNA fragmentation in complicated flow fields created by micro-funnel shapes -- https://doi.org/10.1039/d1sm00984b [paper (openalex: shape dna no effect), depth 0, 5 claim(s), 3 verified, guard suspicious]
+6. Bubble-enhanced ultrasonic microfluidic chip for rapid DNA fragmentation -- https://doi.org/10.1039/d1lc00933h [paper (openalex: who cites Shuyi Wu), depth 0, 5 claim(s), 1 verified, guard suspicious]
+7. Polydimethylsiloxane microstructure-induced acoustic streaming for enhanced ultrasonic DNA fragmentation on a microfluidic chip -- https://doi.org/10.1039/d2lc00366j [paper (openalex: who cites Shuyi Wu), depth 0, 5 claim(s), 0 verified, guard clean]
+8. Ethanol and NaCl-Induced Gold Nanoparticle Aggregation Toxicity toward DNA Investigated with a DNA/GCE Biosensor -- https://doi.org/10.3390/s23073425 [paper (openalex: shape dna unwinding blind), depth 0, 5 claim(s), 2 verified, guard suspicious]
+9. Two-state model for helicase translocation and unwinding of nucleic acids -- https://doi.org/10.1103/physreve.77.061910 [paper (openalex: shape dna unwinding review), depth 0, 5 claim(s), 1 verified, guard suspicious]
+10. Assembly and breakage of head-to-head double hexamer reveals mpox virus E5-catalyzed DNA unwinding initiation -- https://doi.org/10.1038/s41467-025-60539-1 [paper (openalex: shape dna unwinding review), depth 0, 5 claim(s), 2 verified, guard suspicious]
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261225-064051-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
+-- could not open (1) --
+- http://nbn-resolving.de/urn:nbn:de:bvb:19-2166 -- robots: robots.txt unreachable -- skipped (fail closed) (paper page (the full text of a paper judged on the question))
+
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261225-064432-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
