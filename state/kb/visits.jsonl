@@ -82272,3 +82272,5 @@
 {"kind": "page", "n_claims": 2, "n_evidence": 0, "n_verified": 2, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-25 14:55:33", "url": "https://en.wikipedia.org/wiki/Alexander_Golod"}
 {"kind": "page", "n_claims": 1, "n_evidence": 1, "n_verified": 1, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-25 14:55:35", "url": "https://en.wikipedia.org/wiki/Pyramid_power"}
 {"error": "robots: robots.txt unreachable -- skipped (fail closed)", "kind": "page", "ok": 0, "qkey": "golod pyramids russian", "t": "2026-12-25 14:55:45", "url": "http://www.abo.ru/english.html"}
+{"kind": "page", "n_claims": 1, "n_evidence": 1, "n_verified": 1, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-25 14:55:59", "url": "https://en.wikipedia.org/wiki/Pyramid_power"}
+{"kind": "page", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-25 14:56:01", "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"}
