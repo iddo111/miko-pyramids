@@ -9398,3 +9398,5 @@
 {"arm": "openalex:replication", "n": 4, "qkey": "energy power pyramid", "sum": 0.9, "t": "2026-12-25 03:07:41"}
 {"arm": "openalex:seed-file", "n": 14, "qkey": "energy power pyramid", "sum": 52.3, "t": "2026-12-25 03:07:41"}
 {"arm": "pubmed:plain", "n": 2, "qkey": "energy power pyramid", "sum": 10.6, "t": "2026-12-25 03:07:41"}
+{"arm": "openalex:blind", "n": 1, "qkey": "golod pyramids russian", "sum": 0.0, "t": "2026-12-25 03:13:15"}
+{"arm": "openalex:no effect", "n": 1, "qkey": "golod pyramids russian", "sum": 0.0, "t": "2026-12-25 03:13:15"}
