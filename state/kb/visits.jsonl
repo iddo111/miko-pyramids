@@ -83167,3 +83167,8 @@
 {"kind": "page", "n_claims": 2, "n_evidence": 0, "n_verified": 2, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-25 17:17:05", "url": "https://en.wikipedia.org/wiki/Alexander_Golod"}
 {"kind": "page", "n_claims": 1, "n_evidence": 1, "n_verified": 1, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-25 17:17:36", "url": "https://en.wikipedia.org/wiki/Pyramid_power"}
 {"error": "model: NO", "kind": "work", "ok": 1, "qkey": "golod pyramids russian", "relevant": 0, "t": "2026-12-25 17:17:38", "url": "https://doi.org/10.5281/zenodo.17931176"}
+{"kind": "page", "n_claims": 1, "n_evidence": 1, "n_verified": 1, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-25 17:18:21", "url": "https://en.wikipedia.org/wiki/Pyramid_power"}
+{"kind": "page", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-25 17:18:50", "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-25 17:18:52", "url": "https://doi.org/10.5281/zenodo.17931176"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-25 17:18:54", "url": "https://doi.org/10.1109/jproc.2020.2976703"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-25 17:18:56", "url": "https://doi.org/10.13140/rg.2.2.22295.23209"}
