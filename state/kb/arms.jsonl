@@ -9564,3 +9564,4 @@
 {"arm": "openalex:no effect", "n": 1, "qkey": "energy power pyramid", "sum": 0.0, "t": "2026-12-25 12:56:47"}
 {"arm": "openalex:plain", "n": 3, "qkey": "energy power pyramid", "sum": 0.3, "t": "2026-12-25 12:56:47"}
 {"arm": "openalex:controlled", "n": 1, "qkey": "dna kolisko shape unwinding", "sum": 0.0, "t": "2026-12-25 12:59:27"}
+{"arm": "epmc:plain", "n": 3, "qkey": "dna kolisko shape unwinding", "sum": 3.3, "t": "2026-12-25 13:10:00"}
