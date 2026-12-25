@@ -9697,3 +9697,7 @@
 {"arm": "openalex:experiment", "n": 1, "qkey": "blade food plants preservation pyramid razor shape", "sum": 0.0, "t": "2026-12-25 22:42:46"}
 {"arm": "openalex:plain", "n": 6, "qkey": "biogeometry energy ibrahim karim shape", "sum": 2.3, "t": "2026-12-25 22:50:10"}
 {"arm": "crossref:experiment", "n": 1, "qkey": "biogeometry energy ibrahim karim shape", "sum": 0.0, "t": "2026-12-25 22:52:57"}
+{"arm": "epmc:learned", "n": 3, "qkey": "golden mean pyramid shape torsion", "sum": 9.3, "t": "2026-12-25 22:56:11"}
+{"arm": "openalex:learned", "n": 6, "qkey": "golden mean pyramid shape torsion", "sum": 5.9, "t": "2026-12-25 22:56:11"}
+{"arm": "openalex:seed-file", "n": 25, "qkey": "golden mean pyramid shape torsion", "sum": 55.3, "t": "2026-12-25 22:56:11"}
+{"arm": "pubmed:plain", "n": 4, "qkey": "golden mean pyramid shape torsion", "sum": 17.2, "t": "2026-12-25 22:56:11"}
