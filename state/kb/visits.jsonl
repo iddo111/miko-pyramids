@@ -82137,3 +82137,7 @@
 {"error": "The read operation timed out", "kind": "page", "ok": 0, "qkey": "2018 balezin electromagnetic geometry great physical pyramid resonance", "t": "2026-12-25 14:30:12", "url": "https://doi.org/10.1126/science.ns-2.40.625"}
 {"kind": "page", "n_claims": 2, "n_evidence": 0, "n_verified": 2, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-25 14:30:45", "url": "https://en.wikipedia.org/wiki/Alexander_Golod"}
 {"kind": "page", "n_claims": 1, "n_evidence": 1, "n_verified": 1, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-25 14:31:16", "url": "https://en.wikipedia.org/wiki/Pyramid_power"}
+{"kind": "page", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-25 14:32:42", "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"}
+{"kind": "page", "n_claims": 1, "n_evidence": 1, "n_verified": 1, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-25 14:33:12", "url": "https://en.wikipedia.org/wiki/Pyramid_power"}
+{"kind": "work", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-25 14:33:20", "url": "https://doi.org/10.1109/83.784437"}
+{"error": "HTTP 403", "kind": "page", "ok": 0, "qkey": "energy pyramid", "t": "2026-12-25 14:33:23", "url": "https://doi.org/10.1126/science.ns-2.40.625"}
