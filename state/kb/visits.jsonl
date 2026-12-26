@@ -90941,3 +90941,6 @@
 {"error": "robots: robots.txt unreachable -- skipped (fail closed)", "kind": "page", "ok": 0, "qkey": "energy pyramid", "t": "2026-12-26 16:33:26", "url": "https://wikidocumentaries-demo.wmcloud.org/Q37200"}
 {"kind": "page", "n_claims": 5, "n_evidence": 3, "n_verified": 5, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-26 16:33:41", "url": "https://en.wikipedia.org/wiki/Alexander_Golod"}
 {"kind": "page", "n_claims": 1, "n_evidence": 1, "n_verified": 1, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-26 16:33:43", "url": "https://en.wikipedia.org/wiki/Pyramid_power"}
+{"error": "HTTP 404", "kind": "page", "ok": 0, "qkey": "golden mean pyramid shape torsion", "t": "2026-12-26 16:34:05", "url": "https://en.wikipedia.org/wiki/golden_ratio_golden_mean_golden_arches"}
+{"error": "HTTP 404", "kind": "page", "ok": 0, "qkey": "golden mean pyramid shape torsion", "t": "2026-12-26 16:34:07", "url": "https://en.wikipedia.org/wiki/golden_ratio_golden_mean_golden_section_golden_arches"}
+{"kind": "page", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "golden mean pyramid shape torsion", "relevant": 1, "t": "2026-12-26 16:34:11", "url": "https://www.scientificamerican.com/article/mr-petrie-on-the-great-pyramid/"}
