@@ -1,14 +1,14 @@
 QUESTION: pyramid shape effects measurements controlled studies razor blade food preservation plants
-run 20261226-105216-pyramid-shape-effects-measurements-contr -- 14 page(s) read (budget 80 / 25.0 min), depth 0, 69.9s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 40.201 (verified 18, unverified 21, rejected 6, new domains 2, primary 10, contradictions resolved 0, dead ends 4, fetch fails 2, time -0.70, evidence value 10.4)
-SMART: 12 paper(s) read as their own source (0 more judged off the question, 58 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 7 skipped from memory (off the question: 7, dead road: 0); 14 evidence sentence(s) verified of which 6 measured; 0 number check(s) recomputed (0 did not fit); 2 ask(s) to the paper indexes (+39 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1468 fact(s) from 823 source(s), 0 new this run; asked the libraries with names learned from the papers: pyramid solar, pyramidal structure; asked the title lists with a name from one measured paper: pyramidal structures, pyramid exposure; 4 paper(s) let in by the knowledge base, not the small model (their people measured this subject before); 3 paper(s) let in by a rule, not the small model (the title itself says the subject was the treatment of a test)
+run 20261226-105654-pyramid-shape-effects-measurements-contr -- 14 page(s) read (budget 80 / 25.0 min), depth 0, 96.9s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD 64.931 (verified 23, unverified 20, rejected 1, new domains 4, primary 6, contradictions resolved 0, dead ends 4, fetch fails 0, time -0.97, evidence value 31.2)
+SMART: 9 paper(s) read as their own source (0 more judged off the question, 39 recalled from memory), 3 paper page(s) opened at their own address; 0 web page(s) judged off the question, 7 skipped from memory (off the question: 7, dead road: 0); 21 evidence sentence(s) verified of which 17 measured; 0 number check(s) recomputed (0 did not fit); 2 ask(s) to the paper indexes (+38 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1468 fact(s) from 823 source(s), 0 new this run; asked the libraries with names learned from the papers: pyramid solar, pyramidal structure; asked the title lists with a name from one measured paper: pyramidal structures, pyramid exposure; 5 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
 OPENALEX: 2 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:seed-file 11 / 7.1 / 1.41; openalex:cites 1 / 1.3 / 0.66; the lesson moved an ask ahead of the plan's order 28 time(s)
-DAVID: Daat (the JEPA) has lived 20890 moment(s), 41285 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.63 over 2, papers 0.10 over 12; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 72 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.89, the vanilla twin 0.56, over 400 paper(s))
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:cites 4 / 23.3 / 0.66; openalex:learned 6 / 5.6 / 0.58; openalex:replication 1 / 0.3 / 0.25; openalex:experiment 1 / 0.0 / 0.18; the lesson moved an ask ahead of the plan's order 27 time(s)
+DAVID: Daat (the JEPA) has lived 20925 moment(s), 41297 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.62 over 5, papers 0.20 over 9; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 82 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.89, the vanilla twin 0.56, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
-- measured: 62 sentence(s) from 30 source(s), 18 independent group(s): 30 for, 6 against, 26 with no direction; strongest grade: controlled
-- said, not measured: 23 sentence(s)
+- measured: 61 sentence(s) from 28 source(s), 18 independent group(s): 30 for, 6 against, 25 with no direction; strongest grade: controlled
+- said, not measured: 21 sentence(s)
 - BELIEF that the claimed effect is real: 0.43 (start 0.50; 3 independent group(s) for, 2 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on physics is real: 0.53 (start 0.50; 3 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on health is real: 0.63 (start 0.50; 2 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
@@ -19,7 +19,7 @@ EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote
 - replication (for, on health): 3 independent groups measured it: Bhat S; Osamu Takagi; Xuemei Bai
 - replication (for, on physics): 3 independent groups measured it: Abdullah Alghafis; Karrar Abed Hammoodi; A. S.
 - replication (for, on growth): 2 independent groups measured it: Beverly Rubik; Itagi Ravi Kumar
-- replication (for, on biosensor): 4 sources but ONE group (Osamu Takagi): not replicated outside the group
+- replication (for, on biosensor): 3 sources but ONE group (Osamu Takagi): not replicated outside the group
 - replication (for, on enzyme): one source only (Ivanov YD): not replicated
 - replication (against): 2 independent groups measured it: Pyramid power - Wikipedia; Nagham Ali
 - replication (against, on health): one source only (Osamu Takagi): not replicated
@@ -29,13 +29,13 @@ EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote
 - contradiction: Osamu Takagi (2019) [controlled, for] against Pyramid power - Wikipedia [controlled, against]
 
 SUGYA (every claim, who says it, what is asked against it, what stands)
-S1 מימרא: Osamu Takagi et al. 2017-2021 (5 sources) [controlled | says there is an effect | on biosensor]
+S1 מימרא: Osamu Takagi et al. 2017-2021 (4 sources) [controlled | says there is an effect | on biosensor]
    - As a result of comparing winter and summer with respect to the pyramid effects that changed with the seasons, p = 1.8 × 10−3 was obtained, which was a statistically significant difference [9]. [controlled | p<0.0018 | supports the claim | Osamu Takagi et al. 2021] [https://doi.org/10.4236/ns.2021.137022]
    - There was a significant difference between the lower and upper pyramid effects, p = 4.0 × 10−7 [8]. [controlled | p<4e-07 | supports the claim | Osamu Takagi et al. 2021] [https://doi.org/10.4236/ns.2021.137022]
    - Among E1-C4, statistically significant differences were detected in the following three cases: 1) WTR and SMR in C1, p = 3.3 × 10−3; 2) WTR and SMR in C2, p = 6.0 × 10−4; and 3) WTR and SPR in C2, p = 3.8 × 10−3. [controlled | p<0.0006 | supports the claim | Osamu Takagi et al. 2021] [https://doi.org/10.4236/ns.2021.137022]
      (+14 more sentence(s) of this side in the knowledge base)
    קושיא: no control of another shape with the same volume: the result may belong to any enclosure, not to this shape
-   קושיא: one group only: 5 sources, all from the same people; nobody outside measured it
+   קושיא: one group only: 4 sources, all from the same people; nobody outside measured it
    קושיא: S7 Pyramid power - Wikipedia (nobody is named) measured the opposite [controlled]: “With control protocols in place, there was no significant difference between items in pyramids and items outside.”
    קושיא: 7 p-values in one source of this side (many tests): is the best one more than luck?
      תירוץ: by code: the smallest, p = 4e-07, times 7 tests = 2.8e-06: it survives the correction
@@ -94,7 +94,7 @@ S6 מימרא: Kimberly A. Riegel et al. 2014 [controlled | says there is none |
    => תיקו (open: one group only)
 S7 מימרא: Pyramid power - Wikipedia (nobody is named) [controlled | says there is none]
    - With control protocols in place, there was no significant difference between items in pyramids and items outside. [controlled | not significant | against the claim] [https://en.wikipedia.org/wiki/Pyramid_power]
-   קושיא: S1 Osamu Takagi et al. 2017-2021 (5 sources) measured the opposite [controlled]: “As a result of comparing winter and summer with respect to the pyramid effects that changed with the seasons, p = 1.8 × 10−3 was obtained, which was a statisti…”
+   קושיא: S1 Osamu Takagi et al. 2017-2021 (4 sources) measured the opposite [controlled]: “As a result of comparing winter and summer with respect to the pyramid effects that changed with the seasons, p = 1.8 × 10−3 was obtained, which was a statisti…”
    קושיא: S2 Bhat S et al. 2009 measured the opposite [controlled]: “Although these results don't confirm any adverse effects of prolonged exposure in pyramids, they indicate a possibility of such adverse effects.”
    קושיא: S3 Beverly Rubik 2016 measured the opposite [controlled]: “In a controlled study on seed germination and growth, we observed an interaction of consciousness, whereby distant intent to facilitate faster plant growth tog…”
    קושיא: S4 Itagi Ravi Kumar 2011 measured the opposite [controlled]: “Results indicated that there is a positive influence of pyramid on the emergence, radical emergence in terms of length and seedling vigor in terms of length an…”
@@ -120,7 +120,7 @@ S8 מימרא: Bruna Daniella de Vasconcelos Costa et al. 2019 [uncontrolled | s
    קושיות קלות: not named: control group, blinding (expectation), random assignment; the number of samples is not given in what was read
    תניא נמי הכי: S11 Jin Dang et al. 2023 [uncontrolled]; S15 Shen Zhuang 1999 [uncontrolled]
    => תיובתא (a named party measured the opposite with a control (S6))
-מחלוקת: S1 Osamu Takagi et al. 2017-2021 (5 sources) [controlled] says there is an effect; S7 Pyramid power - Wikipedia (nobody is named) [controlled] says there is none. Not settled.
+מחלוקת: S1 Osamu Takagi et al. 2017-2021 (4 sources) [controlled] says there is an effect; S7 Pyramid power - Wikipedia (nobody is named) [controlled] says there is none. Not settled.
 מחלוקת: S2 Bhat S et al. 2009 [controlled] says there is an effect; S7 Pyramid power - Wikipedia (nobody is named) [controlled] says there is none. Not settled.
 מחלוקת: S3 Beverly Rubik 2016 [controlled] says there is an effect; S7 Pyramid power - Wikipedia (nobody is named) [controlled] says there is none. Not settled.
 לא קשיא: S1 measured biosensor, S6 measured physics: they do not meet
@@ -136,7 +136,7 @@ MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against)
 - The RCCPSS significantly outperformed the PSS, producing 8500 mL/m² of freshwater daily compared to 3100 mL/m², representing a 174% increase in distillate. [uncontrolled | effect: 174% increase | Abdullah AS et al. 2026, College of Engineering in Al-Kharj] [https://doi.org/10.1371/journal.pone.0330070]
 - Additionally, heaters and PCM-Ag composites further enhanced distillate yield by 244% and 365%, respectively. [uncontrolled | effect: by 244% | Abdullah AS et al. 2026, College of Engineering in Al-Kharj] [https://doi.org/10.1371/journal.pone.0330070]
 - Session x set interactions (p ≤ 0.05) were observed for repetition performance, mean velocity, peak velocity, VL, and set-RPE, but differences were likely influenced by fluctuating relative intensities during AP and DP. [controlled | n=18 | p<0.05 | randomised | Zachary Aaron Mang et al. 2024, Los Alamos National Laboratory, funder: Los Alamos National Laboratory] [https://doi.org/10.47206/ijsc.v4i1.268]
-  (+20 more in the knowledge base)
+  (+19 more in the knowledge base)
 
 COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - The primary analysis uses a Linear Mixed Model (LMM) with fixed effects of Condition (pyramid vs. controls) and Time, with α = 0.025 (two‑tailed) and power ≥ 0.90 for a moderate effect (Cohen's d ≥ 0.20). [theory | a plan, not run | Vadim Streltsov 2026] [https://doi.org/10.5281/zenodo.21952846]
@@ -152,29 +152,25 @@ Verified (passed the logic checks):
 - Among these supposed properties are the ability to preserve foods,[1] sharpen or maintain the sharpness of razor blades,[2] improve health,[3] function "as a thought-form incubator",[4] trigger sexual urges,[5] and cause other effects. [https://en.wikipedia.org/wiki/Pyramid_power]
 
 From the pages, not yet verified:
-- We have been conducting scientific research on the unexplained “power” of a pyramidal structure (PS) since October 2007. [https://doi.org/10.4236/ns.2020.125022]
-- The primary analysis uses a Linear Mixed Model (LMM) with fixed effects of Condition (pyramid vs. controls) and Time, with α = 0.025 (two‑tailed, as the direction is not pre‑specified) and power ≥ 0.90 for a moderate effect (Cohen's d ≥ 0.20). [https://doi.org/10.5281/zenodo.21923731]
-- The experiments use a pyramidal structure (PS). [https://doi.org/10.4236/ns.2021.1312046]
-- In order to detect the PS effects, a biosensor is made from cucumber fruit sections and the released volatile components are analyzed as gas concentration. [https://doi.org/10.4236/ns.2021.1312046]
-- Research on “pyramid power” began in the late 1930s. [https://doi.org/10.4236/ns.2020.125022]
-- Since 2007, to demonstrate the pyramid power, we have undertaken strictly scientific experiments using a pyramidal structure (PS) that we have carefully constructed. [https://doi.org/10.4236/ns.2023.154013]
+- In 2013, we proved with very high statistical accuracy a meditator’s non-contact effect on bio-sensors (cucumber slices) placed on the pyramidal structure (PS) peak by strict experiments and an analysis method. [https://doi.org/10.18936/islis.34.2_154]
+- The paper presents a selection effect model from the sight of the maximal payoff of ultimate owner and tests the model using 1036 private pyramidal firm-year observations and 186 private horizontal firm-year observations during 2001—2006. [https://oversea.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=CMYJ200901020]
+- Since April 2009 we have been conducting research on non-contact effects associated with a pyramidal structure (PS). [https://doi.org/10.18936/islis.37.1_4]
+- Thus we proved the existence of a new phenomenon "an anomalous non-contact effect with a delay associated with a pyramidal structure&quto; from this result. [https://doi.org/10.18936/islis.34.2_154]
+- So far we have demonstrated a meditator’s non-contact effect with very high statistical accuracy and also discovered that the non-contact effect has a time dependence. [https://doi.org/10.18483/ijsci.1038]
+- We have been studying a non-contact effect by a meditator in a pyramidal structure on bio-sensors which are placed some distance from the meditator. [https://doi.org/10.18483/ijsci.1038]
 
-KNOWLEDGE BASE: 1468 fact(s) from 823 source(s) kept between runs (0 new this run, 0 written to the file); 58 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 1468 fact(s) from 823 source(s) kept between runs (0 new this run, 0 written to the file); 39 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Potential Power of the Pyramidal Structure II -- https://doi.org/10.4236/ns.2020.125022 [paper (openalex: seed list), depth 0, 6 claim(s), 2 verified, guard suspicious]
-2. Potential Power of the Pyramidal Structure V: Seasonal Changes in the Periodicity of Diurnal Variation of Biosensors Caused by Entanglement Due to Pyramid Effects -- https://doi.org/10.4236/ns.2021.1312046 [paper (openalex: seed list), depth 0, 5 claim(s), 2 verified, guard suspicious]
-3. Potential Power of the Pyramidal Structure VIII: Exploration of Periodic Diurnal Oscillation of Pyramid Power and Bio-Entanglement -- https://doi.org/10.4236/ns.2023.154013 [paper (openalex: seed list), depth 0, 5 claim(s), 2 verified, guard suspicious]
-4. CLS-57: Ultra‑High‑Rigor Protocol for the "Pyramid Effect" on Blade Sharpness Retention -- https://doi.org/10.5281/zenodo.21923731 [paper (openalex: seed list), depth 0, 5 claim(s), 1 verified, guard suspicious]
-5. Pyramids and their Shapes Effect -- http://www.researchersworld.com/vol2/issue2/Paper_18.pdf [paper (openalex: seed list), depth 0, 5 claim(s), 2 verified, guard suspicious]
-6. The Influence of Pyramid Structure on Cells -- https://doi.org/10.26717/bjstr.2022.41.006537 [paper (openalex: who cites Itagi Ravi Kumar), depth 0, 5 claim(s), 2 verified, guard suspicious]
-7. BOT-73: Ultra‑High‑Rigor Protocol for Pyramid Effects on Food Preservation -- https://doi.org/10.5281/zenodo.21952846 [paper (openalex: seed list), depth 0, 4 claim(s), 1 verified, guard suspicious]
-8. A Falsifiable Resonant-Systems Hypothesis for the Giza Pyramid Complex -- https://doi.org/10.5281/zenodo.21965055 [paper (openalex: seed list), depth 0, 4 claim(s), 2 verified, guard suspicious]
-9. Pyramid power - Wikipedia -- https://en.wikipedia.org/wiki/Pyramid_power [seed: wiki-search, depth 0, 3 claim(s), 3 verified, guard suspicious]
-10. Pyramid Shape Power as a New Halal-compliant Food Preservation and Packaging Technique -- https://doi.org/10.1016/j.sbspro.2014.01.1124 [paper (openalex: seed list), depth 0, 3 claim(s), 1 verified, guard suspicious]
+1. Discovery of an Unexplained Long-distance Effect Caused by the Association between a Pyramidal Structure and Human Unconsciousness -- https://doi.org/10.18936/islis.37.1_4 [paper (openalex: who cites Osamu Takagi), depth 0, 7 claim(s), 4 verified, guard suspicious]
+2. Interactions of Pyramidal Structures with Energy and Consciousness -- https://cosmosandhistory.org/index.php/journal/article/view/565 [paper (openalex: pyramidal structure), depth 0, 6 claim(s), 1 verified, guard suspicious]
+3. Scientific Study of the Pyramid Effect Using a Biosensor -- https://doi.org/10.18936/islis.35.2_133 [paper (openalex: who cites Osamu Takagi), depth 0, 6 claim(s), 4 verified, guard suspicious]
+4. Discovery of an Unexplained Long-distance Effect Caused by the Association between a Pyramidal Structure and Human Unconsciousness -- https://www.jstage.jst.go.jp/article/islis/37/1/37_4/_article [paper page (the full text of a paper judged on the question), depth 0, 6 claim(s), 6 verified, guard suspicious]
+5. Necessary Conditions for An Anomalous Phenomenon Discovered with A Pyramidal Structure -- https://doi.org/10.18936/islis.34.2_154 [paper (openalex: pyramidal structure), depth 0, 5 claim(s), 1 verified, guard suspicious]
+6. An Unknown Force Awakened by A Pyramidal Structure -- https://doi.org/10.18483/ijsci.1038 [paper (openalex: pyramidal structure), depth 0, 5 claim(s), 1 verified, guard suspicious]
+7. Pyramid power - Wikipedia -- https://en.wikipedia.org/wiki/Pyramid_power [seed: wiki-search, depth 0, 3 claim(s), 3 verified, guard suspicious]
+8. Interactions of Pyramidal Structures with Energy and Consciousness  | Cosmos and History: The Journal of Natural and Social Philosophy -- https://cosmosandhistory.org/index.php/journal/article/view/565 [paper page (the full text of a paper judged on the question), depth 0, 2 claim(s), 2 verified, guard suspicious]
+9. Study on Characters of Pyramidal Structure -- https://oversea.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=CMYJ200901020 [paper (openalex: pyramidal structure), depth 0, 2 claim(s), 0 verified, guard suspicious]
+10. The Orientations of the Giza Pyramids and Associated Structures -- https://doi.org/10.1177/0021828614533065 [paper (openalex: pyramid power replication), depth 0, 2 claim(s), 1 verified, guard suspicious]
 
--- could not open (2) --
-- https://doi.org/10.4236/ns.2021.1312046 -- HTTP 403 (paper page (the full text of a paper judged on the question))
-- https://doi.org/10.4236/ns.2020.125022 -- HTTP 403 (paper page (the full text of a paper judged on the question))
-
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261226-105216-pyramid-shape-effects-measurements-contr/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261226-105654-pyramid-shape-effects-measurements-contr/journal.jsonl
