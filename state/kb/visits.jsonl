@@ -90096,3 +90096,7 @@
 {"error": "model: NO", "kind": "work", "ok": 1, "qkey": "2018 balezin electromagnetic geometry great physical pyramid resonance", "relevant": 0, "t": "2026-12-26 14:25:39", "url": "https://doi.org/10.1519/jsc.0000000000003150"}
 {"error": "model: NO", "kind": "work", "ok": 1, "qkey": "2018 balezin electromagnetic geometry great physical pyramid resonance", "relevant": 0, "t": "2026-12-26 14:25:40", "url": "https://doi.org/10.1109/icip.2013.6738011"}
 {"kind": "work", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "2018 balezin electromagnetic geometry great physical pyramid resonance", "relevant": 1, "t": "2026-12-26 14:25:42", "url": "https://doi.org/10.58809/iawd8757"}
+{"error": "HTTP 404", "kind": "page", "ok": 0, "qkey": "golod pyramids russian", "t": "2026-12-26 14:25:58", "url": "https://en.wikipedia.org/wiki/Russian_Pyramids_Historical_Archive"}
+{"kind": "page", "n_claims": 3, "n_evidence": 1, "n_verified": 3, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-26 14:26:11", "url": "https://en.wikipedia.org/wiki/Alexander_Golod"}
+{"error": "HTTP 404", "kind": "page", "ok": 0, "qkey": "golod pyramids russian", "t": "2026-12-26 14:26:12", "url": "https://en.wikipedia.org/wiki/Nikolai_Golod_Russian_Pyramids_Research_Institute"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "golod pyramids russian", "relevant": 0, "t": "2026-12-26 14:26:46", "url": "https://doi.org/10.34660/inf.2024.38.95.015"}
