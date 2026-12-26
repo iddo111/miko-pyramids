@@ -1,10 +1,10 @@
 QUESTION: shape effects on DNA unwinding and the Kolisko effect claims
-run 20261226-190118-shape-effects-on-dna-unwinding-and-the-k -- 12 page(s) read (budget 80 / 25.0 min), depth 0, 55.6s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 24.144 (verified 4, unverified 31, rejected 7, new domains 1, primary 12, contradictions resolved 0, dead ends 2, fetch fails 0, time -0.56, evidence value 2.0)
-SMART: 12 paper(s) read as their own source (0 more judged off the question, 394 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 0, dead road: 1); 1 evidence sentence(s) verified of which 1 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+37 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1473 fact(s) from 828 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna origami; asked the title lists with a name from one measured paper: tetrahedral dna; 5 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
-OPENALEX: 0 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): epmc:learned 1 / 2.0 / 0.97; epmc:plain 8 / 0.0 / 0.22; openalex:learned 3 / 0.0 / 0.58; the lesson moved an ask ahead of the plan's order 27 time(s)
-DAVID: Daat (the JEPA) has lived 21917 moment(s), 41998 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): papers 0.30 over 12; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 177 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.89, the vanilla twin 0.53, over 400 paper(s))
+run 20261226-190514-shape-effects-on-dna-unwinding-and-the-k -- 35 page(s) read (budget 80 / 25.0 min), depth 0, 123.8s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD 99.662 (verified 24, unverified 89, rejected 9, new domains 1, primary 35, contradictions resolved 0, dead ends 7, fetch fails 0, time -1.24, evidence value 20.9)
+SMART: 35 paper(s) read as their own source (0 more judged off the question, 398 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 0, dead road: 1); 17 evidence sentence(s) verified of which 14 measured; 0 number check(s) recomputed (0 did not fit); 11 ask(s) to the paper indexes (+37 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1473 fact(s) from 828 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna origami; asked the title lists with a name from one measured paper: tetrahedral dna; 30 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
+OPENALEX: 11 ask(s) this run, limit 20, own key yes
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:cites 27 / 16.6 / 0.67; openalex:no effect 4 / 4.0 / 0.27; openalex:controlled 4 / 0.3 / 0.36; the lesson moved an ask ahead of the plan's order 27 time(s)
+DAVID: Daat (the JEPA) has lived 21970 moment(s), 42033 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): papers 0.34 over 35; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 177 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.90, the vanilla twin 0.53, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 692 sentence(s) from 457 source(s), 53 independent group(s): 241 for, 64 against, 387 with no direction; strongest grade: replicated
@@ -302,26 +302,29 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
   (+41 more in the knowledge base)
 
 BACKGROUND (true to the page; no experiment in the sentence):
-No sentence I read passed the logic checks -- from the pages, NOT verified:
-- Here, we present a modular DNA origami-based platform that spatially confines and independently controls Cas12a activity, enabling simultaneous detection of multiple DNA targets within a single reaction. [https://doi.org/10.1021/acs.analchem.6c04535]
-- This spatial programming approach enables orthogonal one-pot detection of three DNA targets (EGFR L858R/Del19 mutations and HPV16) with minimal cross-talk, demonstrating 60% cleavage efficiency within 120 min at 100 nM. [https://doi.org/10.1021/acs.analchem.6c04535]
-- Here we develop DNA origami cryptography (DOC) that exploits folding of a M13 viral scaffold into nanometer-scale self-assembled braille-like patterns for secure communication, which can create a key with a size of over 700 bits. [https://doi.org/10.1038/s41467-019-13517-3]
-- We report here a label-free DNA assay system with a simple dye with aggregation-induced emission (AIE) characteristics as the fluorescent bioprobe. [https://doi.org/10.1002/chem.200701723]
-- MT have played an important role in advancing our understanding of DNA-protein interactions, making significant contributions across molecular biology, enzymology, and chromatin dynamics. [https://doi.org/10.3390/ijms272210067]
-- Prematurely terminated DNA replication processes in bacteria must be restarted for successful genome duplication. [https://doi.org/10.1093/nar/gkag911]
+Verified (passed the logic checks):
+- Leveraging the anisotropic shape of DNA-functionalized nanoparticles holds potential for shape-directed crystallization of a wide collection of superlattice structures. [https://doi.org/10.1063/5.0148139]
 
-KNOWLEDGE BASE: 1473 fact(s) from 828 source(s) kept between runs (0 new this run, 0 written to the file); 394 paper(s) were already read for this question and were recalled, not read again.
+From the pages, not yet verified:
+- Accumulation of DNA damage drives β-cell dysfunction, senescence, and death in Type 1 and Type 2 diabetes. [https://doi.org/10.2337/figshare.32771304]
+- We demonstrate that replication introduces a window of genomic vulnerability in both α- and β-cells during neonatal growth, with α-cells exhibiting higher replication rates and DNA damage. [https://doi.org/10.2337/figshare.32771304]
+- Precise control over the morphologies of nanomaterials is of great importance in nanoscience, as the properties of nanomaterials are strongly dependent on their size, shape, and composition. [https://doi.org/10.1063/5.0025776]
+- Taking advantage of the strict base-pairing principle, DNA origami provides a simple way of fabricating complex architectures with nanoscale precision. [https://doi.org/10.1063/5.0025776]
+- A new class of stimuli-responsive DNA-based polyacrylamide hydrogels is described. [https://doi.org/10.1039/c8sc04292f]
+- They consist of glucosamine-boronate ester-crosslinked polyacrylamide chains being cooperatively bridged by stimuli-responsive nucleic acids. [https://doi.org/10.1039/c8sc04292f]
+
+KNOWLEDGE BASE: 1473 fact(s) from 828 source(s) kept between runs (0 new this run, 0 written to the file); 398 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Label‐Free Fluorescent Probing of G‐Quadruplex Formation and Real‐Time Monitoring of DNA Folding by a Quaternized Tetraphenylethene Salt with Aggregation‐Induced Emission Characteristics -- https://doi.org/10.1002/chem.200701723 [paper (openalex: dna folding), depth 0, 5 claim(s), 0 verified, guard suspicious]
-2. Stepwise DNA-unwinding gates TnpB genome-editing activity -- https://doi.org/10.1016/j.molcel.2026.07.015 [paper (epmc: shape dna unwinding), depth 0, 5 claim(s), 2 verified, guard suspicious]
-3. Domain dynamics within the PriA DNA helicase regulate DNA replication restart -- https://doi.org/10.1093/nar/gkag911 [paper (epmc: shape dna unwinding), depth 0, 5 claim(s), 0 verified, guard suspicious]
-4. A spring-loaded grip-and-pull mechanism for stepwise RNA duplex unwinding by Xrn1 -- https://doi.org/10.1093/nar/gkag170 [paper (epmc: shape dna unwinding), depth 0, 5 claim(s), 0 verified, guard clean]
-5. A dual-action bacteriophage protein Ped1 degrades DNA and blocks replication in Pseudomonas aeruginosa -- https://doi.org/10.1038/s44318-026-00924-8 [paper (epmc: shape dna unwinding), depth 0, 5 claim(s), 0 verified, guard suspicious]
-6. Programming CRISPR Compartmentalization on DNA Origami for Multiplexed Biosensing -- https://doi.org/10.1021/acs.analchem.6c04535 [paper (epmc: dna origami), depth 0, 4 claim(s), 1 verified, guard suspicious]
-7. HELQ & Hel308: ancient enzymes of DNA repair and recombination -- https://doi.org/10.1042/bst20250255 [paper (epmc: shape dna unwinding), depth 0, 4 claim(s), 0 verified, guard suspicious]
-8. Impacts of DNA Supercoiling on the Sequence-Dependent Nuclease Activity of CRISPR-Cas9 with Truncated Guides -- https://doi.org/10.1021/acs.biochem.5c00693 [paper (epmc: shape dna unwinding), depth 0, 4 claim(s), 1 verified, guard suspicious]
-9. DNA origami cryptography for secure communication -- https://doi.org/10.1038/s41467-019-13517-3 [paper (openalex: dna origami), depth 0, 3 claim(s), 0 verified, guard suspicious]
-10. Single-Molecule DNA-Protein Experiments Using Magnetic Tweezers -- https://doi.org/10.3390/ijms272210067 [paper (epmc: shape dna unwinding), depth 0, 2 claim(s), 0 verified, guard suspicious]
+1. Developmental control of DNA damage responses in α- and β-cells shapes the selective β-cell susceptibility in diabetes -- https://doi.org/10.2337/figshare.32771304 [paper (openalex: shape dna controlled), depth 0, 5 claim(s), 2 verified, guard suspicious]
+2. DNA origami directed fabrication of shape-controllable nanomaterials -- https://doi.org/10.1063/5.0025776 [paper (openalex: shape dna controlled), depth 0, 5 claim(s), 2 verified, guard suspicious]
+3. Chemical and photochemical DNA “gears” reversibly control stiffness, shape-memory, self-healing and controlled release properties of polyacrylamide hydrogels -- https://doi.org/10.1039/c8sc04292f [paper (openalex: shape dna controlled), depth 0, 5 claim(s), 0 verified, guard suspicious]
+4. Shape-induced crystallization of binary DNA-functionalized nanocubes -- https://doi.org/10.1063/5.0148139 [paper (openalex: shape dna no effect), depth 0, 5 claim(s), 1 verified, guard suspicious]
+5. Effect of DNA Origami Nanostructures on Bacterial Growth -- https://doi.org/10.1002/cbic.202400091 [paper (openalex: shape dna no effect), depth 0, 5 claim(s), 3 verified, guard suspicious]
+6. Superlarge, Rigidified DNA Tetrahedron with a Y-Shaped Backbone for Organizing Biomolecules Spatially and Maintaining Their Full Bioactivity -- https://doi.org/10.1021/acsnano.3c13189 [paper (openalex: who cites Neeshma Dave), depth 0, 5 claim(s), 3 verified, guard suspicious]
+7. DNA-Mediated Self-Organization of Polymeric Nanocompartments Leads to Interconnected Artificial Organelles -- https://doi.org/10.1021/acs.nanolett.6b03430 [paper (openalex: who cites Neeshma Dave), depth 0, 5 claim(s), 1 verified, guard suspicious]
+8. Versatile Self‐Assembly and Biosensing Applications of DNA and Carbon Quantum Dots Coordinated Cerium Ions -- https://doi.org/10.1002/chem.201701709 [paper (openalex: who cites Juan Liu), depth 0, 5 claim(s), 0 verified, guard suspicious]
+9. Using Well-Defined DNA Nanostructures To Study the Influence of DNA Clustering and Presentation on SNA Cellular Uptake -- https://doi.org/10.1021/acs.nanolett.6c00961 [paper (openalex: who cites Weijun Wang), depth 0, 5 claim(s), 2 verified, guard suspicious]
+10. An All‐in‐One DNA Nanodevice as a Programmed Theranostic Platform for Intelligent Cancer Cell Identification and On‐Site Drug Release -- https://doi.org/10.1002/adfm.202531762 [paper (openalex: who cites Weijun Wang), depth 0, 5 claim(s), 0 verified, guard suspicious]
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261226-190118-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261226-190514-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
