@@ -1,10 +1,9 @@
 QUESTION: shape effects on DNA unwinding and the Kolisko effect claims
-run 20261226-124746-shape-effects-on-dna-unwinding-and-the-k -- 33 page(s) read (budget 80 / 25.0 min), depth 0, 246.2s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 75.038 (verified 14, unverified 96, rejected 15, new domains 1, primary 33, contradictions resolved 0, dead ends 3, fetch fails 2, time -2.46, evidence value 8.2)
-SMART: 33 paper(s) read as their own source (1 more judged off the question, 389 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 0, dead road: 1); 11 evidence sentence(s) verified of which 7 measured; 0 number check(s) recomputed (0 did not fit); 6 ask(s) to the paper indexes (+37 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1468 fact(s) from 823 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna origami; asked the title lists with a name from one measured paper: tetrahedral dna; 2 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
-OPENALEX: 6 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:cites 16 / 6.3 / 0.66; openalex:learned 11 / 1.3 / 0.58; pubmed:plain 7 / 0.6 / 0.93; the lesson moved an ask ahead of the plan's order 26 time(s)
-DAVID: Daat (the JEPA) has lived 21674 moment(s), 41435 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): papers 0.33 over 34; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 177 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.93, the vanilla twin 0.56, over 400 paper(s))
+run 20261226-125510-shape-effects-on-dna-unwinding-and-the-k -- 0 page(s) read (budget 80 / 25.0 min), depth 0, 6.5s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD -0.065 (verified 0, unverified 0, rejected 0, new domains 0, primary 0, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.07)
+SMART: 0 paper(s) read as their own source (0 more judged off the question, 407 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 0, dead road: 1); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+37 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1468 fact(s) from 823 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna origami; asked the title lists with a name from one measured paper: tetrahedral dna
+OPENALEX: 0 ask(s) this run, limit 20, own key yes
+DAVID: Daat (the JEPA) has lived 21697 moment(s), 41435 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): none sensed; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 161 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.93, the vanilla twin 0.56, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 685 sentence(s) from 452 source(s), 52 independent group(s): 240 for, 63 against, 382 with no direction; strongest grade: replicated
@@ -298,33 +297,9 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - We propose that interactions between hexamers, mediated through the DNA binding domain and the N-terminal phosphorylated region of T antigen, play a role in double-hexamer assembly and origin DNA unwinding. [theory | Klaus Weißhart et al. 1999, Vanderbilt University, funder: National Science Foundation] [https://doi.org/10.1128/jvi.73.3.2201-2211.1999]
   (+41 more in the knowledge base)
 
-BACKGROUND (true to the page; no experiment in the sentence):
-Verified (passed the logic checks):
-- To address these challenges, this study developed a tumor-specific, dumbbell-shaped DNA structure (DDS) engineered for precise activation of the cGAS-STING pathway. [https://doi.org/10.1016/j.ijbiomac.2025.148421]
-- Single-molecule pH sensors have been developed by utilizing molecular imaging of pH-responsive shape transition of nanomechanical DNA origami devices with atomic force microscopy (AFM). [https://doi.org/10.3390/s141019329]
-- Short DNA fragments that can form i-motifs were introduced to nanomechanical DNA origami devices with pliers-like shape (DNA Origami Pliers), which consist of two levers of 170-nm long and 20-nm wide connected at a Holliday-junction fulcrum. [https://doi.org/10.3390/s141019329]
-
-From the pages, not yet verified:
-- In the Myc:Max bHLH-LZ transcription factor complex, both monomers possess diverse terminal tails that confer an overall net negative charge, stronger in one monomer than the other, a feature proposed to influence DNA binding. [https://doi.org/10.1016/j.jmb.2026.169891]
-- It is thus expected that DB911, but not DB921, should be an effective minor groove binder, but we find that DB921 not only binds in the groove but also has an unusually high binding constant in SPR experiments (2.9 x 10(8) M(-)(1), vs 2.1 x 10(7) M(-)(1) for DB911). [https://doi.org/10.1021/bi051791q]
-- 5hmC both acts as an independent epigenetic mark and promotes replication-dependent DNA demethylation by antagonizing maintenance DNA methylation. [https://doi.org/10.1093/nar/gkag956]
-
-KNOWLEDGE BASE: 1468 fact(s) from 823 source(s) kept between runs (0 new this run, 0 written to the file); 389 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 1468 fact(s) from 823 source(s) kept between runs (0 new this run, 0 written to the file); 407 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Inversions and adaptation to the plant toxin ouabain shape DNA sequence variation within and between chromosomal inversions of Drosophila subobscura -- https://doi.org/10.1038/srep23754 [paper (pubmed: shape dna), depth 0, 5 claim(s), 1 verified, guard suspicious]
-2. Disordered Tails Shape DNA Specificity of Myc:Max via Transient Competition -- https://doi.org/10.1016/j.jmb.2026.169891 [paper (pubmed: shape dna), depth 0, 5 claim(s), 0 verified, guard suspicious]
-3. Genomic sequence context differentially impacts stepwise oxidation by TET enzymes to shape DNA hydroxymethylation landscapes -- https://doi.org/10.1093/nar/gkag956 [paper (pubmed: shape dna), depth 0, 5 claim(s), 0 verified, guard suspicious]
-4. pH Induced DNA Folding at Interface -- https://doi.org/10.1021/jp909515w [paper (openalex: dna folding), depth 0, 5 claim(s), 1 verified, guard suspicious]
-5. 10-11 bp periodicities in complete genomes reflect protein structure and DNA folding. -- https://doi.org/10.1093/bioinformatics/15.3.187 [paper (openalex: dna folding), depth 0, 5 claim(s), 0 verified, guard suspicious]
-6. Supercoiled DNA Folded by Nonhistone Proteins in Cultured Mouse Carcinoma Cells1 -- https://doi.org/10.1093/oxfordjournals.jbchem.a132103 [paper (openalex: dna folding), depth 0, 5 claim(s), 0 verified, guard suspicious]
-7. Crystal Structure of a Tetrameric DNA Fold-Back Quadruplex -- https://doi.org/10.1021/jacs.8b10153 [paper (openalex: dna folding), depth 0, 5 claim(s), 0 verified, guard suspicious]
-8. A tetrahelical DNA fold adopted by tandem repeats of alternating GGG and GCG tracts -- https://doi.org/10.1038/ncomms6831 [paper (openalex: dna folding), depth 0, 5 claim(s), 0 verified, guard suspicious]
-9. A Rotational BODIPY Nucleotide: An Environment‐Sensitive Fluorescence‐Lifetime Probe for DNA Interactions and Applications in Live‐Cell Microscopy -- https://doi.org/10.1002/anie.201507922 [paper (openalex: who cites Guillaume Mata), depth 0, 5 claim(s), 0 verified, guard suspicious]
-10. Stabilization of i-motif structures by 2′-β-fluorination of DNA -- https://doi.org/10.1093/nar/gkw402 [paper (openalex: who cites Guillaume Mata), depth 0, 5 claim(s), 0 verified, guard suspicious]
+(no page was successfully read)
 
--- could not open (2) --
-- https://doi.org/10.1093/nar/gkag633 -- HTTP 403 (paper page (the full text of a paper judged on the question))
-- https://doi.org/10.1039/d4cb00260a -- HTTP 403 (paper page (the full text of a paper judged on the question))
-
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261226-124746-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261226-125510-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
