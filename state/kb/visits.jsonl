@@ -90108,3 +90108,11 @@
 {"kind": "page", "n_claims": 5, "n_evidence": 3, "n_verified": 5, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-26 14:28:26", "url": "https://en.wikipedia.org/wiki/Alexander_Golod"}
 {"error": "HTTP 404", "kind": "page", "ok": 0, "qkey": "golod pyramids russian", "t": "2026-12-26 14:28:26", "url": "https://en.wikipedia.org/wiki/pyramids_russia_golod_effects_measurements"}
 {"kind": "page", "n_claims": 1, "n_evidence": 1, "n_verified": 1, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-26 14:28:49", "url": "https://en.wikipedia.org/wiki/Pyramid_power"}
+{"error": "HTTP 404", "kind": "page", "ok": 0, "qkey": "golden mean pyramid shape torsion", "t": "2026-12-26 14:30:00", "url": "https://en.wikipedia.org/wiki/golden_ratio_golden_mean_golden_arches_golden_gate_bridge"}
+{"kind": "page", "n_claims": 2, "n_evidence": 1, "n_verified": 2, "ok": 1, "qkey": "golden mean pyramid shape torsion", "relevant": 1, "t": "2026-12-26 14:30:22", "url": "https://en.wikipedia.org/wiki/Pyramid_power"}
+{"kind": "page", "n_claims": 1, "n_evidence": 0, "n_verified": 1, "ok": 1, "qkey": "golden mean pyramid shape torsion", "relevant": 1, "t": "2026-12-26 14:30:32", "url": "https://en.wikipedia.org/wiki/Pyramid_Power_%28game%29"}
+{"kind": "work", "n_claims": 3, "n_evidence": 1, "n_verified": 1, "ok": 1, "qkey": "golden mean pyramid shape torsion", "relevant": 1, "t": "2026-12-26 14:30:36", "url": "https://doi.org/10.21203/rs.3.rs-8185343/v1"}
+{"kind": "page", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "golden mean pyramid shape torsion", "relevant": 1, "t": "2026-12-26 14:30:42", "url": "https://www.researchsquare.com/article/rs-8185343/v1"}
+{"kind": "work", "n_claims": 2, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "golden mean pyramid shape torsion", "relevant": 1, "t": "2026-12-26 14:30:44", "url": "https://doi.org/10.1002/dro2.70014"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "golden mean pyramid shape torsion", "relevant": 0, "t": "2026-12-26 14:30:46", "url": "https://doi.org/10.1519/jsc.0000000000003150"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "golden mean pyramid shape torsion", "relevant": 0, "t": "2026-12-26 14:30:47", "url": "https://doi.org/10.1109/icip.2013.6738011"}
