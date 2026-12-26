@@ -89030,3 +89030,5 @@
 {"error": "robots: disallowed by robots.txt", "kind": "page", "ok": 0, "qkey": "energy pyramid", "t": "2026-12-26 10:35:34", "url": "https://kmlexport.toolforge.org/?project=commons&article=Great+Pyramid+of+Giza"}
 {"error": "robots: disallowed by robots.txt", "kind": "page", "ok": 0, "qkey": "energy pyramid", "t": "2026-12-26 10:35:34", "url": "https://geohack.toolforge.org/geohack.php?pagename=Great_Pyramid_of_Giza&params=29.97915_N_31.13422_E_globe:Earth_&language=en"}
 {"kind": "work", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-26 10:35:41", "url": "https://doi.org/10.1109/83.784437"}
+{"kind": "page", "n_claims": 4, "n_evidence": 2, "n_verified": 4, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-26 10:35:56", "url": "https://en.wikipedia.org/wiki/Alexander_Golod"}
+{"kind": "page", "n_claims": 1, "n_evidence": 1, "n_verified": 1, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-26 10:35:58", "url": "https://en.wikipedia.org/wiki/Pyramid_power"}
