@@ -1,10 +1,9 @@
 QUESTION: shape effects on DNA unwinding and the Kolisko effect claims
-run 20261226-063313-shape-effects-on-dna-unwinding-and-the-k -- 6 page(s) read (budget 80 / 25.0 min), depth 0, 23.9s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 16.361 (verified 2, unverified 17, rejected 0, new domains 2, primary 5, contradictions resolved 0, dead ends 1, fetch fails 0, time -0.24, evidence value 4.0)
-SMART: 5 paper(s) read as their own source (0 more judged off the question, 406 recalled from memory), 1 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 0, dead road: 1); 2 evidence sentence(s) verified of which 2 measured; 0 number check(s) recomputed (0 did not fit); 2 ask(s) to the paper indexes (+37 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1468 fact(s) from 823 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna origami; asked the title lists with a name from one measured paper: tetrahedral dna; 3 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
-OPENALEX: 2 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:replication 1 / 3.0 / 0.25; openalex:cites 5 / 1.0 / 0.65; the lesson moved an ask ahead of the plan's order 27 time(s)
-DAVID: Daat (the JEPA) has lived 21732 moment(s), 41148 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.89 over 1, papers 0.34 over 5; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 219 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.87, the vanilla twin 0.58, over 400 paper(s))
+run 20261226-063617-shape-effects-on-dna-unwinding-and-the-k -- 0 page(s) read (budget 80 / 25.0 min), depth 0, 4.9s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD -0.049 (verified 0, unverified 0, rejected 0, new domains 0, primary 0, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.05)
+SMART: 0 paper(s) read as their own source (0 more judged off the question, 407 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 0, dead road: 1); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+37 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1468 fact(s) from 823 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna origami; asked the title lists with a name from one measured paper: tetrahedral dna
+OPENALEX: 0 ask(s) this run, limit 20, own key yes
+DAVID: Daat (the JEPA) has lived 21751 moment(s), 41148 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): none sensed; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 220 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.87, the vanilla twin 0.58, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 685 sentence(s) from 452 source(s), 52 independent group(s): 240 for, 63 against, 382 with no direction; strongest grade: replicated
@@ -298,23 +297,9 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - We propose that interactions between hexamers, mediated through the DNA binding domain and the N-terminal phosphorylated region of T antigen, play a role in double-hexamer assembly and origin DNA unwinding. [theory | Klaus Weißhart et al. 1999, Vanderbilt University, funder: National Science Foundation] [https://doi.org/10.1128/jvi.73.3.2201-2211.1999]
   (+41 more in the knowledge base)
 
-BACKGROUND (true to the page; no experiment in the sentence):
-No sentence I read passed the logic checks -- from the pages, NOT verified:
-- Semiconservative DNA replication has provided an elegant solution to the fundamental problem of how life is able to proliferate in a way that allows cells, organisms, and populations to survive and replicate many times over. [https://doi.org/10.1146/annurev-cellbio-100616-060447]
-- Somewhat lost, however, in our admiration for this mechanism is an appreciation for the asymmetries that occur in the process of DNA replication. [https://doi.org/10.1146/annurev-cellbio-100616-060447]
-- DNA replication stress threatens ordinary DNA synthesis. [https://doi.org/10.1002/bies.202200061]
-- Using these approaches, we show that under replication stress Rad53 stalls DNA synthesis on both leading and lagging strands. [https://doi.org/10.1002/bies.202200061]
-- Using a 2-D DNA-type genetic algorithm (GA), we have shown that the lagging-stand-biased mutagenesis (disparity mutagenesis) has a significant advantage in the promotion of evolution, compared with the traditional parity mutagenesis model. [https://doi.org/10.1016/j.heliyon.2022.e09155]
-- By applying survival assays with treatment of different chemical agents, we showed most DNA repair pathways unaffected, except that PCNAS228I cells were more sensitive to treatment with the PARP inhibitor olaparib than WT controls. [https://doi.org/10.5287/ora-nyxzxmbr7]
-
-KNOWLEDGE BASE: 1468 fact(s) from 823 source(s) kept between runs (0 new this run, 0 written to the file); 406 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 1468 fact(s) from 823 source(s) kept between runs (0 new this run, 0 written to the file); 407 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. The Inherent Asymmetry of DNA Replication -- https://doi.org/10.1146/annurev-cellbio-100616-060447 [paper (openalex: shape dna replication), depth 0, 5 claim(s), 1 verified, guard clean]
-2. PARP1 resolves DNA replication defects in PCNA-associated DNA repair disorder -- https://doi.org/10.5287/ora-nyxzxmbr7 [paper (openalex: who cites Jonathan C. Snedeker), depth 0, 5 claim(s), 0 verified, guard suspicious]
-3. Rad53 arrests leading and lagging strand DNA synthesis via distinct mechanisms in response to DNA replication stress -- https://doi.org/10.1002/bies.202200061 [paper (openalex: who cites Jonathan C. Snedeker), depth 0, 3 claim(s), 0 verified, guard suspicious]
-4. A differential equation, deduced from a DNA-type genetic algorithm with the lagging-strand-biased mutagenesis -- https://doi.org/10.1016/j.heliyon.2022.e09155 [paper (openalex: who cites Jonathan C. Snedeker), depth 0, 3 claim(s), 1 verified, guard suspicious]
-5. DNA Sequencing Technology Reveals Disparity in Mutagenesis Due to Fidelity Differences between Two Daughter DNAs in Evolution -- https://doi.org/10.5772/intechopen.1007202 [paper (openalex: who cites Jonathan C. Snedeker), depth 0, 3 claim(s), 0 verified, guard suspicious]
-6. Redirecting -- https://linkinghub.elsevier.com/retrieve/pii/S2405844022004431 [paper page (the full text of a paper judged on the question), depth 0, 0 claim(s), 0 verified, guard suspicious]
+(no page was successfully read)
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261226-063313-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261226-063617-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
