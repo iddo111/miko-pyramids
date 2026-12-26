@@ -1,10 +1,10 @@
 QUESTION: shape effects on DNA unwinding and the Kolisko effect claims
-run 20261226-010214-shape-effects-on-dna-unwinding-and-the-k -- 67 page(s) read (budget 80 / 25.0 min), depth 0, 266.9s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 196.131 (verified 78, unverified 146, rejected 25, new domains 2, primary 63, contradictions resolved 0, dead ends 10, fetch fails 1, time -2.67, evidence value 26.0)
-SMART: 64 paper(s) read as their own source (11 more judged off the question, 399 recalled from memory), 3 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 0, dead road: 1); 23 evidence sentence(s) verified of which 13 measured; 0 number check(s) recomputed (0 did not fit); 13 ask(s) to the paper indexes (+37 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1468 fact(s) from 823 source(s), 1 new this run; asked the libraries with names learned from the papers: dna folding, dna origami; asked the title lists with a name from one measured paper: tetrahedral dna; 23 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
-OPENALEX: 0 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): pubmed:cites 40 / 16.5 / 0.53; pubmed:plain 37 / 9.5 / 0.92; openalex:plain 1 / 0.0 / 0.28; the lesson moved an ask ahead of the plan's order 29 time(s)
-DAVID: Daat (the JEPA) has lived 22298 moment(s), 40988 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.89 over 3, papers 0.47 over 75; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 258 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.89, the vanilla twin 0.53, over 400 paper(s))
+run 20261226-024201-shape-effects-on-dna-unwinding-and-the-k -- 45 page(s) read (budget 80 / 25.0 min), depth 0, 215.2s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD 135.248 (verified 48, unverified 97, rejected 10, new domains 2, primary 43, contradictions resolved 0, dead ends 7, fetch fails 2, time -2.15, evidence value 23.8)
+SMART: 44 paper(s) read as their own source (0 more judged off the question, 318 recalled from memory), 1 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 0, dead road: 1); 28 evidence sentence(s) verified of which 22 measured; 0 number check(s) recomputed (0 did not fit); 30 ask(s) to the paper indexes (+1 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1468 fact(s) from 823 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna origami; asked the title lists with a name from one measured paper: tetrahedral dna; 3 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
+OPENALEX: 20 ask(s) this run, limit 20, own key yes
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:measurement 24 / 12.9 / 0.24; openalex:cites 21 / 10.9 / 0.66; the lesson moved an ask ahead of the plan's order 18 time(s)
+DAVID: Daat (the JEPA) has lived 20071 moment(s), 41035 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.64 over 1, papers 0.35 over 44; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 109 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.88, the vanilla twin 0.55, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 685 sentence(s) from 452 source(s), 52 independent group(s): 240 for, 63 against, 382 with no direction; strongest grade: replicated
@@ -128,7 +128,7 @@ S3 מימרא: Michał Dmowski et al. 2010-2025 (7 sources) [replicated | says t
 S4 מימרא: Tracy M. Bryan 2018-2019 (2 sources) [replicated | says there is an effect | on preservation]
    - The ability of PrimPol to bypass replicative lesions is not limited to G-quadruplexes; it also counteracts epigenetic instability caused by replication across a (GAA)n repeat, which is known to form triplex DNA [87]. [replicated | supports the claim | Tracy M. Bryan 2019, The University of Sydney] [https://doi.org/10.3390/molecules24193439]
    - The effect of losing PrimPol on epigenetic defects caused by G4 or (GAA)n was counteracted by the overexpression of RNase H; this suggests that the formation of RNA–DNA hybrids, or R-loops, on the strand opposite the obstruction can increa… [replicated | supports the claim | hedged | Tracy M. Bryan 2019, The University of Sydney] [https://doi.org/10.3390/molecules24193439]
-   - Finally, using a novel in bacterio approach, we demonstrated that Twm1 promotes DNA replication. [replicated | supports the claim | Ashley Harman et al. 2018, La Trobe University] [https://doi.org/10.1186/s12867-018-0114-7] (new this run)
+   - Finally, using a novel in bacterio approach, we demonstrated that Twm1 promotes DNA replication. [replicated | supports the claim | Ashley Harman et al. 2018, La Trobe University] [https://doi.org/10.1186/s12867-018-0114-7]
      (+1 more sentence(s) of this side in the knowledge base)
    קושיא: no control of another shape with the same volume: the result may belong to any enclosure, not to this shape
    קושיא: S11 Gábor M. Harami et al. 2015 measured the opposite [controlled]: “The HRDC domain does not affect either the processivity of ssDNA translocation or the tight coupling between the ATPase, translocation and unwinding activities.”
@@ -300,36 +300,35 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 
 BACKGROUND (true to the page; no experiment in the sentence):
 Verified (passed the logic checks):
-- In all cells, hexameric helicases drive the unwinding of parental chromosomal DNA at replication forks to provide the single-stranded DNA templates required by replicative DNA polymerases. [https://doi.org/10.1042/BST20250145]
-- DNA unwinding proceeds via a steric exclusion mechanism in which the helicase encircles and translocates along one DNA strand while sterically excluding the opposite strand from its central channel. [https://doi.org/10.1042/BST20250145]
-- UL9 protein and ICP8 encoded by the herpes simplex virus type 1 (HSV-1) were shown to catalyze a highly active, non-origin-dependent unwinding of DNA. [https://doi.org/10.1006/jmbi.1996.0287]
-- We probed the kinetics of individual ring-shaped T7 helicase molecules as they unwound double-stranded DNA (dsDNA) or translocated on single-stranded DNA (ssDNA). [https://doi.org/10.1016/j.cell.2007.04.038]
-- Here, we report that T7 DNA polymerase, which is unable to catalyse strand displacement DNA synthesis by itself, can increase the unwinding rate to 114 base pairs per second, bringing the helicase up to similar speeds compared to its translocation along ssDNA. [https://doi.org/10.1038/nature03615]
-- The ring-shaped helicase of bacteriophage T7 translocates along single-stranded (ss)DNA at a speed of 130 bases per second; however, T7 helicase slows down nearly tenfold when unwinding the strands of duplex DNA. [https://doi.org/10.1038/nature03615]
+- Our earlier crystal structure of the hexameric helicase from Geobacillus kaustophilus HTA426 (GkDnaC) in complex with single-stranded DNA (ssDNA) suggested several key residues responsible for DNA binding that likely play a role in DNA translocation during the unwinding process. [https://doi.org/10.1371/journal.pone.0029016]
+- We show that programmably shaped carbon nanostructures can be obtained by a shape-conserving carbonization of DNA nanostructures. [https://doi.org/10.1021/acsnano.5b05159]
+- Scaffolded DNA origami nanostructures enable the self-assembly of arbitrarily shaped objects with unprecedented accuracy. [https://doi.org/10.1021/acs.nanolett.6b01335]
+- Here, we report on high precision measurements of overall shape and interhelical distance of three prototypic DNA origami structures in solution using synchrotron small-angle X-ray scattering. [https://doi.org/10.1021/acs.nanolett.6b01335]
+- By combining analytical results and simulations of various coarse-grained models, we investigate the minimal energy shape of DNA minicircles which are torsionally constrained by an imposed over or undertwist. [https://doi.org/10.1063/1.5084950]
+- We show that twist-bend coupling, a cross interaction term discussed in the recent DNA literature, induces minimal energy shapes with a periodic alternation of parts with high and low curvature resembling rounded polygons. [https://doi.org/10.1063/1.5084950]
 
 From the pages, not yet verified:
-- The AAA+ superfamily of ATPases, which contain a homologous ATPase module, are found in all kingdoms of living organisms where they participate in diverse cellular processes including membrane fusion, proteolysis and DNA replication. [https://doi.org/10.1046/j.1365-2443.2001.00447.x]
-- Recent structural studies have revealed that they usually form ring-shaped oligomers, which are crucial for their ATPase activities and mechanisms of action. [https://doi.org/10.1046/j.1365-2443.2001.00447.x]
-- The cell division cycle protein 45 (Cdc45) represents an essential replication factor that, together with the Mcm2-7 complex and the four subunits of GINS, forms the replicative DNA helicase in eukaryotes. [https://doi.org/10.1093/nar/gkt1217]
-- Collectively, our findings suggest that hCdc45 not only binds to but also slides on DNA with a 3'-5' polarity and, thereby acts as a molecular 'wedge' to initiate DNA strand displacement. [https://doi.org/10.1093/nar/gkt1217]
-- When the binding of UL9 protein to double strand (ds) DNA containing ss tails was examined by shadowcasting methods, UL9 protein was seen bound to the ss tails or ss/ds junctions; addition of ATP led to its appearance internally along the ds segment. [https://doi.org/10.1006/jmbi.1996.0287]
-- These observations reveal a fundamental difference between the mechanisms of ring-shaped and nonring-shaped helicases. [https://doi.org/10.1016/j.cell.2007.04.038]
+- The BM of intact, initial fork-AC90 substrates is shown to be fitted into a single Gaussian curve, 9.90±2.18 nm (mean±standard deviation; N = 66, where N is the number of effective tethers; Figure 2C). [https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0029016]
+- The structures show SutA pinches RNAP-β protrusion and facilitates promoter unwinding by wedging RNAP-β lobe open. [https://doi.org/10.1038/s41467-022-31871-7]
+- Our results demonstrate that SutA clears an energetic barrier to facilitate promoter unwinding of RNAP-σS holoenzyme. [https://doi.org/10.1038/s41467-022-31871-7]
+- Transcription factors (TFs) bind DNA sequences with a range of affinities, yet the mechanisms determining energetic differences between high- and low-affinity sequences (‘selectivity’) remain poorly understood. [https://doi.org/10.1101/2023.11.13.566946]
 
-KNOWLEDGE BASE: 1468 fact(s) from 823 source(s) kept between runs (1 new this run, 1 written to the file); 399 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 1468 fact(s) from 823 source(s) kept between runs (0 new this run, 0 written to the file); 318 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Switching from single-stranded to double-stranded DNA limits the unwinding processivity of ring-shaped T7 DNA helicase -- https://doi.org/10.1093/nar/gkt133 [paper (pubmed: shape dna unwinding), depth 0, 6 claim(s), 3 verified, guard suspicious]
-2. The Dictyostelium discoideum homologue of Twinkle, Twm1, is a mitochondrial DNA helicase, an active primase and promotes mitochondrial DNA replication -- https://doi.org/10.1186/s12867-018-0114-7 [paper (pubmed: who cites Gayatri Patel), depth 0, 6 claim(s), 1 verified, guard suspicious]
-3. DNA translocation by the CMG helicase: the helical inchworm model -- https://doi.org/10.1042/BST20250145 [paper (pubmed: shape dna unwinding), depth 0, 5 claim(s), 3 verified, guard suspicious]
-4. Single-molecule studies reveal dynamics of DNA unwinding by the ring-shaped T7 helicase -- https://doi.org/10.1016/j.cell.2007.04.038 [paper (pubmed: shape dna unwinding), depth 0, 5 claim(s), 2 verified, guard suspicious]
-5. DNA synthesis provides the driving force to accelerate DNA unwinding by a helicase -- https://doi.org/10.1038/nature03615 [paper (pubmed: shape dna unwinding), depth 0, 5 claim(s), 2 verified, guard suspicious]
-6. Dynamic basis of supercoiling-dependent DNA interrogation by Cas12a via R-loop intermediates -- https://doi.org/10.1038/s41467-025-57703-y [paper (pubmed: shape dna unwinding), depth 0, 5 claim(s), 2 verified, guard suspicious]
-7. Coupling of DNA unwinding to nucleotide hydrolysis in a ring-shaped helicase -- https://doi.org/10.1038/emboj.2008.100 [paper (pubmed: shape dna unwinding), depth 0, 5 claim(s), 2 verified, guard suspicious]
-8. Impediment of E. coli UvrD by DNA-destabilizing force reveals a strained-inchworm mechanism of DNA unwinding -- https://doi.org/10.1038/emboj.2008.240 [paper (pubmed: shape dna unwinding), depth 0, 5 claim(s), 2 verified, guard suspicious]
-9. Homologous DNA strand exchange activity of the human mitochondrial DNA helicase TWINKLE -- https://doi.org/10.1093/nar/gkw098 [paper (pubmed: shape dna unwinding), depth 0, 5 claim(s), 3 verified, guard suspicious]
-10. Structures of Cas9-Bound Double-Stranded DNA Mini-Circle Reveal Impacts of DNA Shape on Cas9 Target Interrogation -- https://doi.org/10.64898/2026.05.20.726649 [paper (pubmed: shape dna unwinding), depth 0, 5 claim(s), 2 verified, guard suspicious]
+1. Mutations Altering the Interplay between GkDnaC Helicase and DNA Reveal an Insight into Helicase Unwinding | PLOS One -- https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0029016 [paper page (the full text of a paper judged on the question), depth 0, 7 claim(s), 6 verified, guard suspicious]
+2. Aptamer-Modified DNA Origami Nanopore for ATP Measurement -- https://doi.org/10.1149/ma2024-02644258mtgabs [paper (openalex: shape dna measurement), depth 0, 6 claim(s), 2 verified, guard suspicious]
+3. Mutations Altering the Interplay between GkDnaC Helicase and DNA Reveal an Insight into Helicase Unwinding -- https://doi.org/10.1371/journal.pone.0029016 [paper (openalex: shape dna unwinding measurement), depth 0, 5 claim(s), 3 verified, guard suspicious]
+4. Shape and Interhelical Spacing of DNA Origami Nanostructures Studied by Small-Angle X-ray Scattering -- https://doi.org/10.1021/acs.nanolett.6b01335 [paper (openalex: shape dna measurement), depth 0, 5 claim(s), 4 verified, guard suspicious]
+5. Overtwisting induces polygonal shapes in bent DNA -- https://doi.org/10.1063/1.5084950 [paper (openalex: shape dna measurement), depth 0, 5 claim(s), 2 verified, guard suspicious]
+6. Dynamic Shape Transformation of a DNA Scaffold Applied for an Enzyme Nanocarrier -- https://doi.org/10.3389/fchem.2021.697857 [paper (openalex: shape dna measurement), depth 0, 5 claim(s), 2 verified, guard suspicious]
+7. Solution measurement of DNA curvature in papillomavirus E2 binding sites -- https://doi.org/10.1093/nar/gkg697 [paper (openalex: shape dna measurement), depth 0, 5 claim(s), 2 verified, guard suspicious]
+8. Amyloid-like DNA bridging: a new mode of DNA shaping -- https://doi.org/10.1093/nar/gkaf169 [paper (openalex: shape dna measurement), depth 0, 5 claim(s), 0 verified, guard suspicious]
+9. Conformation and Dynamics of DNA Confined in Slitlike Nanofluidic Channels -- https://doi.org/10.1103/physrevlett.101.108303 [paper (openalex: shape dna measurement), depth 0, 5 claim(s), 2 verified, guard suspicious]
+10. A 2H‐nmr study of the A‐DNA conformation in films of oriented Na‐DNA: Evidence of a disordered B‐DNA contribution -- https://doi.org/10.1002/bip.360270709 [paper (openalex: shape dna measurement), depth 0, 5 claim(s), 2 verified, guard suspicious]
 
--- could not open (1) --
-- https://doi.org/10.1038/nature10409 -- HTTP 503 (paper page (the full text of a paper judged on the question))
+-- could not open (2) --
+- https://doi.org/10.1101/2023.11.13.566946 -- HTTP 429 (paper page (the full text of a paper judged on the question))
+- https://doi.org/10.1038/s41598-021-81178-8 -- HTTP 503 (paper page (the full text of a paper judged on the question))
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261226-010214-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261226-024201-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
