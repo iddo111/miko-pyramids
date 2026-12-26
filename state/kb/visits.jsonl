@@ -92329,3 +92329,8 @@
 {"kind": "page", "n_claims": 2, "n_evidence": 0, "n_verified": 2, "ok": 1, "qkey": "flanagan patrick power pyramid", "relevant": 1, "t": "2026-12-26 21:00:52", "url": "https://en.wikipedia.org/wiki/Patrick_Flanagan"}
 {"kind": "page", "n_claims": 1, "n_evidence": 1, "n_verified": 1, "ok": 1, "qkey": "2018 balezin electromagnetic geometry great physical pyramid resonance", "relevant": 1, "t": "2026-12-26 21:01:31", "url": "https://en.wikipedia.org/wiki/Pyramid_power"}
 {"kind": "page", "n_claims": 2, "n_evidence": 0, "n_verified": 2, "ok": 1, "qkey": "2018 balezin electromagnetic geometry great physical pyramid resonance", "relevant": 1, "t": "2026-12-26 21:01:53", "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"}
+{"kind": "page", "n_claims": 3, "n_evidence": 1, "n_verified": 3, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-26 21:02:23", "url": "https://en.wikipedia.org/wiki/Alexander_Golod"}
+{"error": "HTTP 404", "kind": "page", "ok": 0, "qkey": "golod pyramids russian", "t": "2026-12-26 21:02:23", "url": "https://en.wikipedia.org/wiki/Russian_Pyramids_Historical_Society"}
+{"kind": "page", "n_claims": 1, "n_evidence": 1, "n_verified": 1, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-26 21:02:49", "url": "https://en.wikipedia.org/wiki/Pyramid_power"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "golod pyramids russian", "relevant": 0, "t": "2026-12-26 21:03:03", "url": "https://doi.org/10.83906/s3034601026020109"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "golod pyramids russian", "relevant": 0, "t": "2026-12-26 21:03:05", "url": "https://scholar.colorado.edu/concern/graduate_thesis_or_dissertations/kh04dp73w"}
