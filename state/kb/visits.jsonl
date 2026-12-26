@@ -88982,3 +88982,5 @@
 {"error": "model: NO", "kind": "work", "ok": 1, "qkey": "golod pyramids russian", "relevant": 0, "t": "2026-12-26 10:27:58", "url": "https://doi.org/10.36253/979-12-215-1153-6"}
 {"kind": "work", "n_claims": 5, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-26 10:28:05", "url": "https://doi.org/10.64559/tasetv1i1a004"}
 {"error": "model: NO", "kind": "work", "ok": 1, "qkey": "golod pyramids russian", "relevant": 0, "t": "2026-12-26 10:28:07", "url": "https://doi.org/10.1289/ehp.00108589"}
+{"error": "HTTP 404", "kind": "page", "ok": 0, "qkey": "energy pyramid", "t": "2026-12-26 10:28:28", "url": "https://en.wikipedia.org/wiki/nist_pyramid_energy_testing_facility"}
+{"error": "HTTP 404", "kind": "page", "ok": 0, "qkey": "energy pyramid", "t": "2026-12-26 10:28:31", "url": "https://en.wikipedia.org/wiki/nist_pyramid_energy_research_center"}
