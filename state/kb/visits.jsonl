@@ -90230,3 +90230,6 @@
 {"kind": "page", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-26 14:45:38", "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"}
 {"kind": "page", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-26 14:45:43", "url": "https://commons.wikimedia.org/wiki/Great_Pyramid_of_Giza"}
 {"error": "HTTP 403", "kind": "page", "ok": 0, "qkey": "energy pyramid", "t": "2026-12-26 14:45:44", "url": "https://structurae.net/structures/20000997"}
+{"kind": "page", "n_claims": 5, "n_evidence": 3, "n_verified": 5, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-26 14:46:11", "url": "https://en.wikipedia.org/wiki/Alexander_Golod"}
+{"error": "HTTP 404", "kind": "page", "ok": 0, "qkey": "golod pyramids russian", "t": "2026-12-26 14:46:11", "url": "https://en.wikipedia.org/wiki/pyramids_russia_golod_effects_measurements"}
+{"kind": "page", "n_claims": 1, "n_evidence": 1, "n_verified": 1, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-26 14:46:34", "url": "https://en.wikipedia.org/wiki/Pyramid_power"}
