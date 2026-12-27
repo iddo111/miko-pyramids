@@ -10157,3 +10157,8 @@
 {"arm": "openalex:experiment", "n": 1, "qkey": "dna kolisko shape unwinding", "sum": 0.0, "t": "2026-12-27 00:54:53"}
 {"arm": "pubmed:plain", "n": 2, "qkey": "energy power pyramid", "sum": 1.0, "t": "2026-12-27 00:55:46"}
 {"arm": "openalex:seed-file", "n": 1, "qkey": "golod pyramids russian", "sum": 2.0, "t": "2026-12-27 02:41:39"}
+{"arm": "openalex:controlled", "n": 1, "qkey": "energy pyramid", "sum": 0.0, "t": "2026-12-27 02:43:29"}
+{"arm": "openalex:experiment", "n": 2, "qkey": "energy pyramid", "sum": 1.0, "t": "2026-12-27 02:43:29"}
+{"arm": "openalex:plain", "n": 1, "qkey": "energy pyramid", "sum": 0.0, "t": "2026-12-27 02:43:29"}
+{"arm": "openalex:seed-file", "n": 5, "qkey": "energy pyramid", "sum": 14.9, "t": "2026-12-27 02:43:29"}
+{"arm": "pubmed:plain", "n": 1, "qkey": "energy pyramid", "sum": 0.0, "t": "2026-12-27 02:43:29"}
