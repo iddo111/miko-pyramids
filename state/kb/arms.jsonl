@@ -10327,3 +10327,10 @@
 {"arm": "openalex:controlled", "n": 1, "qkey": "golod pyramids russian", "sum": 0.0, "t": "2026-12-27 13:05:31"}
 {"arm": "openalex:plain", "n": 1, "qkey": "golod pyramids russian", "sum": 0.0, "t": "2026-12-27 13:05:31"}
 {"arm": "openalex:seed-file", "n": 17, "qkey": "golod pyramids russian", "sum": 13.4, "t": "2026-12-27 13:05:31"}
+{"arm": "openalex:cites", "n": 10, "qkey": "energy pyramid", "sum": 33.3, "t": "2026-12-27 13:10:48"}
+{"arm": "openalex:controlled", "n": 4, "qkey": "energy pyramid", "sum": 2.3, "t": "2026-12-27 13:10:48"}
+{"arm": "openalex:learned", "n": 2, "qkey": "energy pyramid", "sum": 4.0, "t": "2026-12-27 13:10:48"}
+{"arm": "openalex:plain", "n": 2, "qkey": "energy pyramid", "sum": 0.0, "t": "2026-12-27 13:10:48"}
+{"arm": "openalex:replication", "n": 1, "qkey": "energy pyramid", "sum": 2.0, "t": "2026-12-27 13:10:48"}
+{"arm": "openalex:seed-file", "n": 15, "qkey": "energy pyramid", "sum": 19.4, "t": "2026-12-27 13:10:48"}
+{"arm": "pubmed:plain", "n": 5, "qkey": "energy pyramid", "sum": 10.9, "t": "2026-12-27 13:10:48"}
