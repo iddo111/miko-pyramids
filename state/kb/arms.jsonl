@@ -10746,3 +10746,8 @@
 {"arm": "crossref:titles", "n": 1, "qkey": "golden mean pyramid shape torsion", "sum": 0.0, "t": "2026-12-28 12:15:43"}
 {"arm": "crossref:titles", "n": 2, "qkey": "energy power pyramid", "sum": 0.0, "t": "2026-12-28 12:16:43"}
 {"arm": "crossref:titles", "n": 1, "qkey": "golden mean pyramid shape torsion", "sum": 0.0, "t": "2026-12-28 12:19:05"}
+{"arm": "openalex:blind", "n": 2, "qkey": "energy pyramid", "sum": 2.0, "t": "2026-12-28 12:34:05"}
+{"arm": "openalex:cites", "n": 5, "qkey": "energy pyramid", "sum": 9.3, "t": "2026-12-28 12:34:05"}
+{"arm": "openalex:learned", "n": 9, "qkey": "energy pyramid", "sum": 21.3, "t": "2026-12-28 12:34:05"}
+{"arm": "openalex:no effect", "n": 1, "qkey": "energy pyramid", "sum": 0.0, "t": "2026-12-28 12:34:05"}
+{"arm": "openalex:replication", "n": 5, "qkey": "energy pyramid", "sum": 0.6, "t": "2026-12-28 12:34:05"}
