@@ -102220,3 +102220,8 @@
 {"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-28 03:27:54", "url": "https://doi.org/10.1145/2689746.2689751"}
 {"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-28 03:27:57", "url": "https://doi.org/10.7210/jrsj.14.809"}
 {"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-28 03:28:00", "url": "https://doi.org/10.1117/1.jei.28.6.063007"}
+{"kind": "page", "n_claims": 4, "n_evidence": 2, "n_verified": 4, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-28 03:28:44", "url": "https://en.wikipedia.org/wiki/Alexander_Golod"}
+{"error": "HTTP 404", "kind": "page", "ok": 0, "qkey": "golod pyramids russian", "t": "2026-12-28 03:28:44", "url": "https://en.wikipedia.org/wiki/Golod_pyramids_measurements_claims_effects_Russian"}
+{"kind": "page", "n_claims": 1, "n_evidence": 1, "n_verified": 1, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-28 03:29:36", "url": "https://en.wikipedia.org/wiki/Pyramid_power"}
+{"kind": "page", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-28 03:29:53", "url": "https://abcnews.com/International/story?id=82097"}
+{"error": "words: neither its title nor its opening names the question's subject", "kind": "page", "ok": 1, "qkey": "golod pyramids russian", "relevant": 0, "t": "2026-12-28 03:29:54", "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986"}
