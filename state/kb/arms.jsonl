@@ -10948,3 +10948,5 @@
 {"arm": "openalex:seed-file", "n": 1, "qkey": "golden mean pyramid shape torsion", "sum": 0.0, "t": "2026-12-28 23:35:40"}
 {"arm": "openalex:measurement", "n": 2, "qkey": "golden mean pyramid shape torsion", "sum": 2.0, "t": "2026-12-28 23:38:30"}
 {"arm": "openalex:no effect", "n": 1, "qkey": "golden mean pyramid shape torsion", "sum": 0.0, "t": "2026-12-28 23:38:30"}
+{"arm": "openalex:experiment", "n": 7, "qkey": "golden mean pyramid shape torsion", "sum": 7.0, "t": "2026-12-28 23:41:48"}
+{"arm": "openalex:review", "n": 1, "qkey": "golden mean pyramid shape torsion", "sum": 0.0, "t": "2026-12-28 23:41:48"}
