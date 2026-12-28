@@ -1,9 +1,10 @@
 QUESTION: shape effects on DNA unwinding and the Kolisko effect claims
-run 20261229-004030-shape-effects-on-dna-unwinding-and-the-k -- 0 page(s) read (budget 80 / 25.0 min), depth 0, 5.2s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD -0.052 (verified 0, unverified 0, rejected 0, new domains 0, primary 0, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.05)
-SMART: 0 paper(s) read as their own source (0 more judged off the question, 435 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 0, dead road: 1); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+38 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1676 fact(s) from 949 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna replication; asked the title lists with a name from one measured paper: dna origami
+run 20261229-004322-shape-effects-on-dna-unwinding-and-the-k -- 21 page(s) read (budget 80 / 25.0 min), depth 0, 70.0s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD 38.300 (verified 15, unverified 25, rejected 7, new domains 2, primary 19, contradictions resolved 0, dead ends 9, fetch fails 1, time -0.70, evidence value 3.6)
+SMART: 20 paper(s) read as their own source (1 more judged off the question, 444 recalled from memory), 1 paper page(s) opened at their own address; 0 web page(s) judged off the question, 2 skipped from memory (off the question: 2, dead road: 0); 5 evidence sentence(s) verified of which 3 measured; 0 number check(s) recomputed (0 did not fit); 2 ask(s) to the paper indexes (+38 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1676 fact(s) from 949 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna replication; asked the title lists with a name from one measured paper: dna origami; 8 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
 OPENALEX: 0 ask(s) this run, limit 20, own key yes
-DAVID: Daat (the JEPA) has lived 22062 moment(s), 46762 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): none sensed; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 291 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.79, the vanilla twin 0.55, over 400 paper(s))
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): crossref:experiment 8 / 3.3 / 0.31; openalex:review 14 / 0.3 / 0.20; the lesson moved an ask ahead of the plan's order 28 time(s)
+DAVID: Daat (the JEPA) has lived 22105 moment(s), 46783 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.94 over 1, papers 0.46 over 21; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 322 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.79, the vanilla twin 0.58, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 831 sentence(s) from 540 source(s), 50 independent group(s): 271 for, 84 against, 476 with no direction; strongest grade: replicated
@@ -339,9 +340,34 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - We propose that interactions between hexamers, mediated through the DNA binding domain and the N-terminal phosphorylated region of T antigen, play a role in double-hexamer assembly and origin DNA unwinding. [theory | Klaus Weißhart et al. 1999, Vanderbilt University, funder: National Science Foundation] [https://doi.org/10.1128/jvi.73.3.2201-2211.1999]
   (+44 more in the knowledge base)
 
-KNOWLEDGE BASE: 1676 fact(s) from 949 source(s) kept between runs (0 new this run, 0 written to the file); 435 paper(s) were already read for this question and were recalled, not read again.
+BACKGROUND (true to the page; no experiment in the sentence):
+Verified (passed the logic checks):
+- With the rapid progress in DNA nanotechnology, multitudinous DNA nanomaterials have been designed with different shape and size based on the classic Watson-Crick base-pairing for molecular self-assembly. [https://doi.org/10.1038/s41392-021-00727-9]
+- For example, we have previously shown that the DNA repair helicase UvrD1 is activated for processive unwinding via redox-dependent dimerization. [https://doi.org/10.1101/2023.09.29.560180]
+
+From the pages, not yet verified:
+- OVERVIEW For two decades it has been known that DNA supercoiling influences transcription. [http://cshmonographs.org/index.php/monographs/article/view/3463/2737]
+- More recently, transcription has also been shown to affect the supercoiling of intracellular DNA. [http://cshmonographs.org/index.php/monographs/article/view/3463/2737]
+- In cancer, complex genome rearrangements and other structural alterations, including the amplification of oncogenes on circular extrachromosomal DNA (ecDNA) elements, drive the formation and progression of tumors. ecDNA is a particularly challenging structural alteration. [https://doi.org/10.1146/annurev-genom-120821-100535]
+- DNA carries genetic information, ensuring the stable transmission of genetic material through generations. [https://doi.org/10.1146/annurev-cellbio-101323-124454]
+- DNA, a genetic material, has been employed in different scientific directions for various biological applications as driven by DNA nanotechnology in the past decades, including tissue regeneration, disease prevention, inflammation inhibition, bioimaging, biosensing, diagnosis, antitumor drug delivery, and therapeutics. [https://doi.org/10.1038/s41392-021-00727-9]
+- Epigenetic modifications provide a unique opportunity to elucidate how preexisting risk factors may contribute to PTSD risk through changes in the methylation of DNA. [https://doi.org/10.1155/2013/417010]
+
+KNOWLEDGE BASE: 1676 fact(s) from 949 source(s) kept between runs (0 new this run, 0 written to the file); 444 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-(no page was successfully read)
+1. 46 Template Topology and Transcription -- http://cshmonographs.org/index.php/monographs/article/view/3463/2737 [paper (openalex: shape dna unwinding review), depth 0, 5 claim(s), 1 verified, guard suspicious]
+2. Extrachromosomal Circular DNA: A Mobile Genetic Element Shaping Host Biology -- https://doi.org/10.1146/annurev-cellbio-101323-124454 [paper (openalex: shape dna review), depth 0, 5 claim(s), 1 verified, guard clean]
+3. Mycobacterium tuberculosis Ku stimulates multi-round DNA unwinding by UvrD1 monomers -- https://doi.org/10.1101/2023.09.29.560180 [paper (crossref: shape dna unwinding experiment), depth 0, 5 claim(s), 2 verified, guard suspicious]
+4. Kinetics of DNA unwinding by the RecD2 helicase from Deinococcus radiodurans -- https://doi.org/10.1096/fasebj.24.1_supplement.lb37 [paper (crossref: shape dna unwinding experiment), depth 0, 5 claim(s), 2 verified, guard suspicious]
+5. Extrachromosomal DNA in Cancer -- https://doi.org/10.1146/annurev-genom-120821-100535 [paper (openalex: shape dna review), depth 0, 4 claim(s), 1 verified, guard suspicious]
+6. DNA unwinding activity of replication protein A -- https://doi.org/10.1016/0014-5793(92)81283-r [paper (crossref: shape dna unwinding experiment), depth 0, 4 claim(s), 1 verified, guard suspicious]
+7. Molecular Contacts and Kinetic Control within the Replisome maintain Coupled DNA Unwinding and Synthesis -- https://doi.org/10.1096/fasebj.2021.35.s1.01893 [paper (crossref: shape dna unwinding experiment), depth 0, 4 claim(s), 1 verified, guard suspicious]
+8. The biological applications of DNA nanomaterials: current challenges and future directions -- https://doi.org/10.1038/s41392-021-00727-9 [paper (openalex: shape dna review), depth 0, 3 claim(s), 1 verified, guard suspicious]
+9. Epigenetic Mechanisms Shape the Biological Response to Trauma and Risk for PTSD: A Critical Review -- https://doi.org/10.1155/2013/417010 [paper (openalex: shape dna review), depth 0, 3 claim(s), 0 verified, guard clean]
+10. Synergy between RecBCD subunits is essential for efficient DNA unwinding -- https://doi.org/10.7554/elife.40836 [paper (crossref: shape dna unwinding experiment), depth 0, 3 claim(s), 2 verified, guard suspicious]
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261229-004030-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
+-- could not open (1) --
+- https://doi.org/10.1111/j.1751-1097.1988.tb02807.x -- HTTP 403 (paper page (the full text of a paper judged on the question))
+
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261229-004322-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
