@@ -11389,3 +11389,9 @@
 {"arm": "openalex:seed-file", "n": 1, "qkey": "golod pyramids russian", "sum": 0.6, "t": "2026-12-29 23:11:14"}
 {"arm": "openalex:blind", "n": 1, "qkey": "energy pyramid", "sum": 0.0, "t": "2026-12-29 23:12:33"}
 {"arm": "openalex:blind", "n": 1, "qkey": "golden mean pyramid shape torsion", "sum": 0.0, "t": "2026-12-29 23:14:52"}
+{"arm": "crossref:experiment", "n": 2, "qkey": "dna kolisko shape unwinding", "sum": 0.3, "t": "2026-12-29 23:23:31"}
+{"arm": "openalex:cites", "n": 28, "qkey": "dna kolisko shape unwinding", "sum": 26.8, "t": "2026-12-29 23:23:31"}
+{"arm": "openalex:controlled", "n": 2, "qkey": "dna kolisko shape unwinding", "sum": 0.0, "t": "2026-12-29 23:23:31"}
+{"arm": "openalex:experiment", "n": 5, "qkey": "dna kolisko shape unwinding", "sum": 0.3, "t": "2026-12-29 23:23:31"}
+{"arm": "openalex:plain", "n": 38, "qkey": "dna kolisko shape unwinding", "sum": 16.5, "t": "2026-12-29 23:23:31"}
+{"arm": "pubmed:plain", "n": 5, "qkey": "dna kolisko shape unwinding", "sum": 0.0, "t": "2026-12-29 23:23:31"}
