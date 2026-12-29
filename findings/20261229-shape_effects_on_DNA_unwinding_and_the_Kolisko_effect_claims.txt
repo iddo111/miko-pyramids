@@ -1,10 +1,9 @@
 QUESTION: shape effects on DNA unwinding and the Kolisko effect claims
-run 20261229-031843-shape-effects-on-dna-unwinding-and-the-k -- 52 page(s) read (budget 80 / 25.0 min), depth 0, 227.6s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 171.524 (verified 50, unverified 126, rejected 18, new domains 2, primary 49, contradictions resolved 0, dead ends 9, fetch fails 1, time -2.28, evidence value 46.4)
-SMART: 49 paper(s) read as their own source (0 more judged off the question, 431 recalled from memory), 3 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 0, dead road: 1); 47 evidence sentence(s) verified of which 39 measured; 0 number check(s) recomputed (0 did not fit); 20 ask(s) to the paper indexes (+38 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1678 fact(s) from 947 source(s), 4 new this run; asked the libraries with names learned from the papers: dna folding, dna replication; asked the title lists with a name from one measured paper: dna origami; 25 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
-OPENALEX: 20 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:cites 47 / 44.1 / 0.70; openalex:plain 5 / 2.3 / 0.28; the lesson moved an ask ahead of the plan's order 28 time(s)
-DAVID: Daat (the JEPA) has lived 20346 moment(s), 47047 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.85 over 3, papers 0.45 over 49; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 223 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.86, the vanilla twin 0.61, over 400 paper(s))
+run 20261229-032558-shape-effects-on-dna-unwinding-and-the-k -- 0 page(s) read (budget 80 / 25.0 min), depth 0, 5.7s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD -0.057 (verified 0, unverified 0, rejected 0, new domains 0, primary 0, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.06)
+SMART: 0 paper(s) read as their own source (0 more judged off the question, 435 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 0, dead road: 1); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+38 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1678 fact(s) from 947 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna replication; asked the title lists with a name from one measured paper: dna origami
+OPENALEX: 0 ask(s) this run, limit 20, own key yes
+DAVID: Daat (the JEPA) has lived 20366 moment(s), 47047 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): none sensed; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 236 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.86, the vanilla twin 0.61, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 834 sentence(s) from 539 source(s), 50 independent group(s): 274 for, 84 against, 476 with no direction; strongest grade: replicated
@@ -340,33 +339,9 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - We propose that interactions between hexamers, mediated through the DNA binding domain and the N-terminal phosphorylated region of T antigen, play a role in double-hexamer assembly and origin DNA unwinding. [theory | Klaus Weißhart et al. 1999, Vanderbilt University, funder: National Science Foundation] [https://doi.org/10.1128/jvi.73.3.2201-2211.1999]
   (+44 more in the knowledge base)
 
-BACKGROUND (true to the page; no experiment in the sentence):
-Verified (passed the logic checks):
-- This is exemplified by our use of the 3455-basepair circular plasmid DNA molecule pUCLeu4 which, when anchored to a suitably derivatized substrate, yields an array of semiconductor nanoparticles matching the shape of the biopolymer stabilizer. [https://doi.org/10.1063/1.117126]
-
-From the pages, not yet verified:
-- In vitro condensation of DNA by multivalent cations can provide useful insights into the physical factors governing folding and packaging of DNA in vivo. [https://doi.org/10.1002/bip.360300514]
-- The condensed DNA takes the form of toroids and rods. [https://doi.org/10.1002/bip.360300514]
-- Autosome- and active X-chromosome - wide bins, CpG islands (CGIs), and promoters bearing histone H3 lysine 9 tri-methylation (H3K9me3) show the highest resistance to DNA demethylation, with such promoters enriched in gametogenesis genes and exhibiting compromised up-regulation. [https://doi.org/10.1038/s44318-026-00979-7]
-- In eukaryotes, DNA repair pathways help to maintain genome integrity and epigenomic patterns. [https://doi.org/10.1105/tpc.16.00474]
-- Here, we uncover a previously unrecognized interplay between the DNA repair factor DNA DAMAGE BINDING PROTEIN2 (DDB2) and the DNA methylation machinery in Arabidopsis thaliana Loss-of-function mutation in DDB2 leads to genome-wide DNA methylation alterations. [https://doi.org/10.1105/tpc.16.00474]
-- We have developed a method of semiconductor nanostructure fabrication relying on the size and shape of a polynucleotide to dictate the overall structure of an assembly of individual nanoparticles. [https://doi.org/10.1063/1.117126]
-
-KNOWLEDGE BASE: 1678 fact(s) from 947 source(s) kept between runs (4 new this run, 4 written to the file); 431 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 1678 fact(s) from 947 source(s) kept between runs (0 new this run, 0 written to the file); 435 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. DNA Condensation by Polyamines: A Laser Light Scattering Study of Structural Effects -- https://doi.org/10.1021/bi010993t [paper (openalex: who cites Patricia G. Arscott), depth 0, 7 claim(s), 4 verified, guard suspicious]
-2. Condensation of DNA by trivalent cations. 1. Effects of DNA length and topology on the size and shape of condensed particles -- https://doi.org/10.1002/bip.360300514 [paper (openalex: shape dna), depth 0, 6 claim(s), 2 verified, guard suspicious]
-3. New Insights into Chitosan−DNA Interactions Using Isothermal Titration Microcalorimetry -- https://doi.org/10.1021/bm900097s [paper (openalex: who cites Signe Danielsen), depth 0, 6 claim(s), 1 verified, guard clean]
-4. Lactosylated Chitosan for DNA Delivery into Hepatocytes: The Effect of Lactosylation on the Physicochemical Properties and Intracellular Trafficking of pDNA/Chitosan Complexes -- https://doi.org/10.1021/bc050228h [paper (openalex: who cites Roxana Golan), depth 0, 6 claim(s), 1 verified, guard suspicious]
-5. Chitosan-Graft-Polyethylenimine/DNA Nanoparticles as Novel Non-Viral Gene Delivery Vectors Targeting Osteoarthritis | PLOS One -- https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0084703 [paper page (the full text of a paper judged on the question), depth 0, 6 claim(s), 4 verified, guard suspicious]
-6. Controlling Nuclease Degradation of Wireframe DNA Origami with Minor Groove Binders -- https://doi.org/10.1021/acsnano.1c11575 [paper (openalex: who cites Yasaman Ahmadi), depth 0, 6 claim(s), 1 verified, guard suspicious]
-7. Distinct epigenetic signatures in pluripotent stem cells shape DNA methylome reprogramming of the human germ line in vitro -- https://doi.org/10.1038/s44318-026-00979-7 [paper (openalex: shape dna), depth 0, 5 claim(s), 1 verified, guard suspicious]
-8. DNA Toroids: Stages in Condensation -- https://doi.org/10.1021/bi990901o [paper (openalex: who cites Patricia G. Arscott), depth 0, 5 claim(s), 1 verified, guard suspicious]
-9. Influence of Chitosan Structure on the Formation and Stability of DNA−Chitosan Polyelectrolyte Complexes -- https://doi.org/10.1021/bm0503726 [paper (openalex: who cites Patricia G. Arscott), depth 0, 5 claim(s), 1 verified, guard suspicious]
-10. Structural Analysis of Chitosan Mediated DNA Condensation by AFM: Influence of Chitosan Molecular Parameters -- https://doi.org/10.1021/bm034502r [paper (openalex: who cites Patricia G. Arscott), depth 0, 5 claim(s), 1 verified, guard suspicious]
+(no page was successfully read)
 
--- could not open (1) --
-- https://doi.org/10.1002/sstr.70628 -- HTTP 403 (paper page (the full text of a paper judged on the question))
-
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261229-031843-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261229-032558-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
