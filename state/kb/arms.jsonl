@@ -11001,3 +11001,9 @@
 {"arm": "openalex:experiment", "n": 1, "qkey": "blade food plants preservation pyramid razor shape", "sum": 0.0, "t": "2026-12-29 02:42:05"}
 {"arm": "openalex:measurement", "n": 1, "qkey": "blade food plants preservation pyramid razor shape", "sum": 0.0, "t": "2026-12-29 02:42:05"}
 {"arm": "openalex:no effect", "n": 2, "qkey": "blade food plants preservation pyramid razor shape", "sum": 0.3, "t": "2026-12-29 02:42:05"}
+{"arm": "crossref:titles", "n": 1, "qkey": "golden mean pyramid shape torsion", "sum": 0.0, "t": "2026-12-29 02:49:11"}
+{"arm": "openalex:blind", "n": 2, "qkey": "golden mean pyramid shape torsion", "sum": 1.0, "t": "2026-12-29 02:49:11"}
+{"arm": "openalex:controlled", "n": 1, "qkey": "golden mean pyramid shape torsion", "sum": 2.0, "t": "2026-12-29 02:49:11"}
+{"arm": "openalex:measurement", "n": 3, "qkey": "golden mean pyramid shape torsion", "sum": 0.3, "t": "2026-12-29 02:49:11"}
+{"arm": "openalex:replication", "n": 5, "qkey": "golden mean pyramid shape torsion", "sum": 0.9, "t": "2026-12-29 02:49:11"}
+{"arm": "openalex:review", "n": 3, "qkey": "golden mean pyramid shape torsion", "sum": 1.0, "t": "2026-12-29 02:49:11"}
