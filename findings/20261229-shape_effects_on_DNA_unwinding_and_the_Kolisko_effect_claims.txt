@@ -1,15 +1,15 @@
 QUESTION: shape effects on DNA unwinding and the Kolisko effect claims
-run 20261229-210233-shape-effects-on-dna-unwinding-and-the-k -- 79 page(s) read (budget 80 / 25.0 min), depth 0, 528.5s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 217.515 (verified 44, unverified 205, rejected 23, new domains 2, primary 75, contradictions resolved 0, dead ends 18, fetch fails 1, time -5.29, evidence value 57.7)
-SMART: 76 paper(s) read as their own source (15 more judged off the question, 251 recalled from memory), 3 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 0, dead road: 1); 32 evidence sentence(s) verified of which 23 measured; 0 number check(s) recomputed (0 did not fit); 30 ask(s) to the paper indexes (+6 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1686 fact(s) from 953 source(s), 6 new this run; asked the libraries with names learned from the papers: dna folding, dna replication; asked the title lists with a name from one measured paper: dna origami; 15 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
+run 20261229-212437-shape-effects-on-dna-unwinding-and-the-k -- 80 page(s) read (budget 80 / 25.0 min), depth 0, 518.1s, stopped by budget [brain=miko logic=True]
+REWARD 181.519 (verified 45, unverified 180, rejected 39, new domains 2, primary 76, contradictions resolved 0, dead ends 19, fetch fails 1, time -5.18, evidence value 32.4)
+SMART: 77 paper(s) read as their own source (7 more judged off the question, 375 recalled from memory), 3 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 0, dead road: 1); 30 evidence sentence(s) verified of which 22 measured; 1 number check(s) recomputed (0 did not fit); 25 ask(s) to the paper indexes (+22 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1689 fact(s) from 956 source(s), 3 new this run; asked the libraries with names learned from the papers: dna folding, dna replication; asked the title lists with a name from one measured paper: dna origami; 9 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
 OPENALEX: 20 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:cites 78 / 49.8 / 0.71; openalex:replication 6 / 6.0 / 0.27; openalex:plain 6 / 1.3 / 0.28; epmc:plain 2 / 0.3 / 0.21; openalex:controlled 2 / 0.3 / 0.35; the lesson moved an ask ahead of the plan's order 22 time(s)
-DAVID: Daat (the JEPA) has lived 20319 moment(s), 48326 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.87 over 3, papers 0.51 over 91; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 138 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.89, the vanilla twin 0.53, over 400 paper(s))
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:cites 58 / 19.5 / 0.71; openalex:measurement 13 / 5.6 / 0.25; openalex:no effect 9 / 5.0 / 0.28; crossref:experiment 7 / 2.3 / 0.31; the lesson moved an ask ahead of the plan's order 24 time(s)
+DAVID: Daat (the JEPA) has lived 20445 moment(s), 48423 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.92 over 3, papers 0.48 over 84; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 143 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.85, the vanilla twin 0.51, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
-- measured: 838 sentence(s) from 544 source(s), 50 independent group(s): 273 for, 86 against, 479 with no direction; strongest grade: replicated
+- measured: 841 sentence(s) from 547 source(s), 51 independent group(s): 273 for, 87 against, 481 with no direction; strongest grade: replicated
 - said, not measured: 380 sentence(s)
-- BELIEF that the claimed effect is real: 1.00 (start 0.50; 34 independent group(s) for, 12 against; hand-set weights, a rule of thumb, not a meta-analysis)
+- BELIEF that the claimed effect is real: 1.00 (start 0.50; 34 independent group(s) for, 13 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on physics is real: 0.01 (start 0.50; 3 independent group(s) for, 6 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on health is real: 0.20 (start 0.50; 3 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on preservation is real: 0.96 (start 0.50; 3 independent group(s) for, 1 against; hand-set weights, a rule of thumb, not a meta-analysis)
@@ -24,7 +24,7 @@ EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote
 - replication (for, on water): 2 independent groups measured it: Surendra Nimesh; Qingxiang Wang
 - replication (for, on growth): one source only (Carlos M Morales-Vázquez): not replicated
 - replication (for, on sharpness): one source only (Douwe Jan Bonthuis): not replicated
-- replication (against): 24 independent groups measured it: Shinwu Jeong; Ismail Moarefi; Zong Sheng Guo; Yvonne M. Mul
+- replication (against): 25 independent groups measured it: Shinwu Jeong; Ismail Moarefi; Zong Sheng Guo; Yvonne M. Mul
 - replication (against, on physics): 15 independent groups measured it: David J. Taggart; Ilias Georgakopoulos‐Soares; Megan S. Behrmann; Jac A. Nickoloff
 - replication (against, on preservation): 5 independent groups measured it: Jun Xi; Audrey Costes; Kyosuke Nagata; Peter E. Burby
 - replication (against, on health): 4 independent groups measured it: Katie N. Myers; Klaus Weißhart; Molly L. Bristol; Kate M. Sleeth
@@ -61,7 +61,8 @@ S1 מימרא: Ye Eun Rebecca Jeong et al. 1974-2026 (170 sources) [replicated |
    קושיא: S54 Pauline Lascaux et al. 2024 measured the opposite [uncontrolled]: “Although autophagy helps maintain genome stability, there is no evidence of its direct role in the repair of DNA lesions.”
    קושיא: S56 Roland Marquet et al. 1988 measured the opposite [uncontrolled]: “No influence of spermine on the orientation mechanism of this polynucleotide was detected for Sp/P values ranging from zero to 0.35.”
    קושיא: S60 Thomas M Retzer et al. 2026 measured the opposite [uncontrolled]: “Unexpectedly, excessive rotation does not reduce replisome speed, but increases pausing, reduces processivity, and increases the number of polymerases.”
-   קושיא: S66 Yvonne M. Mul et al. 1993 measured the opposite [uncontrolled]: “NFI increases the Vmax of the reaction but does not affect the apparent Km for dC-TP.”
+   קושיא: S66 Yuri L. Lyubchenko et al. 1988 measured the opposite [uncontrolled]: “The further increase of Teff, including the melting range for linear molecules, caused no appreciable changes in the mobility of relaxed molecules.”
+   קושיא: S67 Yvonne M. Mul et al. 1993 measured the opposite [uncontrolled]: “NFI increases the Vmax of the reaction but does not affect the apparent Km for dC-TP.”
    קושיות קלות: not named: blinding (expectation), random assignment, natural course / regression to the mean, humidity, airflow, container material
    תניא נמי הכי: S6 Olga Nováková et al. 1979-2010 (2 sources) [replicated]; S8 Fikri Emrah Alemdaroglu et al. 2008-2026 (2 sources) [controlled]; S61 Tōhei Moritani et al. 2003 [uncontrolled]
    כלל ופרט: the claim is general; what was measured is health, physics only
@@ -104,7 +105,7 @@ S2 מימרא: Klaus Weißhart et al. 1990-2026 (52 sources) [replicated | says 
    קושיא: S63 William C. Drosopoulos et al. 2015 measured the opposite [uncontrolled]: “Using a G4-specific antibody, we found that deficiency of BLM, or another G4-unwinding helicase, the Werner syndrome-associated helicase WRN, resulted in incre…”
    קושיא: S64 Yasaman Ahmadi et al. 2018 measured the opposite [uncontrolled]: “DNA origami nanostructures kept in growth media were significantly more resistant towards low-salt denaturation, DNase I and serum-mediated digestion than when…”
    קושיא: S65 Yu. L. Lyubchenko et al. 1976 measured the opposite [uncontrolled]: “It was shown that the effect of fine structure results mainly from the cooperative melting out of DNA regions 300–500 base pairs long.”
-   קושיא: S67 Ziv Reich et al. 1992 measured the opposite [uncontrolled]: “Repetition of longer A-tracts (where N greater than 3), in which the distinct structural features that characterize this motif are fully expressed, results in…”
+   קושיא: S68 Ziv Reich et al. 1992 measured the opposite [uncontrolled]: “Repetition of longer A-tracts (where N greater than 3), in which the distinct structural features that characterize this motif are fully expressed, results in…”
    תניא נמי הכי: S10 Jac A. Nickoloff et al. 2020 [controlled]; S22 Melissa E. Hays et al. 2007-2008 (2 sources) [uncontrolled]; S27 Brian S. Imai et al. 1986 [uncontrolled]
    => תיקו (open: S6 measured the opposite)
 S3 מימרא: Michał Dmowski et al. 2010-2025 (7 sources) [replicated | says there is an effect | on health]
@@ -124,7 +125,8 @@ S3 מימרא: Michał Dmowski et al. 2010-2025 (7 sources) [replicated | says t
    קושיא: S54 Pauline Lascaux et al. 2024 measured the opposite [uncontrolled]: “Although autophagy helps maintain genome stability, there is no evidence of its direct role in the repair of DNA lesions.”
    קושיא: S56 Roland Marquet et al. 1988 measured the opposite [uncontrolled]: “No influence of spermine on the orientation mechanism of this polynucleotide was detected for Sp/P values ranging from zero to 0.35.”
    קושיא: S60 Thomas M Retzer et al. 2026 measured the opposite [uncontrolled]: “Unexpectedly, excessive rotation does not reduce replisome speed, but increases pausing, reduces processivity, and increases the number of polymerases.”
-   קושיא: S66 Yvonne M. Mul et al. 1993 measured the opposite [uncontrolled]: “NFI increases the Vmax of the reaction but does not affect the apparent Km for dC-TP.”
+   קושיא: S66 Yuri L. Lyubchenko et al. 1988 measured the opposite [uncontrolled]: “The further increase of Teff, including the melting range for linear molecules, caused no appreciable changes in the mobility of relaxed molecules.”
+   קושיא: S67 Yvonne M. Mul et al. 1993 measured the opposite [uncontrolled]: “NFI increases the Vmax of the reaction but does not affect the apparent Km for dC-TP.”
    קושיות קלות: not named: control group, blinding (expectation), random assignment, natural course / regression to the mean; the number of samples is not given in what was read
    תניא נמי הכי: S28 Carlos M Morales-Vázquez et al. 2025 [uncontrolled]; S41 Janid A. Ali et al. 1997 [uncontrolled]; S43 Joost P.M. Melis et al. 2013 [uncontrolled]
    כלל ופרט: the claim is general; what was measured is health only
@@ -167,7 +169,7 @@ S4 מימרא: Katie N. Myers et al. 2009-2012 (2 sources) [replicated | says th
    קושיא: S63 William C. Drosopoulos et al. 2015 measured the opposite [uncontrolled]: “Using a G4-specific antibody, we found that deficiency of BLM, or another G4-unwinding helicase, the Werner syndrome-associated helicase WRN, resulted in incre…”
    קושיא: S64 Yasaman Ahmadi et al. 2018 measured the opposite [uncontrolled]: “DNA origami nanostructures kept in growth media were significantly more resistant towards low-salt denaturation, DNase I and serum-mediated digestion than when…”
    קושיא: S65 Yu. L. Lyubchenko et al. 1976 measured the opposite [uncontrolled]: “It was shown that the effect of fine structure results mainly from the cooperative melting out of DNA regions 300–500 base pairs long.”
-   קושיא: S67 Ziv Reich et al. 1992 measured the opposite [uncontrolled]: “Repetition of longer A-tracts (where N greater than 3), in which the distinct structural features that characterize this motif are fully expressed, results in…”
+   קושיא: S68 Ziv Reich et al. 1992 measured the opposite [uncontrolled]: “Repetition of longer A-tracts (where N greater than 3), in which the distinct structural features that characterize this motif are fully expressed, results in…”
    => תיקו (open: one group only; S3 measured the opposite)
 S5 מימרא: Ismail Moarefi et al. 1993 [replicated | says there is none]
    - These findings indicate that the replication defect of T124A protein is not due to failure to recognize and occupy the origin. [replicated | against the claim | Ismail Moarefi et al. 1993, funder: Deutsche Forschungsgemeinschaft] [https://doi.org/10.1128/jvi.67.8.4992-5002.1993]
@@ -218,7 +220,7 @@ S5 מימרא: Ismail Moarefi et al. 1993 [replicated | says there is none]
    קושיא: S63 William C. Drosopoulos et al. 2015 measured the opposite [uncontrolled]: “Using a G4-specific antibody, we found that deficiency of BLM, or another G4-unwinding helicase, the Werner syndrome-associated helicase WRN, resulted in incre…”
    קושיא: S64 Yasaman Ahmadi et al. 2018 measured the opposite [uncontrolled]: “DNA origami nanostructures kept in growth media were significantly more resistant towards low-salt denaturation, DNase I and serum-mediated digestion than when…”
    קושיא: S65 Yu. L. Lyubchenko et al. 1976 measured the opposite [uncontrolled]: “It was shown that the effect of fine structure results mainly from the cooperative melting out of DNA regions 300–500 base pairs long.”
-   קושיא: S67 Ziv Reich et al. 1992 measured the opposite [uncontrolled]: “Repetition of longer A-tracts (where N greater than 3), in which the distinct structural features that characterize this motif are fully expressed, results in…”
+   קושיא: S68 Ziv Reich et al. 1992 measured the opposite [uncontrolled]: “Repetition of longer A-tracts (where N greater than 3), in which the distinct structural features that characterize this motif are fully expressed, results in…”
    תניא נמי הכי: S15 Rubén Torres et al. 2019-2022 (3 sources) [uncontrolled]; S16 H. Ogawa et al. 2026 [uncontrolled]; S20 Katie Heiser et al. 2016 (2 sources) [uncontrolled]
    => תיקו (open: S1 measured the opposite; S3 measured the opposite; S6 measured the opposite; S7 measured the opposite)
 S6 מימרא: Olga Nováková et al. 1979-2010 (2 sources) [replicated | says there is an effect | on physics]
@@ -244,7 +246,8 @@ S6 מימרא: Olga Nováková et al. 1979-2010 (2 sources) [replicated | says t
    קושיא: S54 Pauline Lascaux et al. 2024 measured the opposite [uncontrolled]: “Although autophagy helps maintain genome stability, there is no evidence of its direct role in the repair of DNA lesions.”
    קושיא: S56 Roland Marquet et al. 1988 measured the opposite [uncontrolled]: “No influence of spermine on the orientation mechanism of this polynucleotide was detected for Sp/P values ranging from zero to 0.35.”
    קושיא: S60 Thomas M Retzer et al. 2026 measured the opposite [uncontrolled]: “Unexpectedly, excessive rotation does not reduce replisome speed, but increases pausing, reduces processivity, and increases the number of polymerases.”
-   קושיא: S66 Yvonne M. Mul et al. 1993 measured the opposite [uncontrolled]: “NFI increases the Vmax of the reaction but does not affect the apparent Km for dC-TP.”
+   קושיא: S66 Yuri L. Lyubchenko et al. 1988 measured the opposite [uncontrolled]: “The further increase of Teff, including the melting range for linear molecules, caused no appreciable changes in the mobility of relaxed molecules.”
+   קושיא: S67 Yvonne M. Mul et al. 1993 measured the opposite [uncontrolled]: “NFI increases the Vmax of the reaction but does not affect the apparent Km for dC-TP.”
    קושיות קלות: not named: control group, blinding (expectation), random assignment, instrument calibration / noise, electromagnetic interference / shielding, independent instrument or lab; the number of samples is not given in what was read
    תניא נמי הכי: S1 Ye Eun Rebecca Jeong et al. 1974-2026 (170 sources) [replicated]; S8 Fikri Emrah Alemdaroglu et al. 2008-2026 (2 sources) [controlled]; S61 Tōhei Moritani et al. 2003 [uncontrolled]
    כלל ופרט: the claim is general; what was measured is physics only
@@ -263,7 +266,8 @@ S7 מימרא: Jorge Cebrián et al. 2015 [replicated | says there is an effect 
    קושיא: S54 Pauline Lascaux et al. 2024 measured the opposite [uncontrolled]: “Although autophagy helps maintain genome stability, there is no evidence of its direct role in the repair of DNA lesions.”
    קושיא: S56 Roland Marquet et al. 1988 measured the opposite [uncontrolled]: “No influence of spermine on the orientation mechanism of this polynucleotide was detected for Sp/P values ranging from zero to 0.35.”
    קושיא: S60 Thomas M Retzer et al. 2026 measured the opposite [uncontrolled]: “Unexpectedly, excessive rotation does not reduce replisome speed, but increases pausing, reduces processivity, and increases the number of polymerases.”
-   קושיא: S66 Yvonne M. Mul et al. 1993 measured the opposite [uncontrolled]: “NFI increases the Vmax of the reaction but does not affect the apparent Km for dC-TP.”
+   קושיא: S66 Yuri L. Lyubchenko et al. 1988 measured the opposite [uncontrolled]: “The further increase of Teff, including the melting range for linear molecules, caused no appreciable changes in the mobility of relaxed molecules.”
+   קושיא: S67 Yvonne M. Mul et al. 1993 measured the opposite [uncontrolled]: “NFI increases the Vmax of the reaction but does not affect the apparent Km for dC-TP.”
    קושיות קלות: not named: temperature, humidity, airflow, container material, blind assessment, control group; the number of samples is not given in what was read
    תניא נמי הכי: S12 Nina Vesel et al. 2025 [controlled]; S18 Zhu Q et al. 2026 (3 sources) [uncontrolled]; S21 Khondakar Sayef Ahammed et al. 2019 [uncontrolled]
    כלל ופרט: the claim is general; what was measured is preservation only
@@ -290,7 +294,8 @@ S8 מימרא: Fikri Emrah Alemdaroglu et al. 2008-2026 (2 sources) [controlled 
    קושיא: S54 Pauline Lascaux et al. 2024 measured the opposite [uncontrolled]: “Although autophagy helps maintain genome stability, there is no evidence of its direct role in the repair of DNA lesions.”
    קושיא: S56 Roland Marquet et al. 1988 measured the opposite [uncontrolled]: “No influence of spermine on the orientation mechanism of this polynucleotide was detected for Sp/P values ranging from zero to 0.35.”
    קושיא: S60 Thomas M Retzer et al. 2026 measured the opposite [uncontrolled]: “Unexpectedly, excessive rotation does not reduce replisome speed, but increases pausing, reduces processivity, and increases the number of polymerases.”
-   קושיא: S66 Yvonne M. Mul et al. 1993 measured the opposite [uncontrolled]: “NFI increases the Vmax of the reaction but does not affect the apparent Km for dC-TP.”
+   קושיא: S66 Yuri L. Lyubchenko et al. 1988 measured the opposite [uncontrolled]: “The further increase of Teff, including the melting range for linear molecules, caused no appreciable changes in the mobility of relaxed molecules.”
+   קושיא: S67 Yvonne M. Mul et al. 1993 measured the opposite [uncontrolled]: “NFI increases the Vmax of the reaction but does not affect the apparent Km for dC-TP.”
    קושיות קלות: not named: instrument calibration / noise, electromagnetic interference / shielding, temperature drift, independent instrument or lab, blinding (expectation), random assignment; the number of samples is not given in what was read
    תניא נמי הכי: S1 Ye Eun Rebecca Jeong et al. 1974-2026 (170 sources) [replicated]; S6 Olga Nováková et al. 1979-2010 (2 sources) [replicated]; S61 Tōhei Moritani et al. 2003 [uncontrolled]
    כלל ופרט: the claim is general; what was measured is physics only
@@ -301,7 +306,7 @@ S8 מימרא: Fikri Emrah Alemdaroglu et al. 2008-2026 (2 sources) [controlled 
 לא קשיא: S1 measured physics, S4 measured health: they do not meet
 לא קשיא: S1 measured physics, S48 measured preservation: they do not meet
 לא קשיא: S3 measured health, S2 measured physics: they do not meet
-(+63 more claim(s) in the knowledge base)
+(+64 more claim(s) in the knowledge base)
 המוציא מחברו עליו הראיה: no claim of an effect stands here yet; what is missing: a placebo / sham control; a blank / empty control run; a same-volume control of another shape; ruling out the ordinary cause (temperature); a control measured beside it
 
 MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against):
@@ -311,7 +316,7 @@ MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against)
 - When bidirectional DNA unwinding, initiated at the viral origin of DNA replication, was analyzed, a larger T-antigen complex that is simultaneously active at both branch points of an unwinding bubble was observed. [replicated | Rainer Wessel et al. 1992, University of Konstanz] [https://doi.org/10.1128/jvi.66.2.804-815.1992]
 - However, this process can be inhibited by Saccharomyces cerevisiae replication protein A through competition for the exposed single-stranded DNA. [replicated | Zhu X et al. 2026, College of Basic Medicine, funder: National Natural Science Foundation of China] [https://doi.org/10.1016/j.jbc.2026.113404]
 - We further show that while CMG is capable of limited duplex unwinding on its own, the extent of unwinding is greatly and rapidly stimulated by addition of the multifunctional CMG-binding protein Mcm10 that is critical for productive initiation of DNA replication in vivo. [replicated | Lance D Langston et al. 2023, The Rockefeller University, funder: NIGMS NIH HHS] [https://doi.org/10.1073/pnas.2316466120]
-  (+473 more in the knowledge base)
+  (+475 more in the knowledge base)
 
 COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - The ring-shaped helicase of bacteriophage T7 (gp4), the product of gene 4, has basic beta-hairpin loops lining its central core where they are postulated to be the major sites of DNA interaction. [theory | Ajit K. Satapathy et al. 2010, Harvard University, funder: National Institutes of Health] [https://doi.org/10.1073/pnas.1002734107]
@@ -323,35 +328,33 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 
 BACKGROUND (true to the page; no experiment in the sentence):
 Verified (passed the logic checks):
-- In all cells, hexameric helicases drive the unwinding of parental chromosomal DNA at replication forks to provide the single-stranded DNA templates required by replicative DNA polymerases. [https://doi.org/10.1042/bst20250145]
-- DNA unwinding proceeds via a steric exclusion mechanism in which the helicase encircles and translocates along one DNA strand while sterically excluding the opposite strand from its central channel. [https://doi.org/10.1042/bst20250145]
-- This was attributed to an opening of the core particle though other explanations, e.g. unwinding of the DNA ends were also suggested. [https://doi.org/10.1016/s0021-9258(19)84449-6]
-- The induction and repair of DNA damage were studied by a DNA unwinding method in mouse L5178Y cells exposed to fast neutrons. [https://doi.org/10.2307/3576999]
-- Here we demonstrate that high-resolution DNase I cleavage profiles can provide detailed information about the shape and chemical modification status of genomic DNA. [https://doi.org/10.1073/pnas.1216822110]
+- We consider the effects of the capsid shape and volume on the DNA distribution. [https://doi.org/10.1021/acs.jpcb.0c07478]
+- To provide information on the effect of polymer properties on DNA separations, four polymers that differ in size, shape and stiffness were examined. [https://doi.org/10.1002/elps.1150181119]
+- The effect of the individual DNA bases and their combinations on shape control are shown in the figure. [https://doi.org/10.1002/anie.201203716]
+- The stabilizing effect of a dG:dC base-pair can also be imparted to a DNA duplex by a non-hydrogen-bonding, non-shape-complementary nucleoside analogue when interstrand stacking interactions come into play. [https://doi.org/10.1002/1521-3773(20010817)40:16<3012::aid-anie3012>3.0.co;2-y]
 
 From the pages, not yet verified:
-- Besides minor groove binding, which is an established mode of binding for this drug, Hoechst 33258 has now been found to show another binding mode, which causes an unwinding of the duplex. [https://doi.org/10.1248/cpb.50.216]
-- DNA lesions induced by fast neutrons were classified into three types from their repair profiles: fast-reparable breaks (T1/2 = 3-5 min), slow-reparable breaks (T1/2 = 70 min), and nonreparable breaks. [https://doi.org/10.2307/3576999]
-- Tertiary structure changes in DNA duplexes, induced by Hoechst 33258 binding, have been examined by the use of atomic force microscopy. [https://doi.org/10.1248/cpb.50.216]
-- The effect of acetylation on the DNA binding properties of the rigidly conserved histone H4 amino-terminal tail has been studied in detail using the technique of thermal denaturation. [https://doi.org/10.1016/s0021-9258(18)54150-8]
-- The quantitative DNA-binding parameters for both the non- and fully acetylated H4 amino terminus have been determined from thermal denaturation data for complexes of the peptides bound to mixed sequence 146-base pair DNA. [https://doi.org/10.1016/s0021-9258(18)54150-8]
-- DNA binding proteins find their cognate sequences within genomic DNA through recognition of specific chemical and structural features. [https://doi.org/10.1073/pnas.1216822110]
+- More recently, development of that resistance was shown to be accompanied by changes in the conformation of the DNA which reduce its denaturation rate in high salt/weak alkali. [https://doi.org/10.14288/1.0097708]
+- These changes in DNA conformation, mediated by the cellular micro-environment, appear to be responsible for the contact effect. [https://doi.org/10.14288/1.0097708]
+- The shape of the capsid determined from experiment is elongated. [https://doi.org/10.1021/acs.jpcb.0c07478]
+- The mechanism of DNA separation by dilute polymer solutions in capillary electrophoresis is not well understood. [https://doi.org/10.1002/elps.1150181119]
+- This protein binds to DNA gyrase and inhibits its activity. [https://doi.org/10.1126/science.1110699]
 
-KNOWLEDGE BASE: 1686 fact(s) from 953 source(s) kept between runs (6 new this run, 6 written to the file); 251 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 1689 fact(s) from 956 source(s) kept between runs (3 new this run, 3 written to the file); 375 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Identification of an Origin of Bidirectional DNA Replication in the Ubiquitously Expressed Mammalian CAD Gene -- https://doi.org/10.1128/mcb.15.8.4136 [paper (openalex: who cites Luis Martín-Parras), depth 0, 7 claim(s), 1 verified, guard suspicious]
-2. Fine mapping of replication origins (oriA and oriB) in Nicotiana tabacum chloroplast DNA -- https://doi.org/10.1093/nar/25.18.3681 [paper (openalex: who cites Luis Martín-Parras), depth 0, 7 claim(s), 5 verified, guard suspicious]
-3. DNA-Mediated Morphological Control of Pd–Au Bimetallic Nanoparticles -- https://doi.org/10.1021/jacs.6b10983 [paper (openalex: shape dna controlled), depth 0, 6 claim(s), 2 verified, guard suspicious]
-4. Direct Evidence for the Formation of Precatenanes during DNA Replication -- https://doi.org/10.1074/jbc.m115.642272 [paper (openalex: who cites Luis Martín-Parras), depth 0, 6 claim(s), 1 verified, guard suspicious]
-5. Noncanonical secondary structures arising from non-B DNA motifs are determinants of mutagenesis -- https://doi.org/10.1101/gr.231688.117 [paper (openalex: who cites Mihir Anant Kamat), depth 0, 6 claim(s), 2 verified, guard suspicious]
-6. Hyperacetylation of core histones does not cause unfolding of nucleosomes. Neutron scatter data accords with disc shape of the nucleosome. -- https://doi.org/10.1016/s0021-9258(19)84449-6 [paper (openalex: shape dna unwinding), depth 0, 5 claim(s), 2 verified, guard suspicious]
-7. Induction and Subsequent Repair of DNA Damage by Fast Neutrons in Cultured Mammalian Cells -- https://doi.org/10.2307/3576999 [paper (openalex: shape dna unwinding), depth 0, 5 claim(s), 1 verified, guard suspicious]
-8. Studies of the DNA binding properties of histone H4 amino terminus. Thermal denaturation studies reveal that acetylation markedly reduces the binding constant of the H4 “tail” to DNA. -- https://doi.org/10.1016/s0021-9258(18)54150-8 [paper (openalex: who cites Brian S. Imai), depth 0, 5 claim(s), 0 verified, guard suspicious]
-9. Probing DNA shape and methylation state on a genomic scale with DNase I -- https://doi.org/10.1073/pnas.1216822110 [paper (openalex: shape dna), depth 0, 5 claim(s), 2 verified, guard suspicious]
-10. Tumorigenic p53N236S balances aging and tumorigenesis via regulating DREAM/MMB and downstream telomere DNA replication pathways -- https://doi.org/10.1093/jmcb/mjaf053 [paper (epmc: shape dna unwinding), depth 0, 5 claim(s), 1 verified, guard suspicious]
+1. Fine structure of DNA melting curves -- https://doi.org/10.1002/bip.1976.360150602 [paper (openalex: shape dna measurement), depth 0, 6 claim(s), 1 verified, guard suspicious]
+2. Determination of intersubunit distances and subunit shape parameters in DNA-dependent RNA polymerase by neutron small-angle scattering -- https://doi.org/10.1107/s0021889879012140 [paper (openalex: shape dna measurement), depth 0, 6 claim(s), 1 verified, guard suspicious]
+3. Effect of intercellular contact on radiation-induced DNA damage -- https://doi.org/10.14288/1.0097708 [paper (openalex: shape dna unwinding no effect), depth 0, 5 claim(s), 2 verified, guard suspicious]
+4. Effects of Model Shape, Volume, and Softness of the Capsid for DNA Packaging of phi29 -- https://doi.org/10.1021/acs.jpcb.0c07478 [paper (openalex: shape dna no effect), depth 0, 5 claim(s), 2 verified, guard suspicious]
+5. A Fluoroquinolone Resistance Protein from Mycobacterium tuberculosis That Mimics DNA -- https://doi.org/10.1126/science.1110699 [paper (openalex: shape dna no effect), depth 0, 5 claim(s), 1 verified, guard suspicious]
+6. Ionic distribution around simple DNA models. I. Cylindrically averaged properties -- https://doi.org/10.1063/1.470191 [paper (openalex: shape dna no effect), depth 0, 5 claim(s), 1 verified, guard suspicious]
+7. Effect of nonzero chain diameter on “DNA” condensation -- https://doi.org/10.1103/physreve.63.021503 [paper (openalex: shape dna no effect), depth 0, 5 claim(s), 0 verified, guard suspicious]
+8. Model simulations of DNA denaturation dynamics -- https://doi.org/10.1063/1.1329137 [paper (openalex: who cites Juan Carlos Gil Montoro), depth 0, 5 claim(s), 0 verified, guard suspicious]
+9. A Coarse-Grained DNA Model Parameterized from Atomistic Simulations by Inverse Monte Carlo -- https://doi.org/10.3390/polym6061655 [paper (openalex: who cites Juan Carlos Gil Montoro), depth 0, 5 claim(s), 0 verified, guard suspicious]
+10. Computer simulation study of probe-target hybridization in model DNA microarrays: Effect of probe surface density and target concentration -- https://doi.org/10.1063/1.2787618 [paper (openalex: who cites Juan Carlos Gil Montoro), depth 0, 5 claim(s), 0 verified, guard suspicious]
 
 -- could not open (1) --
-- https://doi.org/10.1128/mcb.15.8.4136 -- HTTP 403 (paper page (the full text of a paper judged on the question))
+- https://doi.org/10.1093/nar/16.8.3269 -- HTTP 403 (paper page (the full text of a paper judged on the question))
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261229-210233-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261229-212437-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
