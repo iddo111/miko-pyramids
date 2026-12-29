@@ -1,14 +1,14 @@
 QUESTION: shape effects on DNA unwinding and the Kolisko effect claims
-run 20261229-024919-shape-effects-on-dna-unwinding-and-the-k -- 80 page(s) read (budget 80 / 25.0 min), depth 0, 380.9s, stopped by budget [brain=miko logic=True]
-REWARD 225.891 (verified 78, unverified 201, rejected 32, new domains 2, primary 77, contradictions resolved 0, dead ends 11, fetch fails 0, time -3.81, evidence value 28.5)
-SMART: 79 paper(s) read as their own source (0 more judged off the question, 68 recalled from memory), 1 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 0, dead road: 1); 36 evidence sentence(s) verified of which 21 measured; 0 number check(s) recomputed (0 did not fit); 19 ask(s) to the paper indexes (+1 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1676 fact(s) from 949 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna replication; asked the title lists with a name from one measured paper: dna origami; 9 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
-OPENALEX: 9 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:plain 23 / 13.1 / 0.28; openalex:cites 15 / 6.3 / 0.69; pubmed:plain 15 / 4.9 / 0.96; openalex:learned 18 / 2.3 / 0.60; pubmed:cites 8 / 1.9 / 0.51; epmc:learned 1 / 0.0 / 0.97; the lesson moved an ask ahead of the plan's order 7 time(s)
-DAVID: Daat (the JEPA) has lived 20117 moment(s), 46891 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.87 over 1, papers 0.33 over 79; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 146 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.87, the vanilla twin 0.62, over 400 paper(s))
+run 20261229-030406-shape-effects-on-dna-unwinding-and-the-k -- 53 page(s) read (budget 80 / 25.0 min), depth 0, 236.9s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD 131.831 (verified 40, unverified 125, rejected 19, new domains 1, primary 52, contradictions resolved 0, dead ends 8, fetch fails 1, time -2.37, evidence value 14.4)
+SMART: 52 paper(s) read as their own source (2 more judged off the question, 423 recalled from memory), 1 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 0, dead road: 1); 18 evidence sentence(s) verified of which 10 measured; 0 number check(s) recomputed (0 did not fit); 30 ask(s) to the paper indexes (+12 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1674 fact(s) from 947 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna replication; asked the title lists with a name from one measured paper: dna origami; 13 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
+OPENALEX: 20 ask(s) this run, limit 20, own key yes
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:cites 32 / 9.5 / 0.69; openalex:plain 10 / 3.3 / 0.28; openalex:experiment 9 / 1.3 / 0.20; crossref:experiment 2 / 0.3 / 0.31; openalex:controlled 2 / 0.0 / 0.35; the lesson moved an ask ahead of the plan's order 27 time(s)
+DAVID: Daat (the JEPA) has lived 20199 moment(s), 46949 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.70 over 1, papers 0.44 over 54; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 188 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.84, the vanilla twin 0.61, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
-- measured: 831 sentence(s) from 540 source(s), 50 independent group(s): 271 for, 84 against, 476 with no direction; strongest grade: replicated
-- said, not measured: 378 sentence(s)
+- measured: 830 sentence(s) from 539 source(s), 50 independent group(s): 271 for, 84 against, 475 with no direction; strongest grade: replicated
+- said, not measured: 377 sentence(s)
 - BELIEF that the claimed effect is real: 1.00 (start 0.50; 34 independent group(s) for, 12 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on physics is real: 0.01 (start 0.50; 3 independent group(s) for, 6 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on health is real: 0.04 (start 0.50; 5 independent group(s) for, 3 against; hand-set weights, a rule of thumb, not a meta-analysis)
@@ -330,7 +330,7 @@ MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against)
 - When bidirectional DNA unwinding, initiated at the viral origin of DNA replication, was analyzed, a larger T-antigen complex that is simultaneously active at both branch points of an unwinding bubble was observed. [replicated | Rainer Wessel et al. 1992, University of Konstanz] [https://doi.org/10.1128/jvi.66.2.804-815.1992]
 - However, this process can be inhibited by Saccharomyces cerevisiae replication protein A through competition for the exposed single-stranded DNA. [replicated | Zhu X et al. 2026, College of Basic Medicine, funder: National Natural Science Foundation of China] [https://doi.org/10.1016/j.jbc.2026.113404]
 - We further show that while CMG is capable of limited duplex unwinding on its own, the extent of unwinding is greatly and rapidly stimulated by addition of the multifunctional CMG-binding protein Mcm10 that is critical for productive initiation of DNA replication in vivo. [replicated | Lance D Langston et al. 2023, The Rockefeller University, funder: NIGMS NIH HHS] [https://doi.org/10.1073/pnas.2316466120]
-  (+470 more in the knowledge base)
+  (+469 more in the knowledge base)
 
 COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - The ring-shaped helicase of bacteriophage T7 (gp4), the product of gene 4, has basic beta-hairpin loops lining its central core where they are postulated to be the major sites of DNA interaction. [theory | Ajit K. Satapathy et al. 2010, Harvard University, funder: National Institutes of Health] [https://doi.org/10.1073/pnas.1002734107]
@@ -342,30 +342,34 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 
 BACKGROUND (true to the page; no experiment in the sentence):
 Verified (passed the logic checks):
-- A ring-shaped helicase unwinds DNA during chromosome replication in all organisms. [https://doi.org/10.1038/s41467-020-17443-7]
-- However, the origin of slow DNA unwinding rates by replicative helicases and the mechanism by which other replication components increase helicase speed are unclear. [https://doi.org/10.1038/s41467-020-17443-7]
-- Duplication of DNA genomes requires unwinding of the double-strand (ds) DNA so that each single strand (ss) can be copied by a DNA polymerase. [https://doi.org/10.1073/pnas.2216240119]
-- DNA replication relies on hexameric, ring-shaped helicases to unwind parental DNA for supporting fork progression over tens of thousands of base pairs. [https://doi.org/10.1038/s41467-026-73652-6]
-- The results have revealed that, in addition to the previously reported bending of DNA, the enantiomers extensively unwind DNA, with the M enantiomer being the more efficient at unwinding, and exhibit preferential binding to regular alternating purine-pyrimidine sequences, with the M enantiomer showing a greater preference. [https://doi.org/10.1093/nar/gkn244]
+- Comparative analysis of canonical H2A and H2A.B nucleosomes demonstrated that the H2A.B variant required a lower voltage for complete DNA unwinding. [https://doi.org/10.1038/s42003-024-06856-5]
+- To gain additional information on interactions of the cylinders with DNA we explored DNA unwinding and sequence-specific binding properties, as well as DNA photonuclease activity of ruthenium(II) metallosupramolecular cylinder [Ru(2)L(3)](4+), where L is a bis-pyridylimine ligand. [https://doi.org/10.1002/chem.200801364]
+- The size and shape of this helicase complex imply that the T-antigen dodecamer complex, assembled at the origin and active in the localized melting of duplex DNA, is subsequently also used to continue DNA unwinding bidirectionally. [https://doi.org/10.1128/jvi.66.2.804-815.1992]
+- Here we constructed a forked DNA with a 3' single-stranded gap and a 5' double-stranded handle to partly mimic a stalled DNA fork and used magnetic tweezers to study BLM-catalyzed unwinding of the forked DNA. [https://doi.org/10.1093/nar/gkv209]
 
 From the pages, not yet verified:
-- The architecture of the α-PCNA aptamer/PCNA trimer complex, obtained from cryo-electron microscopy data, indicates that impairment of PCNA function is due to steric occlusion of its DNA-binding surface. [https://doi.org/10.1016/j.omtn.2026.103194]
-- Here, single-molecule studies reveal that when properly loaded, the Escherichia coli (E. coli) replicative helicase, DnaB, is a tremendously fast single-stranded DNA translocase that moves up to three times more rapidly than the replisome (3 knt/s). [https://doi.org/10.1038/s41467-026-73652-6]
-- The end-joining reaction catalysed by DNA ligases is required by all organisms and serves as the ultimate step of DNA replication, repair and recombination processes. [https://doi.org/10.1038/nature03082]
-- One of three well characterized mammalian DNA ligases, DNA ligase I, joins Okazaki fragments during DNA replication. [https://doi.org/10.1038/nature03082]
+- RecQ helicases unwind remarkably diverse DNA structures as key components of many cellular processes. [https://doi.org/10.1073/pnas.1416746112]
+- Here, the X-ray crystal structure of the Cronobacter sakazakii RecQ catalytic core domain bound to duplex DNA with a 3' single-stranded extension identifies two DNA-dependent conformational rearrangements: a winged-helix domain pivots ∼90° to close onto duplex DNA, and a conserved aromatic-rich loop is remodeled to bind ssDNA. [https://doi.org/10.1073/pnas.1416746112]
+- Furthermore, synchronization analysis and molecular dynamics simulations indicate that the H2A.B variant rapidly unwinds DNA, causing the H2A-H2B dimer to dissociate from DNA immediately upon disassembly of the histone octamer. [https://doi.org/10.1038/s42003-024-06856-5]
+- We found that [Ru(2)L(3)](4+) unwinds negatively supercoiled plasmid DNA and exhibits binding preference to regular alternating purine-pyrimidine sequences in a similar way to the [Fe(2)L(3)](4+) analogue. [https://doi.org/10.1002/chem.200801364]
+- With increased overall unwinding the elastic deformation energy is strongly non-uniformly distributed resulting ultimately in a local melting transition of only the TATA box segment during the simulations. [https://doi.org/10.1371/journal.pone.0232976]
+- The role of simian virus 40 (SV40) large tumor antigen (T antigen) as a DNA helicase at the replication fork was studied. [https://doi.org/10.1128/jvi.66.2.804-815.1992]
 
-KNOWLEDGE BASE: 1676 fact(s) from 949 source(s) kept between runs (0 new this run, 0 written to the file); 68 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 1674 fact(s) from 947 source(s) kept between runs (0 new this run, 0 written to the file); 423 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Duplex DNA engagement and RPA oppositely regulate the DNA-unwinding rate of CMG helicase -- https://doi.org/10.1038/s41467-020-17443-7 [paper (pubmed: shape dna unwinding), depth 0, 6 claim(s), 5 verified, guard suspicious]
-2. DNA Unwinding by Helicases Investigated on the Single Molecule Level -- http://tud.qucosa.de/id/qucosa%3A26170 [paper (openalex: shape dna unwinding), depth 0, 6 claim(s), 3 verified, guard suspicious]
-3. The DNA unwinding reaction catalyzed by Rep protein is facilitated by an RHSP - DNA interaction -- https://doi.org/10.1093/nar/19.14.3943 [paper (openalex: shape dna unwinding), depth 0, 6 claim(s), 4 verified, guard suspicious]
-4. cryo-EM reveals the mechanism of DNA replication inhibition by the α-PCNA aptamer -- https://doi.org/10.1016/j.omtn.2026.103194 [paper (epmc: dna replication), depth 0, 5 claim(s), 0 verified, guard suspicious]
-5. SV40 T-antigen uses a DNA shearing mechanism to initiate origin unwinding -- https://doi.org/10.1073/pnas.2216240119 [paper (pubmed: shape dna unwinding), depth 0, 5 claim(s), 1 verified, guard suspicious]
-6. Cellular replisomes are powered by flex-fuel motors for unwinding DNA -- https://doi.org/10.1038/s41467-026-73652-6 [paper (pubmed: shape dna unwinding), depth 0, 5 claim(s), 2 verified, guard suspicious]
-7. Human DNA ligase I completely encircles and partially unwinds nicked DNA -- https://doi.org/10.1038/nature03082 [paper (pubmed: shape dna unwinding), depth 0, 5 claim(s), 0 verified, guard suspicious]
-8. DNA unwinding by ring-shaped T4 helicase gp41 is hindered by tension on the occluded strand -- https://doi.org/10.1371/journal.pone.0079237 [paper (pubmed: shape dna unwinding), depth 0, 5 claim(s), 2 verified, guard suspicious]
-9. Dynamics of monomeric and hexameric helicases -- https://doi.org/10.1016/j.bpc.2016.02.003 [paper (pubmed: shape dna unwinding), depth 0, 5 claim(s), 0 verified, guard suspicious]
-10. pH Induced DNA Folding at Interface -- https://doi.org/10.1021/jp909515w [paper (openalex: dna folding), depth 0, 5 claim(s), 1 verified, guard suspicious]
+1. G-quadruplexes Significantly Stimulate Pif1 Helicase-catalyzed Duplex DNA Unwinding -- https://doi.org/10.1074/jbc.m114.628008 [paper (openalex: shape dna unwinding controlled), depth 0, 6 claim(s), 1 verified, guard suspicious]
+2. Interaction of Dinuclear Ruthenium(II) Supramolecular Cylinders with DNA: Sequence‐Specific Binding, Unwinding, and Photocleavage -- https://doi.org/10.1002/chem.200801364 [paper (openalex: shape dna unwinding), depth 0, 5 claim(s), 1 verified, guard suspicious]
+3. How global DNA unwinding causes non-uniform stress distribution and melting of DNA -- https://doi.org/10.1371/journal.pone.0232976 [paper (openalex: shape dna unwinding), depth 0, 5 claim(s), 1 verified, guard suspicious]
+4. Unwinding forward and sliding back: an intermittent unwinding mode of the BLM helicase -- https://doi.org/10.1093/nar/gkv209 [paper (openalex: shape dna unwinding), depth 0, 5 claim(s), 2 verified, guard suspicious]
+5. DNA Bending and Unwinding Associated with Actinomycin D Antibiotics Bound to Partially Overlapping Sites on DNA -- https://doi.org/10.1006/jmbi.1996.0262 [paper (openalex: shape dna unwinding), depth 0, 5 claim(s), 0 verified, guard suspicious]
+6. Bacteriophage T7 helicase/primase proteins form rings around single-stranded DNA that suggest a general structure for hexameric helicases. -- https://doi.org/10.1073/pnas.92.9.3869 [paper (openalex: who cites Rainer Wessel), depth 0, 5 claim(s), 0 verified, guard suspicious]
+7. Human Papillomavirus DNA Replication. Interactions between the viral E1 protein and two subunits of human dna polymerase alpha/primase -- https://doi.org/10.1074/jbc.274.5.2696 [paper (openalex: who cites Rainer Wessel), depth 0, 5 claim(s), 0 verified, guard suspicious]
+8. Human Hsp70 and Hsp40 Chaperone Proteins Facilitate Human Papillomavirus-11 E1 Protein Binding to the Origin and Stimulate Cell-free DNA Replication -- https://doi.org/10.1074/jbc.273.46.30704 [paper (openalex: who cites Rainer Wessel), depth 0, 5 claim(s), 3 verified, guard suspicious]
+9. Mcm10 promotes rapid isomerization of CMG-DNA for replisome bypass of lagging strand DNA blocks -- https://doi.org/10.7554/elife.29118 [paper (openalex: who cites Rainer Wessel), depth 0, 5 claim(s), 0 verified, guard suspicious]
+10. Variola Type IB DNA Topoisomerase: DNA Binding and Supercoil Unwinding Using Engineered DNA Minicircles -- https://doi.org/10.1021/bi500571q [paper (crossref: shape dna unwinding experiment), depth 0, 5 claim(s), 3 verified, guard suspicious]
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261229-024919-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
+-- could not open (1) --
+- https://doi.org/10.1063/1.2400227 -- HTTP 403 (paper page (the full text of a paper judged on the question))
+
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261229-030406-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
