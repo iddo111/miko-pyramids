@@ -118364,3 +118364,5 @@
 {"kind": "page", "n_claims": 3, "n_evidence": 1, "n_verified": 3, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-30 09:58:55", "url": "https://en.wikipedia.org/wiki/Alexander_Golod"}
 {"error": "HTTP 404", "kind": "page", "ok": 0, "qkey": "golod pyramids russian", "t": "2026-12-30 09:58:56", "url": "https://en.wikipedia.org/wiki/Russian_Pyramids_Scientific_Research_Center"}
 {"error": "HTTP 404", "kind": "page", "ok": 0, "qkey": "golod pyramids russian", "t": "2026-12-30 09:58:58", "url": "https://en.wikipedia.org/wiki/Sergei_Kovalchuk_Russian_Pyramids_Conspiracy_Theory"}
+{"kind": "page", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-30 09:59:12", "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"}
+{"kind": "page", "n_claims": 1, "n_evidence": 1, "n_verified": 1, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-30 09:59:15", "url": "https://en.wikipedia.org/wiki/Pyramid_power"}
