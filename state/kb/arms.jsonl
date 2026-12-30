@@ -12121,3 +12121,8 @@
 {"arm": "openalex:replication", "n": 2, "qkey": "golod pyramids russian", "sum": 8.6, "t": "2026-12-31 00:30:37"}
 {"arm": "openalex:cites", "n": 3, "qkey": "energy pyramid", "sum": 5.0, "t": "2026-12-31 00:38:59"}
 {"arm": "openalex:learned", "n": 8, "qkey": "energy pyramid", "sum": 15.3, "t": "2026-12-31 00:38:59"}
+{"arm": "openalex:blind", "n": 3, "qkey": "energy pyramid", "sum": 2.0, "t": "2026-12-31 00:45:23"}
+{"arm": "openalex:cites", "n": 5, "qkey": "energy pyramid", "sum": 4.3, "t": "2026-12-31 00:45:23"}
+{"arm": "openalex:learned", "n": 2, "qkey": "energy pyramid", "sum": 6.0, "t": "2026-12-31 00:45:23"}
+{"arm": "openalex:no effect", "n": 1, "qkey": "energy pyramid", "sum": 0.0, "t": "2026-12-31 00:45:23"}
+{"arm": "openalex:replication", "n": 5, "qkey": "energy pyramid", "sum": 0.6, "t": "2026-12-31 00:45:23"}
