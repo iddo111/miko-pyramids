@@ -1,12 +1,13 @@
 QUESTION: shape effects on DNA unwinding and the Kolisko effect claims
-run 20261230-163535-shape-effects-on-dna-unwinding-and-the-k -- 0 page(s) read (budget 80 / 25.0 min), depth 0, 5.4s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD -0.054 (verified 0, unverified 0, rejected 0, new domains 0, primary 0, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.05)
-SMART: 0 paper(s) read as their own source (0 more judged off the question, 435 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 0, dead road: 1); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+38 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1695 fact(s) from 958 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna replication; asked the title lists with a name from one measured paper: dna origami
+run 20261230-163948-shape-effects-on-dna-unwinding-and-the-k -- 8 page(s) read (budget 80 / 25.0 min), depth 0, 31.0s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD 16.790 (verified 2, unverified 25, rejected 5, new domains 1, primary 8, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.31, evidence value 0.6)
+SMART: 8 paper(s) read as their own source (1 more judged off the question, 426 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 0, dead road: 1); 2 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+38 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1693 fact(s) from 957 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna replication; asked the title lists with a name from one measured paper: dna origami; 5 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
 OPENALEX: 0 ask(s) this run, limit 20, own key yes
-DAVID: Daat (the JEPA) has lived 20871 moment(s), 49617 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): none sensed; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 303 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.93, the vanilla twin 0.57, over 400 paper(s))
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): epmc:learned 9 / 0.6 / 0.99; the lesson moved an ask ahead of the plan's order 26 time(s)
+DAVID: Daat (the JEPA) has lived 20915 moment(s), 49641 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): papers 0.38 over 9; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 262 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.93, the vanilla twin 0.56, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
-- measured: 845 sentence(s) from 549 source(s), 51 independent group(s): 274 for, 87 against, 484 with no direction; strongest grade: replicated
+- measured: 843 sentence(s) from 548 source(s), 52 independent group(s): 274 for, 87 against, 482 with no direction; strongest grade: replicated
 - said, not measured: 381 sentence(s)
 - BELIEF that the claimed effect is real: 1.00 (start 0.50; 34 independent group(s) for, 13 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on physics is real: 0.01 (start 0.50; 3 independent group(s) for, 6 against; hand-set weights, a rule of thumb, not a meta-analysis)
@@ -315,7 +316,7 @@ MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against)
 - When bidirectional DNA unwinding, initiated at the viral origin of DNA replication, was analyzed, a larger T-antigen complex that is simultaneously active at both branch points of an unwinding bubble was observed. [replicated | Rainer Wessel et al. 1992, University of Konstanz] [https://doi.org/10.1128/jvi.66.2.804-815.1992]
 - However, this process can be inhibited by Saccharomyces cerevisiae replication protein A through competition for the exposed single-stranded DNA. [replicated | Zhu X et al. 2026, College of Basic Medicine, funder: National Natural Science Foundation of China] [https://doi.org/10.1016/j.jbc.2026.113404]
 - We further show that while CMG is capable of limited duplex unwinding on its own, the extent of unwinding is greatly and rapidly stimulated by addition of the multifunctional CMG-binding protein Mcm10 that is critical for productive initiation of DNA replication in vivo. [replicated | Lance D Langston et al. 2023, The Rockefeller University, funder: NIGMS NIH HHS] [https://doi.org/10.1073/pnas.2316466120]
-  (+478 more in the knowledge base)
+  (+476 more in the knowledge base)
 
 COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - The ring-shaped helicase of bacteriophage T7 (gp4), the product of gene 4, has basic beta-hairpin loops lining its central core where they are postulated to be the major sites of DNA interaction. [theory | Ajit K. Satapathy et al. 2010, Harvard University, funder: National Institutes of Health] [https://doi.org/10.1073/pnas.1002734107]
@@ -325,9 +326,25 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - We propose that interactions between hexamers, mediated through the DNA binding domain and the N-terminal phosphorylated region of T antigen, play a role in double-hexamer assembly and origin DNA unwinding. [theory | Klaus Weißhart et al. 1999, Vanderbilt University, funder: National Science Foundation] [https://doi.org/10.1128/jvi.73.3.2201-2211.1999]
   (+44 more in the knowledge base)
 
-KNOWLEDGE BASE: 1695 fact(s) from 958 source(s) kept between runs (0 new this run, 0 written to the file); 435 paper(s) were already read for this question and were recalled, not read again.
+BACKGROUND (true to the page; no experiment in the sentence):
+No sentence I read passed the logic checks -- from the pages, NOT verified:
+- The replisome, a protein complex that drives DNA replication, comprises multiple DNA polymerases. [https://doi.org/10.1103/7rlg-bzg2]
+- DNA replication emerges as the most enriched pathway, and PfHsp90 inhibition reduces parasite DNA content and nascent DNA synthesis during blood- and liver-stage development. [https://doi.org/10.1016/j.chembiol.2026.10.003]
+- Combining Hsp90 inhibition with inhibitors of DNA replication further produces synergistic antiparasitic activity. [https://doi.org/10.1016/j.chembiol.2026.10.003]
+- A pause in DNA synthesis that occurs when the replisome encounters an obstacle could lead to genome instability. [https://doi.org/10.1038/s41467-026-79296-w]
+- An important question in cell biology is how DNA replication programs scale with genome size following polyploidization, an evolutionary process that increases DNA content without proportionally extending the cell cycle duration. [https://doi.org/10.1111/febs.70703]
+- DNA replication in mammalian cells proceeds in chromosomal domains during defined windows of S phase; however, the mechanisms coordinating replication with restoration of chromatin states remain incompletely understood. [https://doi.org/10.1073/pnas.2621299123]
+
+KNOWLEDGE BASE: 1693 fact(s) from 957 source(s) kept between runs (0 new this run, 0 written to the file); 426 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-(no page was successfully read)
+1. 53BP1 condensates regulate DNA replication progression and completion -- https://doi.org/10.1073/pnas.2621299123 [paper (epmc: dna replication), depth 0, 5 claim(s), 0 verified, guard suspicious]
+2. An ATM-PPM1D circuit controls the processing and restart of DNA replication forks -- https://doi.org/10.1038/s44319-026-00989-w [paper (epmc: dna replication), depth 0, 5 claim(s), 0 verified, guard suspicious]
+3. Topoisomerase IIIα resolves inter- and intra-molecular intertwines during DNA replication -- https://doi.org/10.21203/rs.3.rs-11133141/v1 [paper (epmc: dna replication), depth 0, 5 claim(s), 0 verified, guard suspicious]
+4. Theory of semidiscontinuous DNA replication -- https://doi.org/10.1103/7rlg-bzg2 [paper (epmc: dna replication), depth 0, 4 claim(s), 1 verified, guard suspicious]
+5. A Tunable Centromere-inheritance Switch Links DNA Replication to Germline Regeneration and Reproductive Aging -- https://doi.org/10.64898/2026.11.25.769226 [paper (epmc: dna replication), depth 0, 4 claim(s), 0 verified, guard suspicious]
+6. Plasmodium falciparum Hsp90 supports DNA replication -- https://doi.org/10.1016/j.chembiol.2026.10.003 [paper (epmc: dna replication), depth 0, 3 claim(s), 0 verified, guard suspicious]
+7. Single-molecule landscape of DNA replication pausing -- https://doi.org/10.1038/s41467-026-79296-w [paper (epmc: dna replication), depth 0, 3 claim(s), 0 verified, guard suspicious]
+8. Ploidy-dependent modulation of DNA replication kinetics in Xenopus -- https://doi.org/10.1111/febs.70703 [paper (epmc: dna replication), depth 0, 3 claim(s), 1 verified, guard suspicious]
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261230-163535-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261230-163948-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
