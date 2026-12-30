@@ -12099,3 +12099,8 @@
 {"arm": "openalex:replication", "n": 3, "qkey": "dna kolisko shape unwinding", "sum": 0.0, "t": "2026-12-30 23:00:09"}
 {"arm": "crossref:experiment", "n": 1, "qkey": "biogeometry energy ibrahim karim shape", "sum": 0.0, "t": "2026-12-30 23:10:53"}
 {"arm": "openalex:plain", "n": 6, "qkey": "biogeometry energy ibrahim karim shape", "sum": 2.3, "t": "2026-12-30 23:10:53"}
+{"arm": "epmc:learned", "n": 3, "qkey": "golden mean pyramid shape torsion", "sum": 9.3, "t": "2026-12-30 23:16:22"}
+{"arm": "openalex:cites", "n": 1, "qkey": "golden mean pyramid shape torsion", "sum": 8.0, "t": "2026-12-30 23:16:22"}
+{"arm": "openalex:learned", "n": 6, "qkey": "golden mean pyramid shape torsion", "sum": 5.9, "t": "2026-12-30 23:16:22"}
+{"arm": "openalex:seed-file", "n": 23, "qkey": "golden mean pyramid shape torsion", "sum": 52.0, "t": "2026-12-30 23:16:22"}
+{"arm": "pubmed:plain", "n": 5, "qkey": "golden mean pyramid shape torsion", "sum": 17.2, "t": "2026-12-30 23:16:22"}
