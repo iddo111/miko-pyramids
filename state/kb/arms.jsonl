@@ -12625,3 +12625,10 @@
 {"arm": "openalex:controlled", "n": 1, "qkey": "energy pyramid", "sum": 0.0, "t": "2027-01-01 00:34:53"}
 {"arm": "pubmed:plain", "n": 2, "qkey": "energy pyramid", "sum": 15.2, "t": "2027-01-01 00:34:53"}
 {"arm": "crossref:titles", "n": 1, "qkey": "energy power pyramid", "sum": 0.0, "t": "2027-01-01 00:36:46"}
+{"arm": "openalex:blind", "n": 2, "qkey": "dna kolisko shape unwinding", "sum": 7.0, "t": "2027-01-01 00:40:16"}
+{"arm": "openalex:cites", "n": 2, "qkey": "dna kolisko shape unwinding", "sum": 0.3, "t": "2027-01-01 00:40:16"}
+{"arm": "openalex:controlled", "n": 1, "qkey": "dna kolisko shape unwinding", "sum": 0.0, "t": "2027-01-01 00:40:16"}
+{"arm": "openalex:experiment", "n": 1, "qkey": "dna kolisko shape unwinding", "sum": 0.0, "t": "2027-01-01 00:40:16"}
+{"arm": "openalex:measurement", "n": 1, "qkey": "dna kolisko shape unwinding", "sum": 0.0, "t": "2027-01-01 00:40:16"}
+{"arm": "openalex:no effect", "n": 1, "qkey": "dna kolisko shape unwinding", "sum": 1.0, "t": "2027-01-01 00:40:16"}
+{"arm": "openalex:replication", "n": 1, "qkey": "dna kolisko shape unwinding", "sum": 0.0, "t": "2027-01-01 00:40:16"}
