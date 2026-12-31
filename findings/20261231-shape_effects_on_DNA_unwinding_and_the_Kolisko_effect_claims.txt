@@ -1,10 +1,10 @@
 QUESTION: shape effects on DNA unwinding and the Kolisko effect claims
-run 20261231-185556-shape-effects-on-dna-unwinding-and-the-k -- 80 page(s) read (budget 80 / 25.0 min), depth 0, 486.3s, stopped by budget [brain=miko logic=True]
-REWARD 198.237 (verified 62, unverified 159, rejected 31, new domains 1, primary 79, contradictions resolved 0, dead ends 17, fetch fails 0, time -4.86, evidence value 31.7)
-SMART: 80 paper(s) read as their own source (0 more judged off the question, 232 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 0, dead road: 1); 38 evidence sentence(s) verified of which 19 measured; 0 number check(s) recomputed (0 did not fit); 9 ask(s) to the paper indexes (+20 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1718 fact(s) from 974 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna replication; asked the title lists with a name from one measured paper: dna origami; 28 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
-OPENALEX: 9 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:cites 38 / 13.0 / 0.72; openalex:no effect 15 / 10.9 / 0.29; openalex:controlled 20 / 5.5 / 0.36; openalex:plain 2 / 2.3 / 0.29; openalex:learned 2 / 0.0 / 0.65; openalex:replication 3 / 0.0 / 0.29; the lesson moved an ask ahead of the plan's order 15 time(s)
-DAVID: Daat (the JEPA) has lived 21628 moment(s), 51982 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): papers 0.32 over 80; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 77 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.89, the vanilla twin 0.58, over 400 paper(s))
+run 20261231-203240-shape-effects-on-dna-unwinding-and-the-k -- 44 page(s) read (budget 80 / 25.0 min), depth 0, 185.7s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD 114.943 (verified 27, unverified 111, rejected 13, new domains 1, primary 44, contradictions resolved 0, dead ends 8, fetch fails 0, time -1.86, evidence value 19.9)
+SMART: 44 paper(s) read as their own source (0 more judged off the question, 247 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 0, dead road: 1); 17 evidence sentence(s) verified of which 14 measured; 0 number check(s) recomputed (0 did not fit); 30 ask(s) to the paper indexes (+1 answered from today's cache, 2 skipped: the index was out of budget); knowledge base: 1718 fact(s) from 974 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna replication; asked the title lists with a name from one measured paper: dna origami; 32 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
+OPENALEX: 20 ask(s) this run, limit 20, own key yes
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:cites 23 / 14.6 / 0.72; openalex:no effect 5 / 4.0 / 0.30; openalex:controlled 5 / 1.3 / 0.36; epmc:plain 10 / 0.0 / 0.20; openalex:learned 1 / 0.0 / 0.65; the lesson moved an ask ahead of the plan's order 22 time(s)
+DAVID: Daat (the JEPA) has lived 20134 moment(s), 52090 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): papers 0.29 over 44; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 43 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.91, the vanilla twin 0.56, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 860 sentence(s) from 561 source(s), 52 independent group(s): 282 for, 88 against, 490 with no direction; strongest grade: replicated
@@ -329,29 +329,26 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
   (+44 more in the knowledge base)
 
 BACKGROUND (true to the page; no experiment in the sentence):
-Verified (passed the logic checks):
-- We investigated the influence of the shape and size of 3D DNA nanostructures on their cellular internalization efficiency. [https://doi.org/10.1021/acsnano.2c01382]
+No sentence I read passed the logic checks -- from the pages, NOT verified:
+- The distinct AIE feature of TTAPE enables real-time monitoring of folding process of G1 in the absence of any pre-attached fluorogenic labels on the DNA strand. [https://doi.org/10.1002/chem.200701723]
+- Precise control over the morphologies of nanomaterials is of great importance in nanoscience, as the properties of nanomaterials are strongly dependent on their size, shape, and composition. [https://doi.org/10.1063/5.0025776]
+- Taking advantage of the strict base-pairing principle, DNA origami provides a simple way of fabricating complex architectures with nanoscale precision. [https://doi.org/10.1063/5.0025776]
+- A new class of stimuli-responsive DNA-based polyacrylamide hydrogels is described. [https://doi.org/10.1039/c8sc04292f]
+- They consist of glucosamine-boronate ester-crosslinked polyacrylamide chains being cooperatively bridged by stimuli-responsive nucleic acids. [https://doi.org/10.1039/c8sc04292f]
+- The enzymes glucose oxidase (GOx), acetylcholine esterase (AchE) and urease that drive biocatalytic transformations to alter pH, are integrated into pH-responsive DNA-based hydrogels. [https://doi.org/10.1039/d0sc01319f]
 
-From the pages, not yet verified:
-- The genome of simian virus 40 (SV40) consists of a covalently closed, double-helical DNA of 3.2 × 106 daltons (Crawford and Black, 1964). [https://doi.org/10.1101/sqb.1974.038.01.029]
-- Cell entry of anionic nano-objects has been observed in various types of viruses and self-assembled DNA nanostructures. [https://doi.org/10.1021/acscentsci.8b00383]
-- Here, we report the use of virus-mimicking designer DNA nanostructures with near-atomic resolution to program "like-charge attraction" at the interface of cytoplasmic membranes. [https://doi.org/10.1021/acscentsci.8b00383]
-- We found that one particular geometry, i.e., the tetrahedral shape, is more favored over other designed geometries for their cellular uptake in 2D and 3D cell models. [https://doi.org/10.1021/acsnano.2c01382]
-- DNA origami holds great potential for advancing therapeutics, but the lack of methods for the precise assessment of structural integrity in vivo prevents its translation. [https://doi.org/10.1038/s41565-025-02091-z]
-- Through PLASTIQ, we could observe and quantify the dynamics of DNA origami degradation during blood circulation and evaluate the effectiveness of PEGylation for slowing this process in a murine model. [https://doi.org/10.1038/s41565-025-02091-z]
-
-KNOWLEDGE BASE: 1718 fact(s) from 974 source(s) kept between runs (0 new this run, 0 written to the file); 232 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 1718 fact(s) from 974 source(s) kept between runs (0 new this run, 0 written to the file); 247 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Effect of Guanine Adduct Size, Shape, and Linker Type on the Conformation of Adducted DNA: A DFT and Molecular Dynamics Study -- https://doi.org/10.1021/acs.jpcb.3c04864 [paper (openalex: shape dna no effect), depth 0, 6 claim(s), 3 verified, guard suspicious]
-2. DNA Origami Nanoparticles for Cell Delivery: The Effect of Shape and Surface Functionalization on Cell Internalization -- http://dissertations.umi.com/gsas.harvard:10259 [paper (openalex: shape dna no effect), depth 0, 6 claim(s), 2 verified, guard suspicious]
-3. Dynamic Light Scattering and Fluorescence Study of the Interaction between Double-Stranded DNA and Poly(amido amine) Dendrimers -- https://doi.org/10.1021/bm061194z [paper (openalex: who cites Marité Cárdenas), depth 0, 6 claim(s), 2 verified, guard suspicious]
-4. Photoreversible DNA Condensation Using Light-Responsive Surfactants -- https://doi.org/10.1021/ja0576738 [paper (openalex: who cites Marité Cárdenas), depth 0, 6 claim(s), 1 verified, guard suspicious]
-5. Resolving DNA origami structural integrity and pharmacokinetics in vivo -- https://doi.org/10.1038/s41565-025-02091-z [paper (openalex: who cites Maartje M. C. Bastings), depth 0, 5 claim(s), 1 verified, guard suspicious]
-6. Molecular Shape of the Cationic Lipid Controls the Structure of Cationic Lipid/Dioleylphosphatidylethanolamine-DNA Complexes and the Efficiency of Gene Delivery -- https://doi.org/10.1074/jbc.m106199200 [paper (openalex: shape dna controlled), depth 0, 5 claim(s), 2 verified, guard suspicious]
-7. Controlling the Shape of a Double DNA-like Helix as an Element of Metamaterials -- https://doi.org/10.3390/photonics11090788 [paper (openalex: shape dna controlled), depth 0, 5 claim(s), 0 verified, guard suspicious]
-8. DNA Sequence Determinants Controlling Affinity, Stability and Shape of DNA Complexes Bound by the Nucleoid Protein Fis -- https://doi.org/10.1371/journal.pone.0150189 [paper (openalex: shape dna controlled), depth 0, 5 claim(s), 0 verified, guard clean]
-9. Shape-controlled Growth of Two-dimensional Colloidal Crystals through DNA-mediated Nanoparticle Capping -- https://doi.org/10.1021/acsanm.6c00097 [paper (openalex: shape dna controlled), depth 0, 5 claim(s), 1 verified, guard suspicious]
-10. Disparity in anomalous diffusion of proteins searching for their target DNA sites in a crowded medium is controlled by the size, shape and mobility of macromolecular crowders -- https://doi.org/10.1039/c8sm01933a [paper (openalex: shape dna controlled), depth 0, 5 claim(s), 4 verified, guard suspicious]
+1. DNA origami directed fabrication of shape-controllable nanomaterials -- https://doi.org/10.1063/5.0025776 [paper (openalex: shape dna controlled), depth 0, 5 claim(s), 2 verified, guard suspicious]
+2. Chemical and photochemical DNA “gears” reversibly control stiffness, shape-memory, self-healing and controlled release properties of polyacrylamide hydrogels -- https://doi.org/10.1039/c8sc04292f [paper (openalex: shape dna controlled), depth 0, 5 claim(s), 0 verified, guard suspicious]
+3. Developmental control of DNA damage responses in α- and β-cells shapes the selective β-cell susceptibility in diabetes -- https://doi.org/10.2337/figshare.32771304 [paper (openalex: shape dna controlled), depth 0, 5 claim(s), 1 verified, guard suspicious]
+4. Effect of DNA Origami Nanostructures on Bacterial Growth -- https://doi.org/10.1002/cbic.202400091 [paper (openalex: shape dna no effect), depth 0, 5 claim(s), 3 verified, guard suspicious]
+5. Shape-induced crystallization of binary DNA-functionalized nanocubes -- https://doi.org/10.1063/5.0148139 [paper (openalex: shape dna no effect), depth 0, 5 claim(s), 1 verified, guard suspicious]
+6. DNA-Mediated Self-Organization of Polymeric Nanocompartments Leads to Interconnected Artificial Organelles -- https://doi.org/10.1021/acs.nanolett.6b03430 [paper (openalex: who cites Neeshma Dave), depth 0, 5 claim(s), 1 verified, guard suspicious]
+7. Superlarge, Rigidified DNA Tetrahedron with a Y-Shaped Backbone for Organizing Biomolecules Spatially and Maintaining Their Full Bioactivity -- https://doi.org/10.1021/acsnano.3c13189 [paper (openalex: who cites Neeshma Dave), depth 0, 5 claim(s), 3 verified, guard suspicious]
+8. An All‐in‐One DNA Nanodevice as a Programmed Theranostic Platform for Intelligent Cancer Cell Identification and On‐Site Drug Release -- https://doi.org/10.1002/adfm.202531762 [paper (openalex: who cites Weijun Wang), depth 0, 5 claim(s), 0 verified, guard suspicious]
+9. Using Well-Defined DNA Nanostructures To Study the Influence of DNA Clustering and Presentation on SNA Cellular Uptake -- https://doi.org/10.1021/acs.nanolett.6c00961 [paper (openalex: who cites Weijun Wang), depth 0, 5 claim(s), 2 verified, guard suspicious]
+10. Beyond Conventional Delivery: Tetrahedral DNA Nanostructures as Dual‐Functional Platforms for Traditional Chinese Medicine‐Mediated Anti‐Inflammatory Therapy -- https://doi.org/10.1111/cpr.70307 [paper (openalex: who cites Weijun Wang), depth 0, 5 claim(s), 0 verified, guard suspicious]
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261231-185556-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261231-203240-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
