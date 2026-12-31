@@ -124638,3 +124638,15 @@
 {"kind": "page", "n_claims": 2, "n_evidence": 0, "n_verified": 2, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-31 08:30:44", "url": "https://en.wikipedia.org/wiki/Alexander_Golod"}
 {"kind": "page", "n_claims": 1, "n_evidence": 1, "n_verified": 1, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-31 08:31:00", "url": "https://en.wikipedia.org/wiki/Pyramid_power"}
 {"kind": "page", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2026-12-31 08:31:06", "url": "https://abcnews.com/International/story?id=82097"}
+{"kind": "page", "n_claims": 1, "n_evidence": 1, "n_verified": 1, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-31 08:32:09", "url": "https://en.wikipedia.org/wiki/Pyramid_power"}
+{"kind": "page", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-31 08:32:25", "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2026-12-31 08:32:27", "url": "https://doi.org/10.20944/preprints202612.3281.v1"}
+{"kind": "page", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-31 08:32:34", "url": "https://en.wikipedia.org/wiki/Pyramid_Power_%28game%29"}
+{"kind": "work", "n_claims": 5, "n_evidence": 1, "n_verified": 1, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-31 08:32:51", "url": "https://doi.org/10.1016/j.aej.2022.12.006"}
+{"kind": "page", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-31 08:32:52", "url": "https://linkinghub.elsevier.com/retrieve/pii/S1110016822007955"}
+{"kind": "work", "n_claims": 4, "n_evidence": 1, "n_verified": 1, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-31 08:32:55", "url": "https://doi.org/10.1016/j.sciaf.2025.e02733"}
+{"kind": "page", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-31 08:32:55", "url": "https://linkinghub.elsevier.com/retrieve/pii/S2468227625002030"}
+{"kind": "work", "n_claims": 6, "n_evidence": 1, "n_verified": 1, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-31 08:32:59", "url": "https://doi.org/10.1016/j.rineng.2026.109289"}
+{"kind": "page", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-31 08:33:00", "url": "https://linkinghub.elsevier.com/retrieve/pii/S2590123026003300"}
+{"kind": "work", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-31 08:33:02", "url": "https://doi.org/10.1016/j.dwt.2024.100545"}
+{"kind": "work", "n_claims": 5, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2026-12-31 08:33:05", "url": "https://doi.org/10.32604/fhmt.2024.047329"}
