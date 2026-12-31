@@ -1,10 +1,9 @@
 QUESTION: pyramid energy practical use building a test pyramid controlled blinded measurement
-run 20261231-204911-pyramid-energy-practical-use-building-a -- 18 page(s) read (budget 80 / 25.0 min), depth 0, 87.2s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 53.128 (verified 17, unverified 36, rejected 4, new domains 3, primary 12, contradictions resolved 0, dead ends 4, fetch fails 0, time -0.87, evidence value 15.9)
-SMART: 12 paper(s) read as their own source (0 more judged off the question, 57 recalled from memory), 4 paper page(s) opened at their own address; 0 web page(s) judged off the question, 8 skipped from memory (off the question: 8, dead road: 0); 14 evidence sentence(s) verified of which 11 measured; 0 number check(s) recomputed (0 did not fit); 5 ask(s) to the paper indexes (+37 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1718 fact(s) from 974 source(s), 0 new this run; asked the libraries with names learned from the papers: pyramid solar, thermal energy; asked the title lists with a name from one measured paper: energy systems; 4 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
-OPENALEX: 5 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:learned 2 / 6.0 / 0.65; openalex:cites 5 / 5.3 / 0.72; openalex:blind 3 / 2.0 / 0.27; openalex:replication 5 / 0.6 / 0.29; openalex:no effect 1 / 0.0 / 0.30; the lesson moved an ask ahead of the plan's order 28 time(s)
-DAVID: Daat (the JEPA) has lived 20213 moment(s), 52120 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.72 over 6, papers 0.15 over 12; Hod turned back from 1 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 80 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.92, the vanilla twin 0.55, over 400 paper(s))
+run 20261231-210512-pyramid-energy-practical-use-building-a -- 2 page(s) read (budget 80 / 25.0 min), depth 0, 47.4s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD 2.526 (verified 1, unverified 0, rejected 0, new domains 1, primary 0, contradictions resolved 0, dead ends 1, fetch fails 0, time -0.47, evidence value 2.0)
+SMART: 0 paper(s) read as their own source (0 more judged off the question, 65 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 6 skipped from memory (off the question: 6, dead road: 0); 1 evidence sentence(s) verified of which 1 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+37 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1718 fact(s) from 974 source(s), 0 new this run; asked the libraries with names learned from the papers: pyramid solar, thermal energy; asked the title lists with a name from one measured paper: energy systems
+OPENALEX: 0 ask(s) this run, limit 20, own key yes
+DAVID: Daat (the JEPA) has lived 20318 moment(s), 52198 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.55 over 2; Hod turned back from 1 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 186 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.90, the vanilla twin 0.49, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 101 sentence(s) from 48 source(s), 23 independent group(s): 34 for, 4 against, 63 with no direction; strongest grade: controlled
@@ -161,30 +160,10 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - This paper proposes a speculative but physically framed hypothesis that large pyramidal stone structures, especially the Great Pyramid of Giza, may exhibit antenna-like electromagnetic behaviors under certain natural electromagnetic conditions. [theory | Wang Fanxi 2026] [https://doi.org/10.5281/zenodo.20233195]
   (+7 more in the knowledge base)
 
-BACKGROUND (true to the page; no experiment in the sentence):
-Verified (passed the logic checks):
-- This study introduces a novel solar still configuration that integrates multiple natural materials within a geometry-optimized inverted pyramid aluminium basin and presents the first systematic evaluation of their combined thermal behavior using a comprehensive 4E framework encompassing energy, exergy, economic, and environmental criteria. [https://doi.org/10.1016/j.applthermaleng.2025.129649]
-- The inverted pyramid geometry further improved solar energy concentration and reduced convective heat losses, strengthening thermal utilization. [https://doi.org/10.1016/j.applthermaleng.2025.129649]
-
-From the pages, not yet verified:
-- This paper presents a testable instrumental explanation for the Great Pyramid’s 51.84° face slope, arguing that the angle originates from a direct stellar altitude measurement rather than geometric abstraction or symbolic numerology. [https://doi.org/10.5281/zenodo.22080263]
-- This paper confirms that the Great Pyramids of Giza are aligned using Thuban as the pole star and oriented at 51.5 degrees to produce a tri ray geometric convergence at 310 kilometers altitude. [https://doi.org/10.5281/zenodo.18065082]
-- The Cross in the Pyramid investigates whether the geometry associated with the cross can provide a practical key to understanding aspects of the Great Pyramid's design and astronomical orientation. [https://doi.org/10.5281/zenodo.24974897]
-- Chemical potentials of the temperature components of the pyramid stepped basin solar distiller (PSBSD) have been evaluated to illustrate the behavior of the water vapor and condensed water droplets during the process of solar distillation. [https://doi.org/10.1016/j.csite.2023.103277]
-- The study brings together geometry, celestial observation, ancient measurement and experimental reconstruction. [https://doi.org/10.5281/zenodo.24974897]
-
-KNOWLEDGE BASE: 1718 fact(s) from 974 source(s) kept between runs (0 new this run, 0 written to the file); 57 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 1718 fact(s) from 974 source(s) kept between runs (0 new this run, 0 written to the file); 65 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Multifunctional passive enhancement of solar desalination using natural materials in an inverted Pyramid Basin: Thermal and 4E performance analysis -- https://doi.org/10.1016/j.applthermaleng.2025.129649 [paper (openalex: who cites Emad Ismat Ghandourah), depth 0, 6 claim(s), 5 verified, guard suspicious]
-2. Performance enhancement and economic analysis of pyramid solar still with corrugated absorber plate and conventional solar still: A case study -- https://doi.org/10.1016/j.csite.2022.101966 [paper (openalex: pyramid solar), depth 0, 5 claim(s), 3 verified, guard suspicious]
-3. Enhancing freshwater production of pyramid distiller with sun tracking, triangle additional absorber, reflectors, and Nano-enhanced PCM -- https://doi.org/10.1016/j.rineng.2025.104933 [paper (openalex: who cites Emad Ismat Ghandourah), depth 0, 5 claim(s), 3 verified, guard suspicious]
-4. A TESTABLE INSTRUMENTAL ORIGIN FOR THE 51.84° PYRAMID SLOPE -- https://doi.org/10.5281/zenodo.22080263 [paper (openalex: great pyramid replication), depth 0, 5 claim(s), 2 verified, guard suspicious]
-5. THE CROSS IN THE PYRAMID -- https://doi.org/10.5281/zenodo.24974897 [paper (openalex: great pyramid replication), depth 0, 5 claim(s), 0 verified, guard suspicious]
-6. Математика пирамид Гизы ~ The Mathematics of the Giza Pyramids -- https://doi.org/10.5281/zenodo.19701969 [paper (openalex: great pyramid replication), depth 0, 5 claim(s), 0 verified, guard suspicious]
-7. Pyramiding for Resistance Durability: Theory and Practice -- https://doi.org/10.1094/phyto-12-17-0426-rvw [paper (openalex: great pyramid replication), depth 0, 5 claim(s), 0 verified, guard suspicious]
-8. The Great Pyramid's Southern Shafts and the Noon Sun: A Reproducible Calculation -- https://doi.org/10.5281/zenodo.23966615 [paper (openalex: great pyramid no effect), depth 0, 5 claim(s), 0 verified, guard suspicious]
-9. The Great Pyramid Interior as a Coupled Acoustic Network: A Pulse-to-Carrier Energy-Concentration Hypothesis from Published Geometry -- https://doi.org/10.5281/zenodo.20172528 [paper (openalex: great pyramid blind), depth 0, 5 claim(s), 2 verified, guard suspicious]
-10. Chemical potential of different phases inside the pyramid stepped basin solar still through Gibbs free energy -- https://doi.org/10.1016/j.csite.2023.103277 [paper (openalex: who cites Emad Ismat Ghandourah), depth 0, 4 claim(s), 0 verified, guard suspicious]
+1. Pyramid power - Wikipedia -- https://en.wikipedia.org/wiki/Pyramid_power [seed: extra-seed, depth 0, 1 claim(s), 1 verified, guard suspicious]
+2. Great Pyramid of Giza - Wikipedia -- https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza [seed: extra-seed, depth 0, 0 claim(s), 0 verified, guard suspicious]
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261231-204911-pyramid-energy-practical-use-building-a/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20261231-210512-pyramid-energy-practical-use-building-a/journal.jsonl
