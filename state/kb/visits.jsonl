@@ -130918,3 +130918,5 @@
 {"kind": "page", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "energy pyramid", "relevant": 1, "t": "2027-01-01 04:41:06", "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"}
 {"kind": "page", "n_claims": 5, "n_evidence": 3, "n_verified": 5, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2027-01-01 04:41:25", "url": "https://en.wikipedia.org/wiki/Alexander_Golod"}
 {"kind": "page", "n_claims": 1, "n_evidence": 1, "n_verified": 1, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2027-01-01 04:41:27", "url": "https://en.wikipedia.org/wiki/Pyramid_power"}
+{"error": "HTTP 404", "kind": "page", "ok": 0, "qkey": "golden mean pyramid shape torsion", "t": "2027-01-01 04:41:57", "url": "https://en.wikipedia.org/wiki/golden_ratio_golden_mean_golden_section"}
+{"error": "HTTP 404", "kind": "page", "ok": 0, "qkey": "golden mean pyramid shape torsion", "t": "2027-01-01 04:41:58", "url": "https://en.wikipedia.org/wiki/golden_ratio_golden_mean_golden_section_laboratory"}
