@@ -12921,3 +12921,7 @@
 {"arm": "openalex:plain", "n": 5, "qkey": "energy power pyramid", "sum": 1.3, "t": "2027-01-01 14:55:54"}
 {"arm": "epmc:learned", "n": 3, "qkey": "blade food plants preservation pyramid razor shape", "sum": 9.3, "t": "2027-01-01 14:58:55"}
 {"arm": "epmc:plain", "n": 1, "qkey": "blade food plants preservation pyramid razor shape", "sum": 0.0, "t": "2027-01-01 14:58:55"}
+{"arm": "openalex:experiment", "n": 2, "qkey": "2018 balezin electromagnetic geometry great physical pyramid resonance", "sum": 0.0, "t": "2027-01-01 15:02:24"}
+{"arm": "openalex:measurement", "n": 3, "qkey": "2018 balezin electromagnetic geometry great physical pyramid resonance", "sum": 0.3, "t": "2027-01-01 15:02:24"}
+{"arm": "openalex:replication", "n": 3, "qkey": "2018 balezin electromagnetic geometry great physical pyramid resonance", "sum": 0.6, "t": "2027-01-01 15:02:24"}
+{"arm": "openalex:seed-file", "n": 1, "qkey": "2018 balezin electromagnetic geometry great physical pyramid resonance", "sum": 0.0, "t": "2027-01-01 15:02:24"}
