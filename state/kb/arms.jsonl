@@ -13022,3 +13022,5 @@
 {"arm": "openalex:learned", "n": 4, "qkey": "energy power pyramid", "sum": 0.0, "t": "2027-01-01 20:38:06"}
 {"arm": "openalex:replication", "n": 1, "qkey": "energy power pyramid", "sum": 0.0, "t": "2027-01-01 20:38:06"}
 {"arm": "openalex:seed-file", "n": 21, "qkey": "energy power pyramid", "sum": 0.0, "t": "2027-01-01 20:38:06"}
+{"arm": "openalex:controlled", "n": 1, "qkey": "energy pyramid", "sum": 0.0, "t": "2027-01-01 20:44:49"}
+{"arm": "pubmed:plain", "n": 3, "qkey": "energy pyramid", "sum": 21.2, "t": "2027-01-01 20:44:49"}
