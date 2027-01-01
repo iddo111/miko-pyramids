@@ -1,10 +1,9 @@
 QUESTION: shape effects on DNA unwinding and the Kolisko effect claims
-run 20270101-104131-shape-effects-on-dna-unwinding-and-the-k -- 4 page(s) read (budget 80 / 25.0 min), depth 0, 39.1s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 9.309 (verified 4, unverified 8, rejected 1, new domains 1, primary 3, contradictions resolved 0, dead ends 1, fetch fails 0, time -0.39, evidence value 0.6)
-SMART: 4 paper(s) read as their own source (0 more judged off the question, 425 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 0, dead road: 1); 2 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+38 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1740 fact(s) from 987 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna replication; asked the title lists with a name from one measured paper: dna origami; 2 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
+run 20270101-104721-shape-effects-on-dna-unwinding-and-the-k -- 0 page(s) read (budget 80 / 25.0 min), depth 0, 8.2s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD -0.082 (verified 0, unverified 0, rejected 0, new domains 0, primary 0, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.08)
+SMART: 0 paper(s) read as their own source (0 more judged off the question, 429 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 0, dead road: 1); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+38 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1740 fact(s) from 987 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna replication; asked the title lists with a name from one measured paper: dna origami
 OPENALEX: 0 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): epmc:plain 2 / 0.3 / 0.20; openalex:measurement 2 / 0.3 / 0.25; the lesson moved an ask ahead of the plan's order 28 time(s)
-DAVID: Daat (the JEPA) has lived 20712 moment(s), 53088 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): papers 0.24 over 4; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 193 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.88, the vanilla twin 0.56, over 400 paper(s))
+DAVID: Daat (the JEPA) has lived 20751 moment(s), 53098 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): none sensed; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 277 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.89, the vanilla twin 0.55, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 869 sentence(s) from 569 source(s), 51 independent group(s): 283 for, 88 against, 498 with no direction; strongest grade: replicated
@@ -320,22 +319,9 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - We propose that interactions between hexamers, mediated through the DNA binding domain and the N-terminal phosphorylated region of T antigen, play a role in double-hexamer assembly and origin DNA unwinding. [theory | Klaus Weißhart et al. 1999, Vanderbilt University, funder: National Science Foundation] [https://doi.org/10.1128/jvi.73.3.2201-2211.1999]
   (+44 more in the knowledge base)
 
-BACKGROUND (true to the page; no experiment in the sentence):
-Verified (passed the logic checks):
-- Atomic force microscopy (AFM) has been used to view DNA shape, condensation, and protein binding at the nanometer scale. [https://scholar.oxy.edu/urc_student/764]
-- Intercalators such as ethidium bromide induce changes in the superhelical shape of DNA, producing an extension, unwinding, and stiffening of the DNA helix. [https://scholar.oxy.edu/urc_student/764]
-
-From the pages, not yet verified:
-- Based on equilibrium binding studies, as well as on kinetic investigations, two types of interactions of Cu2+ ions with native DNA at low ionic strength could be characterized, namely, a nondenaturing and a denaturing complex formation. [https://doi.org/10.1002/bip.1979.360180311]
-- During a fast nondenaturing complex formation at low relative ligand concentrations and at low temperatures, different binding sites at the DNA bases become occupied by the metal ions. [https://doi.org/10.1002/bip.1979.360180311]
-- By comparing the cellular responses to pyridostatin and hydroxyurea, respectively, we confirmed that p53S specifically regulates G4-related DNA replication stress. [https://doi.org/10.1093/jmcb/mjaf053]
-
-KNOWLEDGE BASE: 1740 fact(s) from 987 source(s) kept between runs (0 new this run, 0 written to the file); 425 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 1740 fact(s) from 987 source(s) kept between runs (0 new this run, 0 written to the file); 429 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Thermodynamics and kinetics of the interaction of copper (II) ions with native DNA -- https://doi.org/10.1002/bip.1979.360180311 [paper (openalex: shape dna unwinding measurement), depth 0, 5 claim(s), 1 verified, guard suspicious]
-2. Tumorigenic p53N236S balances aging and tumorigenesis via regulating DREAM/MMB and downstream telomere DNA replication pathways -- https://doi.org/10.1093/jmcb/mjaf053 [paper (epmc: shape dna unwinding), depth 0, 5 claim(s), 1 verified, guard suspicious]
-3. Examination of Groove Binding and Intercalation into DNA by Atomic Force Microscopy -- https://scholar.oxy.edu/urc_student/764 [paper (openalex: shape dna unwinding measurement), depth 0, 3 claim(s), 2 verified, guard suspicious]
-4. Recent advances in functional studies of coronavirus NSP13 helicase and challenges in inhibitor development -- https://doi.org/10.1080/21505594.2026.2696653 [paper (epmc: shape dna unwinding), depth 0, 0 claim(s), 0 verified, guard suspicious]
+(no page was successfully read)
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20270101-104131-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20270101-104721-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
