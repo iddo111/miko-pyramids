@@ -12662,3 +12662,8 @@
 {"arm": "openalex:plain", "n": 2, "qkey": "biogeometry energy ibrahim karim shape", "sum": 0.0, "t": "2027-01-01 03:00:16"}
 {"arm": "openalex:controlled", "n": 1, "qkey": "golden mean pyramid shape torsion", "sum": 0.0, "t": "2027-01-01 03:02:16"}
 {"arm": "openalex:seed-file", "n": 1, "qkey": "golden mean pyramid shape torsion", "sum": 0.0, "t": "2027-01-01 03:02:16"}
+{"arm": "openalex:blind", "n": 1, "qkey": "dna kolisko shape unwinding", "sum": 0.0, "t": "2027-01-01 03:04:28"}
+{"arm": "openalex:cites", "n": 6, "qkey": "dna kolisko shape unwinding", "sum": 1.0, "t": "2027-01-01 03:04:28"}
+{"arm": "openalex:learned", "n": 1, "qkey": "dna kolisko shape unwinding", "sum": 0.0, "t": "2027-01-01 03:04:28"}
+{"arm": "openalex:measurement", "n": 1, "qkey": "dna kolisko shape unwinding", "sum": 0.0, "t": "2027-01-01 03:04:28"}
+{"arm": "openalex:replication", "n": 2, "qkey": "dna kolisko shape unwinding", "sum": 3.0, "t": "2027-01-01 03:04:28"}
