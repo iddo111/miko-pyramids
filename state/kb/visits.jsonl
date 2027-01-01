@@ -132310,3 +132310,5 @@
 {"kind": "page", "n_claims": 1, "n_evidence": 1, "n_verified": 1, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2027-01-01 10:09:25", "url": "https://en.wikipedia.org/wiki/Pyramid_power"}
 {"error": "robots: robots.txt unreachable -- skipped (fail closed)", "kind": "page", "ok": 0, "qkey": "golod pyramids russian", "t": "2027-01-01 10:09:35", "url": "http://www.pyramids.ru/english.html"}
 {"error": "HTTP 404", "kind": "page", "ok": 0, "qkey": "biogeometry energy ibrahim karim shape", "t": "2027-01-01 10:09:52", "url": "https://en.wikipedia.org/wiki/BioGeometry_Ibrahim_Karim_shape_energy_studies"}
+{"kind": "page", "n_claims": 2, "n_evidence": 1, "n_verified": 2, "ok": 1, "qkey": "golden mean pyramid shape torsion", "relevant": 1, "t": "2027-01-01 10:10:13", "url": "https://en.wikipedia.org/wiki/Pyramid_power"}
+{"kind": "page", "n_claims": 1, "n_evidence": 0, "n_verified": 1, "ok": 1, "qkey": "golden mean pyramid shape torsion", "relevant": 1, "t": "2027-01-01 10:10:14", "url": "https://en.wikipedia.org/wiki/Pyramid_Power_%28game%29"}
