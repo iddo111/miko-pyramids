@@ -13110,3 +13110,6 @@
 {"arm": "openalex:experiment", "n": 1, "qkey": "dna kolisko shape unwinding", "sum": 0.0, "t": "2027-01-01 23:05:06"}
 {"arm": "openalex:learned", "n": 1, "qkey": "dna kolisko shape unwinding", "sum": 0.0, "t": "2027-01-01 23:05:06"}
 {"arm": "openalex:replication", "n": 1, "qkey": "dna kolisko shape unwinding", "sum": 3.0, "t": "2027-01-01 23:05:06"}
+{"arm": "crossref:titles", "n": 1, "qkey": "energy power pyramid", "sum": 0.0, "t": "2027-01-01 23:06:17"}
+{"arm": "openalex:seed-file", "n": 1, "qkey": "energy power pyramid", "sum": 2.0, "t": "2027-01-01 23:06:17"}
+{"arm": "pubmed:plain", "n": 1, "qkey": "energy power pyramid", "sum": 1.0, "t": "2027-01-01 23:06:17"}
