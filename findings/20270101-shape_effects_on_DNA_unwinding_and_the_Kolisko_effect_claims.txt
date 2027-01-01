@@ -1,10 +1,9 @@
 QUESTION: shape effects on DNA unwinding and the Kolisko effect claims
-run 20270101-092041-shape-effects-on-dna-unwinding-and-the-k -- 67 page(s) read (budget 80 / 25.0 min), depth 0, 485.0s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD 187.150 (verified 38, unverified 173, rejected 16, new domains 2, primary 62, contradictions resolved 0, dead ends 15, fetch fails 0, time -4.85, evidence value 51.4)
-SMART: 63 paper(s) read as their own source (0 more judged off the question, 295 recalled from memory), 4 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 0, dead road: 1); 27 evidence sentence(s) verified of which 19 measured; 0 number check(s) recomputed (0 did not fit); 30 ask(s) to the paper indexes (+6 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1740 fact(s) from 987 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna replication; asked the title lists with a name from one measured paper: dna origami; 10 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
-OPENALEX: 20 ask(s) this run, limit 20, own key yes
-ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:cites 53 / 43.8 / 0.73; openalex:replication 6 / 6.0 / 0.29; openalex:plain 6 / 1.3 / 0.29; openalex:controlled 2 / 0.3 / 0.36; the lesson moved an ask ahead of the plan's order 24 time(s)
-DAVID: Daat (the JEPA) has lived 20325 moment(s), 53048 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.87 over 4, papers 0.36 over 63; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 258 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.89, the vanilla twin 0.54, over 400 paper(s))
+run 20270101-094237-shape-effects-on-dna-unwinding-and-the-k -- 0 page(s) read (budget 80 / 25.0 min), depth 0, 16.9s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
+REWARD -0.169 (verified 0, unverified 0, rejected 0, new domains 0, primary 0, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.17)
+SMART: 0 paper(s) read as their own source (0 more judged off the question, 429 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 2 skipped from memory (off the question: 2, dead road: 0); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 14 ask(s) to the paper indexes (+24 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1740 fact(s) from 987 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna replication; asked the title lists with a name from one measured paper: dna origami
+OPENALEX: 8 ask(s) this run, limit 20, own key yes
+DAVID: Daat (the JEPA) has lived 20369 moment(s), 53065 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): none sensed; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 154 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.89, the vanilla twin 0.55, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
 - measured: 869 sentence(s) from 569 source(s), 51 independent group(s): 283 for, 88 against, 498 with no direction; strongest grade: replicated
@@ -320,34 +319,9 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - We propose that interactions between hexamers, mediated through the DNA binding domain and the N-terminal phosphorylated region of T antigen, play a role in double-hexamer assembly and origin DNA unwinding. [theory | Klaus Weißhart et al. 1999, Vanderbilt University, funder: National Science Foundation] [https://doi.org/10.1128/jvi.73.3.2201-2211.1999]
   (+44 more in the knowledge base)
 
-BACKGROUND (true to the page; no experiment in the sentence):
-Verified (passed the logic checks):
-- In all cells, hexameric helicases drive the unwinding of parental chromosomal DNA at replication forks to provide the single-stranded DNA templates required by replicative DNA polymerases. [https://doi.org/10.1042/bst20250145]
-- DNA unwinding proceeds via a steric exclusion mechanism in which the helicase encircles and translocates along one DNA strand while sterically excluding the opposite strand from its central channel. [https://doi.org/10.1042/bst20250145]
-- This was attributed to an opening of the core particle though other explanations, e.g. unwinding of the DNA ends were also suggested. [https://doi.org/10.1016/s0021-9258(19)84449-6]
-- The induction and repair of DNA damage were studied by a DNA unwinding method in mouse L5178Y cells exposed to fast neutrons. [https://doi.org/10.2307/3576999]
-- Here we demonstrate that high-resolution DNase I cleavage profiles can provide detailed information about the shape and chemical modification status of genomic DNA. [https://doi.org/10.1073/pnas.1216822110]
-
-From the pages, not yet verified:
-- Besides minor groove binding, which is an established mode of binding for this drug, Hoechst 33258 has now been found to show another binding mode, which causes an unwinding of the duplex. [https://doi.org/10.1248/cpb.50.216]
-- Tertiary structure changes in DNA duplexes, induced by Hoechst 33258 binding, have been examined by the use of atomic force microscopy. [https://doi.org/10.1248/cpb.50.216]
-- DNA lesions induced by fast neutrons were classified into three types from their repair profiles: fast-reparable breaks (T1/2 = 3-5 min), slow-reparable breaks (T1/2 = 70 min), and nonreparable breaks. [https://doi.org/10.2307/3576999]
-- The effect of acetylation on the DNA binding properties of the rigidly conserved histone H4 amino-terminal tail has been studied in detail using the technique of thermal denaturation. [https://doi.org/10.1016/s0021-9258(18)54150-8]
-- The quantitative DNA-binding parameters for both the non- and fully acetylated H4 amino terminus have been determined from thermal denaturation data for complexes of the peptides bound to mixed sequence 146-base pair DNA. [https://doi.org/10.1016/s0021-9258(18)54150-8]
-- DNA binding proteins find their cognate sequences within genomic DNA through recognition of specific chemical and structural features. [https://doi.org/10.1073/pnas.1216822110]
-
-KNOWLEDGE BASE: 1740 fact(s) from 987 source(s) kept between runs (0 new this run, 0 written to the file); 295 paper(s) were already read for this question and were recalled, not read again.
+KNOWLEDGE BASE: 1740 fact(s) from 987 source(s) kept between runs (0 new this run, 0 written to the file); 429 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-1. Identification of an Origin of Bidirectional DNA Replication in the Ubiquitously Expressed Mammalian CAD Gene -- https://doi.org/10.1128/mcb.15.8.4136 [paper (openalex: who cites Luis Martín-Parras), depth 0, 7 claim(s), 1 verified, guard suspicious]
-2. Fine mapping of replication origins (oriA and oriB) in Nicotiana tabacum chloroplast DNA -- https://doi.org/10.1093/nar/25.18.3681 [paper (openalex: who cites Luis Martín-Parras), depth 0, 7 claim(s), 5 verified, guard suspicious]
-3. Direct Evidence for the Formation of Precatenanes during DNA Replication -- https://doi.org/10.1074/jbc.m115.642272 [paper (openalex: who cites Luis Martín-Parras), depth 0, 6 claim(s), 1 verified, guard suspicious]
-4. Hyperacetylation of core histones does not cause unfolding of nucleosomes. Neutron scatter data accords with disc shape of the nucleosome. -- https://doi.org/10.1016/s0021-9258(19)84449-6 [paper (openalex: shape dna unwinding), depth 0, 5 claim(s), 2 verified, guard suspicious]
-5. Induction and Subsequent Repair of DNA Damage by Fast Neutrons in Cultured Mammalian Cells -- https://doi.org/10.2307/3576999 [paper (openalex: shape dna unwinding), depth 0, 5 claim(s), 1 verified, guard suspicious]
-6. Studies of the DNA binding properties of histone H4 amino terminus. Thermal denaturation studies reveal that acetylation markedly reduces the binding constant of the H4 “tail” to DNA. -- https://doi.org/10.1016/s0021-9258(18)54150-8 [paper (openalex: who cites Brian S. Imai), depth 0, 5 claim(s), 0 verified, guard suspicious]
-7. Probing DNA shape and methylation state on a genomic scale with DNase I -- https://doi.org/10.1073/pnas.1216822110 [paper (openalex: shape dna), depth 0, 5 claim(s), 2 verified, guard suspicious]
-8. DNA-Mediated Morphological Control of Pd–Au Bimetallic Nanoparticles -- https://doi.org/10.1021/jacs.6b10983 [paper (openalex: shape dna controlled), depth 0, 5 claim(s), 1 verified, guard suspicious]
-9. Initiation of DNA replication in ColE1 plasmids containing multiple potential origins of replication. -- https://doi.org/10.1016/s0021-9258(18)41700-0 [paper (openalex: shape dna replication), depth 0, 5 claim(s), 2 verified, guard suspicious]
-10. Shape Replication through Self-Assembly and RNase Enzymes -- https://doi.org/10.1137/1.9781611973075.85 [paper (openalex: shape dna replication), depth 0, 5 claim(s), 0 verified, guard suspicious]
+(no page was successfully read)
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20270101-092041-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20270101-094237-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
