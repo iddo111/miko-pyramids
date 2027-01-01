@@ -132398,3 +132398,6 @@
 {"kind": "work", "n_claims": 2, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "energy power pyramid", "relevant": 1, "t": "2027-01-01 10:24:04", "url": "https://doi.org/10.1353/tech.2016.0111"}
 {"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy power pyramid", "relevant": 0, "t": "2027-01-01 10:24:07", "url": "https://doi.org/10.5281/zenodo.22009808"}
 {"kind": "page", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "energy power pyramid", "relevant": 1, "t": "2027-01-01 10:24:13", "url": "https://www.nature.com/articles/383218a0?error=cookies_not_supported&code=cfa2a7dd-d287-40f7-9055-0ad07f8a429d"}
+{"kind": "page", "n_claims": 3, "n_evidence": 1, "n_verified": 3, "ok": 1, "qkey": "blade food plants preservation pyramid razor shape", "relevant": 1, "t": "2027-01-01 10:24:32", "url": "https://en.wikipedia.org/wiki/Pyramid_power"}
+{"kind": "page", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "blade food plants preservation pyramid razor shape", "relevant": 1, "t": "2027-01-01 10:24:38", "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "blade food plants preservation pyramid razor shape", "relevant": 0, "t": "2027-01-01 10:24:41", "url": "https://doi.org/10.1209/epl/i2005-10009-3"}
