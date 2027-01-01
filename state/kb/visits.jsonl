@@ -132334,3 +132334,5 @@
 {"error": "words: neither its title nor its opening names the question's subject", "kind": "page", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2027-01-01 10:13:30", "url": "https://en.wikipedia.org/wiki/Timeline_of_historic_inventions"}
 {"kind": "page", "n_claims": 4, "n_evidence": 2, "n_verified": 4, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2027-01-01 10:13:52", "url": "https://en.wikipedia.org/wiki/Alexander_Golod"}
 {"kind": "page", "n_claims": 1, "n_evidence": 1, "n_verified": 1, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2027-01-01 10:13:54", "url": "https://en.wikipedia.org/wiki/Pyramid_power"}
+{"error": "HTTP 404", "kind": "page", "ok": 0, "qkey": "golden mean pyramid shape torsion", "t": "2027-01-01 10:14:24", "url": "https://en.wikipedia.org/wiki/golden_ratio_pyramid_torsion_claims_and_evidence"}
+{"error": "HTTP 404", "kind": "page", "ok": 0, "qkey": "golden mean pyramid shape torsion", "t": "2027-01-01 10:14:26", "url": "https://en.wikipedia.org/wiki/golden_mean_pyramid_torsion_claims_and_evidence"}
