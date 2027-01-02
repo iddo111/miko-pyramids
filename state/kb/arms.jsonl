@@ -13584,3 +13584,8 @@
 {"arm": "openalex:learned", "n": 10, "qkey": "energy pyramid", "sum": 21.3, "t": "2027-01-02 13:07:52"}
 {"arm": "openalex:no effect", "n": 1, "qkey": "energy pyramid", "sum": 0.0, "t": "2027-01-02 13:07:52"}
 {"arm": "openalex:replication", "n": 4, "qkey": "energy pyramid", "sum": 0.6, "t": "2027-01-02 13:07:52"}
+{"arm": "openalex:cites", "n": 56, "qkey": "dna kolisko shape unwinding", "sum": 33.3, "t": "2027-01-02 13:14:54"}
+{"arm": "openalex:experiment", "n": 1, "qkey": "dna kolisko shape unwinding", "sum": 0.0, "t": "2027-01-02 13:14:54"}
+{"arm": "openalex:learned", "n": 2, "qkey": "dna kolisko shape unwinding", "sum": 3.0, "t": "2027-01-02 13:14:54"}
+{"arm": "openalex:plain", "n": 1, "qkey": "dna kolisko shape unwinding", "sum": 0.0, "t": "2027-01-02 13:14:54"}
+{"arm": "openalex:replication", "n": 10, "qkey": "dna kolisko shape unwinding", "sum": 9.0, "t": "2027-01-02 13:14:54"}
