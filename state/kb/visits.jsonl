@@ -140655,3 +140655,6 @@
 {"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2027-01-02 12:16:48", "url": "https://doi.org/10.4236/ad.2023.112004"}
 {"error": "model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2027-01-02 12:16:49", "url": "https://doi.org/10.1016/j.rineng.2020.100134"}
 {"error": "title: model: NO", "kind": "work", "ok": 1, "qkey": "energy pyramid", "relevant": 0, "t": "2027-01-02 12:16:49", "url": "https://doi.org/10.18494/sam.2014.987"}
+{"kind": "page", "n_claims": 4, "n_evidence": 2, "n_verified": 4, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2027-01-02 12:17:16", "url": "https://en.wikipedia.org/wiki/Alexander_Golod"}
+{"kind": "page", "n_claims": 1, "n_evidence": 1, "n_verified": 1, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2027-01-02 12:17:36", "url": "https://en.wikipedia.org/wiki/Pyramid_power"}
+{"error": "words: neither its title nor its opening names the question's subject", "kind": "page", "ok": 1, "qkey": "golod pyramids russian", "relevant": 0, "t": "2027-01-02 12:17:37", "url": "https://en.wikipedia.org/wiki/Pyramidology"}
