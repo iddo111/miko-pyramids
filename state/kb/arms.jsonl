@@ -13209,3 +13209,6 @@
 {"arm": "openalex:replication", "n": 7, "qkey": "energy power pyramid", "sum": 0.0, "t": "2027-01-02 03:09:15"}
 {"arm": "openalex:review", "n": 3, "qkey": "energy power pyramid", "sum": 0.0, "t": "2027-01-02 03:09:15"}
 {"arm": "openalex:seed-file", "n": 1, "qkey": "energy power pyramid", "sum": 0.0, "t": "2027-01-02 03:09:15"}
+{"arm": "openalex:experiment", "n": 2, "qkey": "blade food plants preservation pyramid razor shape", "sum": 6.0, "t": "2027-01-02 03:11:08"}
+{"arm": "openalex:measurement", "n": 1, "qkey": "blade food plants preservation pyramid razor shape", "sum": 2.0, "t": "2027-01-02 03:11:08"}
+{"arm": "openalex:seed-file", "n": 4, "qkey": "blade food plants preservation pyramid razor shape", "sum": 14.3, "t": "2027-01-02 03:11:08"}
