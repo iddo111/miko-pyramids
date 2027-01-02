@@ -1,12 +1,13 @@
 QUESTION: shape effects on DNA unwinding and the Kolisko effect claims
-run 20270102-043942-shape-effects-on-dna-unwinding-and-the-k -- 0 page(s) read (budget 80 / 25.0 min), depth 0, 7.1s, stopped by frontier empty (nothing left to read) [brain=miko logic=True]
-REWARD -0.071 (verified 0, unverified 0, rejected 0, new domains 0, primary 0, contradictions resolved 0, dead ends 0, fetch fails 0, time -0.07)
-SMART: 0 paper(s) read as their own source (0 more judged off the question, 429 recalled from memory), 0 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 0, dead road: 1); 0 evidence sentence(s) verified of which 0 measured; 0 number check(s) recomputed (0 did not fit); 0 ask(s) to the paper indexes (+38 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1749 fact(s) from 994 source(s), 0 new this run; asked the libraries with names learned from the papers: dna folding, dna replication; asked the title lists with a name from one measured paper: dna origami
-OPENALEX: 0 ask(s) this run, limit 20, own key yes
-DAVID: Daat (the JEPA) has lived 20896 moment(s), 54744 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): none sensed; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 186 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.96, the vanilla twin 0.54, over 400 paper(s))
+run 20270102-045550-shape-effects-on-dna-unwinding-and-the-k -- 80 page(s) read (budget 80 / 25.0 min), depth 0, 548.8s, stopped by budget [brain=miko logic=True]
+REWARD 324.612 (verified 76, unverified 200, rejected 33, new domains 2, primary 78, contradictions resolved 0, dead ends 9, fetch fails 2, time -5.49, evidence value 130.5)
+SMART: 78 paper(s) read as their own source (3 more judged off the question, 23 recalled from memory), 2 paper page(s) opened at their own address; 0 web page(s) judged off the question, 1 skipped from memory (off the question: 0, dead road: 1); 66 evidence sentence(s) verified of which 51 measured; 0 number check(s) recomputed (0 did not fit); 13 ask(s) to the paper indexes (+6 answered from today's cache, 0 skipped: the index was out of budget); knowledge base: 1754 fact(s) from 998 source(s), 5 new this run; asked the libraries with names learned from the papers: dna folding, dna replication; asked the title lists with a name from one measured paper: dna origami; 16 paper(s) let in by the knowledge base, not the small model (their people measured this subject before)
+OPENALEX: 13 ask(s) this run, limit 20, own key yes
+ASKS (reinforcement; kind of ask: papers it brought this run / their evidence value / mean value of one paper over all runs): openalex:cites 65 / 119.9 / 0.74; openalex:learned 9 / 9.0 / 0.67; openalex:seed-file 2 / 1.0 / 1.43; epmc:learned 7 / 0.6 / 1.02; the lesson moved an ask ahead of the plan's order 4 time(s)
+DAVID: Daat (the JEPA) has lived 21074 moment(s), 54882 of them papers; her surprise this run (how far a page was from what she predicted before it was opened; 1.0 = no idea): web pages 0.87 over 2, papers 0.39 over 81; Hod turned back from 0 road(s) that gave nothing before; order of the waiting papers: the index's own, and Daat moved ahead 142 paper(s) she was sure of (in her exam on papers she had not yet learned she scored 0.93, the vanilla twin 0.52, over 400 paper(s))
 
 EVIDENCE BOARD (grade = how strong the experiment behind a sentence is: anecdote < uncontrolled < controlled < blinded < replicated)
-- measured: 875 sentence(s) from 574 source(s), 51 independent group(s): 286 for, 90 against, 499 with no direction; strongest grade: replicated
+- measured: 880 sentence(s) from 578 source(s), 51 independent group(s): 286 for, 91 against, 503 with no direction; strongest grade: replicated
 - said, not measured: 400 sentence(s)
 - BELIEF that the claimed effect is real: 1.00 (start 0.50; 33 independent group(s) for, 12 against; hand-set weights, a rule of thumb, not a meta-analysis)
 - BELIEF that the claimed effect on physics is real: 0.02 (start 0.50; 4 independent group(s) for, 6 against; hand-set weights, a rule of thumb, not a meta-analysis)
@@ -66,11 +67,11 @@ S1 מימרא: Ye Eun Rebecca Jeong et al. 1974-2026 (179 sources) [replicated |
    תניא נמי הכי: S6 Olga Nováková et al. 1979-2010 (2 sources) [replicated]; S8 Fikri Emrah Alemdaroglu et al. 2008-2026 (2 sources) [controlled]; S51 Owais I. Mir et al. 2023 [uncontrolled]
    כלל ופרט: the claim is general; what was measured is health, physics only
    => תיקו (open: S5 measured the opposite)
-S2 מימרא: Klaus Weißhart et al. 1990-2026 (57 sources) [replicated | says there is none | on physics]
+S2 מימרא: Klaus Weißhart et al. 1990-2026 (58 sources) [replicated | says there is none | on physics]
    - Two monoclonal antibodies whose epitopes map within this region specifically interfered with RPA binding to T antigen but did not affect T-antigen binding to origin DNA or Pol/Prim, ATPase, or DNA helicase activity and had only a modest effect on origin DNA unwinding, suggesting that they could be used to test the functional importance of this RPA binding site in the initiation of viral DNA replication. [replicated | against the claim | hedged | Klaus Weißhart et al. 1998, Vanderbilt University, funder: National Institute of General Medical Sciences] [https://doi.org/10.1128/jvi.72.12.9771-9781.1998]
    - Functional assays of leading- and lagging-strand synthesis on an active replication fork show that the absence of gp59 has no effect on the coupling of leading- and lagging-strand synthesis or on the size of the Okazaki DNA fragments. [replicated | against the claim | Jun Xi et al. 2005, Pennsylvania State University, funder: National Institute of General Medical Sciences] [https://doi.org/10.1021/bi047296w]
    - The same substitutions do not prevent SV40 TAg from stimulating the activity of DNA polymerase alpha-primase on single-stranded DNA in the presence of replication protein A. Furthermore, biophysical studies show that the interactions of hu… [replicated | against the claim | Richard W. P. Smith et al. 2002, Friedrich Schiller University Jena, funder: Australian Government] [https://doi.org/10.1074/jbc.m201908200]
-     (+59 more sentence(s) of this side in the knowledge base)
+     (+60 more sentence(s) of this side in the knowledge base)
    קושיא: S6 Olga Nováková et al. 1979-2010 (2 sources) measured the opposite [replicated]: “Moreover, affinity of replication protein A to the DNA duplex containing adduct of 1 was pronouncedly lower than to the adduct of 2.”
    קושיא: S8 Fikri Emrah Alemdaroglu et al. 2008-2026 (2 sources) measured the opposite [controlled]: “Furthermore, it was observed that internalization of all the micelle systems was more efficient than the pristine DNA controls.”
    קושיא: S9 Shima Danaeimoghaddam et al. 2026 (2 sources) measured the opposite [controlled]: “Crucially, we demonstrate that the combined effects of intrinsic twist and scaffold topology reshape the relative free-energy stability of competing folding pa…”
@@ -224,7 +225,7 @@ S6 מימרא: Olga Nováková et al. 1979-2010 (2 sources) [replicated | says t
    - Moreover, affinity of replication protein A to the DNA duplex containing adduct of 1 was pronouncedly lower than to the adduct of 2. [replicated | supports the claim | Olga Nováková et al. 2010, Czech Academy of Sciences, Institute of Biophysics, funder: Howard Hughes Medical Institute] [https://doi.org/10.1002/chem.200903078]
    - It was found that peak A was first increased in the course of thermal denaturation of DNA. [uncontrolled | supports the claim | Viktor Brabec 1979, Czech Academy of Sciences, Institute of Biophysics] [https://doi.org/10.1002/bip.1979.360181003]
    קושיא: no blank run without the object: the instrument alone may show it
-   קושיא: S2 Klaus Weißhart et al. 1990-2026 (57 sources) measured the opposite [replicated]: “Two monoclonal antibodies whose epitopes map within this region specifically interfered with RPA binding to T antigen but did not affect T-antigen binding to o…”
+   קושיא: S2 Klaus Weißhart et al. 1990-2026 (58 sources) measured the opposite [replicated]: “Two monoclonal antibodies whose epitopes map within this region specifically interfered with RPA binding to T antigen but did not affect T-antigen binding to o…”
    קושיא: S5 Ismail Moarefi et al. 1993 measured the opposite [replicated]: “These findings indicate that the replication defect of T124A protein is not due to failure to recognize and occupy the origin.”
    קושיא (בנין אב): a source gives an ordinary cause for this kind of result (temperature): “In addition, due to the strong hole acceptor ability of MBI, the pyroelectric effect of CdS-2MBI nanocomposites is enhanced, which generates highly pyroelectro…”
      תירוץ: its source names temperature drift
@@ -271,7 +272,7 @@ S8 מימרא: Fikri Emrah Alemdaroglu et al. 2008-2026 (2 sources) [controlled 
    - Furthermore, it was observed that internalization of all the micelle systems was more efficient than the pristine DNA controls. [controlled | supports the claim | Fikri Emrah Alemdaroglu et al. 2008, Max Planck Institute for Polymer Research] [https://doi.org/10.1002/marc.200700779]
    - Preliminary cytotoxicity studies of 3,3'-dimethanamine-diazocine (3) show negligible dark toxicity (EC50 > 100 μM) with a significant increase upon irradiation (395 nm, EC50 = 45.4 μM, PI > 2) in HeLa cells, allowing for spatiotemporal con… [uncontrolled | significant | supports the claim | hedged | David Grantz et al. 2026, University of Groningen, funder: Fondazione AIRC per la ricerca sul cancro ETS] [https://doi.org/10.1021/jacs.6c00879]
    קושיא: no blank run without the object: the instrument alone may show it
-   קושיא (קל וחומר): S2 Klaus Weißhart et al. 1990-2026 (57 sources) measured the opposite [replicated]: “Two monoclonal antibodies whose epitopes map within this region specifically interfered with RPA binding to T antigen but did not affect T-antigen binding to o…”
+   קושיא (קל וחומר): S2 Klaus Weißhart et al. 1990-2026 (58 sources) measured the opposite [replicated]: “Two monoclonal antibodies whose epitopes map within this region specifically interfered with RPA binding to T antigen but did not affect T-antigen binding to o…”
    קושיא (קל וחומר): S5 Ismail Moarefi et al. 1993 measured the opposite [replicated]: “These findings indicate that the replication defect of T124A protein is not due to failure to recognize and occupy the origin.”
    קושיא: S10 Jac A. Nickoloff et al. 2020 measured the opposite [controlled]: “Nonetheless, it is fairly well-established that radiation-induced clustered DNA damage, including non-DSB and DSB clustered lesions, are poorly repaired or fai…”
    קושיא (בנין אב): a source gives an ordinary cause for this kind of result (temperature): “In addition, due to the strong hole acceptor ability of MBI, the pyroelectric effect of CdS-2MBI nanocomposites is enhanced, which generates highly pyroelectro…”
@@ -310,7 +311,7 @@ MEASURED, TAKES NO SIDE (a result or a number that says neither for nor against)
 - When bidirectional DNA unwinding, initiated at the viral origin of DNA replication, was analyzed, a larger T-antigen complex that is simultaneously active at both branch points of an unwinding bubble was observed. [replicated | Rainer Wessel et al. 1992, University of Konstanz] [https://doi.org/10.1128/jvi.66.2.804-815.1992]
 - However, this process can be inhibited by Saccharomyces cerevisiae replication protein A through competition for the exposed single-stranded DNA. [replicated | Zhu X et al. 2026, College of Basic Medicine, funder: National Natural Science Foundation of China] [https://doi.org/10.1016/j.jbc.2026.113404]
 - We further show that while CMG is capable of limited duplex unwinding on its own, the extent of unwinding is greatly and rapidly stimulated by addition of the multifunctional CMG-binding protein Mcm10 that is critical for productive initiation of DNA replication in vivo. [replicated | Lance D Langston et al. 2023, The Rockefeller University, funder: NIGMS NIH HHS] [https://doi.org/10.1073/pnas.2316466120]
-  (+493 more in the knowledge base)
+  (+497 more in the knowledge base)
 
 COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - The ring-shaped helicase of bacteriophage T7 (gp4), the product of gene 4, has basic beta-hairpin loops lining its central core where they are postulated to be the major sites of DNA interaction. [theory | Ajit K. Satapathy et al. 2010, Harvard University, funder: National Institutes of Health] [https://doi.org/10.1073/pnas.1002734107]
@@ -320,9 +321,31 @@ COMPUTED OR PROPOSED, NOT MEASURED (a model, a simulation, a plan, a theory):
 - We propose that interactions between hexamers, mediated through the DNA binding domain and the N-terminal phosphorylated region of T antigen, play a role in double-hexamer assembly and origin DNA unwinding. [theory | Klaus Weißhart et al. 1999, Vanderbilt University, funder: National Science Foundation] [https://doi.org/10.1128/jvi.73.3.2201-2211.1999]
   (+44 more in the knowledge base)
 
-KNOWLEDGE BASE: 1749 fact(s) from 994 source(s) kept between runs (0 new this run, 0 written to the file); 429 paper(s) were already read for this question and were recalled, not read again.
+BACKGROUND (true to the page; no experiment in the sentence):
+No sentence I read passed the logic checks -- from the pages, NOT verified:
+- The replisome, a protein complex that drives DNA replication, comprises multiple DNA polymerases. [https://doi.org/10.1103/7rlg-bzg2]
+- DNA replication emerges as the most enriched pathway, and PfHsp90 inhibition reduces parasite DNA content and nascent DNA synthesis during blood- and liver-stage development. [https://doi.org/10.1016/j.chembiol.2026.10.003]
+- Combining Hsp90 inhibition with inhibitors of DNA replication further produces synergistic antiparasitic activity. [https://doi.org/10.1016/j.chembiol.2026.10.003]
+- A pause in DNA synthesis that occurs when the replisome encounters an obstacle could lead to genome instability. [https://doi.org/10.1038/s41467-026-79296-w]
+- An important question in cell biology is how DNA replication programs scale with genome size following polyploidization, an evolutionary process that increases DNA content without proportionally extending the cell cycle duration. [https://doi.org/10.1111/febs.70703]
+- DNA replication in mammalian cells proceeds in chromosomal domains during defined windows of S phase; however, the mechanisms coordinating replication with restoration of chromatin states remain incompletely understood. [https://doi.org/10.1073/pnas.2621299123]
+
+KNOWLEDGE BASE: 1754 fact(s) from 998 source(s) kept between runs (5 new this run, 5 written to the file); 23 paper(s) were already read for this question and were recalled, not read again.
 
 -- top pages this run --
-(no page was successfully read)
+1. Sequence-Specific Interactions Between Cellular DNA-Binding Proteins and the Adenovirus origin of DNA Replication -- https://doi.org/10.1128/mcb.7.2.875-886.1987 [paper (openalex: who cites Mark D. Challberg), depth 0, 6 claim(s), 0 verified, guard suspicious]
+2. Specific Transcription Factors Stimulate Simian Virus 40 and Polyomavirus Origins of DNA Replication -- https://doi.org/10.1128/mcb.12.6.2514-2524.1992 [paper (openalex: who cites Zong Sheng Guo), depth 0, 6 claim(s), 2 verified, guard suspicious]
+3. Mechanism of Activation of Simian Virus 40 DNA Replication by Protein Phosphatase 2A -- https://doi.org/10.1128/mcb.12.11.4883-4895.1992 [paper (openalex: who cites Zong Sheng Guo), depth 0, 6 claim(s), 4 verified, guard suspicious]
+4. 53BP1 condensates regulate DNA replication progression and completion -- https://doi.org/10.1073/pnas.2621299123 [paper (epmc: dna replication), depth 0, 5 claim(s), 0 verified, guard suspicious]
+5. An ATM-PPM1D circuit controls the processing and restart of DNA replication forks -- https://doi.org/10.1038/s44319-026-00989-w [paper (epmc: dna replication), depth 0, 5 claim(s), 0 verified, guard suspicious]
+6. Effect of Pattern Shape on the Initial Deposition of Particles in the Aqueous Phase on Patterned Membranes during Crossflow Filtration -- https://doi.org/10.1021/acs.estlett.6b00468 [paper (openalex: seed list), depth 0, 5 claim(s), 0 verified, guard suspicious]
+7. Simian virus 40 DNA replication in vitro. -- https://doi.org/10.1073/pnas.81.22.6973 [paper (openalex: dna replication), depth 0, 5 claim(s), 2 verified, guard suspicious]
+8. Adenovirus DNA replication in vitro. -- https://doi.org/10.1073/pnas.76.2.655 [paper (openalex: dna replication), depth 0, 5 claim(s), 1 verified, guard suspicious]
+9. Multienzyme Systems of DNA Replication -- https://doi.org/10.1126/science.186.4168.987 [paper (openalex: dna replication), depth 0, 5 claim(s), 0 verified, guard suspicious]
+10. Factors that bind to adeno-associated virus terminal repeats -- https://doi.org/10.1128/jvi.63.7.3095-3104.1989 [paper (openalex: who cites Mark D. Challberg), depth 0, 5 claim(s), 1 verified, guard suspicious]
 
-journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20270102-043942-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
+-- could not open (2) --
+- https://doi.org/10.1128/jvi.66.9.5320-5328.1992 -- HTTP 403 (paper page (the full text of a paper judged on the question))
+- https://doi.org/10.1128/jvi.67.8.4992-5002.1993 -- HTTP 403 (paper page (the full text of a paper judged on the question))
+
+journal: /home/runner/work/miko-pyramids/miko-pyramids/miko2/runs/20270102-045550-shape-effects-on-dna-unwinding-and-the-k/journal.jsonl
