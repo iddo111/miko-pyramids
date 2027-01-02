@@ -13546,3 +13546,5 @@
 {"arm": "openalex:experiment", "n": 1, "qkey": "dna kolisko shape unwinding", "sum": 0.0, "t": "2027-01-02 12:47:34"}
 {"arm": "openalex:learned", "n": 1, "qkey": "dna kolisko shape unwinding", "sum": 0.0, "t": "2027-01-02 12:47:34"}
 {"arm": "openalex:no effect", "n": 4, "qkey": "dna kolisko shape unwinding", "sum": 4.0, "t": "2027-01-02 12:47:34"}
+{"arm": "crossref:controlled", "n": 2, "qkey": "czechoslovak energy generators pavlita psychotronic robert shape", "sum": 0.0, "t": "2027-01-02 12:47:59"}
+{"arm": "crossref:experiment", "n": 4, "qkey": "czechoslovak energy generators pavlita psychotronic robert shape", "sum": 0.0, "t": "2027-01-02 12:47:59"}
