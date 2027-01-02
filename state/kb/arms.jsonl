@@ -13343,3 +13343,5 @@
 {"arm": "openalex:experiment", "n": 1, "qkey": "dna kolisko shape unwinding", "sum": 0.0, "t": "2027-01-02 06:40:13"}
 {"arm": "openalex:no effect", "n": 7, "qkey": "dna kolisko shape unwinding", "sum": 4.0, "t": "2027-01-02 06:40:13"}
 {"arm": "crossref:titles", "n": 1, "qkey": "energy power pyramid", "sum": 0.0, "t": "2027-01-02 06:41:13"}
+{"arm": "epmc:plain", "n": 2, "qkey": "dna kolisko shape unwinding", "sum": 0.3, "t": "2027-01-02 06:44:36"}
+{"arm": "openalex:measurement", "n": 2, "qkey": "dna kolisko shape unwinding", "sum": 0.3, "t": "2027-01-02 06:44:36"}
