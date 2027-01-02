@@ -141582,3 +141582,6 @@
 {"error": "model: NO", "kind": "work", "ok": 1, "qkey": "blade food plants preservation pyramid razor shape", "relevant": 0, "t": "2027-01-02 14:28:40", "url": "https://doi.org/10.5004/dwt.2021.27009"}
 {"error": "model: NO", "kind": "work", "ok": 1, "qkey": "blade food plants preservation pyramid razor shape", "relevant": 0, "t": "2027-01-02 14:28:45", "url": "https://cjlc.zufe.edu.cn/CN/Y2007/V23/I1/97"}
 {"error": "model: NO", "kind": "work", "ok": 1, "qkey": "blade food plants preservation pyramid razor shape", "relevant": 0, "t": "2027-01-02 14:28:55", "url": "https://doi.org/10.1596/35684"}
+{"kind": "page", "n_claims": 2, "n_evidence": 0, "n_verified": 2, "ok": 1, "qkey": "flanagan patrick power pyramid", "relevant": 1, "t": "2027-01-02 14:29:45", "url": "https://en.wikipedia.org/wiki/Patrick_Flanagan"}
+{"error": "model: NO", "kind": "work", "ok": 1, "qkey": "flanagan patrick power pyramid", "relevant": 0, "t": "2027-01-02 14:29:54", "url": "https://doi.org/10.1080/07351690.2017.1250587"}
+{"error": "HTTP 403", "kind": "page", "ok": 0, "qkey": "flanagan patrick power pyramid", "t": "2027-01-02 14:30:09", "url": "https://doi.org/10.5694/j.1326-5377.1940.tb79361.x"}
