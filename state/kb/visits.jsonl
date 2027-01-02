@@ -136879,3 +136879,7 @@
 {"error": "robots: disallowed by robots.txt", "kind": "page", "ok": 0, "qkey": "energy pyramid", "t": "2027-01-02 03:34:19", "url": "https://www.linkedin.com/company/council-on-vertical-urbanism/"}
 {"error": "robots: robots.txt unreachable -- skipped (fail closed)", "kind": "page", "ok": 0, "qkey": "energy pyramid", "t": "2027-01-02 03:34:19", "url": "https://www.unece.org/cefact/locode/welcome.html"}
 {"error": "robots: disallowed by robots.txt", "kind": "page", "ok": 0, "qkey": "energy pyramid", "t": "2027-01-02 03:34:20", "url": "https://mp.weixin.qq.com/s/RLOqgvTosPoD8RLugaWqxQ"}
+{"kind": "page", "n_claims": 4, "n_evidence": 2, "n_verified": 4, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2027-01-02 03:34:36", "url": "https://en.wikipedia.org/wiki/Alexander_Golod"}
+{"kind": "page", "n_claims": 1, "n_evidence": 1, "n_verified": 1, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2027-01-02 03:34:38", "url": "https://en.wikipedia.org/wiki/Pyramid_power"}
+{"kind": "page", "n_claims": 0, "n_evidence": 0, "n_verified": 0, "ok": 1, "qkey": "golod pyramids russian", "relevant": 1, "t": "2027-01-02 03:34:49", "url": "https://abcnews.com/International/story?id=82097"}
+{"error": "words: neither its title nor its opening names the question's subject", "kind": "page", "ok": 1, "qkey": "golod pyramids russian", "relevant": 0, "t": "2027-01-02 03:34:49", "url": "https://abcnews.com/contact"}
