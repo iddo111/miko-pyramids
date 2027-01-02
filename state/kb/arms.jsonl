@@ -13419,3 +13419,10 @@
 {"arm": "openalex:plain", "n": 2, "qkey": "energy power pyramid", "sum": 0.0, "t": "2027-01-02 10:55:41"}
 {"arm": "crossref:controlled", "n": 3, "qkey": "golod pyramids russian", "sum": 0.0, "t": "2027-01-02 10:59:46"}
 {"arm": "crossref:experiment", "n": 1, "qkey": "golod pyramids russian", "sum": 0.0, "t": "2027-01-02 10:59:46"}
+{"arm": "crossref:controlled", "n": 1, "qkey": "energy pyramid", "sum": 0.0, "t": "2027-01-02 11:01:51"}
+{"arm": "crossref:experiment", "n": 1, "qkey": "energy pyramid", "sum": 0.0, "t": "2027-01-02 11:01:51"}
+{"arm": "epmc:learned", "n": 2, "qkey": "energy pyramid", "sum": 0.0, "t": "2027-01-02 11:01:51"}
+{"arm": "openalex:no effect", "n": 1, "qkey": "energy pyramid", "sum": 0.0, "t": "2027-01-02 11:01:51"}
+{"arm": "openalex:plain", "n": 1, "qkey": "energy pyramid", "sum": 0.0, "t": "2027-01-02 11:01:51"}
+{"arm": "openalex:seed-file", "n": 5, "qkey": "energy pyramid", "sum": 0.0, "t": "2027-01-02 11:01:51"}
+{"arm": "pubmed:plain", "n": 37, "qkey": "energy pyramid", "sum": 0.3, "t": "2027-01-02 11:01:51"}
